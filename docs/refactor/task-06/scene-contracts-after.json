@@ -1,0 +1,12 @@
+[
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "dirty": false,
+    "issues": []
+  },
+  {
+    "scene": "Assets/Scenes/GamePlay.unity",
+    "dirty": false,
+    "issues": []
+  }
+]

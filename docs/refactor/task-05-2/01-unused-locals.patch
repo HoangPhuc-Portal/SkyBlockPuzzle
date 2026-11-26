@@ -1,0 +1,21 @@
+--- Assets/_Project/Editor/GameplayUIInstaller.cs (before group)
++++ Assets/_Project/Editor/GameplayUIInstaller.cs
+@@ -189,7 +189,7 @@
+     static Slider Slider(string name, Transform parent, Vector2 min, Vector2 max)
+     {
+         var r = Node(name, parent, min, max);
+-        var bg = Image("Track", r, new Color(.15f, .24f, .36f), theme.panelSprite);
++        Image("Track", r, new Color(.15f, .24f, .36f), theme.panelSprite);
+         var fill = Image("Fill", r, new Color(.29f, .87f, .5f), theme.panelSprite);
+         var handle = Image("Handle", r, Color.white, theme.panelSprite);
+         handle.rectTransform.anchorMin = handle.rectTransform.anchorMax = new Vector2(.5f, .5f);
+--- Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs (before group)
++++ Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
+@@ -461,7 +461,6 @@
+ 
+         public void Reflow(Vector3 center, float spacing, float cellWidth)
+         {
+-            float old = cellSize;
+             transform.position = center;
+             cellSize = spacing;
+             Vector3 origin = center - new Vector3((GRID_SIZE - 1) * spacing / 2, (GRID_SIZE - 1) * spacing / 2, 0);

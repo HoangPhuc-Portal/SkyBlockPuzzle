@@ -1,0 +1,243 @@
+{
+  "success": true,
+  "message": "Test job status retrieved.",
+  "error": null,
+  "data": {
+    "job_id": "83a3159616b04c9bb48cc91dffb4eab7",
+    "status": "succeeded",
+    "mode": "EditMode",
+    "started_unix_ms": 1795200264066,
+    "finished_unix_ms": 1795200269644,
+    "last_update_unix_ms": 1795200269644,
+    "progress": {
+      "completed": 22,
+      "total": 22,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": null,
+      "last_finished_test_full_name": "LinePreviewTests.SeededBoardSnapshotsPreserveOccupancyAndCleanUpHighlights",
+      "last_finished_unix_ms": 1795200269468,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "run_in_background": false,
+      "focus_nudge_attempts": null,
+      "focus_nudge_limit": null,
+      "focus_nudge_status": null,
+      "blocked_reason": null,
+      "failures_so_far": [],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "EditMode",
+      "summary": {
+        "total": 22,
+        "passed": 22,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 1.5773559,
+        "resultState": "Passed"
+      },
+      "results": [
+        {
+          "name": "PlacementPreviewClearAndScoreRemainSynchronized",
+          "fullName": "BlockBlastRegressionTests.PlacementPreviewClearAndScoreRemainSynchronized",
+          "state": "Passed",
+          "durationSeconds": 0.0658643,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS (8 groups):\nvalid placement and persistent opaque sprite\ninvalid occupied/out-of-bounds/empty placements remain atomic\nrow preview, cached target and cleanup on target change\ninvalid and outside target cleanup\ncolumn preview and explicit cancellation cleanup\ncross-line union, unique cells and synchronized clear (scoring covered by ScoringChecks)\nmultiple-row preview and board disable cleanup\nasymmetric edge orientation and consecutive placements\r\n"
+        },
+        {
+          "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"SpriteSelection\")",
+          "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"SpriteSelection\")",
+          "state": "Passed",
+          "durationSeconds": 0.003646,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: six configured sprites; null skipping; deterministic index selection; empty/null fallback\r\n"
+        },
+        {
+          "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"EffectPool\")",
+          "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"EffectPool\")",
+          "state": "Passed",
+          "durationSeconds": 0.0126448,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: prewarm, bounded expansion, cap, reuse, double return, snapshot position/sprite, inflate/burst completion, cleanup\r\n"
+        },
+        {
+          "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"ClearSnapshots\")",
+          "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"ClearSnapshots\")",
+          "state": "Passed",
+          "durationSeconds": 0.012878,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: unique cross snapshots, score-before-VFX, occupancy cleared before event, immediate re-placement, immutable old sprite\r\n"
+        },
+        {
+          "name": "AllTouchedLinesAreReturnedInAscendingOrderWithoutMutatingInputs",
+          "fullName": "CompletedLinePreviewTests.AllTouchedLinesAreReturnedInAscendingOrderWithoutMutatingInputs",
+          "state": "Passed",
+          "durationSeconds": 0.048614,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EmptyVirtualBoardAndEmptyFootprintHaveNoCompletedLines",
+          "fullName": "CompletedLinePreviewTests.EmptyVirtualBoardAndEmptyFootprintHaveNoCompletedLines",
+          "state": "Passed",
+          "durationSeconds": 0.0284711,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "IncompleteTouchedLinesAreNotReported",
+          "fullName": "CompletedLinePreviewTests.IncompleteTouchedLinesAreNotReported",
+          "state": "Passed",
+          "durationSeconds": 0.0006138,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ResultsAreReadOnlyAndDoNotFollowInputMutation",
+          "fullName": "CompletedLinePreviewTests.ResultsAreReadOnlyAndDoNotFollowInputMutation",
+          "state": "Passed",
+          "durationSeconds": 0.0072516,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "RecordCheckRestoresExistingHighScore(0)",
+          "fullName": "GameOverTests.RecordCheckRestoresExistingHighScore(0)",
+          "state": "Passed",
+          "durationSeconds": 0.0076089,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+        },
+        {
+          "name": "RecordCheckRestoresExistingHighScore(474)",
+          "fullName": "GameOverTests.RecordCheckRestoresExistingHighScore(474)",
+          "state": "Passed",
+          "durationSeconds": 0.0008191,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+        },
+        {
+          "name": "RecordCheckRestoresExistingHighScore(1000)",
+          "fullName": "GameOverTests.RecordCheckRestoresExistingHighScore(1000)",
+          "state": "Passed",
+          "durationSeconds": 0.0008573,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+        },
+        {
+          "name": "RecordCheckRestoresMissingHighScoreKey",
+          "fullName": "GameOverTests.RecordCheckRestoresMissingHighScoreKey",
+          "state": "Passed",
+          "durationSeconds": 0.0019034,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+        },
+        {
+          "name": "RecordIsStrictAndResetPreservesHighScore",
+          "fullName": "GameOverTests.RecordIsStrictAndResetPreservesHighScore",
+          "state": "Passed",
+          "durationSeconds": 0.0006457,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+        },
+        {
+          "name": "BoardModelFindsClearPriorityWithoutMutatingState",
+          "fullName": "GameplayUITests.BoardModelFindsClearPriorityWithoutMutatingState",
+          "state": "Passed",
+          "durationSeconds": 0.0014929,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: model valid/invalid, row/column/cross completion scoring, simulation immutability\r\n"
+        },
+        {
+          "name": "MissingFillSpriteDoesNotBreakGhostOrPlacement",
+          "fullName": "GameplayUITests.MissingFillSpriteDoesNotBreakGhostOrPlacement",
+          "state": "Passed",
+          "durationSeconds": 0.0159855,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: null fill sprite, supplied/theme/no sprite fallback, valid/invalid preview, sizing, reuse, placement and reset\r\n"
+        },
+        {
+          "name": "CrossingLinesHighlightIntersectionOnce",
+          "fullName": "LinePreviewTests.CrossingLinesHighlightIntersectionOnce",
+          "state": "Passed",
+          "durationSeconds": 0.0178842,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EmptyFootprintDoesNotHighlightEvenOnFullBoard",
+          "fullName": "LinePreviewTests.EmptyFootprintDoesNotHighlightEvenOnFullBoard",
+          "state": "Passed",
+          "durationSeconds": 0.0093745,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ExistingFullLineNotTouchedByPieceIsNotPreviewed",
+          "fullName": "LinePreviewTests.ExistingFullLineNotTouchedByPieceIsNotPreviewed",
+          "state": "Passed",
+          "durationSeconds": 0.0103201,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MissingCellHighlightsEntireTouchedAxis(False)",
+          "fullName": "LinePreviewTests.MissingCellHighlightsEntireTouchedAxis(False)",
+          "state": "Passed",
+          "durationSeconds": 0.0122584,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MissingCellHighlightsEntireTouchedAxis(True)",
+          "fullName": "LinePreviewTests.MissingCellHighlightsEntireTouchedAxis(True)",
+          "state": "Passed",
+          "durationSeconds": 0.0119449,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MultipleRowsAndColumnsHighlightTheirUnion",
+          "fullName": "LinePreviewTests.MultipleRowsAndColumnsHighlightTheirUnion",
+          "state": "Passed",
+          "durationSeconds": 0.0134021,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "SeededBoardSnapshotsPreserveOccupancyAndCleanUpHighlights",
+          "fullName": "LinePreviewTests.SeededBoardSnapshotsPreserveOccupancyAndCleanUpHighlights",
+          "state": "Passed",
+          "durationSeconds": 0.3493389,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "hint": null
+}

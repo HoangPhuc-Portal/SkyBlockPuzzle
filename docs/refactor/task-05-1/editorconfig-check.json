@@ -1,0 +1,27 @@
+[
+  {
+    "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+    "projectRulesApplied": true,
+    "indentSize": "4"
+  },
+  {
+    "path": "Assets/_Project/Editor/UIArtVariants.cs",
+    "projectRulesApplied": true,
+    "indentSize": "4"
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+    "projectRulesApplied": true,
+    "indentSize": "4"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+    "projectRulesApplied": false,
+    "indentSize": null
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/Utils.cs",
+    "projectRulesApplied": false,
+    "indentSize": null
+  }
+]

@@ -1,0 +1,1 @@
+PASS: LevelPlay SDK Editor simulation: menu banner, gameplay hides banner, Continue close-before-reward revives, Replay interstitial closes then resets, return menu restores banner.

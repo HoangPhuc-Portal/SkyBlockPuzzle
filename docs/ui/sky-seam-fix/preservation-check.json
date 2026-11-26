@@ -1,0 +1,12 @@
+{
+  "baselineFiles": 1542,
+  "changedFiles": [
+    "Assets/_Project/Scripts/UI/BackgroundView.cs",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs",
+    "Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader"
+  ],
+  "missingFiles": [],
+  "newAssetFiles": [],
+  "allOtherFilesUnchanged": true,
+  "scenePrefabTextureMaterialMetaUnchanged": true
+}

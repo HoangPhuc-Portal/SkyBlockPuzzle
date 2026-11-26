@@ -1,0 +1,1470 @@
+[
+  {
+    "name": "AdsManager",
+    "serialized": [
+      "bannerAdUnitId:System.String",
+      "bannerAtTop:System.Boolean",
+      "configuration:AdsConfiguration",
+      "interstitialAdUnitId:System.String",
+      "loadBannerOnStart:System.Boolean",
+      "rewardedAdUnitId:System.String"
+    ],
+    "api": [
+      "AdsManager EnsureInstance()",
+      "AdsManager get_Instance()",
+      "Boolean get_BannerVisible()",
+      "Boolean get_IsInitialized()",
+      "Boolean get_IsInterstitialReady()",
+      "Boolean get_IsRewardedReady()",
+      "Boolean get_IsShowing()",
+      "Boolean get_NetworkAvailable()",
+      "Boolean get_PrivacyOptionsRequired()",
+      "Int32 get_BannerCreations()",
+      "Int32 get_InitializationCalls()",
+      "RewardedRequest ShowRewarded(System.Action`1[BlockBlast.UI.RewardResult])",
+      "RewardedRequest ShowRewarded(System.Action`1[BlockBlast.UI.RewardResult], System.Action)",
+      "System.String get_RewardedStatus()",
+      "System.String get_Status()",
+      "Void .ctor()",
+      "Void DestroyBanner()",
+      "Void HideBanner()",
+      "Void InitializeAds()",
+      "Void LeaveMainMenu()",
+      "Void LoadBanner()",
+      "Void LoadInterstitial()",
+      "Void LoadRewarded()",
+      "Void PrepareRewarded()",
+      "Void ResumeMainMenu()",
+      "Void ShowBanner()",
+      "Void ShowInterstitial()",
+      "Void ShowInterstitial(System.Action)",
+      "Void ShowPrivacyOptions()",
+      "Void ShowRewarded(System.Action)"
+    ]
+  },
+  {
+    "name": "ShapeController",
+    "serialized": [],
+    "api": [
+      "Void .ctor()",
+      "Void OnBeginDrag(UnityEngine.EventSystems.PointerEventData)",
+      "Void OnDrag(UnityEngine.EventSystems.PointerEventData)",
+      "Void OnEndDrag(UnityEngine.EventSystems.PointerEventData)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Menu.MenuDesignScale",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Menu.MenuDragonAnimation",
+    "serialized": [],
+    "api": [
+      "Void .ctor()",
+      "Void PlayReaction()",
+      "Void ResetIdle()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Menu.MenuPresentation",
+    "serialized": [
+      "composition:UnityEngine.RectTransform",
+      "dragon:UnityEngine.RectTransform",
+      "dragonAnimation:BlockBlast.Menu.MenuDragonAnimation",
+      "dragonIdle:BlockBlast.Mascot.DragonMascot",
+      "explorer:UnityEngine.RectTransform",
+      "explorerAnimator:UnityEngine.Animator",
+      "fade:UnityEngine.CanvasGroup",
+      "island:UnityEngine.UI.Image",
+      "leaves:UnityEngine.UI.Image[]",
+      "mist:UnityEngine.UI.Image[]",
+      "motes:UnityEngine.UI.Image[]",
+      "playArt:UnityEngine.RectTransform",
+      "quality:BlockBlast.Menu.MenuPresentation+EffectQuality",
+      "settings:UnityEngine.UI.Button",
+      "smoke:UnityEngine.UI.Image[]"
+    ],
+    "api": [
+      "Boolean get_IsReacting()",
+      "Single get_AnimationTime()",
+      "System.Collections.IEnumerator PlayReaction()",
+      "Void .ctor()",
+      "Void Restore()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Menu.MenuSettings",
+    "serialized": [
+      "close:UnityEngine.UI.Button",
+      "haptic:UnityEngine.UI.Toggle",
+      "music:UnityEngine.UI.Slider",
+      "open:UnityEngine.UI.Button",
+      "play:UnityEngine.UI.Button",
+      "popup:UnityEngine.GameObject",
+      "sfx:UnityEngine.UI.Slider"
+    ],
+    "api": [
+      "Boolean get_IsOpen()",
+      "Void .ctor()",
+      "Void Close()",
+      "Void Open()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.BackgroundView",
+    "serialized": [
+      "artworkViewport:UnityEngine.RectTransform",
+      "background:UnityEngine.SpriteRenderer",
+      "dim:UnityEngine.SpriteRenderer",
+      "extendedSky:UnityEngine.SpriteRenderer",
+      "plane:UnityEngine.Transform",
+      "soft:UnityEngine.SpriteRenderer",
+      "theme:BlockBlast.UI.UITheme"
+    ],
+    "api": [
+      "Void .ctor()",
+      "Void RefreshAuthoredLayout()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.BoardView",
+    "serialized": [
+      "board:BlockBlast.Grid.GridBoard",
+      "fitAuthoredViewport:System.Boolean",
+      "frame:UnityEngine.SpriteRenderer",
+      "panel:UnityEngine.SpriteRenderer",
+      "previewLayoutInEditor:System.Boolean",
+      "theme:BlockBlast.UI.UITheme",
+      "viewport:UnityEngine.RectTransform"
+    ],
+    "api": [
+      "BlockBlast.UI.UITheme get_Theme()",
+      "Boolean get_PreviewLayoutInEditor()",
+      "Void .ctor()",
+      "Void RefreshAuthoredLayout()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ButtonAudio",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ButtonFeedback",
+    "serialized": [],
+    "api": [
+      "Void .ctor()",
+      "Void OnPointerDown(UnityEngine.EventSystems.PointerEventData)",
+      "Void OnPointerExit(UnityEngine.EventSystems.PointerEventData)",
+      "Void OnPointerUp(UnityEngine.EventSystems.PointerEventData)",
+      "Void ResetScale()",
+      "Void SetExpanded(Boolean)",
+      "Void UseControlledFeedback()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.CellView",
+    "serialized": [
+      "background:UnityEngine.SpriteRenderer",
+      "theme:BlockBlast.UI.UITheme"
+    ],
+    "api": [
+      "BlockBlast.UI.UITheme get_Theme()",
+      "Boolean get_IsAnimating()",
+      "Void .ctor()",
+      "Void AnimatePlacement(UnityEngine.Transform, UnityEngine.SpriteRenderer)",
+      "Void Configure(BlockBlast.UI.UITheme)",
+      "Void ResetAnimation()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ClearPresentation",
+    "serialized": [
+      "board:BlockBlast.Grid.GridBoard",
+      "clearConfig:BlockBlast.Effects.BubblePopConfig",
+      "combo:TMPro.TextMeshProUGUI",
+      "theme:BlockBlast.UI.UITheme"
+    ],
+    "api": [
+      "Void .ctor()",
+      "Void ResetEffects()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameHUD",
+    "serialized": [
+      "highScore:TMPro.TextMeshProUGUI",
+      "score:TMPro.TextMeshProUGUI",
+      "separateScorePlates:System.Boolean",
+      "theme:BlockBlast.UI.UITheme"
+    ],
+    "api": [
+      "Void .ctor()",
+      "Void RefreshImmediately()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameOverController",
+    "serialized": [
+      "board:BlockBlast.Grid.GridBoard",
+      "bubbles:BlockBlast.Effects.BubblePopEffectPlayer",
+      "clearPresentation:BlockBlast.UI.ClearPresentation",
+      "crown:UnityEngine.GameObject",
+      "finalScore:TMPro.TextMeshProUGUI",
+      "group:UnityEngine.CanvasGroup",
+      "highScore:TMPro.TextMeshProUGUI",
+      "hud:BlockBlast.UI.GameHUD",
+      "panel:UnityEngine.RectTransform",
+      "popup:UnityEngine.GameObject",
+      "recordGlow:UnityEngine.UI.Image",
+      "replayButton:UnityEngine.UI.Button",
+      "rewards:BlockBlast.UI.RewardedGameplay",
+      "scoreManager:BlockBlast.Managers.GameManager",
+      "settings:BlockBlast.UI.SettingsPanel",
+      "theme:BlockBlast.UI.UITheme",
+      "tray:BlockBlast.Shape.TrayManager",
+      "viewBoardButton:UnityEngine.UI.Button"
+    ],
+    "api": [
+      "Boolean get_CanRequestRevive()",
+      "Boolean get_IsNewRecord()",
+      "Boolean get_IsPopupVisible()",
+      "Int32 get_FinalScore()",
+      "Void .ctor()",
+      "Void Replay()",
+      "Void RestartFromSettings()",
+      "Void Revive()",
+      "Void SetReplayInteractable(Boolean)",
+      "Void ViewBoard()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.Haptics",
+    "serialized": [],
+    "api": [
+      "Void Pulse()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.MockRewardedProvider",
+    "serialized": [
+      "ready:System.Boolean"
+    ],
+    "api": [
+      "Boolean get_IsReady()",
+      "Void .ctor()",
+      "Void Cancel()",
+      "Void Complete(BlockBlast.UI.RewardResult)",
+      "Void Show(System.Action`1[BlockBlast.UI.RewardResult])"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.PieceView",
+    "serialized": [
+      "theme:BlockBlast.UI.UITheme"
+    ],
+    "api": [
+      "BlockBlast.UI.UITheme get_Theme()",
+      "Boolean get_IsDragGlowActive()",
+      "Void .ctor()",
+      "Void Appearance(Int32, Boolean, Boolean)",
+      "Void Configure(BlockBlast.UI.UITheme)",
+      "Void SetDragging(Boolean)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.PlaySceneLoader",
+    "serialized": [
+      "destination:System.String",
+      "loadingPanel:UnityEngine.GameObject",
+      "menuPresentation:BlockBlast.Menu.MenuPresentation",
+      "percentage:TMPro.TMP_Text",
+      "playButton:UnityEngine.UI.Button",
+      "progressBar:UnityEngine.UI.Slider"
+    ],
+    "api": [
+      "Void .ctor()",
+      "Void Play()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.RewardedGameplay",
+    "serialized": [
+      "continueButton:UnityEngine.UI.Button",
+      "gameOver:BlockBlast.UI.GameOverController",
+      "provider:BlockBlast.UI.RewardedProvider",
+      "reviveStatus:TMPro.TMP_Text",
+      "settings:BlockBlast.UI.SettingsPanel"
+    ],
+    "api": [
+      "Boolean get_IsBusy()",
+      "Void .ctor()",
+      "Void ResetRequests()",
+      "Void WatchReplay()",
+      "Void WatchSettingsReplay()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.RewardResult",
+    "serialized": [
+      "value__:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.UI.RewardedProvider",
+    "serialized": [],
+    "api": [
+      "Boolean get_HasNetwork()",
+      "Boolean get_IsReady()",
+      "System.String get_UnavailableMessage()",
+      "Void Cancel()",
+      "Void Prepare()",
+      "Void Show(System.Action`1[BlockBlast.UI.RewardResult])",
+      "Void Show(System.Action`1[BlockBlast.UI.RewardResult], System.Action)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.SafeArea",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.SettingsPanel",
+    "serialized": [
+      "close:UnityEngine.UI.Button",
+      "haptic:UnityEngine.UI.Toggle",
+      "home:UnityEngine.UI.Button",
+      "music:UnityEngine.UI.Slider",
+      "open:UnityEngine.UI.Button",
+      "popup:UnityEngine.GameObject",
+      "replay:UnityEngine.UI.Button",
+      "replayStatus:TMPro.TMP_Text",
+      "rewards:BlockBlast.UI.RewardedGameplay",
+      "sfx:UnityEngine.UI.Slider"
+    ],
+    "api": [
+      "Boolean get_HapticEnabled()",
+      "Boolean get_IsOpen()",
+      "TMPro.TMP_Text get_ReplayStatus()",
+      "Void .ctor()",
+      "Void Close()",
+      "Void Home()",
+      "Void Replay()",
+      "Void SetNavigationBusy(Boolean)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.TrayController",
+    "serialized": [
+      "anchorToSafeBottom:System.Boolean",
+      "slotFadeSeconds:System.Single",
+      "slots:UnityEngine.CanvasGroup[]",
+      "theme:BlockBlast.UI.UITheme",
+      "tray:BlockBlast.Shape.TrayManager"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UIManager",
+    "serialized": [
+      "coinText:TMPro.TextMeshProUGUI",
+      "finalScoreText:TMPro.TextMeshProUGUI",
+      "gameOverPanel:UnityEngine.GameObject",
+      "highScoreText:TMPro.TextMeshProUGUI",
+      "scoreText:TMPro.TextMeshProUGUI"
+    ],
+    "api": [
+      "Void .ctor()",
+      "Void OnClickRestartButton()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UITheme",
+    "serialized": [
+      "bevelDark:UnityEngine.Color",
+      "bevelLight:UnityEngine.Color",
+      "blockColors:UnityEngine.Color[]",
+      "blockSprites:UnityEngine.Sprite[]",
+      "blockUsesTint:System.Boolean[]",
+      "boardCrest:UnityEngine.Sprite",
+      "boardCrestWidthRatio:System.Single",
+      "boardMaxWidth:System.Single",
+      "bottomInset:System.Single",
+      "cell:UnityEngine.Color",
+      "cellPixels:System.Single",
+      "cellSprite:UnityEngine.Sprite",
+      "clearTime:System.Single",
+      "comboTime:System.Single",
+      "disabledSprites:UnityEngine.Sprite[]",
+      "dragAlpha:System.Single",
+      "dragFollowSpeed:System.Single",
+      "dragGlowIntensity:System.Single",
+      "dragGlowPixels:System.Single",
+      "dragLiftTime:System.Single",
+      "dragOffset:System.Single",
+      "dragScale:System.Single",
+      "dragStartThreshold:System.Single",
+      "flashTime:System.Single",
+      "frame:System.Single",
+      "frameArtworkInsets:UnityEngine.Vector4",
+      "frameSprite:UnityEngine.Sprite",
+      "gameOverCloseTime:System.Single",
+      "gameOverDelay:System.Single",
+      "gameOverOpenTime:System.Single",
+      "gap:System.Single",
+      "ghostInvalid:UnityEngine.Color",
+      "ghostValid:UnityEngine.Color",
+      "highlightedSprites:UnityEngine.Sprite[]",
+      "overlay:UnityEngine.Color",
+      "padding:System.Single",
+      "panel:UnityEngine.Color",
+      "panelSprite:UnityEngine.Sprite",
+      "placeBounceStrength:System.Single",
+      "placementHighlightDuration:System.Single",
+      "placementHighlightIntensity:System.Single",
+      "placementTime:System.Single",
+      "recordFlashTime:System.Single",
+      "recordGold:UnityEngine.Color",
+      "returnTime:System.Single",
+      "returnWithOvershoot:System.Boolean",
+      "scaleFrameArtwork:System.Boolean",
+      "scoreTime:System.Single",
+      "shakePixels:System.Single",
+      "shakeTime:System.Single",
+      "slotSprite:UnityEngine.Sprite",
+      "snapTime:System.Single",
+      "squareParticle:UnityEngine.Sprite",
+      "trayCellPixels:System.Single",
+      "whiteBlock:UnityEngine.Sprite"
+    ],
+    "api": [
+      "UnityEngine.Color TintFor(Int32)",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UITween",
+    "serialized": [],
+    "api": [
+      "Single Back(Single)",
+      "Single Quad(Single)",
+      "System.Collections.IEnumerator Run(Single, System.Action`1[System.Single], System.Action)",
+      "System.Collections.IEnumerator RunRealtime(Single, System.Action`1[System.Single], System.Action)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Mascot.DragonMascot",
+    "serialized": [
+      "artwork:UnityEngine.UI.Image",
+      "encourageDuration:System.Single",
+      "excitedDuration:System.Single",
+      "excitedPixels:System.Single",
+      "excitedThresholds:System.Int32[]",
+      "gameplay:System.Boolean",
+      "gameplaySize:UnityEngine.Vector2",
+      "happyDuration:System.Single",
+      "happyPixels:System.Single",
+      "idleAngle:System.Single",
+      "idlePixels:System.Single",
+      "safeArea:UnityEngine.RectTransform",
+      "topBar:UnityEngine.RectTransform"
+    ],
+    "api": [
+      "Boolean get_IsGameplay()",
+      "Boolean get_IsVisible()",
+      "Int32 get_ReactionCount()",
+      "Reaction get_State()",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Shape.BlockTileUI",
+    "serialized": [
+      "image:UnityEngine.UI.Image"
+    ],
+    "api": [
+      "UnityEngine.Sprite get_Sprite()",
+      "Void .ctor()",
+      "Void Clear()",
+      "Void SetSprite(UnityEngine.Sprite)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Shape.DraggableShape",
+    "serialized": [
+      "blockTilePrefab:UnityEngine.GameObject",
+      "dragOffsetYScreen:System.Single",
+      "hitAreaPadding:System.Single",
+      "tileFillRatio:System.Single",
+      "trayTileSize:System.Single"
+    ],
+    "api": [
+      "BlockBlast.Data.ShapeRuntimeData get_ShapeData()",
+      "Boolean get_CanPlaceOnBoard()",
+      "Int32 get_PaletteIndex()",
+      "UnityEngine.Color get_BlockTint()",
+      "UnityEngine.Sprite get_BlockSprite()",
+      "Void .ctor()",
+      "Void Discard()",
+      "Void OnBeginDrag(UnityEngine.EventSystems.PointerEventData)",
+      "Void OnCancel(UnityEngine.EventSystems.BaseEventData)",
+      "Void OnDrag(UnityEngine.EventSystems.PointerEventData)",
+      "Void OnEndDrag(UnityEngine.EventSystems.PointerEventData)",
+      "Void OnInitializePotentialDrag(UnityEngine.EventSystems.PointerEventData)",
+      "Void RefreshPlacementAvailability()",
+      "Void Setup(BlockBlast.Data.ShapeData, UnityEngine.Sprite)",
+      "Void SetupRuntime(BlockBlast.Data.ShapeRuntimeData, UnityEngine.Sprite)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Shape.TrayManager",
+    "serialized": [
+      "availableShapes:System.Collections.Generic.List`1[[BlockBlast.Data.ShapeData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+      "difficultyConfig:BlockBlast.Difficulty.DifficultyConfig",
+      "shapePrefab:BlockBlast.Shape.DraggableShape",
+      "slots:UnityEngine.Transform[]",
+      "spriteSet:BlockBlast.Data.BlockSpriteSet"
+    ],
+    "api": [
+      "BlockBlast.Difficulty.DifficultyState get_DifficultyState()",
+      "BlockBlast.Difficulty.HandSelection get_LastSelection()",
+      "BlockBlast.Shape.TrayManager get_Instance()",
+      "System.Collections.Generic.IReadOnlyList`1[BlockBlast.Shape.DraggableShape] get_Pieces()",
+      "Void .ctor()",
+      "Void add_HandChanged(System.Action)",
+      "Void CheckGameOverCondition()",
+      "Void ClearHand()",
+      "Void OnShapePlaced(BlockBlast.Shape.DraggableShape)",
+      "Void remove_HandChanged(System.Action)",
+      "Void SpawnNewHand()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Grid.BoardModel",
+    "serialized": [],
+    "api": [
+      "BlockBlast.Grid.BoardModel Clone()",
+      "Boolean CanPlace(Boolean[,], Int32, Int32)",
+      "Boolean Occupied(Int32, Int32)",
+      "Int32 CompletedBy(Boolean[,], Int32, Int32)",
+      "Int32 get_Size()",
+      "Int32 PlaceAndClear(Boolean[,], Int32, Int32)",
+      "Void .ctor(Int32)",
+      "Void CopyFrom(BlockBlast.Grid.BoardModel)",
+      "Void Set(Int32, Int32, Boolean)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Grid.CompletedLinePreview",
+    "serialized": [],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Grid.GridBoard",
+    "serialized": [
+      "authoredCells:BlockBlast.Grid.GridCell[]",
+      "boardParent:UnityEngine.Transform",
+      "cellPrefab:BlockBlast.Grid.GridCell",
+      "cellSize:System.Single"
+    ],
+    "api": [
+      "BlockBlast.Grid.BoardModel get_Model()",
+      "BlockBlast.Grid.GridBoard get_Instance()",
+      "Boolean CanPlaceShapeAnywhere(BlockBlast.Data.ShapeRuntimeData)",
+      "Boolean get_HasAuthoredCells()",
+      "Boolean get_IsInputLocked()",
+      "Boolean IsValid(BlockBlast.Data.ShapeRuntimeData, UnityEngine.Vector3)",
+      "Boolean TryPlaceShape(BlockBlast.Data.ShapeRuntimeData, UnityEngine.Vector3, UnityEngine.Sprite, System.Nullable`1[UnityEngine.Color])",
+      "Single get_BoardZ()",
+      "Single get_CellSize()",
+      "UnityEngine.Vector3 CellPosition(Int32, Int32)",
+      "UnityEngine.Vector3 SnapCenter(BlockBlast.Data.ShapeRuntimeData, UnityEngine.Vector3)",
+      "Void .ctor()",
+      "Void ClearPreviewAndHighlights()",
+      "Void Reflow(UnityEngine.Vector3, Single, Single)",
+      "Void ResetBoard()",
+      "Void SyncModel()",
+      "Void UpdateDragPreview(BlockBlast.Data.ShapeRuntimeData, UnityEngine.Vector3, UnityEngine.Sprite)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Grid.GridCell",
+    "serialized": [
+      "cellBackgroundRenderer:UnityEngine.Renderer",
+      "fillRenderer:UnityEngine.Renderer",
+      "fillVisual:UnityEngine.GameObject",
+      "highlightGlowVisual:UnityEngine.GameObject"
+    ],
+    "api": [
+      "BlockBlast.Core.ClearedCellInfo CaptureVisual()",
+      "Boolean get_IsOccupied()",
+      "Int32 get_Col()",
+      "Int32 get_Row()",
+      "UnityEngine.Color get_CurrentColor()",
+      "UnityEngine.Sprite get_CurrentSprite()",
+      "Void .ctor()",
+      "Void BindModel(BlockBlast.Grid.BoardModel)",
+      "Void Init(Int32, Int32)",
+      "Void SetOccupied(Boolean, UnityEngine.Color, UnityEngine.Sprite)",
+      "Void SetStateHighlightLine()",
+      "Void SetStateInvalidPreview()",
+      "Void SetStateNormal()",
+      "Void SetStatePreview(UnityEngine.Color, UnityEngine.Sprite)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.ShapeCandidate",
+    "serialized": [
+      "legal:System.Int32",
+      "possible:System.Int32",
+      "shape:BlockBlast.Data.ShapeRuntimeData",
+      "sourceVariants:System.Int32"
+    ],
+    "api": [
+      "Single get_ContextDifficulty()",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.BoardOpportunity",
+    "serialized": [
+      "danger:System.Single",
+      "dangerLevel:System.Int32",
+      "largeShapeAvailability:System.Single",
+      "largestEmptyRatio:System.Single",
+      "largestEmptyRegion:System.Int32",
+      "legalRatio:System.Single",
+      "occupancy:System.Single",
+      "totalLegal:System.Int32"
+    ],
+    "api": [
+      "BlockBlast.Difficulty.BoardOpportunity Evaluate(BlockBlast.Grid.BoardModel, System.Collections.Generic.List`1[BlockBlast.Difficulty.ShapeCandidate], BlockBlast.Difficulty.DifficultyConfig)",
+      "Int32 CountLegal(BlockBlast.Grid.BoardModel, BlockBlast.Data.ShapeRuntimeData)",
+      "Single Occupancy(BlockBlast.Grid.BoardModel)",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyDecision",
+    "serialized": [
+      "index:System.Single",
+      "performance:System.Single",
+      "policy:BlockBlast.Difficulty.ViabilityPolicy",
+      "progress:System.Single",
+      "relief:System.Boolean",
+      "tier:System.String",
+      "weights:UnityEngine.Vector3"
+    ],
+    "api": [
+      "BlockBlast.Difficulty.DifficultyDecision Evaluate(Int32, BlockBlast.Difficulty.DifficultyState, BlockBlast.Difficulty.BoardOpportunity, BlockBlast.Difficulty.DifficultyConfig)",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.ViabilityPolicy",
+    "serialized": [
+      "value__:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyBand",
+    "serialized": [
+      "index:System.Single",
+      "name:System.String",
+      "viability:BlockBlast.Difficulty.ViabilityPolicy",
+      "weights:UnityEngine.Vector3"
+    ],
+    "api": [
+      "Void .ctor(System.String, Single, UnityEngine.Vector3)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyConfig",
+    "serialized": [
+      "bands:BlockBlast.Difficulty.DifficultyBand[]",
+      "candidateAttempts:System.Int32",
+      "comboReference:System.Single",
+      "contextFloor:System.Single",
+      "dangerThresholds:UnityEngine.Vector3",
+      "dangerWeights:UnityEngine.Vector4",
+      "decreaseStep:System.Single",
+      "easyFloor:System.Single",
+      "enabledDda:System.Boolean",
+      "fastSeconds:System.Single",
+      "firstRunLines:System.Single",
+      "firstRunPlacements:System.Single",
+      "firstRunScore:System.Single",
+      "firstRunWeights:UnityEngine.Vector3",
+      "hardRelief:System.Single",
+      "historyLength:System.Int32",
+      "increaseStep:System.Single",
+      "indexWeights:UnityEngine.Vector3",
+      "legalPlacementReference:System.Single",
+      "logDecisions:System.Boolean",
+      "maxHardPerHand:System.Int32",
+      "noClearReliefTurns:System.Int32",
+      "occupancyRange:UnityEngine.Vector2",
+      "opportunityForChallenge:System.Single",
+      "performanceForChallenge:System.Single",
+      "pressureAdjustment:System.Single",
+      "reliefHands:System.Int32",
+      "scoreRatios:UnityEngine.Vector4",
+      "searchMilliseconds:System.Single",
+      "searchNodeBudget:System.Int32",
+      "speedInfluence:System.Single",
+      "struggleClearRate:System.Single",
+      "tinyHandLimit:System.Int32",
+      "useSpeed:System.Boolean"
+    ],
+    "api": [
+      "UnityEngine.Vector3 Normalize(UnityEngine.Vector3)",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyState",
+    "serialized": [],
+    "api": [
+      "Int32 get_BestScoreAtRunStart()",
+      "Int32 get_DangerHands()",
+      "Int32 get_HardHands()",
+      "Int32 get_Lines()",
+      "Int32 get_MultiClears()",
+      "Int32 get_NoClearStreak()",
+      "Int32 get_NoMoveEvents()",
+      "Int32 get_Placements()",
+      "Int32 get_RecentCount()",
+      "Int32 get_ReliefRemaining()",
+      "Int32 get_TinyHands()",
+      "Single get_ActiveSeconds()",
+      "Single get_ClearRate()",
+      "Single get_Index()",
+      "Single get_LastContextPressure()",
+      "Single get_LastHandSeconds()",
+      "Single Performance(BlockBlast.Difficulty.DifficultyConfig)",
+      "Void .ctor()",
+      "Void CompleteHand()",
+      "Void Continue()",
+      "Void Danger()",
+      "Void NoMoves()",
+      "Void Record(Int32, Int32, Single, BlockBlast.Difficulty.DifficultyConfig)",
+      "Void Reset(Int32)",
+      "Void set_HardHands(Int32)",
+      "Void set_Index(Single)",
+      "Void set_LastContextPressure(Single)",
+      "Void set_ReliefRemaining(Int32)",
+      "Void set_TinyHands(Int32)",
+      "Void StartHand()",
+      "Void Tick(Single)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandSelection",
+    "serialized": [
+      "board:BlockBlast.Difficulty.BoardOpportunity",
+      "complete:System.Boolean",
+      "decision:BlockBlast.Difficulty.DifficultyDecision",
+      "fallback:System.Boolean",
+      "hand:BlockBlast.Data.ShapeRuntimeData[]",
+      "milliseconds:System.Double",
+      "noLegalMoves:System.Boolean",
+      "path:BlockBlast.Difficulty.PlacementStep[]",
+      "policyRelaxed:System.Boolean",
+      "rejected:System.Int32",
+      "searchNodes:System.Int32"
+    ],
+    "api": [
+      "System.String Summary()",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandSelector",
+    "serialized": [],
+    "api": [
+      "BlockBlast.Difficulty.HandSelection Select(BlockBlast.Grid.BoardModel, Int32, BlockBlast.Difficulty.DifficultyState, BlockBlast.Difficulty.DifficultyConfig)",
+      "System.Collections.Generic.IReadOnlyList`1[BlockBlast.Difficulty.ShapeCandidate] get_Candidates()",
+      "Void .ctor(System.Collections.Generic.IEnumerable`1[BlockBlast.Data.ShapeData], Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.PlacementStep",
+    "serialized": [
+      "column:System.Int32",
+      "piece:System.Int32",
+      "row:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.ViabilityResult",
+    "serialized": [
+      "complete:System.Boolean",
+      "depth:System.Int32",
+      "exhausted:System.Boolean",
+      "nodes:System.Int32",
+      "path:BlockBlast.Difficulty.PlacementStep[]"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandViability",
+    "serialized": [],
+    "api": [
+      "BlockBlast.Difficulty.ViabilityResult Check(BlockBlast.Grid.BoardModel, BlockBlast.Data.ShapeRuntimeData[], Int32, System.Diagnostics.Stopwatch, Double)",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Environment.ComboEnvironment",
+    "serialized": [
+      "boardFrame:UnityEngine.Renderer",
+      "energyMaterial:UnityEngine.Material",
+      "glowSprite:UnityEngine.Sprite",
+      "settings:BlockBlast.Environment.ComboEnvironmentSettings",
+      "viewCamera:UnityEngine.Camera"
+    ],
+    "api": [
+      "Int32 get_Level()",
+      "Int32 get_ParticleCount()",
+      "Single get_CurrentRate()",
+      "Single get_Intensity()",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Environment.ComboEnvironmentSettings",
+    "serialized": [
+      "ambientEffectIntensity:System.Single[]",
+      "comboThresholds:System.Int32[]",
+      "crystalAnchors:UnityEngine.Vector2[]",
+      "crystalEmissionIntensity:System.Single[]",
+      "effectsEnabled:System.Boolean",
+      "energyColor:UnityEngine.Color",
+      "lowQualityMultiplier:System.Single",
+      "maximumParticleCount:System.Int32",
+      "particleEmissionRate:System.Single[]",
+      "transitionDuration:System.Single"
+    ],
+    "api": [
+      "Int32 Level(Int32)",
+      "Single At(Single[], Int32)",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Environment.IslandEnvironment",
+    "serialized": [
+      "background:UnityEngine.SpriteRenderer",
+      "gameplay:System.Boolean",
+      "settings:BlockBlast.Environment.IslandEnvironmentSettings",
+      "viewCamera:UnityEngine.Camera"
+    ],
+    "api": [
+      "Int32 get_ActiveLeaves()",
+      "Int32 get_PoolSize()",
+      "Single get_AnimationTime()",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Environment.IslandEnvironmentSettings",
+    "serialized": [
+      "initialLeaves:System.Int32",
+      "leafMovementSpeed:System.Single",
+      "leafSpawnRate:System.Single",
+      "leafSprite:UnityEngine.Sprite",
+      "leafWidth:System.Single",
+      "maximumActiveLeaves:System.Int32",
+      "particleDensity:System.Single",
+      "pauseWithGameplayModal:System.Boolean",
+      "reduceOnLowQuality:System.Boolean",
+      "waterAnimationSpeed:System.Single",
+      "waterAreas:UnityEngine.Vector4[]",
+      "waterMaterial:UnityEngine.Material",
+      "waterStrength:System.Single"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Effects.BubblePopConfig",
+    "serialized": [
+      "bubbleColor:UnityEngine.Color",
+      "bubbleCount:System.Int32",
+      "bubbleSize:System.Single",
+      "bubbleSprite:UnityEngine.Sprite",
+      "burstCurve:UnityEngine.AnimationCurve",
+      "clearEffectScale:System.Single",
+      "clearHighlightIntensity:System.Single",
+      "clearPreviewDuration:System.Single",
+      "duration:System.Single",
+      "effectPrefab:BlockBlast.Effects.BubblePopEffect",
+      "energyColor:UnityEngine.Color",
+      "fadeCurve:UnityEngine.AnimationCurve",
+      "gravity:System.Single",
+      "inflateCurve:UnityEngine.AnimationCurve",
+      "inflateFraction:System.Single",
+      "inflateScale:System.Single",
+      "maximumCount:System.Int32",
+      "maximumStagger:System.Single",
+      "multiClearIntensity:System.Single",
+      "outlineWidth:System.Single",
+      "prewarmCount:System.Int32",
+      "ringDuration:System.Single",
+      "ringEndSize:System.Single",
+      "ringSprite:UnityEngine.Sprite",
+      "ringStartSize:System.Single",
+      "sortingOrderOffset:System.Int32",
+      "staggerDelay:System.Single",
+      "sweepDuration:System.Single",
+      "theme:BlockBlast.UI.UITheme",
+      "travelDistance:System.Single",
+      "useBlockColor:System.Boolean"
+    ],
+    "api": [
+      "Boolean get_HasValidReferences()",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Effects.BubblePopEffect",
+    "serialized": [
+      "blockVisual:UnityEngine.SpriteRenderer",
+      "bubbleVisuals:UnityEngine.SpriteRenderer[]",
+      "ringVisual:UnityEngine.SpriteRenderer"
+    ],
+    "api": [
+      "Boolean get_IsConfigured()",
+      "Boolean Tick(Single)",
+      "Int32 get_BubbleCapacity()",
+      "Void .ctor()",
+      "Void Begin(BlockBlast.Core.ClearedCellInfo, Single, Single)",
+      "Void Initialize(BlockBlast.Effects.BubblePopConfig)",
+      "Void ResetVisuals()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Effects.BubblePopEffectPlayer",
+    "serialized": [
+      "board:BlockBlast.Grid.GridBoard",
+      "config:BlockBlast.Effects.BubblePopConfig",
+      "theme:BlockBlast.UI.UITheme"
+    ],
+    "api": [
+      "Int32 get_ActiveCount()",
+      "Int32 get_CreatedCount()",
+      "Void .ctor()",
+      "Void StopEffects()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Data.BlockSpriteSet",
+    "serialized": [
+      "sprites:UnityEngine.Sprite[]"
+    ],
+    "api": [
+      "Int32 get_ValidCount()",
+      "System.Collections.Generic.IReadOnlyList`1[UnityEngine.Sprite] get_Sprites()",
+      "UnityEngine.Sprite SelectByIndex(Int32)",
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Data.RotationPolicy",
+    "serialized": [
+      "value__:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Data.ShapeDifficulty",
+    "serialized": [
+      "value__:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Data.ShapeData",
+    "serialized": [
+      "allowCornerConnections:System.Boolean",
+      "blockColor:UnityEngine.Color",
+      "cells:System.Boolean[]",
+      "columns:System.Int32",
+      "designSize:System.Int32",
+      "difficulty:BlockBlast.Data.ShapeDifficulty",
+      "matrixData:System.Boolean[]",
+      "migrated:System.Boolean",
+      "rotationPolicy:BlockBlast.Data.RotationPolicy",
+      "rows:System.Int32"
+    ],
+    "api": [
+      "BlockBlast.Data.ShapeRuntimeData CreateRuntime()",
+      "Boolean get_IsValid()",
+      "Boolean Migrate()",
+      "Boolean[,] DesignMatrix()",
+      "Boolean[,] GetMatrix()",
+      "Int32 get_DesignSize()",
+      "System.Collections.Generic.List`1[BlockBlast.Data.ShapeRuntimeData] Variants()",
+      "Void .ctor()",
+      "Void ResizeDesign(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Data.ShapeRuntimeData",
+    "serialized": [],
+    "api": [
+      "BlockBlast.Data.ShapeData get_Source()",
+      "BlockBlast.Data.ShapeRuntimeData op_Implicit(BlockBlast.Data.ShapeData)",
+      "Boolean Connected(Boolean[,], Boolean)",
+      "Boolean[,] Rotate(Boolean[,])",
+      "Int32 get_columns()",
+      "Int32 get_Rotation()",
+      "Int32 get_rows()",
+      "System.Collections.Generic.IReadOnlyList`1[UnityEngine.Vector2Int] get_Cells()",
+      "System.String get_Key()",
+      "UnityEngine.Color get_blockColor()",
+      "Void .ctor(BlockBlast.Data.ShapeData, Boolean[,], Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Core.ClearedCellInfo",
+    "serialized": [
+      "Col:System.Int32",
+      "Color:UnityEngine.Color",
+      "Position:UnityEngine.Vector3",
+      "Rotation:UnityEngine.Quaternion",
+      "Row:System.Int32",
+      "Scale:UnityEngine.Vector3",
+      "SortingLayerID:System.Int32",
+      "SortingOrder:System.Int32",
+      "Sprite:UnityEngine.Sprite"
+    ],
+    "api": [
+      "Void .ctor(Int32, Int32, UnityEngine.Vector3, UnityEngine.Sprite, UnityEngine.Color, UnityEngine.Vector3, UnityEngine.Quaternion, Int32, Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Core.GameEvents",
+    "serialized": [],
+    "api": [
+      "Void TriggerCellsCleared(BlockBlast.Grid.GridBoard, System.Collections.Generic.IReadOnlyList`1[BlockBlast.Core.ClearedCellInfo])",
+      "Void TriggerCoinsChanged(Int32)",
+      "Void TriggerGameOver()",
+      "Void TriggerGameStateChanged(BlockBlast.Core.GameState)",
+      "Void TriggerHighScoreChanged(Int32)",
+      "Void TriggerLinesCleared(Int32)",
+      "Void TriggerPlayBlockPlaceSound()",
+      "Void TriggerPlayLineClearSound()",
+      "Void TriggerScoreChanged(Int32)",
+      "Void TriggerShapePlaced()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Core.GameState",
+    "serialized": [
+      "value__:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Core.StateMachine.GameStateManager",
+    "serialized": [],
+    "api": [
+      "BlockBlast.Core.GameState get_CurrentState()",
+      "BlockBlast.Core.StateMachine.GameStateManager get_Instance()",
+      "Void .ctor()",
+      "Void ChangeState(BlockBlast.Core.GameState)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Core.Pool.BubblePopEffectPool",
+    "serialized": [],
+    "api": [
+      "BlockBlast.Effects.BubblePopEffect Rent()",
+      "Int32 get_ActiveCount()",
+      "Int32 get_CreatedCount()",
+      "Void .ctor(BlockBlast.Effects.BubblePopConfig, UnityEngine.Transform)",
+      "Void ReleaseAll()",
+      "Void Return(BlockBlast.Effects.BubblePopEffect)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Managers.AudioManager",
+    "serialized": [
+      "bgmSource:UnityEngine.AudioSource",
+      "blockPlaceClip:UnityEngine.AudioClip",
+      "buttonClip:UnityEngine.AudioClip",
+      "dragClip:UnityEngine.AudioClip",
+      "gameOverClip:UnityEngine.AudioClip",
+      "lineClearClip:UnityEngine.AudioClip",
+      "sfxSource:UnityEngine.AudioSource"
+    ],
+    "api": [
+      "BlockBlast.Managers.AudioManager get_Instance()",
+      "Boolean get_MusicEnabled()",
+      "Boolean get_SfxEnabled()",
+      "Int32 get_PlayedSfxCount()",
+      "Single get_MusicVolume()",
+      "Single get_SfxVolume()",
+      "UnityEngine.AudioClip get_LastPlayedClip()",
+      "Void .ctor()",
+      "Void ApplyVolumes(Single, Single)",
+      "Void PauseMusic()",
+      "Void PlayButtonSound()",
+      "Void PlayDragSound()",
+      "Void PlayMusic(UnityEngine.AudioClip)",
+      "Void ReloadPreferences()",
+      "Void ResumeMusic()",
+      "Void SetMusicEnabled(Boolean)",
+      "Void SetMusicVolume(Single)",
+      "Void SetSfxEnabled(Boolean)",
+      "Void SetSfxVolume(Single)",
+      "Void StopMusic()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Managers.GameManager",
+    "serialized": [],
+    "api": [
+      "BlockBlast.Managers.GameManager get_Instance()",
+      "Boolean ConfirmGameOver()",
+      "Boolean get_IsGameOver()",
+      "Boolean get_IsInputLocked()",
+      "Boolean get_LastPerfectClear()",
+      "Boolean get_RewardModalOpen()",
+      "Int32 get_Coins()",
+      "Int32 get_ConsecutiveNoClearTurns()",
+      "Int32 get_CurrentCombo()",
+      "Int32 get_CurrentScore()",
+      "Int32 get_HighScore()",
+      "Int32 get_LastClearedLines()",
+      "Int32 get_LastScoreGain()",
+      "Int32 get_RoundStartHighScore()",
+      "Int32 get_RunSequence()",
+      "Void .ctor()",
+      "Void PrepareRevive()",
+      "Void ResetRound()",
+      "Void set_RewardModalOpen(Boolean)",
+      "Void UnlockNewRound()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Menu.MenuPresentation+EffectQuality",
+    "serialized": [
+      "value__:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Menu.MenuPresentation+<PlayReaction>d__31",
+    "serialized": [
+      "<>4__this:BlockBlast.Menu.MenuPresentation"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ButtonFeedback+<>c__DisplayClass12_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.ButtonFeedback",
+      "from:UnityEngine.Vector3",
+      "target:UnityEngine.Vector3"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ButtonFeedback+<Animate>d__12",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.ButtonFeedback",
+      "factor:System.Single"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.CellView+<>c__DisplayClass11_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.CellView",
+      "bounce:System.Single",
+      "duration:System.Single",
+      "fill:UnityEngine.Transform",
+      "flash:System.Single"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ClearPresentation+<>c__DisplayClass18_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.ClearPresentation",
+      "amp:System.Single"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ClearPresentation+<Sweep>d__20",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.ClearPresentation",
+      "count:System.Int32"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameHUD+<>c__DisplayClass16_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.GameHUD",
+      "from:System.Int32",
+      "recordFrom:System.Int32",
+      "targetRecord:System.Int32",
+      "value:System.Int32"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameOverController+<>c__DisplayClass42_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.GameOverController",
+      "version:System.Int32"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameOverController+<>c__DisplayClass45_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.GameOverController",
+      "fromAlpha:System.Single"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameOverController+<Close>d__45",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.GameOverController"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameOverController+<FlashRecord>d__40",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.GameOverController"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameOverController+<Open>d__39",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.GameOverController"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.PieceView+<>c__DisplayClass11_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.PieceView",
+      "tint:UnityEngine.Color"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.PlaySceneLoader+<Load>d__10",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.PlaySceneLoader"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.RewardedGameplay+<>c__DisplayClass16_0",
+    "serialized": [
+      "<>4__this:BlockBlast.UI.RewardedGameplay",
+      "status:TMPro.TMP_Text",
+      "token:System.Int32"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.TrayController+<>c__DisplayClass8_0",
+    "serialized": [
+      "filled:System.Boolean",
+      "from:System.Single",
+      "group:UnityEngine.CanvasGroup"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UITween+<Run>d__3",
+    "serialized": [
+      "done:System.Action",
+      "frame:System.Action`1[[System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+      "seconds:System.Single"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UITween+<RunRealtime>d__2",
+    "serialized": [
+      "done:System.Action",
+      "frame:System.Action`1[[System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+      "seconds:System.Single"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  },
+  {
+    "name": "BlockBlast.Mascot.DragonMascot+Reaction",
+    "serialized": [
+      "value__:System.Int32"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Shape.DraggableShape+<>c__DisplayClass54_0",
+    "serialized": [
+      "<>4__this:BlockBlast.Shape.DraggableShape",
+      "liftFrom:UnityEngine.Vector3",
+      "liftTo:UnityEngine.Vector3"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Shape.DraggableShape+<>c__DisplayClass72_0",
+    "serialized": [
+      "<>4__this:BlockBlast.Shape.DraggableShape",
+      "from:UnityEngine.Vector3",
+      "scale:UnityEngine.Vector3",
+      "target:UnityEngine.Vector3"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Shape.TrayManager+<>c",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Grid.CompletedLinePreview+<>c__DisplayClass6_0",
+    "serialized": [
+      "r:System.Int32"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Grid.CompletedLinePreview+<>c__DisplayClass6_1",
+    "serialized": [
+      "c:System.Int32"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Grid.GridBoard+<>c",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyConfig+<>c",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyState+Turn",
+    "serialized": [
+      "combo:System.Int32",
+      "lines:System.Int32",
+      "occupancy:System.Single",
+      "seconds:System.Single"
+    ],
+    "api": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandSelection+<>c",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandSelector+<>c",
+    "serialized": [],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandSelector+<>c__DisplayClass8_0",
+    "serialized": [
+      "s:BlockBlast.Data.ShapeRuntimeData"
+    ],
+    "api": [
+      "Void .ctor()"
+    ]
+  },
+  {
+    "name": "BlockBlast.Effects.BubblePopEffectPlayer+<Animate>d__17",
+    "serialized": [
+      "<>4__this:BlockBlast.Effects.BubblePopEffectPlayer"
+    ],
+    "api": [
+      "Void .ctor(Int32)"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "message": "Retrieved 4 log entries.",
+  "data": [
+    {
+      "type": "Exception",
+      "message": "Error reason is 'NoSubscription' and no additional error information was provided (https://generators.ai.unity.com).",
+      "file": "./Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/Modules/Unity.AI.ModelSelector/Services/Stores/Actions/ModelSelectorSuperProxyActions.cs",
+      "line": 495,
+      "stackTrace": "UnityEngine.Debug:Log (object)\nUnity.AI.ModelSelector.Services.Stores.Actions.ModelSelectorSuperProxyActions/<>c/<<-cctor>b__8_0>d:MoveNext () (at ./Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/Modules/Unity.AI.ModelSelector/Services/Stores/Actions/ModelSelectorSuperProxyActions.cs:495)\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<AiEditorToolsSdk.Components.Common.Responses.Wrappers.OperationResult`1<AiEditorToolsSdk.Components.GenerativeModels.Responses.ModelListV2.ModelListFullResult>>:SetResult (AiEditorToolsSdk.Components.Common.Responses.Wrappers.OperationResult`1<AiEditorToolsSdk.Components.GenerativeModels.Responses.ModelListV2.ModelListFullResult>)\nAiEditorToolsSdk.Components.GenerativeModels.GenerativeModelsComponentV2/<GetModelsAsync>d__5:MoveNext ()\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<AiEditorToolsSdk.Components.Common.Responses.Wrappers.OperationResult`1<AiEditorToolsSdk.Components.GenerativeModels.Responses.ModelListV2.ModelListFullResult>>:SetResult (AiEditorToolsSdk.Components.Common.Responses.Wrappers.OperationResult`1<AiEditorToolsSdk.Components.GenerativeModels.Responses.ModelListV2.ModelListFullResult>)\nAiEditorToolsSdk.Application.InternalServices.SdkOperation.SdkOperationService/<ExecuteRequest>d__4`1<AiEditorToolsSdk.Components.GenerativeModels.Responses.ModelListV2.ModelListFullResult>:MoveNext ()\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<AiEditorToolsSdk.Components.Common.Responses.Wrappers.OperationResult`1<AiEditorToolsSdk.Components.GenerativeModels.Responses.ModelListV2.ModelListFullResult>>:SetResult (AiEditorToolsSdk.Components.Common.Responses.Wrappers.OperationResult`1<AiEditorToolsSdk.Components.GenerativeModels.Responses.ModelListV2.ModelListFullResult>)\nAiEditorToolsSdk.Application.Gateways.GenerativeModels.V2.GenerativeModelsGatewayV2/<GetModelsAsync>d__4:MoveNext ()\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<AiEditorToolsSdk.Domain.Core.Results.Result`2<SuperProxyClientV1Namespace.ModelListFullResponse, AiEditorToolsSdk.Domain.Core.Errors.ApiError>>:SetResult (AiEditorToolsSdk.Domain.Core.Results.Result`2<SuperProxyClientV1Namespace.ModelListFullResponse, AiEditorToolsSdk.Domain.Core.Errors.ApiError>)\nAiEditorToolsSdk.Application.InternalServices.ApiClientProcessor.ApiClientProcessorService/<ProcessApiRequest>d__5`1<SuperProxyClientV1Namespace.ModelListFullResponse>:MoveNext ()\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<AiEditorToolsSdk.Domain.Core.Results.Result`2<SuperProxyClientV1Namespace.ModelListFullResponse, AiEditorToolsSdk.Domain.Core.Errors.ApiError>>:SetResult (AiEditorToolsSdk.Domain.Core.Results.Result`2<SuperProxyClientV1Namespace.ModelListFullResponse, AiEditorToolsSdk.Domain.Core.Errors.ApiError>)\nAiEditorToolsSdk.Application.InternalServices.ApiClientProcessor.ApiClientProcessorService/<ProcessApiRequestImpl>d__6`1<SuperProxyClientV1Namespace.ModelListFullResponse>:MoveNext ()\nSystem.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<SuperProxyClientV1Namespace.ModelListFullResponse>:SetException (System.Exception)\nAiEditorToolsSdk.Application.Gateways.GenerativeModels.V2.GenerativeModelsGatewayV2/<>c__DisplayClass4_0/<<GetModelsAsync>b__0>d:MoveNext ()\nUnityEngine.UnitySynchronizationContext:ExecuteTasks ()\n"
+    },
+    {
+      "type": "Warning",
+      "message": "Animator.GotoState: State could not be found",
+      "file": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+      "line": 61,
+      "stackTrace": "UnityEngine.Animator:Play (int,int,single)\nBlockBlast.Menu.MenuPresentation/<PlayReaction>d__31:MoveNext () (at Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs:81)\nUnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)\nBlockBlast.UI.PlaySceneLoader:Play () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:61)\nUIRefactorChecks/<Lifecycle>d__18:MoveNext () (at Assets/_Project/Editor/UIRefactorChecks.cs:256)\nUIRefactorChecks:Tick () (at Assets/_Project/Editor/UIRefactorChecks.cs:88)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+    },
+    {
+      "type": "Warning",
+      "message": "Animator.GotoState: State could not be found",
+      "file": "Assets/_Project/Editor/UIRefactorChecks.cs",
+      "line": 257,
+      "stackTrace": "UnityEngine.Animator:Play (int,int,single)\nBlockBlast.Menu.MenuPresentation:Restore () (at Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs:104)\nBlockBlast.UI.PlaySceneLoader:RestoreMenu () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:149)\nBlockBlast.UI.PlaySceneLoader:OnDisable () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:170)\nUnityEngine.GameObject:SetActive (bool)\nUIRefactorChecks/<Lifecycle>d__18:MoveNext () (at Assets/_Project/Editor/UIRefactorChecks.cs:257)\nUIRefactorChecks:Tick () (at Assets/_Project/Editor/UIRefactorChecks.cs:88)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+    },
+    {
+      "type": "Warning",
+      "message": "Animator.GotoState: State could not be found",
+      "file": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+      "line": 61,
+      "stackTrace": "UnityEngine.Animator:Play (int,int,single)\nBlockBlast.Menu.MenuPresentation/<PlayReaction>d__31:MoveNext () (at Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs:81)\nUnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)\nBlockBlast.UI.PlaySceneLoader:Play () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:61)\nUIRefactorChecks/<Lifecycle>d__18:MoveNext () (at Assets/_Project/Editor/UIRefactorChecks.cs:262)\nUIRefactorChecks:Tick () (at Assets/_Project/Editor/UIRefactorChecks.cs:88)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+    }
+  ]
+}

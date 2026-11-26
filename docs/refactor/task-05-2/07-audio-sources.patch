@@ -1,0 +1,29 @@
+--- Assets/_Project/Scripts/Core/Managers/AudioManager.cs (before group)
++++ Assets/_Project/Scripts/Core/Managers/AudioManager.cs
+@@ -70,16 +70,21 @@
+ 
+             Instance = this;
+             DontDestroyOnLoad(gameObject);
++            ConfigureSources();
++            ReloadPreferences();
++            if (bgmSource.clip != null && MusicEnabled)
++            {
++                bgmSource.Play();
++            }
++        }
++
++        private void ConfigureSources()
++        {
+             sfxSource.playOnAwake = bgmSource.playOnAwake = false;
+             sfxSource.spatialBlend = bgmSource.spatialBlend = 0;
+             sfxSource.loop = false;
+             bgmSource.loop = true;
+             sfxSource.pitch = bgmSource.pitch = 1;
+-            ReloadPreferences();
+-            if (bgmSource.clip != null && MusicEnabled)
+-            {
+-                bgmSource.Play();
+-            }
+         }
+ 
+         public void ReloadPreferences()

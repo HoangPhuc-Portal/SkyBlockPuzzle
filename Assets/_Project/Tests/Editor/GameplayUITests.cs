@@ -1,6 +1,7 @@
 using System;
 using System.Reflection;
 using NUnit.Framework;
+
 public sealed class GameplayUITests
 {
     [Test]
@@ -13,7 +14,10 @@ public sealed class GameplayUITests
             StringAssert.StartsWith("PASS:", result);
             TestContext.WriteLine(result);
         }
-        catch (TargetInvocationException error) { throw error.InnerException ?? error; }
+        catch (TargetInvocationException error)
+        {
+            throw error.InnerException ?? error;
+        }
     }
 
     [Test]
@@ -26,6 +30,9 @@ public sealed class GameplayUITests
             StringAssert.StartsWith("PASS:", result);
             TestContext.WriteLine(result);
         }
-        catch (TargetInvocationException error) { throw error.InnerException ?? error; }
+        catch (TargetInvocationException error)
+        {
+            throw error.InnerException ?? error;
+        }
     }
 }

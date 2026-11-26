@@ -1,0 +1,7 @@
+PASS: Button feedback ignores disabled/right click; repeated press/exit restores authored nonuniform scale
+PASS: MainMenu five enable/open/double-click/close cycles; exactly one listener, popup raycast and scale restored
+PASS: Gameplay five settings cycles; disable/external-hide releases modal and original scale; no duplicate listener
+PASS: GameOver interrupted opening recovers; hidden CanvasGroup cannot raycast; replay listener exactly one
+PASS: Disable before native load restores Play/reaction/loading state
+PASS: Double Play starts one transition; loading rendered; disabling pending load still activates Gameplay with three pieces
+ALL PASS (Editor UI checks; no native ad validation).

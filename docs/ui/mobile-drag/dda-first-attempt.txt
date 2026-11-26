@@ -1,0 +1,3 @@
+FAIL after 36 placements: System.Exception: Replay retained old DDA
+  at DifficultyPlayChecks+<Exercise>d__14.MoveNext () [0x008a9] in C:\unity\BlockBlast\Assets\_Project\Editor\DifficultyPlayChecks.cs:188 
+  at DifficultyPlayChecks.Tick () [0x0002e] in C:\unity\BlockBlast\Assets\_Project\Editor\DifficultyPlayChecks.cs:69 

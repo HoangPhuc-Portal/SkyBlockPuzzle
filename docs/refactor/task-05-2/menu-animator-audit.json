@@ -1,0 +1,17 @@
+{
+  "controller": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerMenu.controller",
+  "requested": [
+    "Depart",
+    "Idle"
+  ],
+  "layers": [
+    {
+      "layer": "Base Layer",
+      "states": [
+        "ExplorerIdle",
+        "ExplorerDepart"
+      ],
+      "submachines": []
+    }
+  ]
+}

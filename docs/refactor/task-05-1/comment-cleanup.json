@@ -1,0 +1,129 @@
+[
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// 1. Dùng eventData.position thay vì Input.mousePosition"
+    ],
+    "after": [
+      "// Use EventSystem pointer coordinates for both touch and mouse."
+    ],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// Tạo Ray từ tọa độ vị trí chuột/tay bấm truyền vào từ eventData"
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// Truyền eventData sang hàm kiểm tra thả gạch"
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// 2. Truyền PointerEventData vào đây"
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "/// <summary>",
+      "/// Visual của một ô block trong UI Tray.",
+      "/// Class này chỉ có nhiệm vụ hiển thị Sprite.",
+      "/// </summary>"
+    ],
+    "after": [
+      "/// <summary>Visual của một ô block trong UI Tray.</summary>"
+    ],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "/// <summary>",
+      "/// Sprite hiện tại đang được hiển thị.",
+      "/// </summary>"
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "/// <summary>",
+      "/// Gán sprite cho tile.",
+      "/// </summary>"
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "/// <summary>",
+      "/// Xóa sprite hiện tại.",
+      "/// </summary>"
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// Tự tìm Image nếu chưa kéo vào Inspector."
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// ----------------------------------------------------------------------",
+      "// CƠ CHẾ XEM TRƯỚC VÀ PHÁT SÁNG HÀNG/CỘT THỜI GIAN THỰC (REAL-TIME PREVIEW)",
+      "// ----------------------------------------------------------------------"
+    ],
+    "after": [
+      "// Preview placements and the rows/columns they complete."
+    ],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// Preserve existing layout/references: left = record, central BEST = round score."
+    ],
+    "after": [
+      "// Legacy field binding: score displays the record; highScore displays the round score."
+    ],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+    "category": "COMMENT_CLEANUP_REQUIRED",
+    "before": [
+      "// Các hàm Trigger sự kiện"
+    ],
+    "after": [],
+    "reason": "Reviewed redundant walkthrough, decorative header, or obsolete layout wording; no executable code removed."
+  }
+]

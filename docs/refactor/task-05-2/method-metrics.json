@@ -1,0 +1,42 @@
+[
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "method": "Inspect",
+    "beforeLine": 40,
+    "beforeLines": 218,
+    "afterLine": 48,
+    "afterLines": 164
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "method": "AnimatePlacement",
+    "beforeLine": 35,
+    "beforeLines": 46,
+    "afterLine": 35,
+    "afterLines": 32
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "method": "SetDragging",
+    "beforeLine": 50,
+    "beforeLines": 56,
+    "afterLine": 50,
+    "afterLines": 38
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "method": "Clear",
+    "beforeLine": 96,
+    "beforeLines": 87,
+    "afterLine": 96,
+    "afterLines": 63
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "method": "Awake",
+    "beforeLine": 62,
+    "beforeLines": 22,
+    "afterLine": 62,
+    "afterLines": 18
+  }
+]

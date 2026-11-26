@@ -1,0 +1,24 @@
+{
+  "baselineFiles": 1542,
+  "changedFiles": [
+    "Assets/Scenes/MainMenu.unity",
+    "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+    "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+    "Assets/_Project/Environment/Configs/GamePlayEnvironment.asset",
+    "Assets/_Project/Environment/Configs/MainMenuEnvironment.asset",
+    "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+    "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs"
+  ],
+  "missingFiles": [],
+  "newAssetFiles": [],
+  "artAndMetaFilesUnchanged": 1153,
+  "previousTask053FilesUnchanged": true,
+  "allOtherBaselineFilesUnchanged": true,
+  "cloudAtlasAndMetaUnchanged": true,
+  "gameplaySceneUnchanged": true
+}

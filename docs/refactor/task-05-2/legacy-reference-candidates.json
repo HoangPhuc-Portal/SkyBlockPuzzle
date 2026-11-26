@@ -1,0 +1,16 @@
+[
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "serializedReferences": [],
+    "decision": "Retain; no unused/dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+    "serializedReferences": [
+      "Assets/Scenes/GamePlay.unity",
+      "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+      "Assets/_Project/Environment/Backups/GamePlay_BeforeTask01.unity"
+    ],
+    "decision": "Retain; no unused/dead-code conclusion from static references alone."
+  }
+]

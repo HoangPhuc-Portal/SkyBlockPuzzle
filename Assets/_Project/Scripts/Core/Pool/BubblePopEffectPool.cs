@@ -11,7 +11,9 @@ namespace BlockBlast.Core.Pool
         private readonly Stack<BubblePopEffect> available;
         private readonly HashSet<BubblePopEffect> leased;
         private readonly List<BubblePopEffect> instances;
+
         public int CreatedCount => instances.Count;
+
         public int ActiveCount => leased.Count;
 
         public BubblePopEffectPool(BubblePopConfig settings, Transform container)
@@ -22,7 +24,10 @@ namespace BlockBlast.Core.Pool
             available = new Stack<BubblePopEffect>(capacity);
             leased = new HashSet<BubblePopEffect>();
             instances = new List<BubblePopEffect>(capacity);
-            for (int i = 0; i < Mathf.Min(config.prewarmCount, capacity); i++) available.Push(Create());
+            for (int i = 0; i < Mathf.Min(config.prewarmCount, capacity); i++)
+            {
+                available.Push(Create());
+            }
         }
 
         private BubblePopEffect Create()
@@ -37,11 +42,19 @@ namespace BlockBlast.Core.Pool
         {
             if (available.Count == 0)
             {
-                if (instances.Count >= Mathf.Max(1, config.maximumCount)) return null;
+                if (instances.Count >= Mathf.Max(1, config.maximumCount))
+                {
+                    return null;
+                }
+
                 // Grow in batches, rather than allocating for every cell of later clears.
                 int batch = Mathf.Min(Mathf.Max(1, config.prewarmCount), config.maximumCount - instances.Count);
-                for (int i = 0; i < batch; i++) available.Push(Create());
+                for (int i = 0; i < batch; i++)
+                {
+                    available.Push(Create());
+                }
             }
+
             var effect = available.Pop();
             leased.Add(effect);
             return effect;
@@ -49,7 +62,11 @@ namespace BlockBlast.Core.Pool
 
         public void Return(BubblePopEffect effect)
         {
-            if (effect == null || !leased.Remove(effect)) return;
+            if (effect == null || !leased.Remove(effect))
+            {
+                return;
+            }
+
             effect.ResetVisuals();
             available.Push(effect);
         }
@@ -61,6 +78,7 @@ namespace BlockBlast.Core.Pool
                 effect.ResetVisuals();
                 available.Push(effect);
             }
+
             leased.Clear();
         }
     }

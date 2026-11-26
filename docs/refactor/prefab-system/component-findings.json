@@ -1,0 +1,35 @@
+{
+  "prefabs": 40,
+  "projectPrefabs": 24,
+  "scenes": 5,
+  "duplicateComponentGroups": [],
+  "disabledComponents": [
+    {
+      "asset": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+      "node": "",
+      "component": "BlockBlast.UI.MockRewardedProvider"
+    },
+    {
+      "asset": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+      "node": "Canvas/SafeArea/TrayPanel",
+      "component": "UnityEngine.UI.HorizontalLayoutGroup"
+    },
+    {
+      "asset": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+      "node": "Canvas/SafeArea/TrayPanel/slot_0",
+      "component": "UnityEngine.UI.Image"
+    },
+    {
+      "asset": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+      "node": "Canvas/SafeArea/TrayPanel/slot_1",
+      "component": "UnityEngine.UI.Image"
+    },
+    {
+      "asset": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+      "node": "Canvas/SafeArea/TrayPanel/slot_2",
+      "component": "UnityEngine.UI.Image"
+    }
+  ],
+  "persistentEvents": [],
+  "invalidAnimationBindings": []
+}

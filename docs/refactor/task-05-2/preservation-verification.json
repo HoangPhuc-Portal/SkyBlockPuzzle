@@ -1,0 +1,21 @@
+{
+  "baseline_files": 1536,
+  "changed_files": [
+    "Assets/_Project/Editor/GameOverChecks.cs",
+    "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "Assets/_Project/Scripts/UI/CellView.cs",
+    "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "Assets/_Project/Scripts/UI/PieceView.cs",
+    "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "Assets/_Project/Scripts/Core/Managers/AudioManager.cs"
+  ],
+  "missing": [],
+  "unexpected_changes": [],
+  "protected_count": 308,
+  "protected_changes": [],
+  "scene_prefab_meta_changes": [],
+  "packages_sdk_projectsettings_changes": [],
+  "ads_source_changed": []
+}

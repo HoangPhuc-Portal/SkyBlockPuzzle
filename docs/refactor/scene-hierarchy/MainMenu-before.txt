@@ -1,0 +1,95 @@
+Main Camera [Transform,Camera,AudioListener,UniversalAdditionalCameraData] active=True prefab=NotAPrefab
+Directional Light [Transform,Light,UniversalAdditionalLightData] active=True prefab=NotAPrefab
+Background [Transform,SpriteRenderer] active=True prefab=NotAPrefab
+Canvas [RectTransform,Canvas,CanvasScaler,GraphicRaycaster,MenuSettings] active=True prefab=NotAPrefab
+  ExtendedSky [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+  MenuSafeArea [RectTransform,SafeArea] active=True prefab=NotAPrefab
+    ReferenceComposition [RectTransform,AspectRatioFitter,MenuPresentation] active=True prefab=NotAPrefab
+      MainIslandAndSky [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+      AnimatedLayers [RectTransform,Canvas,GraphicRaycaster] active=True prefab=NotAPrefab
+        DesignCoordinates [RectTransform,MenuDesignScale] active=True prefab=NotAPrefab
+          AmbientVFX [RectTransform] active=True prefab=NotAPrefab
+            Cloud_0 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Cloud_1 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Cloud_2 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Cloud_3 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Logo_img [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          img_character [RectTransform,CanvasRenderer,Image,Button,ButtonAudio,Animator] active=True prefab=NotAPrefab
+          img_dragon [RectTransform,CanvasRenderer,Image,Button,ButtonAudio,DragonMascot] active=True prefab=NotAPrefab
+            DragonSheetArtwork [RectTransform,CanvasRenderer,Image,Animator,MenuDragonAnimation] active=True prefab=NotAPrefab
+          Play_btn [RectTransform,CanvasRenderer,Image,Button,PlaySceneLoader,ButtonAudio] active=True prefab=NotAPrefab
+          MagicAndMist [RectTransform] active=True prefab=NotAPrefab
+            Mote_0 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_1 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_2 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_3 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_4 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_5 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_6 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_7 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_8 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_9 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_10 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_11 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_12 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_13 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_14 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_15 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_16 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Mote_17 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            ChimneySmoke_0 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            ChimneySmoke_1 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            ChimneySmoke_2 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Leaf_0 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Leaf_1 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            Leaf_2 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            WaterfallMist_0 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            WaterfallMist_1 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            WaterfallMist_2 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+            WaterfallMist_3 [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+    SettingsButton [RectTransform,CanvasRenderer,Image,Button,ButtonAudio,ButtonFeedback] active=True prefab=NotAPrefab
+    AdPrivacyOptions [RectTransform,CanvasRenderer,Image,Button,CanvasGroup,AdPrivacyButton,ButtonAudio] active=True prefab=NotAPrefab
+      Label [RectTransform,CanvasRenderer,TextMeshProUGUI] active=True prefab=NotAPrefab
+  MenuSettingsPopup [RectTransform,CanvasRenderer,Image] active=False prefab=NotAPrefab
+    Panel [RectTransform] active=True prefab=NotAPrefab
+      Background [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+      Music [RectTransform] active=True prefab=NotAPrefab
+        MusicLabel [RectTransform,CanvasRenderer,TextMeshProUGUI] active=True prefab=NotAPrefab
+        MusicVolume [RectTransform,Slider] active=True prefab=NotAPrefab
+          Track [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Fill Area [RectTransform] active=True prefab=NotAPrefab
+            Fill [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Handle Slide Area [RectTransform] active=True prefab=NotAPrefab
+            Handle [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+        Image [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Image [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+      SFX [RectTransform] active=True prefab=NotAPrefab
+        SFXLabel [RectTransform,CanvasRenderer,TextMeshProUGUI] active=True prefab=NotAPrefab
+        SFXVolume [RectTransform,Slider] active=True prefab=NotAPrefab
+          Track [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Fill Area [RectTransform] active=True prefab=NotAPrefab
+            Fill [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Handle Slide Area [RectTransform] active=True prefab=NotAPrefab
+            Handle [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+        Image (1) [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Image [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+      Haptic [RectTransform,Toggle] active=True prefab=NotAPrefab
+        Box [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Check [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+        Label [RectTransform,CanvasRenderer,TextMeshProUGUI] active=True prefab=NotAPrefab
+        Image (2) [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+          Image [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+      Close [RectTransform,CanvasRenderer,Image,Button,ButtonFeedback,ButtonAudio] active=True prefab=NotAPrefab
+  DepartureFade [RectTransform,CanvasRenderer,Image,CanvasGroup] active=True prefab=NotAPrefab
+  LoadingPanel [RectTransform,CanvasRenderer,Image] active=False prefab=NotAPrefab
+    LoadingTitle [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+    ProgressBar [RectTransform,CanvasRenderer,Image,Slider] active=True prefab=NotAPrefab
+      Fill Area [RectTransform] active=True prefab=NotAPrefab
+        Fill [RectTransform,CanvasRenderer,Image] active=True prefab=NotAPrefab
+    Percentage [RectTransform,CanvasRenderer,TextMeshProUGUI] active=True prefab=NotAPrefab
+EventSystem [Transform,EventSystem,InputSystemUIInputModule] active=True prefab=NotAPrefab
+AdsManager [Transform,AdsManager] active=True prefab=NotAPrefab
+AudioManager [Transform,AudioManager] active=True prefab=Connected
+  SFX [Transform,AudioSource] active=True prefab=Connected
+  BGM [Transform,AudioSource] active=True prefab=Connected
+MainMenuEnvironment [Transform,IslandEnvironment] active=False prefab=Connected

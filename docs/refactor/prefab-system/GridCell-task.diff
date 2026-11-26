@@ -1,0 +1,11 @@
+--- 
++++ 
+@@ -150,7 +150,7 @@
+   m_Name: 
+   m_EditorClassIdentifier: Assembly-CSharp::BlockBlast.UI.CellView
+   theme: {fileID: 11400000, guid: 30fdeed4b628a3d4ab56741e466da32c, type: 2}
+-  background: {fileID: 0}
++  background: {fileID: 5420702151923582787}
+ --- !u!1 &8665865609606277575
+ GameObject:
+   m_ObjectHideFlags: 0

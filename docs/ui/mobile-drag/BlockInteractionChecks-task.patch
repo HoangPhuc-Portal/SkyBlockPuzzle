@@ -1,0 +1,40 @@
+--- a/Assets/_Project/Editor/BlockInteractionChecks.cs
++++ b/Assets/_Project/Editor/BlockInteractionChecks.cs
+@@ -48,10 +48,19 @@
+     {
+         var board = GridBoard.Instance;
+         var center = board.CellPosition(0, 0) + new Vector3(p.ShapeData.columns - 1, p.ShapeData.rows - 1) * board.CellSize * .5f;
+-        return (Vector2)Camera.main.WorldToScreenPoint(center) - Vector2.up * Field<float>(p, "dragOffsetYScreen");
+-    }
+-
+-    static void Begin(DraggableShape p) => p.OnBeginDrag(Pointer(RectTransformUtility.WorldToScreenPoint(null, p.transform.position)));
++        return (Vector2)Camera.main.WorldToScreenPoint(center) -
++            (Vector2)typeof(DraggableShape).GetMethod("GetDragScreenOffset", Flags).Invoke(p, null);
++    }
++
++    static void Begin(DraggableShape p)
++    {
++        var canvas = p.GetComponentInParent<Canvas>();
++        var press = RectTransformUtility.WorldToScreenPoint(canvas.renderMode == RenderMode.ScreenSpaceOverlay ? null : canvas.worldCamera, p.transform.position);
++        var pointer = Pointer(press + Vector2.right * (p.GetComponent<PieceView>().Theme.dragStartThreshold + 1));
++        pointer.pressPosition = press;
++        p.OnInitializePotentialDrag(pointer);
++        p.OnBeginDrag(pointer);
++    }
+ 
+     static void Settled(DraggableShape p, Transform parent, Vector2 pos, Vector3 scale)
+     {
+@@ -180,6 +189,13 @@
+         Settled(p, parent, pos, scale);
+         GridBoard.Instance.ResetBoard();
+         Begin(p);
++        double liftDeadline = EditorApplication.timeSinceStartup + 2;
++        while (Field<Coroutine>(p, "motion") != null)
++        {
++            Check(EditorApplication.timeSinceStartup < liftDeadline, "Drag lift did not settle");
++            yield return .01f;
++        }
++
+         var drop = Pointer(DropPoint(p));
+         int expected = p.ShapeData.Cells.Count;
+         p.OnDrag(drop);

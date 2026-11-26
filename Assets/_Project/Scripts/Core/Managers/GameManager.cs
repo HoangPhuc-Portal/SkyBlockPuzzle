@@ -8,29 +8,107 @@ namespace BlockBlast.Managers
     /// </summary>
     public class GameManager : MonoBehaviour
     {
-        public static GameManager Instance { get; private set; }
+        public static GameManager Instance
+        {
+            get;
+            private set;
+        }
 
-        public int CurrentScore { get; private set; }
-        public int HighScore { get; private set; }
-        public int CurrentCombo { get; private set; }
-        public int ConsecutiveNoClearTurns { get; private set; }
-        public int LastScoreGain { get; private set; }
-        public bool LastPerfectClear { get; private set; }
-        public int Coins { get; private set; }
-        public int RoundStartHighScore { get; private set; }
-        public int RunSequence { get; private set; }
-        public int LastClearedLines { get; private set; }
+        public int CurrentScore
+        {
+            get;
+            private set;
+        }
+
+        public int HighScore
+        {
+            get;
+            private set;
+        }
+
+        public int CurrentCombo
+        {
+            get;
+            private set;
+        }
+
+        public int ConsecutiveNoClearTurns
+        {
+            get;
+            private set;
+        }
+
+        public int LastScoreGain
+        {
+            get;
+            private set;
+        }
+
+        public bool LastPerfectClear
+        {
+            get;
+            private set;
+        }
+
+        public int Coins
+        {
+            get;
+            private set;
+        }
+
+        public int RoundStartHighScore
+        {
+            get;
+            private set;
+        }
+
+        public int RunSequence
+        {
+            get;
+            private set;
+        }
+
+        public int LastClearedLines
+        {
+            get;
+            private set;
+        }
+
         private bool inputLocked;
-        public bool RewardModalOpen { get; set; }
-        public bool IsInputLocked { get => inputLocked || RewardModalOpen; private set => inputLocked=value; }
-        public bool IsGameOver { get; private set; }
+
+        public bool RewardModalOpen
+        {
+            get;
+            set;
+        }
+
+        public bool IsInputLocked
+        {
+            get => inputLocked || RewardModalOpen || TutorialInputLocked;
+            private set => inputLocked = value;
+        }
+
+        internal bool TutorialInputLocked { get; set; }
+        internal bool CanCommitTutorialDemo => TutorialInputLocked && !inputLocked && !RewardModalOpen;
+
+        public bool IsGameOver
+        {
+            get;
+            private set;
+        }
 
         private const string HIGH_SCORE_KEY = "BlockBlast_HighScore";
 
         private void Awake()
         {
-            if (Instance == null) Instance = this;
-            else Destroy(gameObject);
+            if (Instance == null)
+            {
+                Instance = this;
+            }
+            else
+            {
+                Destroy(gameObject);
+            }
 
             HighScore = PlayerPrefs.GetInt(HIGH_SCORE_KEY, 0);
             RoundStartHighScore = HighScore;
@@ -39,13 +117,11 @@ namespace BlockBlast.Managers
 
         private void OnEnable()
         {
-
             GameEvents.OnGameOver += HandleGameOver;
         }
 
         private void OnDisable()
         {
-
             GameEvents.OnGameOver -= HandleGameOver;
         }
 
@@ -58,28 +134,30 @@ namespace BlockBlast.Managers
 
         internal void ScorePlacement(int cellCount, int lineCount, bool boardEmpty)
         {
-            if (IsInputLocked || cellCount <= 0 || lineCount < 0) return;
+            if (IsInputLocked || cellCount <= 0 || lineCount < 0)
+            {
+                return;
+            }
+
             int previousCombo = CurrentCombo;
             LastClearedLines = lineCount;
-            if (lineCount > 0)
-            {
-                CurrentCombo = Mathf.Min(8, CurrentCombo + 1);
-                ConsecutiveNoClearTurns = 0;
-            }
-            else
-            {
-                ConsecutiveNoClearTurns = Mathf.Min(3, ConsecutiveNoClearTurns + 1);
-                if (ConsecutiveNoClearTurns == 3) CurrentCombo = 0;
-            }
-            LastPerfectClear = lineCount > 0 && boardEmpty;
-            LastScoreGain = cellCount + 10 * lineCount * lineCount * CurrentCombo + (LastPerfectClear ? 300 : 0);
+            var result = PlacementScore.Calculate(cellCount, lineCount, boardEmpty, CurrentCombo, ConsecutiveNoClearTurns);
+            CurrentCombo = result.Combo;
+            ConsecutiveNoClearTurns = result.NoClearTurns;
+            LastPerfectClear = result.PerfectClear;
+            LastScoreGain = result.Gain;
             CurrentScore += LastScoreGain;
-            if (CurrentCombo != previousCombo) GameEvents.OnComboChanged?.Invoke(CurrentCombo);
+            if (CurrentCombo != previousCombo)
+            {
+                GameEvents.OnComboChanged?.Invoke(CurrentCombo);
+            }
+
             Coins += lineCount * 15;
             UpdateRecord();
             GameEvents.TriggerScoreChanged(CurrentScore);
             GameEvents.TriggerCoinsChanged(Coins);
         }
+
         private void UpdateRecord()
         {
             int previous = HighScore;
@@ -89,7 +167,11 @@ namespace BlockBlast.Managers
                 PlayerPrefs.SetInt(HIGH_SCORE_KEY, HighScore);
                 PlayerPrefs.Save();
             }
-            if (HighScore > previous) GameEvents.TriggerHighScoreChanged(HighScore);
+
+            if (HighScore > previous)
+            {
+                GameEvents.TriggerHighScoreChanged(HighScore);
+            }
         }
 
         private void HandleGameOver()
@@ -98,13 +180,23 @@ namespace BlockBlast.Managers
             IsGameOver = IsInputLocked = true;
             PlayerPrefs.Save();
             var state = BlockBlast.Core.StateMachine.GameStateManager.Instance;
-            if (state != null) state.ChangeState(GameState.GameOver);
-            else GameEvents.TriggerGameStateChanged(GameState.GameOver);
+            if (state != null)
+            {
+                state.ChangeState(GameState.GameOver);
+            }
+            else
+            {
+                GameEvents.TriggerGameStateChanged(GameState.GameOver);
+            }
         }
 
         public bool ConfirmGameOver()
         {
-            if (IsGameOver || IsInputLocked) return false;
+            if (IsGameOver || IsInputLocked)
+            {
+                return false;
+            }
+
             UpdateRecord();
             IsGameOver = IsInputLocked = true;
             GameEvents.TriggerGameOver();
@@ -113,10 +205,14 @@ namespace BlockBlast.Managers
 
         public void PrepareRevive()
         {
-            IsInputLocked=true; IsGameOver=false; RewardModalOpen=false;
-            CurrentCombo=ConsecutiveNoClearTurns=LastScoreGain=0; LastPerfectClear=false;
+            IsInputLocked = true;
+            IsGameOver = false;
+            RewardModalOpen = false;
+            CurrentCombo = ConsecutiveNoClearTurns = LastScoreGain = 0;
+            LastPerfectClear = false;
             GameEvents.OnComboChanged?.Invoke(CurrentCombo);
         }
+
         public void ResetRound()
         {
             RunSequence++;
@@ -136,14 +232,24 @@ namespace BlockBlast.Managers
         public void UnlockNewRound()
         {
             var state = BlockBlast.Core.StateMachine.GameStateManager.Instance;
-            if (state != null) state.ChangeState(GameState.Gameplay);
-            else GameEvents.TriggerGameStateChanged(GameState.Gameplay);
+            if (state != null)
+            {
+                state.ChangeState(GameState.Gameplay);
+            }
+            else
+            {
+                GameEvents.TriggerGameStateChanged(GameState.Gameplay);
+            }
+
             IsInputLocked = false;
         }
 
         private void OnDestroy()
         {
-            if (Instance == this) Instance = null;
+            if (Instance == this)
+            {
+                Instance = null;
+            }
         }
     }
 }

@@ -1,0 +1,13 @@
+{
+  "changed": [
+    "Assets/Scenes/MainMenu.unity",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuIsland.shader",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuSky.shader"
+  ],
+  "deleted": [],
+  "added": []
+}

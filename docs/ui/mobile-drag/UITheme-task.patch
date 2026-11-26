@@ -1,0 +1,18 @@
+--- a/Assets/_Project/Scripts/UI/UITheme.cs
++++ b/Assets/_Project/Scripts/UI/UITheme.cs
+@@ -21,7 +21,14 @@
+         public Sprite boardCrest;
+         public float boardCrestWidthRatio = .13f;
+         [Header("Drag")]
+-        public float dragScale = 1.1f, dragAlpha = .9f, dragOffset = 100;
++        public float dragScale = 1.1f, dragAlpha = .9f;
++        [Min(0), InspectorName("Drag Offset Y (screen pixels)")]
++        [Tooltip("Clearance between the pointer and the bottom of the fully lifted block, in screen pixels.")]
++        public float dragOffset = 100;
++        [Min(0), Tooltip("0 follows the pointer immediately. Positive values enable exponential following (per second); preview and drop use the visible block.")]
++        public float dragFollowSpeed = 0;
++        [Min(0), Tooltip("Minimum pointer movement in screen pixels before lifting a piece. Applies to both mouse and touch.")]
++        public float dragStartThreshold = 12;
+         [Header("Block interaction")]
+         [Min(.01f)]
+         public float dragLiftTime = .1f;

@@ -1,0 +1,2214 @@
+--- Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs (task baseline)
++++ Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs
+@@ -7,27 +7,38 @@
+ public class SpriteFrameAnimator : MonoBehaviour
+ {
+     [Header("Frames")]
+-    [SerializeField] private Sprite[] frames;
+-
++    [SerializeField]
++    private Sprite[] frames;
+     [Header("Playback")]
+-    [SerializeField, Min(1f)] private float framesPerSecond = 12f;
++    [SerializeField, Min(1f)]
++    private float framesPerSecond = 12f;
+     [Tooltip("Frame từ chỉ số này trở đi sẽ lặp. Frame trước đó chỉ phát 1 lần.")]
+-    [SerializeField, Min(0)] private int loopStartIndex = 15;
+-    [SerializeField] private bool playOnAwake = true;
+-    [SerializeField] private bool useUnscaledTime = false;
+-
++    [SerializeField, Min(0)]
++    private int loopStartIndex = 15;
++    [SerializeField]
++    private bool playOnAwake = true;
++    [SerializeField]
++    private bool useUnscaledTime = false;
+     [Header("Target (gán 1 trong 2)")]
+-    [SerializeField] private SpriteRenderer spriteRenderer;
+-    [SerializeField] private Image uiImage;
+-
++    [SerializeField]
++    private SpriteRenderer spriteRenderer;
++    [SerializeField]
++    private Image uiImage;
+     private float elapsed;
+     private bool isPlaying;
+     private int lastShownIndex = -1;
+ 
+     private void Awake()
+     {
+-        if (spriteRenderer == null) spriteRenderer = GetComponent<SpriteRenderer>();
+-        if (uiImage == null) uiImage = GetComponent<Image>();
++        if (spriteRenderer == null)
++        {
++            spriteRenderer = GetComponent<SpriteRenderer>();
++        }
++
++        if (uiImage == null)
++        {
++            uiImage = GetComponent<Image>();
++        }
+ 
+         if (!Validate())
+         {
+@@ -35,16 +46,21 @@
+             return;
+         }
+ 
+-        if (playOnAwake) Play();
++        if (playOnAwake)
++        {
++            Play();
++        }
+     }
+ 
+     private void Update()
+     {
+-        if (!isPlaying) return;
++        if (!isPlaying)
++        {
++            return;
++        }
+ 
+         elapsed += useUnscaledTime ? Time.unscaledDeltaTime : Time.deltaTime;
+         int step = (int)(elapsed * framesPerSecond);
+-
+         // Qua hết frame cuối: quay lại đầu đoạn lặp, giữ elapsed không tăng vô hạn
+         if (step >= frames.Length)
+         {
+@@ -58,8 +74,16 @@
+ 
+     public void Play(bool restart = true)
+     {
+-        if (!enabled) return;
+-        if (restart) elapsed = 0f;
++        if (!enabled)
++        {
++            return;
++        }
++
++        if (restart)
++        {
++            elapsed = 0f;
++        }
++
+         isPlaying = true;
+         lastShownIndex = -1;
+         ShowFrame(Mathf.Clamp((int)(elapsed * framesPerSecond), 0, frames.Length - 1));
+@@ -69,11 +93,21 @@
+ 
+     private void ShowFrame(int index)
+     {
+-        if (index == lastShownIndex) return; // tránh gán sprite thừa mỗi frame
++        if (index == lastShownIndex)
++        {
++            return; // tránh gán sprite thừa mỗi frame
++        }
++
+         lastShownIndex = index;
++        if (spriteRenderer != null)
++        {
++            spriteRenderer.sprite = frames[index];
++        }
+ 
+-        if (spriteRenderer != null) spriteRenderer.sprite = frames[index];
+-        if (uiImage != null) uiImage.sprite = frames[index];
++        if (uiImage != null)
++        {
++            uiImage.sprite = frames[index];
++        }
+     }
+ 
+     private bool Validate()
+@@ -83,6 +117,7 @@
+             Debug.LogWarning($"[{name}] Chưa gán frames cho SpriteFrameAnimator.", this);
+             return false;
+         }
++
+         for (int i = 0; i < frames.Length; i++)
+         {
+             if (frames[i] == null)
+@@ -91,32 +126,42 @@
+                 return false;
+             }
+         }
++
+         if (spriteRenderer == null && uiImage == null)
+         {
+             Debug.LogWarning($"[{name}] Cần SpriteRenderer hoặc Image để hiển thị.", this);
+             return false;
+         }
++
+         if (loopStartIndex >= frames.Length)
+         {
+             Debug.LogWarning($"[{name}] loopStartIndex ({loopStartIndex}) phải nhỏ hơn số frame ({frames.Length}).", this);
+             return false;
+         }
++
+         return true;
+     }
+-
+ #if UNITY_EDITOR
+     // Sau khi kéo sprite vào, bấm chuột phải vào tiêu đề component để sắp xếp đúng thứ tự
+     [ContextMenu("Sort Frames By Trailing Number")]
+     private void SortFrames()
+     {
+-        if (frames == null) return;
++        if (frames == null)
++        {
++            return;
++        }
++
+         Array.Sort(frames, (a, b) => ExtractIndex(a).CompareTo(ExtractIndex(b)));
+         UnityEditor.EditorUtility.SetDirty(this);
+     }
+ 
+     private static int ExtractIndex(Sprite s)
+     {
+-        if (s == null) return int.MaxValue;
++        if (s == null)
++        {
++            return int.MaxValue;
++        }
++
+         Match m = Regex.Match(s.name, @"(\d+)$");
+         return m.Success ? int.Parse(m.Value) : int.MaxValue;
+     }
+@@ -124,7 +169,9 @@
+     private void OnValidate()
+     {
+         if (frames != null && frames.Length > 0 && loopStartIndex >= frames.Length)
++        {
+             Debug.LogWarning($"[{name}] loopStartIndex vượt quá số frame.", this);
++        }
+     }
+ #endif
+ }
+--- Assets/_Project/Scripts/Core/Managers/AudioManager.cs (task baseline)
++++ Assets/_Project/Scripts/Core/Managers/AudioManager.cs
+@@ -6,116 +6,248 @@
+     /// <summary>One persistent service with independent 2D music and one-shot SFX sources.</summary>
+     public class AudioManager : MonoBehaviour
+     {
+-        public static AudioManager Instance { get; private set; }
+-        [SerializeField] private AudioSource sfxSource, bgmSource;
+-        [SerializeField] private AudioClip blockPlaceClip, lineClearClip, gameOverClip;
+-        [SerializeField] private AudioClip buttonClip, dragClip;
+-        public bool SfxEnabled { get; private set; }
+-        public bool MusicEnabled { get; private set; }
+-        public float MusicVolume { get; private set; }
+-        public float SfxVolume { get; private set; }
++        public static AudioManager Instance
++        {
++            get; private set;
++        }
++
++        [SerializeField]
++        private AudioSource sfxSource, bgmSource;
++        [SerializeField]
++        private AudioClip blockPlaceClip, lineClearClip, gameOverClip;
++        [SerializeField]
++        private AudioClip buttonClip, dragClip;
++
++        public bool SfxEnabled
++        {
++            get; private set;
++        }
++
++        public bool MusicEnabled
++        {
++            get; private set;
++        }
++
++        public float MusicVolume
++        {
++            get; private set;
++        }
++
++        public float SfxVolume
++        {
++            get; private set;
++        }
++
+ #if UNITY_EDITOR
+-        public int PlayedSfxCount { get; private set; }
+-        public AudioClip LastPlayedClip { get; private set; }
++        public int PlayedSfxCount
++        {
++            get; private set;
++        }
++
++        public AudioClip LastPlayedClip
++        {
++            get; private set;
++        }
++
+ #endif
+         private bool subscribed;
++
+         private void Awake()
+         {
+-            if (Instance != null && Instance != this) { enabled = false; Destroy(gameObject); return; }
++            if (Instance != null && Instance != this)
++            {
++                enabled = false;
++                Destroy(gameObject);
++                return;
++            }
++
+             Instance = this;
+             DontDestroyOnLoad(gameObject);
+             sfxSource.playOnAwake = bgmSource.playOnAwake = false;
+             sfxSource.spatialBlend = bgmSource.spatialBlend = 0;
+-            sfxSource.loop = false; bgmSource.loop = true;
++            sfxSource.loop = false;
++            bgmSource.loop = true;
+             sfxSource.pitch = bgmSource.pitch = 1;
+             ReloadPreferences();
+-            if (bgmSource.clip != null && MusicEnabled) bgmSource.Play();
+-        }
++            if (bgmSource.clip != null && MusicEnabled)
++            {
++                bgmSource.Play();
++            }
++        }
++
+         public void ReloadPreferences()
+         {
+             SfxEnabled = PlayerPrefs.GetInt("UI.SFX.Enabled", 1) != 0;
+             MusicEnabled = PlayerPrefs.GetInt("UI.Music.Enabled", 1) != 0;
+             ApplyVolumes(PlayerPrefs.GetFloat("UI.Music", .7f), PlayerPrefs.GetFloat("UI.SFX", 1));
+         }
++
+         public void ApplyVolumes(float music, float sfx)
+         {
+-            MusicVolume = Mathf.Clamp01(music); SfxVolume = Mathf.Clamp01(sfx);
+-            bgmSource.volume = MusicVolume; sfxSource.volume = SfxVolume;
++            MusicVolume = Mathf.Clamp01(music);
++            SfxVolume = Mathf.Clamp01(sfx);
++            bgmSource.volume = MusicVolume;
++            sfxSource.volume = SfxVolume;
+             bgmSource.mute = !MusicEnabled || MusicVolume == 0;
+             sfxSource.mute = !SfxEnabled || SfxVolume == 0;
+-            if (sfxSource.mute) sfxSource.Stop();
+-        }
++            if (sfxSource.mute)
++            {
++                sfxSource.Stop();
++            }
++        }
++
+         public void SetSfxEnabled(bool value)
+         {
+-            SfxEnabled = value; PlayerPrefs.SetInt("UI.SFX.Enabled", value ? 1 : 0);
+-            ApplyVolumes(MusicVolume, SfxVolume); PlayerPrefs.Save();
+-        }
++            SfxEnabled = value;
++            PlayerPrefs.SetInt("UI.SFX.Enabled", value ? 1 : 0);
++            ApplyVolumes(MusicVolume, SfxVolume);
++            PlayerPrefs.Save();
++        }
++
+         // A volume slider is also the user's explicit request to enable this channel.
+         public void SetMusicVolume(float value)
+         {
+             PlayerPrefs.SetFloat("UI.Music", Mathf.Clamp01(value));
+-            MusicEnabled = true; PlayerPrefs.SetInt("UI.Music.Enabled", 1);
++            MusicEnabled = true;
++            PlayerPrefs.SetInt("UI.Music.Enabled", 1);
+             ApplyVolumes(value, SfxVolume);
+-            if (bgmSource.clip != null && !bgmSource.isPlaying) bgmSource.Play();
+-        }
++            if (bgmSource.clip != null && !bgmSource.isPlaying)
++            {
++                bgmSource.Play();
++            }
++        }
++
+         public void SetSfxVolume(float value)
+         {
+             PlayerPrefs.SetFloat("UI.SFX", Mathf.Clamp01(value));
+-            SfxEnabled = true; PlayerPrefs.SetInt("UI.SFX.Enabled", 1);
++            SfxEnabled = true;
++            PlayerPrefs.SetInt("UI.SFX.Enabled", 1);
+             ApplyVolumes(MusicVolume, value);
+         }
++
+         public void SetMusicEnabled(bool value)
+         {
+-            MusicEnabled = value; PlayerPrefs.SetInt("UI.Music.Enabled", value ? 1 : 0);
++            MusicEnabled = value;
++            PlayerPrefs.SetInt("UI.Music.Enabled", value ? 1 : 0);
+             ApplyVolumes(MusicVolume, SfxVolume);
+-            if (value && bgmSource.clip != null && !bgmSource.isPlaying) bgmSource.Play();
++            if (value && bgmSource.clip != null && !bgmSource.isPlaying)
++            {
++                bgmSource.Play();
++            }
++
+             PlayerPrefs.Save();
+         }
++
+         public void PlayMusic(AudioClip clip)
+         {
+             if (bgmSource.clip == clip)
+             {
+-                if (clip != null && MusicEnabled && !bgmSource.isPlaying) bgmSource.Play();
+-                return;
+-            }
+-            bgmSource.Stop(); bgmSource.clip = clip;
+-            if (clip != null && MusicEnabled) bgmSource.Play();
+-        }
++                if (clip != null && MusicEnabled && !bgmSource.isPlaying)
++                {
++                    bgmSource.Play();
++                }
++
++                return;
++            }
++
++            bgmSource.Stop();
++            bgmSource.clip = clip;
++            if (clip != null && MusicEnabled)
++            {
++                bgmSource.Play();
++            }
++        }
++
+         public void StopMusic() => bgmSource.Stop();
++
+         public void PauseMusic() => bgmSource.Pause();
+-        public void ResumeMusic() { if (MusicEnabled) bgmSource.UnPause(); }
++
++        public void ResumeMusic()
++        {
++            if (MusicEnabled)
++            {
++                bgmSource.UnPause();
++            }
++        }
++
+         private void OnEnable()
+         {
+-            if (Instance != this || subscribed) return;
++            if (Instance != this || subscribed)
++            {
++                return;
++            }
++
+             subscribed = true;
+             GameEvents.OnShapePlaced += PlayBlockPlaceSound;
+             GameEvents.OnLinesCleared += PlayLineClearSound;
+             GameEvents.OnGameOver += PlayGameOverSound;
+         }
++
+         private void OnDisable()
+         {
+-            if (!subscribed) return;
++            if (!subscribed)
++            {
++                return;
++            }
++
+             subscribed = false;
+             GameEvents.OnShapePlaced -= PlayBlockPlaceSound;
+             GameEvents.OnLinesCleared -= PlayLineClearSound;
+             GameEvents.OnGameOver -= PlayGameOverSound;
+         }
+-        private void OnDestroy() { if (Instance == this) Instance = null; }
++
++        private void OnDestroy()
++        {
++            if (Instance == this)
++            {
++                Instance = null;
++            }
++        }
++
+         private void PlaySfx(AudioClip clip)
+         {
+-            if (Instance != this || !isActiveAndEnabled || clip == null || !SfxEnabled || SfxVolume <= 0) return;
++            if (Instance != this || !isActiveAndEnabled || clip == null || !SfxEnabled || SfxVolume <= 0)
++            {
++                return;
++            }
++
+             // A shared pitch would also retune already-playing one-shots; leave pitch fixed.
+             sfxSource.PlayOneShot(clip);
+ #if UNITY_EDITOR
+-            PlayedSfxCount++; LastPlayedClip = clip;
++            PlayedSfxCount++;
++            LastPlayedClip = clip;
+ #endif
+         }
++
+         public void PlayButtonSound() => PlaySfx(buttonClip);
++
+         public void PlayDragSound() => PlaySfx(dragClip);
+-        private void PlayBlockPlaceSound() { BlockBlast.UI.Haptics.Pulse(); PlaySfx(blockPlaceClip); }
+-        private void PlayLineClearSound(int count) { if (count > 0) PlaySfx(lineClearClip); }
++
++        private void PlayBlockPlaceSound()
++        {
++            BlockBlast.UI.Haptics.Pulse();
++            PlaySfx(blockPlaceClip);
++        }
++
++        private void PlayLineClearSound(int count)
++        {
++            if (count > 0)
++            {
++                PlaySfx(lineClearClip);
++            }
++        }
++
+         private void PlayGameOverSound() => PlaySfx(gameOverClip);
+-        private void OnApplicationPause(bool paused) { if (paused) { sfxSource.Stop(); PlayerPrefs.Save(); } }
++
++        private void OnApplicationPause(bool paused)
++        {
++            if (paused)
++            {
++                sfxSource.Stop();
++                PlayerPrefs.Save();
++            }
++        }
++
+         private void OnApplicationQuit() => PlayerPrefs.Save();
+     }
+ }
+--- Assets/_Project/Scripts/Effects/BubblePopConfig.cs (task baseline)
++++ Assets/_Project/Scripts/Effects/BubblePopConfig.cs
+@@ -10,40 +10,58 @@
+         public Sprite bubbleSprite;
+         public Sprite ringSprite;
+         public BlockBlast.UI.UITheme theme;
+-        public bool useBlockColor=true;public float gravity=.3f;
++        public bool useBlockColor = true;
++        public float gravity = .3f;
+         public Color bubbleColor = new Color(.65f, .95f, 1f, 1f);
+         [Header("Golden line clear")]
+         public Color energyColor = new Color(1f, .76f, .16f, 1f);
+-        [Range(.01f, .1f)] public float outlineWidth = .035f;
+-        [Min(.05f)] public float sweepDuration = .2f;
+-
++        [Range(.01f, .1f)]
++        public float outlineWidth = .035f;
++        [Min(.05f)]
++        public float sweepDuration = .2f;
+         [Header("Timing")]
+-        [Min(0f)] public float clearPreviewDuration = .08f;
+-        [Range(0f, 1f)] public float clearHighlightIntensity = .35f;
+-        [Range(0f, .5f)] public float multiClearIntensity = .18f;
+-        [Range(.5f, 1.5f)] public float clearEffectScale = 1f;
++        [Min(0f)]
++        public float clearPreviewDuration = .08f;
++        [Range(0f, 1f)]
++        public float clearHighlightIntensity = .35f;
++        [Range(0f, .5f)]
++        public float multiClearIntensity = .18f;
++        [Range(.5f, 1.5f)]
++        public float clearEffectScale = 1f;
+         [Tooltip("Pop duration after preview and wave delay.")]
+-        [Min(.05f)] public float duration = .48f;
+-        [Range(.05f, .9f)] public float inflateFraction = .3f;
+-        [Min(1f)] public float inflateScale = 1.15f;
+-        [Min(0f)] public float staggerDelay = .02f;
+-        [Min(0f)] public float maximumStagger = .16f;
+-        [Min(.01f)] public float ringDuration = .16f;
++        [Min(.05f)]
++        public float duration = .48f;
++        [Range(.05f, .9f)]
++        public float inflateFraction = .3f;
++        [Min(1f)]
++        public float inflateScale = 1.15f;
++        [Min(0f)]
++        public float staggerDelay = .02f;
++        [Min(0f)]
++        public float maximumStagger = .16f;
++        [Min(.01f)]
++        public float ringDuration = .16f;
+         public AnimationCurve inflateCurve = AnimationCurve.EaseInOut(0, 0, 1, 1);
+         public AnimationCurve burstCurve = AnimationCurve.EaseInOut(0, 0, 1, 1);
+         public AnimationCurve fadeCurve = AnimationCurve.Linear(0, 1, 1, 0);
+-
+         [Header("Burst")]
+-        [Range(1, 12)] public int bubbleCount = 6;
+-        [Min(.01f)] public float bubbleSize = .18f;
+-        [Min(0f)] public float travelDistance = .65f;
+-        [Min(.01f)] public float ringStartSize = .4f;
+-        [Min(.01f)] public float ringEndSize = 1.3f;
+-        [Min(1)] public int sortingOrderOffset = 3;
+-
++        [Range(1, 12)]
++        public int bubbleCount = 6;
++        [Min(.01f)]
++        public float bubbleSize = .18f;
++        [Min(0f)]
++        public float travelDistance = .65f;
++        [Min(.01f)]
++        public float ringStartSize = .4f;
++        [Min(.01f)]
++        public float ringEndSize = 1.3f;
++        [Min(1)]
++        public int sortingOrderOffset = 3;
+         [Header("Pool")]
+-        [Min(1)] public int prewarmCount = 64;
+-        [Min(1)] public int maximumCount = 256;
++        [Min(1)]
++        public int prewarmCount = 64;
++        [Min(1)]
++        public int maximumCount = 256;
+ 
+         public bool HasValidReferences => effectPrefab != null && bubbleSprite != null;
+ 
+@@ -56,7 +74,10 @@
+             clearPreviewDuration = Mathf.Max(0, clearPreviewDuration);
+             staggerDelay = Mathf.Max(0, staggerDelay);
+             maximumStagger = Mathf.Max(0, maximumStagger);
+-            if (!HasValidReferences) Debug.LogWarning("BubblePopConfig needs an effect prefab and bubble sprite.", this);
++            if (!HasValidReferences)
++            {
++                Debug.LogWarning("BubblePopConfig needs an effect prefab and bubble sprite.", this);
++            }
+         }
+     }
+ }
+--- Assets/_Project/Scripts/Effects/BubblePopEffect.cs (task baseline)
++++ Assets/_Project/Scripts/Effects/BubblePopEffect.cs
+@@ -5,10 +5,12 @@
+ {
+     public sealed class BubblePopEffect : MonoBehaviour
+     {
+-        [SerializeField] private SpriteRenderer blockVisual;
+-        [SerializeField] private SpriteRenderer[] bubbleVisuals;
+-        [SerializeField] private SpriteRenderer ringVisual;
+-
++        [SerializeField]
++        private SpriteRenderer blockVisual;
++        [SerializeField]
++        private SpriteRenderer[] bubbleVisuals;
++        [SerializeField]
++        private SpriteRenderer ringVisual;
+         private BubblePopConfig config;
+         private ClearedCellInfo snapshot;
+         private float elapsed;
+@@ -18,8 +20,8 @@
+         private float intensity = 1f;
+         private LineRenderer outline;
+ 
+-        public bool IsConfigured => blockVisual != null && ringVisual != null &&
+-            bubbleVisuals != null && bubbleVisuals.Length > 0;
++        public bool IsConfigured => blockVisual != null && ringVisual != null && bubbleVisuals != null && bubbleVisuals.Length > 0;
++
+         public int BubbleCapacity => bubbleVisuals != null ? bubbleVisuals.Length : 0;
+ 
+         public void Initialize(BubblePopConfig settings)
+@@ -36,10 +38,12 @@
+                 outline.positionCount = 16;
+                 outline.numCornerVertices = 3;
+             }
++
+             for (int i = 0; i < bubbleVisuals.Length; i++)
+             {
+                 bubbleVisuals[i].sprite = config.bubbleSprite;
+             }
++
+             ringVisual.sprite = config.ringSprite;
+             ResetVisuals();
+         }
+@@ -53,11 +57,19 @@
+             elapsed = 0f;
+             transform.SetPositionAndRotation(cell.Position, cell.Rotation);
+             transform.localScale = Vector3.one;
+-            extent = cell.Sprite != null
+-                ? Mathf.Max(Mathf.Abs(cell.Sprite.bounds.size.x * cell.Scale.x),
+-                    Mathf.Abs(cell.Sprite.bounds.size.y * cell.Scale.y)) : 1f;
+-            burstColor=cell.Color;
+-            if(config.theme!=null){int index=System.Array.IndexOf(config.theme.blockSprites,cell.Sprite);if(index>=0&&index<6)burstColor=config.theme.blockColors[index];}
++            extent = cell.Sprite != null ?
++                Mathf.Max(Mathf.Abs(cell.Sprite.bounds.size.x * cell.Scale.x), Mathf.Abs(cell.Sprite.bounds.size.y * cell.Scale.y)) :
++                1f;
++            burstColor = cell.Color;
++            if (config.theme != null)
++            {
++                int index = System.Array.IndexOf(config.theme.blockSprites, cell.Sprite);
++                if (index >= 0 && index < 6)
++                {
++                    burstColor = config.theme.blockColors[index];
++                }
++            }
++
+             blockVisual.sprite = cell.Sprite;
+             blockVisual.color = cell.Color;
+             blockVisual.transform.localScale = cell.Scale;
+@@ -68,6 +80,7 @@
+                 SetSorting(bubbleVisuals[i], cell);
+                 bubbleVisuals[i].enabled = false;
+             }
++
+             SetSorting(ringVisual, cell);
+             outline.sortingLayerID = cell.SortingLayerID;
+             outline.sortingOrder = cell.SortingOrder + config.sortingOrderOffset + 1;
+@@ -77,14 +90,14 @@
+             for (int corner = 0; corner < 4; corner++)
+             {
+                 float angle = corner * Mathf.PI * .5f;
+-                Vector3 center = new Vector3(corner == 0 || corner == 3 ? 1 : -1,
+-                    corner < 2 ? 1 : -1, 0) * (half - radius);
++                Vector3 center = new Vector3(corner == 0 || corner == 3 ? 1 : -1, corner < 2 ? 1 : -1, 0) * (half - radius);
+                 for (int step = 0; step < 4; step++)
+                 {
+                     float a = angle + step * Mathf.PI / 6f;
+                     outline.SetPosition(corner * 4 + step, center + new Vector3(Mathf.Cos(a), Mathf.Sin(a), 0) * radius);
+                 }
+             }
++
+             ringVisual.enabled = false;
+             gameObject.SetActive(true);
+         }
+@@ -97,7 +110,11 @@
+ 
+         private static void SetSize(SpriteRenderer renderer, float size)
+         {
+-            if (renderer.sprite == null) return;
++            if (renderer.sprite == null)
++            {
++                return;
++            }
++
+             Vector3 bounds = renderer.sprite.bounds.size;
+             renderer.transform.localScale = new Vector3(size / bounds.x, size / bounds.y, 1f);
+         }
+@@ -125,7 +142,12 @@
+                 SetSize(ringVisual, extent * config.clearEffectScale * 1.05f);
+                 return false;
+             }
+-            if (time >= config.duration) return true;
++
++            if (time >= config.duration)
++            {
++                return true;
++            }
++
+             float inflateTime = config.duration * config.inflateFraction;
+             if (time < inflateTime)
+             {
+@@ -148,13 +170,18 @@
+             {
+                 var bubble = bubbleVisuals[i];
+                 bubble.enabled = i < Mathf.Min(bubbleVisuals.Length, Mathf.CeilToInt(config.bubbleCount * intensity));
+-                if (!bubble.enabled) continue;
++                if (!bubble.enabled)
++                {
++                    continue;
++                }
++
+                 Color shard = i % 3 == 0 ? config.energyColor : i % 3 == 1 ? Color.white : color;
+                 shard.a = color.a;
+                 bubble.color = shard;
+                 float angle = i * Mathf.PI * 2f / Mathf.Min(bubbleVisuals.Length, Mathf.CeilToInt(config.bubbleCount * intensity));
+                 Vector3 direction = new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0);
+-                bubble.transform.localPosition = direction * (extent * config.travelDistance * movement * config.clearEffectScale * intensity)+Vector3.down*(config.gravity*extent*fraction*fraction);
++                bubble.transform.localPosition = direction * (extent * config.travelDistance * movement * config.clearEffectScale * intensity) +
++                    Vector3.down * (config.gravity * extent * fraction * fraction);
+                 SetSize(bubble, extent * config.bubbleSize * config.clearEffectScale * (1f - fraction));
+                 bubble.transform.localRotation = Quaternion.Euler(0, 0, i * 67f + fraction * 160f);
+                 bubble.transform.localScale = Vector3.Scale(bubble.transform.localScale, new Vector3(.65f, 1f, 1f));
+@@ -167,8 +194,11 @@
+                 color = config.energyColor;
+                 color.a *= 1f - ringFraction;
+                 ringVisual.color = color;
+-                SetSize(ringVisual, extent * config.clearEffectScale * Mathf.Lerp(config.ringStartSize, config.ringEndSize * intensity, ringFraction));
+-            }
++                SetSize(
++                    ringVisual,
++                    extent * config.clearEffectScale * Mathf.Lerp(config.ringStartSize, config.ringEndSize * intensity, ringFraction));
++            }
++
+             return false;
+         }
+ 
+@@ -177,8 +207,16 @@
+             blockVisual.enabled = false;
+             blockVisual.sprite = null;
+             ringVisual.enabled = false;
+-            if (outline != null) outline.enabled = false;
+-            foreach (var bubble in bubbleVisuals) bubble.enabled = false;
++            if (outline != null)
++            {
++                outline.enabled = false;
++            }
++
++            foreach (var bubble in bubbleVisuals)
++            {
++                bubble.enabled = false;
++            }
++
+             gameObject.SetActive(false);
+         }
+     }
+--- Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs (task baseline)
++++ Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs
+@@ -9,31 +9,42 @@
+ {
+     public sealed class BubblePopEffectPlayer : MonoBehaviour
+     {
+-        [SerializeField] private GridBoard board;
+-        [SerializeField] private BubblePopConfig config;
+-        [SerializeField] private BlockBlast.UI.UITheme theme;
++        [SerializeField]
++        private GridBoard board;
++        [SerializeField]
++        private BubblePopConfig config;
++        [SerializeField]
++        private BlockBlast.UI.UITheme theme;
+         private BubblePopConfig runtimeConfig;
+         private BubblePopEffectPool pool;
+         private List<BubblePopEffect> active;
+         private Coroutine runner;
++
+         public int ActiveCount => pool != null ? pool.ActiveCount : 0;
++
+         public int CreatedCount => pool != null ? pool.CreatedCount : 0;
+ 
+         private void OnEnable()
+         {
+-            if (board == null || config == null || !config.HasValidReferences ||
+-                !config.effectPrefab.IsConfigured || config.effectPrefab.BubbleCapacity < config.bubbleCount)
++            if (board == null || config == null || !config.HasValidReferences || !config.effectPrefab.IsConfigured ||
++                config.effectPrefab.BubbleCapacity < config.bubbleCount)
+             {
+                 Debug.LogError("BubblePopEffectPlayer needs a board and a valid config/effect prefab.", this);
+                 return;
+             }
++
+             if (pool == null)
+             {
+-                runtimeConfig=Instantiate(config);
+-                if (theme != null) runtimeConfig.theme = theme;
++                runtimeConfig = Instantiate(config);
++                if (theme != null)
++                {
++                    runtimeConfig.theme = theme;
++                }
++
+                 pool = new BubblePopEffectPool(runtimeConfig, transform);
+                 active = new List<BubblePopEffect>(Mathf.Max(1, config.maximumCount));
+             }
++
+             GameEvents.OnCellsCleared += PlayCells;
+             GameEvents.OnShapePlaced += StopEffects;
+             GameEvents.OnBoardReset += BoardReset;
+@@ -51,46 +62,109 @@
+             StopEffects();
+         }
+ 
+-        private void OnDestroy(){if(runtimeConfig!=null)Destroy(runtimeConfig);}
++        private void OnDestroy()
++        {
++            if (runtimeConfig != null)
++            {
++                Destroy(runtimeConfig);
++            }
++        }
+ 
+         private void OnGameStateChanged(GameState state)
+         {
+-            if (state == GameState.GameOver || state == GameState.MainMenu) StopEffects();
++            if (state == GameState.GameOver || state == GameState.MainMenu)
++            {
++                StopEffects();
++            }
+         }
+ 
+         private void PlayCells(GridBoard source, IReadOnlyList<ClearedCellInfo> cells)
+         {
+-            if (source != board || cells == null) return;
++            if (source != board || cells == null)
++            {
++                return;
++            }
++
+             StopEffects();
+             int size = board.Model != null ? board.Model.Size : GridBoard.GRID_SIZE;
+             var rows = new int[size];
+             var cols = new int[size];
+             var unique = new HashSet<Vector2Int>();
+             foreach (var cell in cells)
+-                if (unique.Add(new Vector2Int(cell.Row, cell.Col))) { rows[cell.Row]++; cols[cell.Col]++; }
++            {
++                if (unique.Add(new Vector2Int(cell.Row, cell.Col)))
++                {
++                    rows[cell.Row]++;
++                    cols[cell.Col]++;
++                }
++            }
++
+             int lineCount = 0;
+-            for (int i = 0; i < size; i++) { if (rows[i] == size) lineCount++; if (cols[i] == size) lineCount++; }
++            for (int i = 0; i < size; i++)
++            {
++                if (rows[i] == size)
++                {
++                    lineCount++;
++                }
++
++                if (cols[i] == size)
++                {
++                    lineCount++;
++                }
++            }
++
+             float intensity = 1 + Mathf.Min(2, Mathf.Max(0, lineCount - 1)) * runtimeConfig.multiClearIntensity;
+             unique.Clear();
+             bool capped = false;
+             for (int i = 0; i < cells.Count; i++)
+             {
+                 var cell = cells[i];
+-                if (!unique.Add(new Vector2Int(cell.Row, cell.Col))) continue;
++                if (!unique.Add(new Vector2Int(cell.Row, cell.Col)))
++                {
++                    continue;
++                }
++
+                 // Horizontal left-to-right, vertical bottom-to-top. At intersections the first wave wins.
+                 int rank = size - 1;
+-                if (rows[cell.Row] == size) rank = cell.Col;
+-                if (cols[cell.Col] == size) rank = Mathf.Min(rank, cell.Row);
++                if (rows[cell.Row] == size)
++                {
++                    rank = cell.Col;
++                }
++
++                if (cols[cell.Col] == size)
++                {
++                    rank = Mathf.Min(rank, cell.Row);
++                }
++
+                 var effect = pool.Rent();
+-                if (effect == null) { capped = true; continue; }
++                if (effect == null)
++                {
++                    capped = true;
++                    continue;
++                }
++
+                 effect.Begin(cell, Mathf.Min(rank * runtimeConfig.staggerDelay, runtimeConfig.maximumStagger), intensity);
+                 active.Add(effect);
+             }
+-            if (capped) Debug.LogWarning("Bubble pop pool reached its configured limit; excess visuals skipped.", this);
+-            if (runner == null && active.Count > 0) runner = StartCoroutine(Animate());
+-        }
+-
+-        private void BoardReset(GridBoard source) { if (source == board) StopEffects(); }
++
++            if (capped)
++            {
++                Debug.LogWarning("Bubble pop pool reached its configured limit; excess visuals skipped.", this);
++            }
++
++            if (runner == null && active.Count > 0)
++            {
++                runner = StartCoroutine(Animate());
++            }
++        }
++
++        private void BoardReset(GridBoard source)
++        {
++            if (source == board)
++            {
++                StopEffects();
++            }
++        }
+ 
+         private IEnumerator Animate()
+         {
+@@ -100,19 +174,28 @@
+                 yield return null;
+                 for (int i = active.Count - 1; i >= 0; i--)
+                 {
+-                    if (!active[i].Tick(Time.deltaTime)) continue;
++                    if (!active[i].Tick(Time.deltaTime))
++                    {
++                        continue;
++                    }
++
+                     pool.Return(active[i]);
+                     int last = active.Count - 1;
+                     active[i] = active[last];
+                     active.RemoveAt(last);
+                 }
+             }
++
+             runner = null;
+         }
+ 
+         public void StopEffects()
+         {
+-            if (runner != null) StopCoroutine(runner);
++            if (runner != null)
++            {
++                StopCoroutine(runner);
++            }
++
+             runner = null;
+             pool?.ReleaseAll();
+             active?.Clear();
+--- Assets/_Project/Scripts/Environment/ComboEnvironment.cs (task baseline)
++++ Assets/_Project/Scripts/Environment/ComboEnvironment.cs
+@@ -3,6 +3,7 @@
+ using BlockBlast.Core;
+ using BlockBlast.Grid;
+ using BlockBlast.Managers;
++
+ namespace BlockBlast.Environment
+ {
+     /// <summary>Presentation only: consumes authoritative combo events; never writes gameplay state.</summary>
+@@ -15,80 +16,281 @@
+         public Material energyMaterial;
+         SpriteRenderer[] crystals, halos;
+         ParticleSystem particles;
+-        float emission, ambient, rate, startEmission, startAmbient, startRate, targetEmission, targetAmbient, targetRate, progress=1, spawn;
++        float emission, ambient, rate, startEmission, startAmbient, startRate, targetEmission, targetAmbient, targetRate, progress = 1, spawn;
+         int emitted;
+         bool initialized;
+         MaterialPropertyBlock tint;
+-        static readonly int TintId=Shader.PropertyToID("_EnergyTint");
+-        readonly Dictionary<SpriteRenderer,Color> appliedTint=new Dictionary<SpriteRenderer,Color>();
+-        public int Level {get;private set;}
++        static readonly int TintId = Shader.PropertyToID("_EnergyTint");
++        readonly Dictionary<SpriteRenderer, Color> appliedTint = new Dictionary<SpriteRenderer, Color>();
++
++        public int Level
++        {
++            get; private set;
++        }
++
+         public float Intensity => emission;
+-        public int ParticleCount => particles==null?0:particles.particleCount;
++
++        public int ParticleCount => particles == null ? 0 : particles.particleCount;
++
+         public float CurrentRate => rate;
++
+         void Awake()
+         {
+-            tint=new MaterialPropertyBlock();
+-            if(settings==null||boardFrame==null||viewCamera==null||glowSprite==null||energyMaterial==null){Debug.LogError("ComboEnvironment references missing",this);enabled=false;return;}
+-            crystals=new SpriteRenderer[settings.crystalAnchors.Length];halos=new SpriteRenderer[crystals.Length];
+-            for(int i=0;i<crystals.Length;i++){crystals[i]=Make("CrystalEnergy_"+i);halos[i]=Make("CrystalHalo_"+i);}
+-            var go=new GameObject("ComboSparks");go.transform.SetParent(transform,false);particles=go.AddComponent<ParticleSystem>();
+-            particles.Stop(true,ParticleSystemStopBehavior.StopEmittingAndClear);
+-            var main=particles.main;main.playOnAwake=false;main.loop=true;main.simulationSpace=ParticleSystemSimulationSpace.World;main.maxParticles=Mathf.Clamp(settings.maximumParticleCount,0,64);main.startSpeed=0;main.startLifetime=1.4f;
+-            var auto=particles.emission;auto.enabled=false;var shape=particles.shape;shape.enabled=false;
+-            var color=particles.colorOverLifetime;color.enabled=true;
+-            var gradient=new Gradient();gradient.SetKeys(new[]{new GradientColorKey(Color.white,0),new GradientColorKey(Color.white,1)},new[]{new GradientAlphaKey(0,0),new GradientAlphaKey(1,.15f),new GradientAlphaKey(0,1)});color.color=gradient;
+-            var renderer=go.GetComponent<ParticleSystemRenderer>();renderer.sharedMaterial=energyMaterial;renderer.sortingOrder=36;
+-            initialized=true;particles.Play();
+-        }
+-        SpriteRenderer Make(string label){var go=new GameObject(label);go.transform.SetParent(transform,false);var r=go.AddComponent<SpriteRenderer>();r.sprite=glowSprite;r.sharedMaterial=energyMaterial;r.sortingOrder=35;r.enabled=false;return r;}
+-        void OnEnable(){GameEvents.OnComboChanged+=Combo;GameEvents.OnGameOver+=GameOver;GameEvents.OnBoardReset+=ResetBoard;if(initialized){if(tint==null)tint=new MaterialPropertyBlock();Sync();}}
+-        void Start(){Sync();}
+-        void Sync(){if(GameManager.Instance!=null&&!GameManager.Instance.IsGameOver)Combo(GameManager.Instance.CurrentCombo);else Combo(0);}
++            tint = new MaterialPropertyBlock();
++            if (settings == null || boardFrame == null || viewCamera == null || glowSprite == null || energyMaterial == null)
++            {
++                Debug.LogError("ComboEnvironment references missing", this);
++                enabled = false;
++                return;
++            }
++
++            crystals = new SpriteRenderer[settings.crystalAnchors.Length];
++            halos = new SpriteRenderer[crystals.Length];
++            for (int i = 0; i < crystals.Length; i++)
++            {
++                crystals[i] = Make("CrystalEnergy_" + i);
++                halos[i] = Make("CrystalHalo_" + i);
++            }
++
++            var go = new GameObject("ComboSparks");
++            go.transform.SetParent(transform, false);
++            particles = go.AddComponent<ParticleSystem>();
++            particles.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
++            var main = particles.main;
++            main.playOnAwake = false;
++            main.loop = true;
++            main.simulationSpace = ParticleSystemSimulationSpace.World;
++            main.maxParticles = Mathf.Clamp(settings.maximumParticleCount, 0, 64);
++            main.startSpeed = 0;
++            main.startLifetime = 1.4f;
++            var auto = particles.emission;
++            auto.enabled = false;
++            var shape = particles.shape;
++            shape.enabled = false;
++            var color = particles.colorOverLifetime;
++            color.enabled = true;
++            var gradient = new Gradient();
++            gradient.SetKeys(
++                new[] { new GradientColorKey(Color.white, 0), new GradientColorKey(Color.white, 1) },
++                new[] { new GradientAlphaKey(0, 0), new GradientAlphaKey(1, .15f), new GradientAlphaKey(0, 1) });
++            color.color = gradient;
++            var renderer = go.GetComponent<ParticleSystemRenderer>();
++            renderer.sharedMaterial = energyMaterial;
++            renderer.sortingOrder = 36;
++            initialized = true;
++            particles.Play();
++        }
++
++        SpriteRenderer Make(string label)
++        {
++            var go = new GameObject(label);
++            go.transform.SetParent(transform, false);
++            var r = go.AddComponent<SpriteRenderer>();
++            r.sprite = glowSprite;
++            r.sharedMaterial = energyMaterial;
++            r.sortingOrder = 35;
++            r.enabled = false;
++            return r;
++        }
++
++        void OnEnable()
++        {
++            GameEvents.OnComboChanged += Combo;
++            GameEvents.OnGameOver += GameOver;
++            GameEvents.OnBoardReset += ResetBoard;
++            if (initialized)
++            {
++                if (tint == null)
++                {
++                    tint = new MaterialPropertyBlock();
++                }
++
++                Sync();
++            }
++        }
++
++        void Start()
++        {
++            Sync();
++        }
++
++        void Sync()
++        {
++            if (GameManager.Instance != null && !GameManager.Instance.IsGameOver)
++            {
++                Combo(GameManager.Instance.CurrentCombo);
++            }
++            else
++            {
++                Combo(0);
++            }
++        }
++
+         void OnDisable()
+         {
+-            GameEvents.OnComboChanged-=Combo;GameEvents.OnGameOver-=GameOver;GameEvents.OnBoardReset-=ResetBoard;
+-            if(initialized)Clear();
+-        }
+-        void ResetBoard(GridBoard board){Clear();}
+-        void GameOver(){Combo(0);}
+-        void Clear(){emission=ambient=rate=targetEmission=targetAmbient=targetRate=spawn=0;progress=1;Level=0;if(particles!=null)particles.Stop(true,ParticleSystemStopBehavior.StopEmittingAndClear);if(crystals!=null)foreach(var r in crystals)r.enabled=false;if(halos!=null)foreach(var r in halos)r.enabled=false;}
++            GameEvents.OnComboChanged -= Combo;
++            GameEvents.OnGameOver -= GameOver;
++            GameEvents.OnBoardReset -= ResetBoard;
++            if (initialized)
++            {
++                Clear();
++            }
++        }
++
++        void ResetBoard(GridBoard board)
++        {
++            Clear();
++        }
++
++        void GameOver()
++        {
++            Combo(0);
++        }
++
++        void Clear()
++        {
++            emission = ambient = rate = targetEmission = targetAmbient = targetRate = spawn = 0;
++            progress = 1;
++            Level = 0;
++            if (particles != null)
++            {
++                particles.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
++            }
++
++            if (crystals != null)
++            {
++                foreach (var r in crystals)
++                {
++                    r.enabled = false;
++                }
++            }
++
++            if (halos != null)
++            {
++                foreach (var r in halos)
++                {
++                    r.enabled = false;
++                }
++            }
++        }
++
+         void Combo(int combo)
+         {
+-            if(!initialized)return;
+-            Level=settings.effectsEnabled?settings.Level(combo):0;
+-            float quality=QualitySettings.GetQualityLevel()==0?settings.lowQualityMultiplier:1;
+-            startEmission=emission;startAmbient=ambient;startRate=rate;progress=0;
+-            targetEmission=settings.At(settings.crystalEmissionIntensity,Level)*quality;
+-            targetAmbient=settings.At(settings.ambientEffectIntensity,Level)*quality;
+-            targetRate=settings.At(settings.particleEmissionRate,Level)*quality;
+-            if(!particles.isPlaying)particles.Play();
+-        }
++            if (!initialized)
++            {
++                return;
++            }
++
++            Level = settings.effectsEnabled ? settings.Level(combo) : 0;
++            float quality = QualitySettings.GetQualityLevel() == 0 ? settings.lowQualityMultiplier : 1;
++            startEmission = emission;
++            startAmbient = ambient;
++            startRate = rate;
++            progress = 0;
++            targetEmission = settings.At(settings.crystalEmissionIntensity, Level) * quality;
++            targetAmbient = settings.At(settings.ambientEffectIntensity, Level) * quality;
++            targetRate = settings.At(settings.particleEmissionRate, Level) * quality;
++            if (!particles.isPlaying)
++            {
++                particles.Play();
++            }
++        }
++
+         void LateUpdate()
+         {
+-            if(!initialized||boardFrame==null||viewCamera==null)return;
+-            if(!settings.effectsEnabled){Clear();return;}
+-            bool paused=Time.timeScale==0||(GameManager.Instance!=null&&GameManager.Instance.RewardModalOpen);
+-            if(paused){if(particles.isPlaying)particles.Pause();return;}
+-            if(particles.isPaused)particles.Play();
+-            float dt=Time.deltaTime;progress=Mathf.Min(1,progress+dt/Mathf.Max(.05f,settings.transitionDuration));float t=Mathf.SmoothStep(0,1,progress);
+-            emission=Mathf.Lerp(startEmission,targetEmission,t);ambient=Mathf.Lerp(startAmbient,targetAmbient,t);rate=Mathf.Lerp(startRate,targetRate,t);
+-            var bounds=boardFrame.bounds;Vector2 min=Vector2.one*float.MaxValue,max=Vector2.one*float.MinValue;
+-            for(int i=0;i<8;i++){var p=viewCamera.WorldToViewportPoint(bounds.center+Vector3.Scale(bounds.extents,new Vector3((i&1)==0?-1:1,(i&2)==0?-1:1,(i&4)==0?-1:1)));min=Vector2.Min(min,p);max=Vector2.Max(max,p);}
+-            float depth=viewCamera.nearClipPlane+1;
+-            float span=Vector3.Distance(viewCamera.ViewportToWorldPoint(new Vector3(min.x,min.y,depth)),viewCamera.ViewportToWorldPoint(new Vector3(max.x,min.y,depth)));
+-            for(int i=0;i<crystals.Length;i++)
+-            {
+-                var anchor=settings.crystalAnchors[i];var p=viewCamera.ViewportToWorldPoint(new Vector3(Mathf.Lerp(min.x,max.x,anchor.x),Mathf.Lerp(min.y,max.y,anchor.y),depth));
+-                Draw(crystals[i],p,span*.13f,emission);Draw(halos[i],p,span*.22f,ambient);
+-            }
+-            spawn+=dt*rate;
+-            while(spawn>=1)
+-            {
+-                spawn--;float phase=Mathf.Repeat(emitted*.618034f,1);float x=(emitted++%2==0?.055f:.945f);
+-                var p=viewCamera.ViewportToWorldPoint(new Vector3(Mathf.Lerp(min.x,max.x,x),Mathf.Lerp(min.y,max.y,.2f+phase*.58f),depth));
+-                var e=new ParticleSystem.EmitParams{position=p,velocity=viewCamera.transform.up*(span*.025f),startLifetime=1.4f,startSize=span*.022f,startColor=settings.energyColor};particles.Emit(e,1);
+-            }
+-        }
+-        void Draw(SpriteRenderer r,Vector3 position,float width,float alpha){r.enabled=alpha>.001f;if(!r.enabled)return;r.transform.position=position;r.transform.rotation=viewCamera.transform.rotation;r.transform.localScale=Vector3.one*(width/glowSprite.bounds.size.x);var c=settings.energyColor;c.a=alpha;if(!appliedTint.TryGetValue(r,out var last)||last!=c){tint.SetColor(TintId,c);r.SetPropertyBlock(tint);appliedTint[r]=c;}}
++            if (!initialized || boardFrame == null || viewCamera == null)
++            {
++                return;
++            }
++
++            if (!settings.effectsEnabled)
++            {
++                Clear();
++                return;
++            }
++
++            bool paused = Time.timeScale == 0 || (GameManager.Instance != null && GameManager.Instance.RewardModalOpen);
++            if (paused)
++            {
++                if (particles.isPlaying)
++                {
++                    particles.Pause();
++                }
++
++                return;
++            }
++
++            if (particles.isPaused)
++            {
++                particles.Play();
++            }
++
++            float dt = Time.deltaTime;
++            progress = Mathf.Min(1, progress + dt / Mathf.Max(.05f, settings.transitionDuration));
++            float t = Mathf.SmoothStep(0, 1, progress);
++            emission = Mathf.Lerp(startEmission, targetEmission, t);
++            ambient = Mathf.Lerp(startAmbient, targetAmbient, t);
++            rate = Mathf.Lerp(startRate, targetRate, t);
++            var bounds = boardFrame.bounds;
++            Vector2 min = Vector2.one * float.MaxValue, max = Vector2.one * float.MinValue;
++            for (int i = 0; i < 8; i++)
++            {
++                var p = viewCamera.WorldToViewportPoint(bounds.center +
++                    Vector3.Scale(bounds.extents, new Vector3((i & 1) == 0 ? -1 : 1, (i & 2) == 0 ? -1 : 1, (i & 4) == 0 ? -1 : 1)));
++                min = Vector2.Min(min, p);
++                max = Vector2.Max(max, p);
++            }
++
++            float depth = viewCamera.nearClipPlane + 1;
++            float span = Vector3.Distance(
++                viewCamera.ViewportToWorldPoint(new Vector3(min.x, min.y, depth)),
++                viewCamera.ViewportToWorldPoint(new Vector3(max.x, min.y, depth)));
++            for (int i = 0; i < crystals.Length; i++)
++            {
++                var anchor = settings.crystalAnchors[i];
++                var p = viewCamera.ViewportToWorldPoint(new Vector3(Mathf.Lerp(min.x, max.x, anchor.x), Mathf.Lerp(min.y, max.y, anchor.y), depth));
++                Draw(crystals[i], p, span * .13f, emission);
++                Draw(halos[i], p, span * .22f, ambient);
++            }
++
++            spawn += dt * rate;
++            while (spawn >= 1)
++            {
++                spawn--;
++                float phase = Mathf.Repeat(emitted * .618034f, 1);
++                float x = (emitted++ % 2 == 0 ? .055f : .945f);
++                var p = viewCamera.ViewportToWorldPoint(new Vector3(Mathf.Lerp(min.x, max.x, x), Mathf.Lerp(min.y, max.y, .2f + phase * .58f), depth));
++                var e = new ParticleSystem.EmitParams
++                {
++                    position = p,
++                    velocity = viewCamera.transform.up * (span * .025f),
++                    startLifetime = 1.4f,
++                    startSize = span * .022f,
++                    startColor = settings.energyColor
++                };
++                particles.Emit(e, 1);
++            }
++        }
++
++        void Draw(SpriteRenderer r, Vector3 position, float width, float alpha)
++        {
++            r.enabled = alpha > .001f;
++            if (!r.enabled)
++            {
++                return;
++            }
++
++            r.transform.position = position;
++            r.transform.rotation = viewCamera.transform.rotation;
++            r.transform.localScale = Vector3.one * (width / glowSprite.bounds.size.x);
++            var c = settings.energyColor;
++            c.a = alpha;
++            if (!appliedTint.TryGetValue(r, out var last) || last != c)
++            {
++                tint.SetColor(TintId, c);
++                r.SetPropertyBlock(tint);
++                appliedTint[r] = c;
++            }
++        }
+     }
+ }
+--- Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs (task baseline)
++++ Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs
+@@ -1,20 +1,71 @@
+ using UnityEngine;
++
+ namespace BlockBlast.Environment
+ {
+-    [CreateAssetMenu(menuName="Block Blast/Combo Environment Settings")]
++    [CreateAssetMenu(menuName = "Block Blast/Combo Environment Settings")]
+     public sealed class ComboEnvironmentSettings : ScriptableObject
+     {
+-        public int[] comboThresholds = {1,3,6};
+-        public float[] crystalEmissionIntensity = {0,.25f,.5f,.85f};
+-        public float[] particleEmissionRate = {0,3,7,12};
+-        public float[] ambientEffectIntensity = {0,.08f,.16f,.25f};
+-        [Min(.05f)] public float transitionDuration=.65f;
+-        [Range(0,64)] public int maximumParticleCount=24;
+-        [Range(0,1)] public float lowQualityMultiplier=.5f;
+-        public bool effectsEnabled=true;
+-        public Color energyColor=new Color(.25f,.8f,1,1);
+-        public Vector2[] crystalAnchors={new Vector2(.08f,.9f),new Vector2(.5f,.94f),new Vector2(.92f,.9f),new Vector2(.08f,.08f),new Vector2(.92f,.08f)};
+-        public int Level(int combo) { int n=0; if(comboThresholds!=null) foreach(int threshold in comboThresholds) if(combo>=threshold)n++; return Mathf.Min(3,n); }
+-        public float At(float[] values,int level) => values==null||values.Length==0?0:Mathf.Max(0,values[Mathf.Clamp(level,0,values.Length-1)]);
++        public int[] comboThresholds =
++        {
++            1,
++            3,
++            6
++        };
++        public float[] crystalEmissionIntensity =
++        {
++            0,
++            .25f,
++            .5f,
++            .85f
++        };
++        public float[] particleEmissionRate =
++        {
++            0,
++            3,
++            7,
++            12
++        };
++        public float[] ambientEffectIntensity =
++        {
++            0,
++            .08f,
++            .16f,
++            .25f
++        };
++        [Min(.05f)]
++        public float transitionDuration = .65f;
++        [Range(0, 64)]
++        public int maximumParticleCount = 24;
++        [Range(0, 1)]
++        public float lowQualityMultiplier = .5f;
++        public bool effectsEnabled = true;
++        public Color energyColor = new Color(.25f, .8f, 1, 1);
++        public Vector2[] crystalAnchors =
++        {
++            new Vector2(.08f, .9f),
++            new Vector2(.5f, .94f),
++            new Vector2(.92f, .9f),
++            new Vector2(.08f, .08f),
++            new Vector2(.92f, .08f)
++        };
++
++        public int Level(int combo)
++        {
++            int n = 0;
++            if (comboThresholds != null)
++            {
++                foreach (int threshold in comboThresholds)
++                {
++                    if (combo >= threshold)
++                    {
++                        n++;
++                    }
++                }
++            }
++
++            return Mathf.Min(3, n);
++        }
++
++        public float At(float[] values, int level) => values == null || values.Length == 0 ? 0 : Mathf.Max(0, values[Mathf.Clamp(level, 0, values.Length - 1)]);
+     }
+ }
+--- Assets/_Project/Scripts/Environment/IslandEnvironment.cs (task baseline)
++++ Assets/_Project/Scripts/Environment/IslandEnvironment.cs
+@@ -1,14 +1,19 @@
+ using UnityEngine;
+ using BlockBlast.Managers;
++
+ namespace BlockBlast.Environment
+ {
+     /// <summary>Clouds behind gameplay; leaves in edge corridors above decorative frames. Fixed pool, no input.</summary>
+     public sealed class IslandEnvironment : MonoBehaviour
+     {
+-        [SerializeField] private IslandEnvironmentSettings settings;
+-        [SerializeField] private SpriteRenderer background;
+-        [SerializeField] private Camera viewCamera;
+-        [SerializeField] private bool gameplay;
++        [SerializeField]
++        private IslandEnvironmentSettings settings;
++        [SerializeField]
++        private SpriteRenderer background;
++        [SerializeField]
++        private Camera viewCamera;
++        [SerializeField]
++        private bool gameplay;
+         private SpriteRenderer[] clouds, leaves;
+         private float[] ages, lifetimes, phases;
+         private bool[] live;
+@@ -18,114 +23,296 @@
+         private float elapsed, spawnClock, density;
+         private Vector3 lower, upper;
+         private bool initialized;
+-        private static readonly int TimeId=Shader.PropertyToID("_EnvironmentTime"), StrengthId=Shader.PropertyToID("_WaterStrength");
+-        private static readonly int[] AreaIds={Shader.PropertyToID("_WaterArea0"),Shader.PropertyToID("_WaterArea1"),Shader.PropertyToID("_WaterArea2"),Shader.PropertyToID("_WaterArea3")};
++        private static readonly int TimeId = Shader.PropertyToID("_EnvironmentTime"), StrengthId = Shader.PropertyToID("_WaterStrength");
++        private static readonly int[] AreaIds =
++        {
++            Shader.PropertyToID("_WaterArea0"),
++            Shader.PropertyToID("_WaterArea1"),
++            Shader.PropertyToID("_WaterArea2"),
++            Shader.PropertyToID("_WaterArea3")
++        };
++
+         public float AnimationTime => elapsed;
++
+         public int PoolSize => leaves == null ? 0 : leaves.Length;
+-        public int ActiveLeaves { get { int n=0;if(live!=null)foreach(bool b in live)if(b)n++;return n; } }
++
++        public int ActiveLeaves
++        {
++            get
++            {
++                int n = 0;
++                if (live != null)
++                {
++                    foreach (bool b in live)
++                    {
++                        if (b)
++                        {
++                            n++;
++                        }
++                    }
++                }
++
++                return n;
++            }
++        }
++
+         private void Awake()
+         {
+-            if(settings==null||background==null||viewCamera==null){Debug.LogError("IslandEnvironment references missing",this);enabled=false;return;}
+-            random=new System.Random(1729);block=new MaterialPropertyBlock();originalBlock=new MaterialPropertyBlock();
+-            background.GetPropertyBlock(originalBlock);originalMaterial=background.sharedMaterial;
+-            density=settings.particleDensity*(settings.reduceOnLowQuality&&QualitySettings.GetQualityLevel()==0?.6f:1);
+-            clouds=new SpriteRenderer[4];for(int i=0;i<clouds.Length;i++)clouds[i]=Make("Cloud_"+i,settings.cloudSprite);
+-            leaves=new SpriteRenderer[Mathf.Clamp(settings.maximumActiveLeaves,0,12)];
+-            ages=new float[leaves.Length];lifetimes=new float[leaves.Length];phases=new float[leaves.Length];live=new bool[leaves.Length];
+-            for(int i=0;i<leaves.Length;i++)
+-            {
+-                leaves[i]=Make("Leaf_"+i,settings.leafSprite);
++            if (settings == null || background == null || viewCamera == null)
++            {
++                Debug.LogError("IslandEnvironment references missing", this);
++                enabled = false;
++                return;
++            }
++
++            random = new System.Random(1729);
++            block = new MaterialPropertyBlock();
++            originalBlock = new MaterialPropertyBlock();
++            background.GetPropertyBlock(originalBlock);
++            originalMaterial = background.sharedMaterial;
++            density = settings.particleDensity * (settings.reduceOnLowQuality && QualitySettings.GetQualityLevel() == 0 ? .6f : 1);
++            clouds = new SpriteRenderer[4];
++            for (int i = 0; i < clouds.Length; i++)
++            {
++                clouds[i] = Make("Cloud_" + i, settings.cloudSprite);
++            }
++
++            leaves = new SpriteRenderer[Mathf.Clamp(settings.maximumActiveLeaves, 0, 12)];
++            ages = new float[leaves.Length];
++            lifetimes = new float[leaves.Length];
++            phases = new float[leaves.Length];
++            live = new bool[leaves.Length];
++            for (int i = 0; i < leaves.Length; i++)
++            {
++                leaves[i] = Make("Leaf_" + i, settings.leafSprite);
+                 // The stone/tray frame otherwise occludes the narrow edge corridors.
+                 // Screen-space popup UI stays above these world sprites.
+-                leaves[i].sortingOrder=background.sortingOrder+25;
+-                leaves[i].enabled=false;
+-            }
++                leaves[i].sortingOrder = background.sortingOrder + 25;
++                leaves[i].enabled = false;
++            }
++
+             // Seed different ages so decoration is visible on the very first rendered frame.
+-            int initial=Mathf.Min(leaves.Length,Mathf.CeilToInt(settings.initialLeaves*density));
+-            for(int i=0;i<initial;i++){Spawn();ages[i]=lifetimes[i]*Mathf.Lerp(.18f,.78f,initial>1?(float)i/(initial-1):.5f);}
+-            initialized=true;ApplyWater();Layout();Draw();
+-        }
+-        private SpriteRenderer Make(string name,Sprite sprite)
+-        {
+-            var go=new GameObject(name);go.transform.SetParent(transform,false);var r=go.AddComponent<SpriteRenderer>();r.sprite=sprite;
+-            r.sortingLayerID=background.sortingLayerID;r.sortingOrder=background.sortingOrder+1;return r;
+-        }
++            int initial = Mathf.Min(leaves.Length, Mathf.CeilToInt(settings.initialLeaves * density));
++            for (int i = 0; i < initial; i++)
++            {
++                Spawn();
++                ages[i] = lifetimes[i] * Mathf.Lerp(.18f, .78f, initial > 1 ? (float)i / (initial - 1) : .5f);
++            }
++
++            initialized = true;
++            ApplyWater();
++            Layout();
++            Draw();
++        }
++
++        private SpriteRenderer Make(string name, Sprite sprite)
++        {
++            var go = new GameObject(name);
++            go.transform.SetParent(transform, false);
++            var r = go.AddComponent<SpriteRenderer>();
++            r.sprite = sprite;
++            r.sortingLayerID = background.sortingLayerID;
++            r.sortingOrder = background.sortingOrder + 1;
++            return r;
++        }
++
+         private void OnEnable()
+         {
+-            if(!initialized)return;
++            if (!initialized)
++            {
++                return;
++            }
++
+             // Unity hot reload restores serialized state, but not native property blocks or System.Random.
+-            if(block==null)block=new MaterialPropertyBlock();
+-            if(originalBlock==null){originalBlock=new MaterialPropertyBlock();background.GetPropertyBlock(originalBlock);}
+-            if(random==null)random=new System.Random(1729);
+-            ApplyWater();Draw();
+-        }
+-        private void ApplyWater(){if(settings.waterMaterial!=null)background.sharedMaterial=settings.waterMaterial;}
++            if (block == null)
++            {
++                block = new MaterialPropertyBlock();
++            }
++
++            if (originalBlock == null)
++            {
++                originalBlock = new MaterialPropertyBlock();
++                background.GetPropertyBlock(originalBlock);
++            }
++
++            if (random == null)
++            {
++                random = new System.Random(1729);
++            }
++
++            ApplyWater();
++            Draw();
++        }
++
++        private void ApplyWater()
++        {
++            if (settings.waterMaterial != null)
++            {
++                background.sharedMaterial = settings.waterMaterial;
++            }
++        }
++
+         private void OnDisable()
+         {
+-            if(!initialized)return;
+-            foreach(var r in clouds)if(r!=null)r.enabled=false;
+-            foreach(var r in leaves)if(r!=null)r.enabled=false;
+-            if(background!=null){background.sharedMaterial=originalMaterial;background.SetPropertyBlock(originalBlock);}
+-        }
+-        private Vector3 Point(float x,float y)
+-        {
+-            var plane=new Plane(Vector3.forward,new Vector3(0,0,background.transform.position.z));
+-            var ray=viewCamera.ViewportPointToRay(new Vector3(x,y,0));return plane.Raycast(ray,out float distance)?ray.GetPoint(distance):background.transform.position;
+-        }
+-        private void Layout(){lower=Point(0,0);upper=Point(1,1);}
++            if (!initialized)
++            {
++                return;
++            }
++
++            foreach (var r in clouds)
++            {
++                if (r != null)
++                {
++                    r.enabled = false;
++                }
++            }
++
++            foreach (var r in leaves)
++            {
++                if (r != null)
++                {
++                    r.enabled = false;
++                }
++            }
++
++            if (background != null)
++            {
++                background.sharedMaterial = originalMaterial;
++                background.SetPropertyBlock(originalBlock);
++            }
++        }
++
++        private Vector3 Point(float x, float y)
++        {
++            var plane = new Plane(Vector3.forward, new Vector3(0, 0, background.transform.position.z));
++            var ray = viewCamera.ViewportPointToRay(new Vector3(x, y, 0));
++            return plane.Raycast(ray, out float distance) ? ray.GetPoint(distance) : background.transform.position;
++        }
++
++        private void Layout()
++        {
++            lower = Point(0, 0);
++            upper = Point(1, 1);
++        }
++
+         private void LateUpdate()
+         {
+-            if(!initialized)return;
+-            Layout();float dt=Time.deltaTime;
+-            if(settings.pauseWithGameplayModal&&gameplay&&GameManager.Instance!=null&&(GameManager.Instance.RewardModalOpen||GameManager.Instance.IsGameOver))dt=0;
+-            elapsed+=dt;
+-            spawnClock+=dt*settings.leafSpawnRate*density;
+-            if(spawnClock>=1){spawnClock%=1;Spawn();}
+-            for(int i=0;i<leaves.Length;i++)if(live[i]){ages[i]+=dt;if(ages[i]>=lifetimes[i])live[i]=false;}
++            if (!initialized)
++            {
++                return;
++            }
++
++            Layout();
++            float dt = Time.deltaTime;
++            if (settings.pauseWithGameplayModal && gameplay && GameManager.Instance != null &&
++                (GameManager.Instance.RewardModalOpen || GameManager.Instance.IsGameOver))
++            {
++                dt = 0;
++            }
++
++            elapsed += dt;
++            spawnClock += dt * settings.leafSpawnRate * density;
++            if (spawnClock >= 1)
++            {
++                spawnClock %= 1;
++                Spawn();
++            }
++
++            for (int i = 0; i < leaves.Length; i++)
++            {
++                if (live[i])
++                {
++                    ages[i] += dt;
++                    if (ages[i] >= lifetimes[i])
++                    {
++                        live[i] = false;
++                    }
++                }
++            }
++
+             Draw();
+         }
++
+         private void Spawn()
+         {
+-            for(int i=0;i<leaves.Length;i++)if(!live[i])
+-            {live[i]=true;ages[i]=0;lifetimes[i]=(.45f+(float)random.NextDouble()*.2f)/Mathf.Max(.01f,settings.leafMovementSpeed);phases[i]=(float)random.NextDouble()*6.28f;return;}
+-        }
+-        private void Place(SpriteRenderer r,float x,float y,float width,bool foreground=false)
+-        {
+-            if(foreground)
++            for (int i = 0; i < leaves.Length; i++)
++            {
++                if (!live[i])
++                {
++                    live[i] = true;
++                    ages[i] = 0;
++                    lifetimes[i] = (.45f + (float)random.NextDouble() * .2f) / Mathf.Max(.01f, settings.leafMovementSpeed);
++                    phases[i] = (float)random.NextDouble() * 6.28f;
++                    return;
++                }
++            }
++        }
++
++        private void Place(SpriteRenderer r, float x, float y, float width, bool foreground = false)
++        {
++            if (foreground)
+             {
+                 // Keep leaves ahead of opaque frame geometry as well as sprite sorting.
+-                float depth=viewCamera.nearClipPlane+1f;
+-                r.transform.position=viewCamera.ViewportToWorldPoint(new Vector3(x,y,depth));
+-                float span=Vector3.Distance(viewCamera.ViewportToWorldPoint(new Vector3(0,.5f,depth)),viewCamera.ViewportToWorldPoint(new Vector3(1,.5f,depth)));
+-                if(r.sprite!=null)r.transform.localScale=Vector3.one*(span*width/r.sprite.bounds.size.x);
+-                return;
+-            }
+-            r.transform.position=lower+new Vector3((upper.x-lower.x)*x,(upper.y-lower.y)*y,-.01f);
+-            if(r.sprite!=null)r.transform.localScale=Vector3.one*((upper.x-lower.x)*width/r.sprite.bounds.size.x);
+-        }
++                float depth = viewCamera.nearClipPlane + 1f;
++                r.transform.position = viewCamera.ViewportToWorldPoint(new Vector3(x, y, depth));
++                float span = Vector3.Distance(
++                    viewCamera.ViewportToWorldPoint(new Vector3(0, .5f, depth)),
++                    viewCamera.ViewportToWorldPoint(new Vector3(1, .5f, depth)));
++                if (r.sprite != null)
++                {
++                    r.transform.localScale = Vector3.one * (span * width / r.sprite.bounds.size.x);
++                }
++
++                return;
++            }
++
++            r.transform.position = lower + new Vector3((upper.x - lower.x) * x, (upper.y - lower.y) * y, -.01f);
++            if (r.sprite != null)
++            {
++                r.transform.localScale = Vector3.one * ((upper.x - lower.x) * width / r.sprite.bounds.size.x);
++            }
++        }
++
+         private void Draw()
+         {
+-            for(int i=0;i<clouds.Length;i++)
+-            {
+-                float range=settings.cloudMovementRange.x;
+-                float start=i==0?.2f:i==1?.75f:i==2?.7f:.25f;
+-                float x=Mathf.Repeat(start+range+elapsed*settings.cloudSpeed*(.7f+i*.17f),1+2*range)-range;
+-                float y=(gameplay?(i%2==0?.955f:.045f):(.74f+i*.065f))+Mathf.Sin(elapsed*.11f+i)*settings.cloudMovementRange.y;
+-                Place(clouds[i],x,y,settings.cloudWidth*(1+i*.06f));
+-                clouds[i].color=new Color(1,1,1,settings.cloudOpacity);clouds[i].enabled=i<Mathf.CeilToInt(clouds.Length*density)&&settings.cloudSprite!=null;
+-            }
+-            for(int i=0;i<leaves.Length;i++)
+-            {
+-                var r=leaves[i];r.enabled=live[i];if(!live[i])continue;
+-                float t=ages[i]/lifetimes[i],p=phases[i];
++            for (int i = 0; i < clouds.Length; i++)
++            {
++                float range = settings.cloudMovementRange.x;
++                float start = i == 0 ? .2f : i == 1 ? .75f : i == 2 ? .7f : .25f;
++                float x = Mathf.Repeat(start + range + elapsed * settings.cloudSpeed * (.7f + i * .17f), 1 + 2 * range) - range;
++                float y = (gameplay ? (i % 2 == 0 ? .955f : .045f) : (.74f + i * .065f)) +
++                    Mathf.Sin(elapsed * .11f + i) * settings.cloudMovementRange.y;
++                Place(clouds[i], x, y, settings.cloudWidth * (1 + i * .06f));
++                clouds[i].color = new Color(1, 1, 1, settings.cloudOpacity);
++                clouds[i].enabled = i < Mathf.CeilToInt(clouds.Length * density) && settings.cloudSprite != null;
++            }
++
++            for (int i = 0; i < leaves.Length; i++)
++            {
++                var r = leaves[i];
++                r.enabled = live[i];
++                if (!live[i])
++                {
++                    continue;
++                }
++
++                float t = ages[i] / lifetimes[i], p = phases[i];
+                 // Narrow edge corridors avoid the board, score and controls even with transparent frames.
+-                float x=(i%2==0?.045f:.955f)+Mathf.Sin(t*6.28f+p)*.012f;
+-                float y=Mathf.Lerp(gameplay?.76f:.91f,gameplay?.13f:.08f,t);
+-                Place(r,x,y,settings.leafWidth,true);r.transform.rotation=viewCamera.transform.rotation*Quaternion.Euler(0,0,Mathf.Sin(t*5+p)*32+t*70);
+-                r.color=new Color(1,1,1,Mathf.SmoothStep(0,1,t*6)*Mathf.SmoothStep(0,1,(1-t)*6));
+-            }
+-            background.GetPropertyBlock(block);block.SetFloat(TimeId,elapsed*settings.waterAnimationSpeed);block.SetFloat(StrengthId,settings.waterStrength);
+-            for(int i=0;i<4;i++)block.SetVector(AreaIds[i],settings.waterAreas!=null&&i<settings.waterAreas.Length?settings.waterAreas[i]:Vector4.zero);
++                float x = (i % 2 == 0 ? .045f : .955f) + Mathf.Sin(t * 6.28f + p) * .012f;
++                float y = Mathf.Lerp(gameplay ? .76f : .91f, gameplay ? .13f : .08f, t);
++                Place(r, x, y, settings.leafWidth, true);
++                r.transform.rotation = viewCamera.transform.rotation * Quaternion.Euler(0, 0, Mathf.Sin(t * 5 + p) * 32 + t * 70);
++                r.color = new Color(1, 1, 1, Mathf.SmoothStep(0, 1, t * 6) * Mathf.SmoothStep(0, 1, (1 - t) * 6));
++            }
++
++            background.GetPropertyBlock(block);
++            block.SetFloat(TimeId, elapsed * settings.waterAnimationSpeed);
++            block.SetFloat(StrengthId, settings.waterStrength);
++            for (int i = 0; i < 4; i++)
++            {
++                block.SetVector(AreaIds[i], settings.waterAreas != null && i < settings.waterAreas.Length ? settings.waterAreas[i] : Vector4.zero);
++            }
++
+             background.SetPropertyBlock(block);
+         }
+     }
+--- Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs (task baseline)
++++ Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs
+@@ -1,29 +1,41 @@
+ using UnityEngine;
++
+ namespace BlockBlast.Environment
+ {
+-    [CreateAssetMenu(menuName="Block Blast/Environment Settings")]
++    [CreateAssetMenu(menuName = "Block Blast/Environment Settings")]
+     public sealed class IslandEnvironmentSettings : ScriptableObject
+     {
+         public Sprite cloudSprite, leafSprite;
+         public Material waterMaterial;
+         [Header("Clouds (viewport units per second)")]
+-        [Range(0, .03f)] public float cloudSpeed=.006f;
+-        public Vector2 cloudMovementRange=new Vector2(.38f,.012f);
+-        [Range(0, .5f)] public float cloudOpacity=.22f;
+-        [Range(.2f,.9f)] public float cloudWidth=.65f;
++        [Range(0, .03f)]
++        public float cloudSpeed = .006f;
++        public Vector2 cloudMovementRange = new Vector2(.38f, .012f);
++        [Range(0, .5f)]
++        public float cloudOpacity = .22f;
++        [Range(.2f, .9f)]
++        public float cloudWidth = .65f;
+         [Header("Water")]
+-        [Range(0,3)] public float waterAnimationSpeed=1;
+-        [Range(0,.5f)] public float waterStrength=.13f;
+-        public Vector4[] waterAreas=new Vector4[4]; // texture UV: x,y,width,height
++        [Range(0, 3)]
++        public float waterAnimationSpeed = 1;
++        [Range(0, .5f)]
++        public float waterStrength = .13f;
++        public Vector4[] waterAreas = new Vector4[4]; // texture UV: x,y,width,height
+         [Header("Leaves (fixed pool)")]
+-        [Range(0,2)] public float leafSpawnRate=.25f;
+-        [Range(.01f,.15f)] public float leafMovementSpeed=.045f;
+-        [Range(0,12)] public int maximumActiveLeaves=5;
+-        [Range(0,12)] public int initialLeaves=4;
+-        [Range(.02f,.09f)] public float leafWidth=.065f;
+-        [Range(0,1)] public float particleDensity=1;
++        [Range(0, 2)]
++        public float leafSpawnRate = .25f;
++        [Range(.01f, .15f)]
++        public float leafMovementSpeed = .045f;
++        [Range(0, 12)]
++        public int maximumActiveLeaves = 5;
++        [Range(0, 12)]
++        public int initialLeaves = 4;
++        [Range(.02f, .09f)]
++        public float leafWidth = .065f;
++        [Range(0, 1)]
++        public float particleDensity = 1;
+         [Header("Lifecycle")]
+-        public bool pauseWithGameplayModal=true;
+-        public bool reduceOnLowQuality=true;
++        public bool pauseWithGameplayModal = true;
++        public bool reduceOnLowQuality = true;
+     }
+ }
+--- Assets/_Project/Scripts/Mascot/DragonMascot.cs (task baseline)
++++ Assets/_Project/Scripts/Mascot/DragonMascot.cs
+@@ -10,14 +10,32 @@
+     [DisallowMultipleComponent, RequireComponent(typeof(RectTransform))]
+     public sealed class DragonMascot : MonoBehaviour
+     {
+-        public enum Reaction { Idle, Happy, Excited, Encourage }
+-        [SerializeField] bool gameplay;
+-        [SerializeField] Image artwork;
+-        [SerializeField] RectTransform safeArea, topBar;
+-        [SerializeField] float idlePixels=3, idleAngle=1.2f, happyPixels=9, excitedPixels=17;
+-        [SerializeField] float happyDuration=.65f, excitedDuration=1.1f, encourageDuration=1.2f;
+-        [SerializeField] int[] excitedThresholds={6,8};
+-        [SerializeField] Vector2 gameplaySize=new Vector2(130,172);
++        public enum Reaction
++        {
++            Idle,
++            Happy,
++            Excited,
++            Encourage
++        }
++
++        [SerializeField]
++        bool gameplay;
++        [SerializeField]
++        Image artwork;
++        [SerializeField]
++        RectTransform safeArea, topBar;
++        [SerializeField]
++        float idlePixels = 3, idleAngle = 1.2f, happyPixels = 9, excitedPixels = 17;
++        [SerializeField]
++        float happyDuration = .65f, excitedDuration = 1.1f, encourageDuration = 1.2f;
++        [SerializeField]
++        int[] excitedThresholds =
++        {
++            6,
++            8
++        };
++        [SerializeField]
++        Vector2 gameplaySize = new Vector2(130, 172);
+         RectTransform rect;
+         Vector3 originalScale;
+         Quaternion originalRotation;
+@@ -25,78 +43,246 @@
+         Button tap;
+         float clock, reactionTime, duration, amplitude;
+         int lastCombo;
+-        bool initialized, visible=true, over;
+-        readonly Vector3[] corners=new Vector3[4];
+-        public Reaction State {get;private set;}
+-        public int ReactionCount {get;private set;}
+-        public bool IsVisible=>visible;
+-        public bool IsGameplay=>gameplay;
++        bool initialized, visible = true, over;
++        readonly Vector3[] corners = new Vector3[4];
++
++        public Reaction State
++        {
++            get; private set;
++        }
++
++        public int ReactionCount
++        {
++            get; private set;
++        }
++
++        public bool IsVisible => visible;
++
++        public bool IsGameplay => gameplay;
++
+         void Awake()
+         {
+-            rect=(RectTransform)transform;originalScale=rect.localScale;originalRotation=rect.localRotation;originalPosition=rect.anchoredPosition;
+-            if(artwork==null)artwork=GetComponent<Image>();tap=GetComponent<Button>();initialized=true;
+-            if(gameplay&&artwork!=null)artwork.raycastTarget=false;
+-        }
++            rect = (RectTransform)transform;
++            originalScale = rect.localScale;
++            originalRotation = rect.localRotation;
++            originalPosition = rect.anchoredPosition;
++            if (artwork == null)
++            {
++                artwork = GetComponent<Image>();
++            }
++
++            tap = GetComponent<Button>();
++            initialized = true;
++            if (gameplay && artwork != null)
++            {
++                artwork.raycastTarget = false;
++            }
++        }
++
+         void OnEnable()
+         {
+-            if(!initialized)return;
+-            if(gameplay){GameEvents.OnLinesCleared+=Clear;GameEvents.OnComboChanged+=Combo;GameEvents.OnGameOver+=GameOver;GameEvents.OnBoardReset+=BoardReset;GameEvents.OnGameStateChanged+=StateChanged;}
+-            else if(tap!=null)tap.onClick.AddListener(Tap);
+-            Canvas.willRenderCanvases+=Layout;
+-            ResetPose();lastCombo=GameManager.Instance!=null?GameManager.Instance.CurrentCombo:0;
+-            over=gameplay&&GameManager.Instance!=null&&GameManager.Instance.IsGameOver;
+-        }
++            if (!initialized)
++            {
++                return;
++            }
++
++            if (gameplay)
++            {
++                GameEvents.OnLinesCleared += Clear;
++                GameEvents.OnComboChanged += Combo;
++                GameEvents.OnGameOver += GameOver;
++                GameEvents.OnBoardReset += BoardReset;
++                GameEvents.OnGameStateChanged += StateChanged;
++            }
++            else if (tap != null)
++            {
++                tap.onClick.AddListener(Tap);
++            }
++
++            Canvas.willRenderCanvases += Layout;
++            ResetPose();
++            lastCombo = GameManager.Instance != null ? GameManager.Instance.CurrentCombo : 0;
++            over = gameplay && GameManager.Instance != null && GameManager.Instance.IsGameOver;
++        }
++
+         void OnDisable()
+         {
+-            GameEvents.OnLinesCleared-=Clear;GameEvents.OnComboChanged-=Combo;GameEvents.OnGameOver-=GameOver;GameEvents.OnBoardReset-=BoardReset;GameEvents.OnGameStateChanged-=StateChanged;
+-            Canvas.willRenderCanvases-=Layout;if(tap!=null)tap.onClick.RemoveListener(Tap);if(initialized)ResetPose();
+-        }
+-        void Tap(){Begin(Reaction.Happy,happyDuration,happyPixels);}
++            GameEvents.OnLinesCleared -= Clear;
++            GameEvents.OnComboChanged -= Combo;
++            GameEvents.OnGameOver -= GameOver;
++            GameEvents.OnBoardReset -= BoardReset;
++            GameEvents.OnGameStateChanged -= StateChanged;
++            Canvas.willRenderCanvases -= Layout;
++            if (tap != null)
++            {
++                tap.onClick.RemoveListener(Tap);
++            }
++
++            if (initialized)
++            {
++                ResetPose();
++            }
++        }
++
++        void Tap()
++        {
++            Begin(Reaction.Happy, happyDuration, happyPixels);
++        }
++
+         void Clear(int lines)
+         {
+-            if(lines<=0||over||State==Reaction.Excited||State==Reaction.Encourage)return;
+-            Begin(Reaction.Happy,happyDuration,lines>1?happyPixels*1.4f:happyPixels);
+-        }
++            if (lines <= 0 || over || State == Reaction.Excited || State == Reaction.Encourage)
++            {
++                return;
++            }
++
++            Begin(Reaction.Happy, happyDuration, lines > 1 ? happyPixels * 1.4f : happyPixels);
++        }
++
+         void Combo(int combo)
+         {
+-            bool crossed=false;if(excitedThresholds!=null)foreach(int threshold in excitedThresholds)if(lastCombo<threshold&&combo>=threshold)crossed=true;
+-            lastCombo=combo;if(crossed&&!over)Begin(Reaction.Excited,excitedDuration,excitedPixels);
+-        }
+-        void GameOver(){if(over)return;over=true;Begin(Reaction.Encourage,encourageDuration,5);}
+-        void BoardReset(GridBoard source){over=false;lastCombo=0;ResetPose();}
+-        void StateChanged(GameState state){if(state==GameState.Gameplay){over=false;ResetPose();lastCombo=GameManager.Instance!=null?GameManager.Instance.CurrentCombo:0;}}
+-        void Begin(Reaction reaction,float seconds,float pixels)
+-        {
+-            if(!visible)return;State=reaction;duration=Mathf.Max(.1f,seconds);reactionTime=0;amplitude=pixels;ReactionCount++;
+-        }
+-        void ResetPose(){State=Reaction.Idle;reactionTime=0;clock=0;rect.anchoredPosition=originalPosition;rect.localScale=originalScale;rect.localRotation=originalRotation;}
++            bool crossed = false;
++            if (excitedThresholds != null)
++            {
++                foreach (int threshold in excitedThresholds)
++                {
++                    if (lastCombo < threshold && combo >= threshold)
++                    {
++                        crossed = true;
++                    }
++                }
++            }
++
++            lastCombo = combo;
++            if (crossed && !over)
++            {
++                Begin(Reaction.Excited, excitedDuration, excitedPixels);
++            }
++        }
++
++        void GameOver()
++        {
++            if (over)
++            {
++                return;
++            }
++
++            over = true;
++            Begin(Reaction.Encourage, encourageDuration, 5);
++        }
++
++        void BoardReset(GridBoard source)
++        {
++            over = false;
++            lastCombo = 0;
++            ResetPose();
++        }
++
++        void StateChanged(GameState state)
++        {
++            if (state == GameState.Gameplay)
++            {
++                over = false;
++                ResetPose();
++                lastCombo = GameManager.Instance != null ? GameManager.Instance.CurrentCombo : 0;
++            }
++        }
++
++        void Begin(Reaction reaction, float seconds, float pixels)
++        {
++            if (!visible)
++            {
++                return;
++            }
++
++            State = reaction;
++            duration = Mathf.Max(.1f, seconds);
++            reactionTime = 0;
++            amplitude = pixels;
++            ReactionCount++;
++        }
++
++        void ResetPose()
++        {
++            State = Reaction.Idle;
++            reactionTime = 0;
++            clock = 0;
++            rect.anchoredPosition = originalPosition;
++            rect.localScale = originalScale;
++            rect.localRotation = originalRotation;
++        }
++
+         void Update()
+         {
+-            if(!initialized||!visible||artwork==null||!artwork.enabled)return;
+-            if(gameplay&&GameManager.Instance!=null&&GameManager.Instance.RewardModalOpen)return;
+-            float dt=Time.unscaledDeltaTime;clock+=dt;
+-            float y=Mathf.Sin(clock*1.65f)*idlePixels,angle=Mathf.Sin(clock*.9f)*idleAngle,scale=1;
+-            if(State!=Reaction.Idle)
+-            {
+-                reactionTime+=dt;float t=Mathf.Clamp01(reactionTime/duration),envelope=Mathf.Sin(t*Mathf.PI);
+-                if(State==Reaction.Encourage){y-=amplitude*envelope;angle-=5*envelope;}
+-                else{y+=amplitude*Mathf.Abs(Mathf.Sin(t*Mathf.PI*(State==Reaction.Excited?2:1)));angle+=3*Mathf.Sin(t*Mathf.PI*2)*envelope;scale+=.035f*envelope;}
+-                if(t>=1)State=Reaction.Idle;
+-            }
+-            rect.anchoredPosition=originalPosition+Vector2.up*y;rect.localRotation=originalRotation*Quaternion.Euler(0,0,angle);rect.localScale=originalScale*scale;
+-        }
++            if (!initialized || !visible || artwork == null || !artwork.enabled)
++            {
++                return;
++            }
++
++            if (gameplay && GameManager.Instance != null && GameManager.Instance.RewardModalOpen)
++            {
++                return;
++            }
++
++            float dt = Time.unscaledDeltaTime;
++            clock += dt;
++            float y = Mathf.Sin(clock * 1.65f) * idlePixels, angle = Mathf.Sin(clock * .9f) * idleAngle, scale = 1;
++            if (State != Reaction.Idle)
++            {
++                reactionTime += dt;
++                float t = Mathf.Clamp01(reactionTime / duration), envelope = Mathf.Sin(t * Mathf.PI);
++                if (State == Reaction.Encourage)
++                {
++                    y -= amplitude * envelope;
++                    angle -= 5 * envelope;
++                }
++                else
++                {
++                    y += amplitude * Mathf.Abs(Mathf.Sin(t * Mathf.PI * (State == Reaction.Excited ? 2 : 1)));
++                    angle += 3 * Mathf.Sin(t * Mathf.PI * 2) * envelope;
++                    scale += .035f * envelope;
++                }
++
++                if (t >= 1)
++                {
++                    State = Reaction.Idle;
++                }
++            }
++
++            rect.anchoredPosition = originalPosition + Vector2.up * y;
++            rect.localRotation = originalRotation * Quaternion.Euler(0, 0, angle);
++            rect.localScale = originalScale * scale;
++        }
++
+         void Layout()
+         {
+-            if(!gameplay||safeArea==null||topBar==null||artwork==null)return;
+-            topBar.GetWorldCorners(corners);float highest=float.MinValue;foreach(var c in corners)highest=Mathf.Max(highest,safeArea.InverseTransformPoint(c).y);
+-            float available=safeArea.rect.yMax-highest-42;
+-            float height=Mathf.Min(gameplaySize.y,available);
+-            visible=height>=70;artwork.enabled=visible;
+-            if(!visible){State=Reaction.Idle;return;}
+-            float width=height*gameplaySize.x/gameplaySize.y;
+-            Vector2 offset=rect.anchoredPosition-originalPosition;
+-            rect.sizeDelta=new Vector2(width,height);originalPosition=new Vector2(-28-width*.5f,-22-height*.5f);
+-            rect.anchoredPosition=originalPosition+offset;
++            if (!gameplay || safeArea == null || topBar == null || artwork == null)
++            {
++                return;
++            }
++
++            topBar.GetWorldCorners(corners);
++            float highest = float.MinValue;
++            foreach (var c in corners)
++            {
++                highest = Mathf.Max(highest, safeArea.InverseTransformPoint(c).y);
++            }
++
++            float available = safeArea.rect.yMax - highest - 42;
++            float height = Mathf.Min(gameplaySize.y, available);
++            visible = height >= 70;
++            artwork.enabled = visible;
++            if (!visible)
++            {
++                State = Reaction.Idle;
++                return;
++            }
++
++            float width = height * gameplaySize.x / gameplaySize.y;
++            Vector2 offset = rect.anchoredPosition - originalPosition;
++            rect.sizeDelta = new Vector2(width, height);
++            originalPosition = new Vector2(-28 - width * .5f, -22 - height * .5f);
++            rect.anchoredPosition = originalPosition + offset;
+             // Center pivot leaves room for both idle and reaction without entering the HUD.
+         }
+     }

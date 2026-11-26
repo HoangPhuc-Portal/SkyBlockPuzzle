@@ -1,0 +1,6 @@
+{
+  "name": "SkyBlock.Difficulty",
+  "rootNamespace": "SkyBlock.Difficulty",
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

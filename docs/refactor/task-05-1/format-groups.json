@@ -1,0 +1,738 @@
+{
+  "01-Helpers-1": [
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "073e2035e76300f9327b40d3a8e373192f4633950c9cc3c4fbd50d9b332fe357",
+      "candidateSha256": "e72904fa40ffc318bd4f27b2d6ff436ee3eb557b5d5e8270e1259dcb02298f32"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 4,
+      "tokenPreserved": true,
+      "originalSha256": "f83f3325ded7e037f0f238dd704227587386a27760b805110c1d7d3804c1b199",
+      "candidateSha256": "0215ed5e9c3748666b681abea64b8d308279a09e277f69643a56c7974839345f"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 10,
+      "tokenPreserved": true,
+      "originalSha256": "06b87a51865f0ea58f4359691788aad39b48287006caebdcceb836c10bec3c14",
+      "candidateSha256": "1632050217f8ef1190c353fb86451b43045efc1003c10ae67c9d11d386d8ab84"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Data/ShapeData.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 15,
+      "tokenPreserved": true,
+      "originalSha256": "ed04a31be1a3857be411560e740c8af38aa587e0afdb1a1472a4ade6b5a97a56",
+      "candidateSha256": "740a75dc8084aa47fef8b377a3dc197991974add6bd8eb163b3b455ef4e3c46a"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "acb390f1f04d99b2fbe7458a3a00a759392b0b122ead711f4f95e151aaa45bc7",
+      "candidateSha256": "2e71bc70558e067bca1b7b34e62d581659d3da308de507b69de887f3d394f783"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/Haptics.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 1,
+      "tokenPreserved": true,
+      "originalSha256": "2643dd35c85597e8861f0fa911f6410af858c03d32dcfcda3eafc07cadc80ded",
+      "candidateSha256": "bc6c10016ea97c7589a121bd4874ca83eea8b95c3d4f0eb89875307f7c964c9c"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/SafeArea.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 3,
+      "tokenPreserved": true,
+      "originalSha256": "5d59ff193aed06ca3e11177faa220efe9a05916d8f67553ca7c2487d81f7ec2d",
+      "candidateSha256": "5aee1c136aa5e6b085658461374f60db8fedbd2c447ce6ed14c9d991123df7cf"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/UITheme.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "05483d617751ad5f425ba13734c68c748d31cc6ac21250120457cd7ca9d0d2ae",
+      "candidateSha256": "37cfb7633fb26205a5a5332629875a1d97c026ca487a881e5c0272c6d2a071a5"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/UITween.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "4074e7cc6478b8d269d71c2cae4c438c16928b3356432515a28dba9db0804c56",
+      "candidateSha256": "07d5b74dc31e9a37c0e5604965ec7f4bce0da65db7a929fa4f28593a8b91d8d3"
+    }
+  ],
+  "02-Editor-Tests-1": [
+    {
+      "path": "Assets/_Project/Editor/AdMobChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 5,
+      "tokenPreserved": true,
+      "originalSha256": "04ec680d787a4e5e13720050de0f7e0601b8a752ed986287f1af379e43ef5e96",
+      "candidateSha256": "cd500c49f1ffda02cd415cf0dd71110b3aa1c3334043ca105993709528e7ff96"
+    },
+    {
+      "path": "Assets/_Project/Editor/AdMobLifecycleChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 10,
+      "tokenPreserved": true,
+      "originalSha256": "9b76e670fe33600ccb28e7278b27bd68c11db57bede5bbb138daaccb67e26dc4",
+      "candidateSha256": "377e6fe01bcaf0fea71a4396ea206bebbff55faf50b753fb08a5f00d989f7773"
+    },
+    {
+      "path": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 17,
+      "tokenPreserved": true,
+      "originalSha256": "6d210187cef7a2619872c2369f7789548a6b1dd616fa33b451c4c528f06ebb6e",
+      "candidateSha256": "ca66f791c75b0e8f008a4a4ee5b37d739e22704998ebb60a79c5f5a65ff87887"
+    },
+    {
+      "path": "Assets/_Project/Editor/AudioIntegrationInstaller.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 10,
+      "tokenPreserved": true,
+      "originalSha256": "481837d5b9222fafd6c315ba58c7523b64ca12213d607ad4fe2c6f52a45e876c",
+      "candidateSha256": "7a5d02d8101d33f12fb566d5f2f782ab11a214b3a5107198ba888cfd1e8340a7"
+    },
+    {
+      "path": "Assets/_Project/Editor/BlockBlastRegressionChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 14,
+      "tokenPreserved": true,
+      "originalSha256": "9b36134bcb911d050c5d62e1abb580dec2ac643695ef7f338192d29f346fd33b",
+      "candidateSha256": "ca1c3e03b6d2b434c593f9358bfa8c3b655ddaed7af9ecd80823c1dda3cbd1f8"
+    },
+    {
+      "path": "Assets/_Project/Editor/BlockInteractionChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 11,
+      "tokenPreserved": true,
+      "originalSha256": "8810b23a05fb7d7c424b95c410428807b53c9d974f6f74abb187fdf475fca7f9",
+      "candidateSha256": "26257fa288cc40558535abca669e9baf664048850c582d4b89ab2cc9ebb2a6b1"
+    },
+    {
+      "path": "Assets/_Project/Editor/BubblePopRegressionChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 4,
+      "tokenPreserved": true,
+      "originalSha256": "ad58cf2b043480bedb858d6d26b480fdd0d35057f0401cc220689a9917edcb4c",
+      "candidateSha256": "82d607be43863eb7e2d41292fa7ec033d1d5bef002a9c463e1289032a10c0ce7"
+    },
+    {
+      "path": "Assets/_Project/Editor/ComboEnvironmentChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 10,
+      "tokenPreserved": true,
+      "originalSha256": "28f4a5336ec46d13a750eeb3e4565124560fd28f3ebc849fcd38fe7a58b1c8e2",
+      "candidateSha256": "74cfd277cf1fc38194234cae329fdb11a786ace180805b1aacee0d432d74df3e"
+    },
+    {
+      "path": "Assets/_Project/Editor/DifficultyChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 19,
+      "tokenPreserved": true,
+      "originalSha256": "232f66d1abcc334170181bd032630120821bce6f244e1b5ab3349892542248cf",
+      "candidateSha256": "cbe24aaa1734fb32f3faed4b0870b9d0be972ae7bfae3ed6868d081c020ec77f"
+    },
+    {
+      "path": "Assets/_Project/Editor/DifficultyInstaller.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 7,
+      "tokenPreserved": true,
+      "originalSha256": "ac8f57466f44fff2dd508aa218d6563793f446a2d16aa7a2e0bae80b239afe39",
+      "candidateSha256": "181818ba244ef0742e8eb9814863a359928dbff116a776f3c6a3247b68ffff8d"
+    }
+  ],
+  "02-Editor-Tests-2": [
+    {
+      "path": "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "b43119fd38cc78ba6332fc284b02442764aeffe013b9652bf0300a8256d0d848",
+      "candidateSha256": "4101f864f5cbc48eb5e31af0298ed1432fef251df5fa413a584c94747245d360"
+    },
+    {
+      "path": "Assets/_Project/Editor/DragonMascotChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 11,
+      "tokenPreserved": true,
+      "originalSha256": "4fe513d23fb9cebc2d824c9d0a50c9e89c8a6c47e525a89a4da97a621faa4440",
+      "candidateSha256": "9f07400a8da78f07757e806f14a743877762e24eb7add686f027840f1eac88c6"
+    },
+    {
+      "path": "Assets/_Project/Editor/GameOverChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 33,
+      "tokenPreserved": true,
+      "originalSha256": "e4d723d0d3b920ea77718a89410e8492c9f045ac1544078f442374911642eaf6",
+      "candidateSha256": "8ac6e34ffe013e47025eb1d747ec46009d4e91bcee10b46c67b3f0520ce566af"
+    },
+    {
+      "path": "Assets/_Project/Editor/GameOverInstaller.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 3,
+      "tokenPreserved": true,
+      "originalSha256": "a3f6164eb5a52d5a2b97b684d2cbbc49ad851f8fd9461bc929a32ebb686bbf3b",
+      "candidateSha256": "e3273722654968d3892f0807ba4352f347704ef69f8f4c412099fc934bfb4667"
+    },
+    {
+      "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "5f3fdef76bc2117208324e1ce5e853ff92c9e996708fbcaa0a4177264e8886df",
+      "candidateSha256": "1f6a5a14e8471f479f451969f36570dba47dc9b90667a2852e31a541e881ea1c"
+    },
+    {
+      "path": "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 14,
+      "tokenPreserved": true,
+      "originalSha256": "faff632b15f700a87eb971e993609ced78f58815ff50f9223f83611e6ef01320",
+      "candidateSha256": "8d5bae0738aa853e12ecef9c0e42d3099005cb80c003754e30cd149d7d3fb885"
+    },
+    {
+      "path": "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 7,
+      "tokenPreserved": true,
+      "originalSha256": "29d59404f8e7ff3257020e3b920dde61c28f35476fccf637408e728be43ab7ea",
+      "candidateSha256": "821ac23d4206324e67c54530288b949137ba67b9556675fa0754153c900cbf9e"
+    },
+    {
+      "path": "Assets/_Project/Editor/LevelPlayMigrationChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 19,
+      "tokenPreserved": true,
+      "originalSha256": "f22968cabe84abab51add4a1b527071482a4496b116eae191c847367bbabdcbc",
+      "candidateSha256": "8f12e5ce7a94dee1e03846a18700a384af3ee5dbd00859aa64b6e682d1e4d094"
+    },
+    {
+      "path": "Assets/_Project/Editor/LineClearChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 16,
+      "tokenPreserved": true,
+      "originalSha256": "b2697644053dba43ac175583f8b16377b9b50b04174834eaa3a7e23821ec42f6",
+      "candidateSha256": "df386ff7feeef33fcab6dd4cf76c3960d82b0461648094bc42ffa6706314ed0e"
+    },
+    {
+      "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "4a175cbef41435b631483eb4dc8cdcef1063f7ac378121f6312002bbd6aba55c",
+      "candidateSha256": "7ec16e7f9646e2a628327176e1e6de0589eb27b7cfa0e82200596e20f540f9bf"
+    }
+  ],
+  "02-Editor-Tests-3": [
+    {
+      "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 34,
+      "tokenPreserved": true,
+      "originalSha256": "94dd27fc7e6affc190c9f69dd0033bb1ec6604220f831b9b7dc53f437fcc37e5",
+      "candidateSha256": "568d121ba9df2e5116916770089d270ea31de660ebfdb48f308dbdaa58155bfb"
+    },
+    {
+      "path": "Assets/_Project/Editor/ReferenceGameplayArt.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "55881deb3005b201bebcc8e7d9ee63bfac61d611a1418c0f882eec355e02ea36",
+      "candidateSha256": "20fd70e5759dc5d92cdf93899cf1f125512f3bd1d936f0179a4cd5d489968820"
+    },
+    {
+      "path": "Assets/_Project/Editor/ReferenceGameplayInstaller.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 7,
+      "tokenPreserved": true,
+      "originalSha256": "be5c4e96460094d2cb25fd9270df69cd9a2fc2534ae03139da42462285e8e33a",
+      "candidateSha256": "e48d90f6cf8ce044ec57213e0c07688efc39e5438d30482c6ec6fce5d25fae00"
+    },
+    {
+      "path": "Assets/_Project/Editor/RewardedGameplayInstaller.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 2,
+      "tokenPreserved": true,
+      "originalSha256": "ad0f193897a6ade6bdebbaae524f36962b2b38985a9d066f30ffb7d8f68a052c",
+      "candidateSha256": "61c7ee298d6116ec47502d668eb3581fcdd66ec7efc5798df55732c09358795a"
+    },
+    {
+      "path": "Assets/_Project/Editor/SceneHierarchyOrganizer.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 16,
+      "tokenPreserved": true,
+      "originalSha256": "8da732380f1139cb26209ffc3a13aeed0b0947084bc293dc2976f1c061cccfbc",
+      "candidateSha256": "a351dfaf45276ed27d46d10acf970e437ca0d22a379c47915b69e3ad74441ab7"
+    },
+    {
+      "path": "Assets/_Project/Editor/ScoringChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 5,
+      "tokenPreserved": true,
+      "originalSha256": "092ebaaff60235aed85d461c352b4904589f0498ce160ea49d97791032b3fdd6",
+      "candidateSha256": "34da7ee8957dba689e09315ba4545a57a20961c82fbe36b03437256ef78ec333"
+    },
+    {
+      "path": "Assets/_Project/Editor/ShapeDataEditor.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 2,
+      "tokenPreserved": true,
+      "originalSha256": "d15c41b4169ac27e2bd540481d3ead90271a3e7fd54e0e302d3e6a11fe2b07e5",
+      "candidateSha256": "2715c6249d7e1eb06b1a47c18ffb8850b4354f5abe8f87941adc048f43a34e79"
+    },
+    {
+      "path": "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 14,
+      "tokenPreserved": true,
+      "originalSha256": "43d792da7240c087c1df1447f25183bacc01fd172c2bf06cca4fd2906c419d4b",
+      "candidateSha256": "294feeeebba90153585fae431bab671aab4d0a182b3dcfec9ba3224a0a76627c"
+    },
+    {
+      "path": "Assets/_Project/Editor/ShapeLibraryRebuild.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 27,
+      "tokenPreserved": true,
+      "originalSha256": "1ebc83be2452d8410fbb8991322707ca073dee77eef5ed95b5d766d03ff12c1a",
+      "candidateSha256": "55fe1764aae523f59cc0b550fb08924e0b74d2973b050f1228c65bc4f5235920"
+    },
+    {
+      "path": "Assets/_Project/Editor/UIArtVariants.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 6,
+      "tokenPreserved": true,
+      "originalSha256": "5e6e13cadd1bc92390e77efb3ce216a9681fdc3016422f8e1b4c6938ab55aad6",
+      "candidateSha256": "130659a35c93d48b5b3617b42ad57df32e313b6b7c32202466f67a8e5beb421a"
+    }
+  ],
+  "02-Editor-Tests-4": [
+    {
+      "path": "Assets/_Project/Editor/UIRefactorChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "4b9bacf423b88df3f8c4a94a47174551a2c45cf10411fb84b19586ce5388d165",
+      "candidateSha256": "905db5b46516bedcd910ad0241eea4e7f1f7f3cf6dc20b678a6e41954684bbdf"
+    },
+    {
+      "path": "Assets/_Project/Editor/UIRegressionChecks.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 4,
+      "tokenPreserved": true,
+      "originalSha256": "1dbbd157a2425f0e39c802482f47c5d571acd2942e6e95f9a1547dd67f83c0a6",
+      "candidateSha256": "78457f1a68cfe6450d9d43d46c61612a384acf83c1d4033f0fc28f452293e568"
+    },
+    {
+      "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "d93b652681277d178d2d99ea4e29c7d88b6b1295c3b3196c6a419d7200c586f1",
+      "candidateSha256": "017ac0d277c3018ae8f5d6b8878043cc6868be7b2a9958011b9d025f8280fcf9"
+    },
+    {
+      "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "037c6222c45486cbffe14c8bc7b88c6024996e7ee26c9fb57ece3a3f47f089e4",
+      "candidateSha256": "8f4b2d99e9b782634ee07fccf48c6a4c6077439c795d2bccdc90bb753dfc5e0c"
+    }
+  ],
+  "03-UI-1": [
+    {
+      "path": "Assets/_Project/Scripts/UI/BackgroundView.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 3,
+      "tokenPreserved": true,
+      "originalSha256": "676f4b1ce72dd7f55aec3f8971a5ac36b9ab3e762fa9c39f14d1f0f6f2f1a1df",
+      "candidateSha256": "b03177cd77ae788fceb253818427e33a7eaf236a0c8c53f3f597d22b8cf50f08"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/BoardView.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 8,
+      "tokenPreserved": true,
+      "originalSha256": "784e4161fec8b1bc07e6b673cc2c45e0a0dc1edd4710e575eb0ba510cc1232b8",
+      "candidateSha256": "06cf2b8b3b194a71e12beef2907befd25799560ba497427b59504ab1e2b53eda"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "432ee28a5671f2e208090cb2695b025ae43f86732cddd85b57267cbe41cfd49d",
+      "candidateSha256": "1289005408a572522f6ce9bc45f67732b0e44432bf9cf51aabe00718d8661942"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 7,
+      "tokenPreserved": true,
+      "originalSha256": "95e0fccb90804ffa694c3121a1b35af4f74e6ac7a3e788403432af213e5b956d",
+      "candidateSha256": "06fd2462e5259e36f29f5812fe020e5c024c88f2566af15c98bef0c13d581e7e"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/CellView.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 5,
+      "tokenPreserved": true,
+      "originalSha256": "d742cf1869986ab211edfa24fadbb6bea0f1d1d4b5391822b14f443c652ad83e",
+      "candidateSha256": "7be8287c47c8049f329383acc63f7ffa02ac38b96bfd1a4f41e6b682a0379fa8"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 9,
+      "tokenPreserved": true,
+      "originalSha256": "048b240af68db5aaff53df62196bde42afc1736aad6e754fbd43a7b1932b6b77",
+      "candidateSha256": "15989a86aed7da355949f466ca0b55c4c76b3684efdce15d4538714425f83414"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 3,
+      "tokenPreserved": true,
+      "originalSha256": "3648b7fceb3c13487a3b2496b64a5a5568232d17e7a991d1ea44eeb357574dfd",
+      "candidateSha256": "62f0ef667461fb77ed4b477d09fd57fc4fd7cad78c600e2bcb05622c05d4cb0e"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/GameOverController.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 16,
+      "tokenPreserved": true,
+      "originalSha256": "7249bf4099011084e8a7456ed803f01f565cd5b2455209d4131ec18d335230cb",
+      "candidateSha256": "cd2e58c8df0d12206b9fbf2ca578529f16561b3b9c8f21af324278f25d6944ef"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 4,
+      "tokenPreserved": true,
+      "originalSha256": "386ab5ce3c69f58a53a561e35f7129331c7d8dec73f379c8acb1c8c9597260ea",
+      "candidateSha256": "fb52f474b04cbb06f04b0ed30548b267f5c47cadd32612dfc21b28fd0b5cdd9e"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 9,
+      "tokenPreserved": true,
+      "originalSha256": "2e07872013b29696646733a9ca6dffe8a52e87d0c74541bcf0e6f2630c6fa025",
+      "candidateSha256": "9b1214833551737c0441e56d6f744c7de6c723a39d37443214832c76e4fca893"
+    }
+  ],
+  "03-UI-2": [
+    {
+      "path": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 15,
+      "tokenPreserved": true,
+      "originalSha256": "1629d5326ee7fd0215e8a06ea5bd7ca7297ec6818863cc21be3d4b2e04e7f283",
+      "candidateSha256": "fd42556e1b3a79f2cd2334d60f18d8e3c2274e707d511fb1dc142f754a420a31"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 10,
+      "tokenPreserved": true,
+      "originalSha256": "3a4495640839fdee07c6a2b26abbc024a4538fbd5a55a4172419dbe6e8cbcfb4",
+      "candidateSha256": "19843e06dab0b642677232638c2bbc795176830fa7c68a5c9749dd50a6425117"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/RewardedProvider.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "e2b17e49f207a2e871c49d047e8d7e5da771cd1a5af997ad1788a2668dc7280f",
+      "candidateSha256": "a50a475f69fdc941aabd50a27f119d1222a142042ee4a5e137d3361ef942ba7d"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 19,
+      "tokenPreserved": true,
+      "originalSha256": "24cea1c57fe966c89fcdc0a31b5835d82bda9cca0e462a1c33dc090e48f113cc",
+      "candidateSha256": "14b4759dc9fed35057426e34fb69df60e44406bb9a6e9830fa5b3f7c214135d0"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/TrayController.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 1,
+      "tokenPreserved": true,
+      "originalSha256": "8762d3d527f0af448f4d5257b877b786573aadc90baa22f031fce1fb2cffaeea",
+      "candidateSha256": "5c6ec8d997932acb2e28beb6223ec2831fcce3a8abce771a32d4ad0e55712900"
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 7,
+      "tokenPreserved": true,
+      "originalSha256": "9e8ec9441a9207d4387d86ffb11a9a8259c583119ae99b1e1d2b736df993e5c6",
+      "candidateSha256": "cb3f71656c46d6d17beacecffde4046273cd4822dc64739d454307f077e01209"
+    }
+  ],
+  "04-Audio-Animation-Environment-1": [
+    {
+      "path": "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "3ca7bedf7acd462c48206de34e587174c914b72690434b66f65156099e12b45f",
+      "candidateSha256": "41ad51b3350d765b6b88359e8cdb1d9aa29a8e5fef58374207df0d141446f71d"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "973b33d87a6a1932cb5bcb61477abca07e0095b0dee3984cafb11aa9ff3c5e0a",
+      "candidateSha256": "a10dd4d832a2e23849bf5a5abaeb86f29772ea308cdd05fd1127ab5be3175dc7"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 1,
+      "tokenPreserved": true,
+      "originalSha256": "a4cbe0de682878415115cf2f1cfe4a0afb2724c86d517f9a37051abc3aafe3a1",
+      "candidateSha256": "2f47752e3df9c5277a8741c52f3f9e9bec31b794e5df0235ce363fe3f459f352"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 6,
+      "tokenPreserved": true,
+      "originalSha256": "73ac50a734f19c4fa2aa53300e4b108849f62fb96b4878554739545c0ce1e020",
+      "candidateSha256": "99f7d292dad74b250f46c791c8cb6e817f6170814b0830313f9733c16b2b2193"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 15,
+      "tokenPreserved": true,
+      "originalSha256": "8a43b143d8a0b4c620284e34d34d0b1cf69d5902e0f79844bdb89586104fb8d8",
+      "candidateSha256": "d19346bd49a7cc6f92aef736c0c8630e044c31b1964cc0382d574058ac029cff"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 15,
+      "tokenPreserved": true,
+      "originalSha256": "be9632f08cc6c997e70794d6aacbdb766434ded82d17b2574023fba44fda6bab",
+      "candidateSha256": "0d55899d69bdf3b857671a0f2e0ec04396b621a5843f266505d3b20d6eebb0d9"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 3,
+      "tokenPreserved": true,
+      "originalSha256": "bdfe3b4dfc08dc93750401b961530ebacc3c99adc1ed0481f5dec34ae7074b2c",
+      "candidateSha256": "4c353881fce4f9af115b3a222ade2cac8f639ed708e628443ec19358531b09ef"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 22,
+      "tokenPreserved": true,
+      "originalSha256": "1e60eed35f7a7aa4fbfacc5759799d591256a72cc63fe0db45daccb7b1249597",
+      "candidateSha256": "156774c00910d835b62012cf4344167dcae0300dc69736ab6e17668ebc472564"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "40e3dd42395f513ba4e0028172a7d25993a459194a6cf3ad24e89421259aa386",
+      "candidateSha256": "3ae0e71a7627a40131d569a4583740db8283efbc0388af4ac2565de458454d2e"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 18,
+      "tokenPreserved": true,
+      "originalSha256": "bad3c9ce2b95c0b1551d8d735f0a6b8b697e27388be15e85b7946f4646188784",
+      "candidateSha256": "287e03fd5201b994c768aa67be6368646112bdc972743de7ca29897de3bb4804"
+    }
+  ],
+  "05-Gameplay-1": [
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 17,
+      "tokenPreserved": true,
+      "originalSha256": "53ac12b536a094cb87de99157c64dd65001795f9dbdf7319bfd854d98bafeda2",
+      "candidateSha256": "07c183922c3dd856fd31d2376b358b8ce549854e1325ab3e32a7235940bed7a6"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 1,
+      "tokenPreserved": true,
+      "originalSha256": "5aca701e303dd4fa2d520ddfbcf03f231e80a23ca89894e182fae27019c8473b",
+      "candidateSha256": "a6cd238246a1e650886d116d8307d9882b5417944774b6ac94306b2f8c71d6d1"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 7,
+      "tokenPreserved": true,
+      "originalSha256": "df1c0297135cd8a4aae460f3480220af61b03242fb6beaa8674d13b89f714c86",
+      "candidateSha256": "0985bfa96000d0132dd67e57a3cd481bf1527cae2262f2f4441111cffb8a5003"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 31,
+      "tokenPreserved": true,
+      "originalSha256": "a16223e8346ee5af7ad679a9c37d2e4a94e67cf976b8cd54decbad5f5811eed6",
+      "candidateSha256": "b1db5541ff88fbf0e9d8d98f9acaa40eb2d5c2e0b824f490b8152edfdc993fc9"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 9,
+      "tokenPreserved": true,
+      "originalSha256": "174a515bda8d7ae4dcdf8269b6baa8243d46711179f981e86c4ec182f21986ff",
+      "candidateSha256": "1caa50d63fdb0fcef8b5f5cfd4fe7b14d1a82b693e769057d4a2362a2b1eb271"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 16,
+      "tokenPreserved": true,
+      "originalSha256": "f5d93b5a4dcbc23950fc72dc0cbbec4a9f17e59d540abd68993052203de366ce",
+      "candidateSha256": "9165aea6efa26a1c7d3ff34a1370ecc63d3fa3b6869bc74d3b5728615b50c9c1"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 40,
+      "tokenPreserved": true,
+      "originalSha256": "7109717b155bc47c172f0a8df1c0e98c7e9a658c99eae0b853b8974b6843d5f8",
+      "candidateSha256": "9472612307a0c49c4709275691d38c842fd82d2eb102bf2f9d307872fc5025d3"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 18,
+      "tokenPreserved": true,
+      "originalSha256": "026549081547f82c4fd00c7be39b459b05a42aea1758efcbe7d3685905d1b209",
+      "candidateSha256": "486545ce36efcce30954fc71a6b9b331c45d7edb765ce75d2cfe8b4870f00ced"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 1,
+      "tokenPreserved": true,
+      "originalSha256": "15fe48a9949ae1fb4d6dbd23f2f51f73f89ccb6aa796866396c07e08bc0bea4c",
+      "candidateSha256": "06ae6b86051f6009a49821ce7d4c3defd8375422f3577af7762d20e2402fc079"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 23,
+      "tokenPreserved": true,
+      "originalSha256": "852ca765ce9bad19f3fbff53f6f03727f3fa40bfec180ef6dfb222855ab688a1",
+      "candidateSha256": "dfc1fe71bdaa011cf12f0f9f3d32eaaca4b7db04dc1546368f232fe2a28b01dd"
+    }
+  ],
+  "05-Gameplay-2": [
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 1,
+      "tokenPreserved": true,
+      "originalSha256": "f9b39a1793a5edd13961946fc88ba076d2db9190e3a08682a430d88f35bd9998",
+      "candidateSha256": "ecf3e3a009e59dd2fc05f162bcbdf3155b1a7d27a2a01b5e45c20d40cd94a03d"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 19,
+      "tokenPreserved": true,
+      "originalSha256": "3d4ebee069f894d249e3177e5abb4120b78406163f1d06f1c69bcef762276b3c",
+      "candidateSha256": "9cdc39cc5c3c12ebdfd703b7e2333564d649124e9dba244b30011cf7af9f5786"
+    }
+  ],
+  "06-Core-Managers-1": [
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "74942ed5e3fa451e15cc58b014a4ab8acbbb399078a1132cfc159afa6b291f6d",
+      "candidateSha256": "6e13d95ba5a6a6c4c64f18031303b208b63bf0a0410c25a64a4d70a593b7dd0b"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 12,
+      "tokenPreserved": true,
+      "originalSha256": "ac64c5d120e96f4f1d69629b90b8a8a0e1f675644c8cced8cf8c01128711281a",
+      "candidateSha256": "baa0ebbd7165f41595d991179c2f77566f3deb055e938e662e3b8a9dbbbc38a8"
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "ab49deffc7f559f99d565f5cc750d100607a007aa9872ac3e81d509ebd529b5d",
+      "candidateSha256": "c0541c75916e29963857f0c9a26c47ec08fe0b4c65a0e96b446dced01267d888"
+    }
+  ],
+  "07-Ads-1": [
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "81d33cc584be3181ea04380deb9a4c29820423b4381360502bad928f45f76a1e",
+      "candidateSha256": "4a3f1bb197643769fd2aa9622db35367f2b49cec2195c428d24c1ae123bcf0e9"
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 0,
+      "tokenPreserved": true,
+      "originalSha256": "d28d25a8f01099a4afbefb02396ed30d95fad7f24cb9cec1bd60e67297d3b689",
+      "candidateSha256": "7ca215a94a07ab4471742d963339bd76010530a4e83fc30fd5b4ad9dc7195d58"
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 1,
+      "tokenPreserved": true,
+      "originalSha256": "300ca1d9730b9812eda0c5d91cd488b620a29f11111fd6fb00c38cb46c5a82e3",
+      "candidateSha256": "cc54eebb7c93575aff20636386d3f1970c254e97f9b7b8f097eeee223c36940f"
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 64,
+      "tokenPreserved": true,
+      "originalSha256": "59f5d4c333d8a9eef419aed1ee0aca6e7acce9512b4b078658ff05896ee00fc0",
+      "candidateSha256": "32cc7b7639d449724e67aaec543089484b79d0a35207ac3814e00797edf12def"
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/RewardedRequest.cs",
+      "category": "FORMAT_REQUIRED",
+      "addedControlBlocks": 3,
+      "tokenPreserved": true,
+      "originalSha256": "1e841b7d1cd5735884e8513711015ff85746c680580e02c87326622317cdbebc",
+      "candidateSha256": "ed8a835ae9e3a73ce37e95d276723e163b4e6082d9d1b01dc2d8b172c7609fe7"
+    }
+  ]
+}

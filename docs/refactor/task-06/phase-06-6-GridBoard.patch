@@ -1,0 +1,44 @@
+--- a/Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
++++ b/Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
+@@ -317,39 +317,8 @@
+         {
+             List<int> rowsToClear = new List<int>();
+             List<int> colsToClear = new List<int>();
+-            for (int r = 0; r < GRID_SIZE; r++)
+-            {
+-                bool full = true;
+-                for (int c = 0; c < GRID_SIZE; c++)
+-                {
+-                    if (!grid[r, c].IsOccupied)
+-                    {
+-                        full = false;
+-                    }
+-                }
+-
+-                if (full)
+-                {
+-                    rowsToClear.Add(r);
+-                }
+-            }
+-
+-            for (int c = 0; c < GRID_SIZE; c++)
+-            {
+-                bool full = true;
+-                for (int r = 0; r < GRID_SIZE; r++)
+-                {
+-                    if (!grid[r, c].IsOccupied)
+-                    {
+-                        full = false;
+-                    }
+-                }
+-
+-                if (full)
+-                {
+-                    colsToClear.Add(c);
+-                }
+-            }
++            SyncModel();
++            Model.FindCompletedLines(rowsToClear, colsToClear);
+ 
+             int totalCleared = rowsToClear.Count + colsToClear.Count;
+             if (totalCleared > 0)

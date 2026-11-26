@@ -1,0 +1,255 @@
+{
+  "moves": [
+    {
+      "source": "Assets/_Project/Scripts/Grid",
+      "destination": "Assets/_Project/Scripts/Gameplay/Grid"
+    },
+    {
+      "source": "Assets/_Project/Scripts/Shape",
+      "destination": "Assets/_Project/Scripts/Gameplay/Shape"
+    },
+    {
+      "source": "Assets/_Project/Scripts/Difficulty",
+      "destination": "Assets/_Project/Scripts/Gameplay/Difficulty"
+    },
+    {
+      "source": "Assets/_Project/Materials/Textures",
+      "destination": "Assets/_Project/Art/Textures"
+    },
+    {
+      "source": "Assets/_Project/Prefabs/Flower",
+      "destination": "Assets/_Project/Prefabs/Environment/Flowers"
+    },
+    {
+      "source": "Assets/_Project/_Assets/_Menu",
+      "destination": "Assets/_Project/Art/Sprites/MenuLegacy"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Background.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/Background.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/BackgroundSoft.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/BackgroundSoft.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Black.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Black.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Black_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Black_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Black_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Black_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/BlockBlast_Art_SpriteSheet.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/BlockBlast_Art_SpriteSheet.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Blue.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Blue.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Blue_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Blue_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Blue_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Blue_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Button_Settings_Blue.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/Button_Settings_Blue.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/cell_empty.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/cell_empty.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/cell_invalid.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/cell_invalid.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/CrownIcon.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/CrownIcon.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Cyan.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Cyan.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Cyan_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Cyan_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Cyan_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Cyan_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/GemCrest.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/GemCrest.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Green.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Green.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Green_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Green_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Green_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Green_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/HUD_Banner.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/HUD_Banner.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Orange.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Orange.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Orange_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Orange_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Orange_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Orange_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Pink_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Pink_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Pink_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Pink_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Prop_Daisy.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/Prop_Daisy.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Prop_Lantern.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/Prop_Lantern.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Purple.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Purple.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Purple_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Purple_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Purple_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Purple_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Red.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Red.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Red_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Red_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Red_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Red_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/ScorePlate.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/ScorePlate.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/SettingsIcon.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/SettingsIcon.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/SquareParticle.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/SquareParticle.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/StoneFrame.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/StoneFrame.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/TrayFrame.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/TrayFrame.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/TraySlot.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/TraySlot.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/TrophyIcon.png",
+      "destination": "Assets/_Project/Art/Sprites/UI/TrophyIcon.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/White.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/White.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/White_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/White_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/White_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/White_Highlighted.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Yellow.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Yellow.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Yellow_Disabled.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Yellow_Disabled.png"
+    },
+    {
+      "source": "Assets/_Project/_Assets/Yellow_Highlighted.png",
+      "destination": "Assets/_Project/Art/Sprites/Blocks/Yellow_Highlighted.png"
+    }
+  ],
+  "skipped": [
+    {
+      "path": "Assets/_Project/_Assets/sprite",
+      "reason": "literal path/name reference; preserve source unchanged",
+      "references": [
+        "Assets/_Project/Editor/ReferenceGameplayArt.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Pink.png",
+      "reason": "literal path/name reference; preserve source unchanged",
+      "references": [
+        "Assets/_Project/Editor/ReferenceGameplayArt.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI_game_nen_trong_suot.png",
+      "reason": "literal path/name reference; preserve source unchanged",
+      "references": [
+        "Assets/_Project/Editor/GameplayUIInstaller.cs"
+      ]
+    }
+  ],
+  "inventory": {
+    ".png": 326,
+    ".anim": 8,
+    ".controller": 6,
+    ".mp3": 5,
+    ".cs": 103,
+    ".mat": 11,
+    ".asset": 48,
+    ".shader": 6,
+    ".spriteatlas": 1,
+    ".jpeg": 1,
+    ".fbx": 1,
+    ".prefab": 24,
+    ".asmdef": 1,
+    ".unity": 2
+  }
+}

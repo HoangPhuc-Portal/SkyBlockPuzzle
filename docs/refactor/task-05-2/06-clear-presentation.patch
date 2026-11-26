@@ -1,0 +1,73 @@
+--- Assets/_Project/Scripts/UI/ClearPresentation.cs (before group)
++++ Assets/_Project/Scripts/UI/ClearPresentation.cs
+@@ -100,31 +100,7 @@
+                 return;
+             }
+ 
+-            int size = board.Model.Size;
+-            int[] rows = new int[size], cols = new int[size];
+-            var unique = new HashSet<Vector2Int>();
+-            foreach (var cell in cells)
+-            {
+-                if (unique.Add(new Vector2Int(cell.Row, cell.Col)))
+-                {
+-                    rows[cell.Row]++;
+-                    cols[cell.Col]++;
+-                }
+-            }
+-
+-            int count = 0;
+-            for (int i = 0; i < size; i++)
+-            {
+-                if (rows[i] == size)
+-                {
+-                    Line(count++, board.CellPosition(i, 0), board.CellPosition(i, size - 1));
+-                }
+-
+-                if (cols[i] == size)
+-                {
+-                    Line(count++, board.CellPosition(0, i), board.CellPosition(size - 1, i));
+-                }
+-            }
++            int count = CreateLineSweeps(cells);
+ 
+             if (glow != null)
+             {
+@@ -181,6 +157,37 @@
+             Haptics.Pulse();
+         }
+ 
++        private int CreateLineSweeps(IReadOnlyList<ClearedCellInfo> cells)
++        {
++            int size = board.Model.Size;
++            int[] rows = new int[size], cols = new int[size];
++            var unique = new HashSet<Vector2Int>();
++            foreach (var cell in cells)
++            {
++                if (unique.Add(new Vector2Int(cell.Row, cell.Col)))
++                {
++                    rows[cell.Row]++;
++                    cols[cell.Col]++;
++                }
++            }
++
++            int count = 0;
++            for (int i = 0; i < size; i++)
++            {
++                if (rows[i] == size)
++                {
++                    Line(count++, board.CellPosition(i, 0), board.CellPosition(i, size - 1));
++                }
++
++                if (cols[i] == size)
++                {
++                    Line(count++, board.CellPosition(0, i), board.CellPosition(size - 1, i));
++                }
++            }
++
++            return count;
++        }
++
+         // Reuse the existing line renderers as moving energy streaks.
+         IEnumerator Sweep(int count)
+         {

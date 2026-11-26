@@ -1,0 +1,139 @@
+[
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "animator": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_character",
+    "clip": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerIdle.anim",
+    "bindings": [
+      {
+        "path": "",
+        "property": "m_LocalScale.x",
+        "type": "UnityEngine.Transform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_LocalScale.y",
+        "type": "UnityEngine.Transform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_LocalScale.z",
+        "type": "UnityEngine.Transform",
+        "targetExists": true
+      }
+    ]
+  },
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "animator": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_character",
+    "clip": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerDepart.anim",
+    "bindings": [
+      {
+        "path": "",
+        "property": "m_AnchoredPosition.y",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_AnchoredPosition.x",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      }
+    ]
+  },
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "animator": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon/DragonSheetArtwork",
+    "clip": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonIdle.anim",
+    "bindings": [
+      {
+        "path": "",
+        "property": "m_SizeDelta.x",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_SizeDelta.y",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_AnchoredPosition.y",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_Sprite",
+        "type": "UnityEngine.UI.Image",
+        "targetExists": true
+      }
+    ]
+  },
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "animator": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon/DragonSheetArtwork",
+    "clip": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonBlink.anim",
+    "bindings": [
+      {
+        "path": "",
+        "property": "m_SizeDelta.x",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_SizeDelta.y",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_AnchoredPosition.y",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_Sprite",
+        "type": "UnityEngine.UI.Image",
+        "targetExists": true
+      }
+    ]
+  },
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "animator": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon/DragonSheetArtwork",
+    "clip": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonPlayReaction.anim",
+    "bindings": [
+      {
+        "path": "",
+        "property": "m_SizeDelta.x",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_SizeDelta.y",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_AnchoredPosition.y",
+        "type": "UnityEngine.RectTransform",
+        "targetExists": true
+      },
+      {
+        "path": "",
+        "property": "m_Sprite",
+        "type": "UnityEngine.UI.Image",
+        "targetExists": true
+      }
+    ]
+  }
+]

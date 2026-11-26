@@ -1,0 +1,4 @@
+ADB devices -l (outside sandbox):
+List of devices attached
+
+No Android device/emulator connected. Physical Android Touch: NOT TESTED.

@@ -1,0 +1,12 @@
+{
+  "changedFiles": [
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat",
+    "Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader"
+  ],
+  "baselineFiles": 1542,
+  "missingFiles": [],
+  "newAssetFiles": [],
+  "allOtherFilesUnchanged": true,
+  "scenePrefabTextureMetaAndGameplayUnchanged": true,
+  "topPixelComparisonIdentical": true
+}

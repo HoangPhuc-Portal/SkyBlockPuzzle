@@ -1,0 +1,26 @@
+{
+  "types": {
+    "GameObject": 25,
+    "Texture2D": 327,
+    "MonoScript": 103,
+    "UITheme": 2,
+    "ShapeData": 17,
+    "Material": 11,
+    "Sprite": 20,
+    "AudioClip": 5,
+    "AnimatorController": 6,
+    "Shader": 6,
+    "AnimationClip": 8,
+    "BlockSpriteSet": 1,
+    "IslandEnvironmentSettings": 3,
+    "AdsConfiguration": 1,
+    "AssemblyDefinitionAsset": 1,
+    "BubblePopConfig": 1,
+    "ComboEnvironmentSettings": 1,
+    "SpriteAtlas": 1,
+    "DifficultyConfig": 1,
+    "VolumeProfile": 1,
+    "SceneAsset": 2
+  },
+  "prefabMissingScripts": []
+}

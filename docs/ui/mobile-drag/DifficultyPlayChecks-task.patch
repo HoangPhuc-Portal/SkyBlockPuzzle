@@ -1,0 +1,53 @@
+--- a/Assets/_Project/Editor/DifficultyPlayChecks.cs
++++ b/Assets/_Project/Editor/DifficultyPlayChecks.cs
+@@ -32,7 +32,7 @@
+         }
+     }
+ 
+-    static float Offset(DraggableShape p) => (float)typeof(DraggableShape).GetField("dragOffsetYScreen", Flags).GetValue(p);
++    static Vector2 Offset(DraggableShape p) => (Vector2)typeof(DraggableShape).GetMethod("GetDragScreenOffset", Flags).Invoke(p, null);
+ 
+     [MenuItem("Block Blast/Tests/DDA Play Checks")]
+     public static void Run()
+@@ -111,11 +111,26 @@
+ 
+                 Check(expected.PlaceAndClear(matrix, step.row, step.column) >= 0, "Invalid proof");
+                 var center = board.CellPosition(step.row, step.column) + new Vector3(shape.columns - 1, shape.rows - 1) * board.CellSize * .5f;
++                var canvas = piece.GetComponentInParent<Canvas>();
++                var press = RectTransformUtility.WorldToScreenPoint(canvas.renderMode == RenderMode.ScreenSpaceOverlay ? null : canvas.worldCamera, piece.transform.position);
++                var start = new PointerEventData(EventSystem.current)
++                {
++                    pressPosition = press,
++                    position = press + Vector2.right * (piece.GetComponent<PieceView>().Theme.dragStartThreshold + 1)
++                };
++                piece.OnInitializePotentialDrag(start);
++                piece.OnBeginDrag(start);
++                double liftDeadline = EditorApplication.timeSinceStartup + 2;
++                while ((Coroutine)typeof(DraggableShape).GetField("motion", Flags).GetValue(piece) != null)
++                {
++                    Check(EditorApplication.timeSinceStartup < liftDeadline, "Drag lift did not settle");
++                    yield return .01f;
++                }
++
+                 var pointer = new PointerEventData(EventSystem.current)
+                 {
+-                    position = (Vector2)Camera.main.WorldToScreenPoint(center) - Vector2.up * Offset(piece)
++                    position = (Vector2)Camera.main.WorldToScreenPoint(center) - Offset(piece)
+                 };
+-                piece.OnBeginDrag(new PointerEventData(EventSystem.current) { position = RectTransformUtility.WorldToScreenPoint(null, piece.transform.position) });
+                 piece.OnDrag(pointer);
+                 piece.OnEndDrag(pointer);
+                 placed++;
+@@ -160,6 +175,12 @@
+         yield return 1f;
+         int high = gm.HighScore;
+         over.Replay();
++        yield return .15f;
++        if (AdsManager.Instance != null && AdsManager.Instance.IsShowing)
++        {
++            LevelPlayMigrationChecks.CloseSimulatedInterstitial();
++        }
++
+         yield return .3f;
+         Check(
+             gm.CurrentScore == 0 && !gm.IsInputLocked && gm.RunSequence == run + 1 &&

@@ -57,7 +57,7 @@ public static class GameplayReferenceLayout
         skyObject.transform.SetParent(background.transform.parent, false);
         skyObject.transform.position = background.transform.position;
         var sky = skyObject.GetComponent<SpriteRenderer>(); sky.sprite = background.sprite;
-        sky.sortingLayerID = background.sortingLayerID; sky.sortingOrder = background.sortingOrder - 1;
+        sky.sortingLayerID = background.sortingLayerID; sky.sortingOrder = background.sortingOrder + 1;
         string skyPath = Root + "Configs/SkyExtension.mat";
         var skyMaterial = AssetDatabase.LoadAssetAtPath<Material>(skyPath);
         if (skyMaterial == null)
@@ -76,8 +76,6 @@ public static class GameplayReferenceLayout
             environmentSettings = Object.Instantiate((BlockBlast.Environment.IslandEnvironmentSettings)es.FindProperty("settings").objectReferenceValue);
             AssetDatabase.CreateAsset(environmentSettings, environmentPath);
         }
-        environmentSettings.cloudOpacity = .14f; environmentSettings.cloudWidth = .38f;
-        environmentSettings.cloudSpeed = .006f;
         environmentSettings.waterAreas = new[] { new Vector4(.02f,.36f,.10f,.18f), new Vector4(.88f,.36f,.10f,.18f), new Vector4(.57f,0,.13f,.13f), new Vector4(.30f,.76f,.22f,.07f) };
         EditorUtility.SetDirty(environmentSettings); Set(environment, "settings", environmentSettings);
         var volume = Object.FindFirstObjectByType<UnityEngine.Rendering.Volume>();

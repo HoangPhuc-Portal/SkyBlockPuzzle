@@ -1,0 +1,26 @@
+{
+  "compilation": {
+    "is_compiling": false,
+    "is_domain_reload_pending": false,
+    "last_compile_started_unix_ms": 1795162098395,
+    "last_compile_finished_unix_ms": 1795162100440,
+    "last_domain_reload_before_unix_ms": null,
+    "last_domain_reload_after_unix_ms": 1795162111298
+  },
+  "console": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"message\":\"Retrieved 1 log entries.\",\"data\":[\"Error reason is 'NoSubscription' and no additional error information was provided (https://generators.ai.unity.com).\"]}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "message": "Retrieved 1 log entries.",
+      "data": [
+        "Error reason is 'NoSubscription' and no additional error information was provided (https://generators.ai.unity.com)."
+      ]
+    },
+    "isError": false
+  }
+}

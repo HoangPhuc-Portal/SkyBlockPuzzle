@@ -1,0 +1,2259 @@
+{
+  "scene": "Assets/Scenes/MainMenu.unity",
+  "dirty": true,
+  "nodes": [
+    {
+      "path": "SceneLighting",
+      "active": true,
+      "components": [
+        "Transform"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "SceneLighting/Main Camera",
+      "active": true,
+      "components": [
+        "Transform",
+        "Camera",
+        "AudioListener",
+        "UniversalAdditionalCameraData"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "SceneLighting/Directional Light",
+      "active": true,
+      "components": [
+        "Transform",
+        "Light",
+        "UniversalAdditionalLightData"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Environment",
+      "active": true,
+      "components": [
+        "Transform"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Environment/Background",
+      "active": true,
+      "components": [
+        "Transform",
+        "SpriteRenderer"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        3.0,
+        3.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Environment/MainMenuEnvironment",
+      "active": false,
+      "components": [
+        "Transform",
+        "IslandEnvironment"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "Canvas",
+        "CanvasScaler",
+        "GraphicRaycaster",
+        "MenuSettings"
+      ],
+      "pos": [
+        170.500015,
+        418.625
+      ],
+      "size": [
+        800.5023,
+        1965.456
+      ],
+      "scale": [
+        0.425982565,
+        0.425982565,
+        0.425982565
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/ExtendedSky",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.2,
+        1.1,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/giao dien moi.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "SafeArea"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "AspectRatioFitter",
+        "MenuPresentation"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        -543.0969
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/MainIslandAndSky",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        13.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/giao dien moi.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "Canvas",
+        "GraphicRaycaster"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "MenuDesignScale"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        941.0,
+        1672.0
+      ],
+      "scale": [
+        0.8506932,
+        0.8506932,
+        0.8506932
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/Logo_img",
+      "active": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        525.0
+      ],
+      "size": [
+        660.0,
+        603.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/TitleLogo.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_character",
+      "active": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button",
+        "ButtonAudio",
+        "Animator"
+      ],
+      "pos": [
+        -290.0,
+        -85.0
+      ],
+      "size": [
+        340.0,
+        372.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/Explorer.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon",
+      "active": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button",
+        "ButtonAudio",
+        "DragonMascot"
+      ],
+      "pos": [
+        300.0,
+        -80.0
+      ],
+      "size": [
+        330.0,
+        300.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/MenuDragon.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon/DragonSheetArtwork",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Animator",
+        "MenuDragonAnimation"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        300.0,
+        300.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/Play_btn",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button",
+        "PlaySceneLoader",
+        "ButtonAudio"
+      ],
+      "pos": [
+        -2.0,
+        -382.0
+      ],
+      "size": [
+        1041.0,
+        233.0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/PlayButton.png",
+      "raycast": true,
+      "persistentClicks": 1
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_0",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        5.0,
+        5.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_1",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        6.0,
+        6.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_2",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        7.0,
+        7.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_3",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        5.0,
+        5.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_4",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        6.0,
+        6.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_5",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        7.0,
+        7.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_6",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        5.0,
+        5.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_7",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        6.0,
+        6.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_8",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        7.0,
+        7.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_9",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        5.0,
+        5.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_10",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        6.0,
+        6.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_11",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        7.0,
+        7.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_12",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        5.0,
+        5.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_13",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        6.0,
+        6.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_14",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        7.0,
+        7.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_15",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        5.0,
+        5.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_16",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        6.0,
+        6.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_17",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        7.0,
+        7.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/ChimneySmoke_0",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        55.0,
+        40.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/ChimneySmoke_1",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        55.0,
+        40.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/ChimneySmoke_2",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        55.0,
+        40.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Leaf_0",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        18.0,
+        12.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Leaf_1",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        18.0,
+        12.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Leaf_2",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        18.0,
+        12.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_0",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        110.0,
+        55.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_1",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        110.0,
+        55.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_2",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        110.0,
+        55.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_3",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        110.0,
+        55.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/SettingsButton",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button",
+        "ButtonAudio",
+        "ButtonFeedback"
+      ],
+      "pos": [
+        -59.0,
+        -216.0
+      ],
+      "size": [
+        104.0,
+        104.0
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandMainMenu/SettingsButton.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/AdPrivacyOptions",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button",
+        "CanvasGroup",
+        "AdPrivacyButton",
+        "ButtonAudio"
+      ],
+      "pos": [
+        -215.0,
+        -55.0
+      ],
+      "size": [
+        220.0,
+        36.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/AdPrivacyOptions/Label",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSafeArea/AdPrivacyOptions/Label/TMP SubMeshUI [LiberationSans SDF Material + LiberationSans SDF Atlas]",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "LayoutElement",
+        "CanvasRenderer",
+        "TMP_SubMeshUI"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup",
+      "active": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Background",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/MusicLabel",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/MusicVolume",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "Slider"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        -1.52587891E-05,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Track",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Fill Area",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Fill Area/Fill",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Handle Slide Area",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Handle Slide Area/Handle",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        48.0,
+        72.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/Image",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Music/Image/Image",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/SFXLabel",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "Slider"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Track",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Fill Area",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Fill Area/Fill",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Handle Slide Area",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Handle Slide Area/Handle",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        48.0,
+        72.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/Image (1)",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/SFX/Image (1)/Image",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Haptic",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "Toggle"
+      ],
+      "pos": [
+        0.0,
+        18.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Haptic/Box",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Haptic/Box/Check",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Haptic/Label",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ],
+      "pos": [
+        3.0,
+        0.0
+      ],
+      "size": [
+        80.5256,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Haptic/Image (2)",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Haptic/Image (2)/Image",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/MenuSettingsPopup/Panel/Close",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Button",
+        "ButtonFeedback",
+        "ButtonAudio"
+      ],
+      "pos": [
+        -2.0,
+        57.6392822
+      ],
+      "size": [
+        92.3086,
+        25.2787
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandGameover/button.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/DepartureFade",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "CanvasGroup"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/LoadingPanel",
+      "active": false,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/LoadingPanel/LoadingTitle",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandLoading/loading_title_gold.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/LoadingPanel/ProgressBar",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image",
+        "Slider"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandLoading/progress_track_empty.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/LoadingPanel/ProgressBar/Fill Area",
+      "active": true,
+      "components": [
+        "RectTransform"
+      ],
+      "pos": [
+        0.0,
+        6.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/LoadingPanel/ProgressBar/Fill Area/Fill",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "Image"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "Assets/_Project/_Assets/SkyIslandLoading/progress_fill_gold.png",
+      "raycast": true,
+      "persistentClicks": 0
+    },
+    {
+      "path": "Canvas/LoadingPanel/Percentage",
+      "active": true,
+      "components": [
+        "RectTransform",
+        "CanvasRenderer",
+        "TextMeshProUGUI"
+      ],
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "EventSystem",
+      "active": true,
+      "components": [
+        "Transform",
+        "EventSystem",
+        "InputSystemUIInputModule"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "AdsManager",
+      "active": true,
+      "components": [
+        "Transform",
+        "AdsManager"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "AudioManager",
+      "active": true,
+      "components": [
+        "Transform",
+        "AudioManager"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "AudioManager/SFX",
+      "active": true,
+      "components": [
+        "Transform",
+        "AudioSource"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    },
+    {
+      "path": "AudioManager/BGM",
+      "active": true,
+      "components": [
+        "Transform",
+        "AudioSource"
+      ],
+      "pos": null,
+      "size": null,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sprite": "",
+      "raycast": false,
+      "persistentClicks": 0
+    }
+  ]
+}

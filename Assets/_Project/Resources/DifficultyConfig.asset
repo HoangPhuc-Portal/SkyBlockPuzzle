@@ -13,6 +13,197 @@ MonoBehaviour:
   m_Name: DifficultyConfig
   m_EditorClassIdentifier: Assembly-CSharp::BlockBlast.Difficulty.DifficultyConfig
   enabledDda: 1
+  v2:
+    MinReferenceScore: 450
+    AbsoluteScoreReference: 2000
+    AbsoluteScoreBlend: 0.45
+    ExperienceTurns: 12
+    ProgressionTurnsReference: 45
+    TurnProgressionWeight: 0.28
+    FirstRunCount: 2
+    FirstRunCurveTurns: 40
+    FirstRunProgress: 0.6
+    FirstRunCap: 0.65
+    UseBlendedReference: 1
+    BlendAfterRuns: 5
+    HistoryRuns: 10
+    BestReferenceWeight: 0.5
+    RecentReferencePercentile: 0.75
+    PerformanceWindow: 8
+    EmaTurns: 6
+    StartPerformance: 0.3
+    ClearWeight: 0.32
+    MultiClearWeight: 0.14
+    ComboWeight: 0.18
+    MobilityWeight: 0.2
+    DeadCellWeight: 0.16
+    ComboReference: 6
+    UseTimingSignal: 0
+    TimingWeight: 0.05
+    FastSeconds: 4.2
+    MaxTimingSeconds: 30
+    ScoreWeight: 0.55
+    MaxUp: 0.08
+    MaxDown: 0.12
+    OccupancyLow: 0.3
+    OccupancyHigh: 0.72
+    ViabilityLow: 0.35
+    ViabilityHigh: 0.85
+    DeadLow: 0.02
+    DeadHigh: 0.18
+    FragmentationLow: 0.2
+    FragmentationHigh: 0.7
+    RectangleLow: 3
+    RectangleHigh: 9
+    OccupancyPressure: 0.3
+    ViabilityPressure: 0.28
+    DeadPressure: 0.14
+    FragmentationPressure: 0.16
+    RectanglePressure: 0.12
+    PressureLow: 0.38
+    PressureHigh: 0.68
+    NearLineCells: 6
+    SingleNormalRate: 0.035
+    SingleHardRate: 0.1
+    SingleCooldownTrays: 4
+    SingleHistoryWindow: 10
+    SingleMaxInWindowNormal: 2
+    SingleMaxInWindowHard: 3
+    MaxSinglePerTray: 1
+    RescuePressureThreshold: 0.62
+    RescueRecoverThreshold: 0.42
+    RescueNoClearTurns: 5
+    RescueStrength: 0.45
+    ReliefStrength: 0.45
+    ReliefBoost: 0.1
+    ReliefDecay: 0.5
+    HighPressureHands: 2
+    RescueDurationTrays: 2
+    RescueCooldownTrays: 4
+    RescueWindowTrays: 15
+    MaxRescuesPerWindow: 3
+    RescueHardMultiplier: 0.35
+    RescueSmallBlockBoost: 1.65
+    MinEasyWeight: 0.1
+    TierCurve:
+    - Index: 0
+      Weights:
+        Easy: 0.6
+        Medium: 0.35
+        Hard: 0.05
+    - Index: 0.25
+      Weights:
+        Easy: 0.4
+        Medium: 0.45
+        Hard: 0.15
+    - Index: 0.5
+      Weights:
+        Easy: 0.25
+        Medium: 0.45
+        Hard: 0.3
+    - Index: 0.75
+      Weights:
+        Easy: 0.15
+        Medium: 0.4
+        Hard: 0.45
+    - Index: 1
+      Weights:
+        Easy: 0.1
+        Medium: 0.35
+        Hard: 0.55
+    NoHardBelow: 0.15
+    OneHardBelow: 0.45
+    ThreeHardAbove: 0.85
+    NoAllEasyAbove: 0.22
+    MaxSameSourcePerTray: 1
+    MaxSameVariant: 1
+    MaxHardStreak: 2
+    MaxConsecutiveClearTrays: 2
+    RecencyHands: 3
+    RecencyPenalty: 0.45
+    RequireAllBelow: 0.22
+    PreferAllThrough: 0.6
+    PreferAllChance: 0.5
+    CandidateCount: 18
+    RetryCandidates: 5
+    CandidateNodes: 3500
+    TrayNodes: 36000
+    SolutionCap: 64
+    MinSolutions: 1
+    MaxMilliseconds: 6
+    Temperature: 0.28
+    RetryHardMultiplier: 0.35
+    ClearPreference: 0.12
+    RarityPreference: 0.18
+    DiversityBonus: 0.18
+    FragmentationPenalty: 0.35
+    ImmediateClearPenalty: 0.25
+    IncompletePenalty: 0.65
+    MinSolutionsPenalty: 0.5
+    SafeClearBias: 0.25
+  scoreProgress:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0.625
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.4
+      value: 0.25
+      inSlope: 0.625
+      outSlope: 0.8333334
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.7
+      value: 0.5
+      inSlope: 0.8333334
+      outSlope: 0.8800001
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.95
+      value: 0.72
+      inSlope: 0.8800001
+      outSlope: 0.7999999
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1.15
+      value: 0.88
+      inSlope: 0.7999999
+      outSlope: 0.39999992
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1.45
+      value: 1
+      inSlope: 0.39999992
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  showDebugOverlay: 0
+  debugSeed: -1
+  shapeWeights: []
   scoreRatios: {x: 0.45, y: 0.75, z: 0.93, w: 1.1}
   firstRunScore: 600
   firstRunPlacements: 45

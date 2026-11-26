@@ -1,0 +1,52 @@
+{
+  "scene": "GamePlay",
+  "cloudObjects": 0,
+  "poolSize": 6,
+  "activeLeaves": 2,
+  "childNames": [
+    "Leaf_0",
+    "Leaf_1",
+    "Leaf_2",
+    "Leaf_3",
+    "Leaf_4",
+    "Leaf_5"
+  ],
+  "leafPositions": [
+    [
+      -7.36172962,
+      3.47206378,
+      -28.7000122
+    ],
+    [
+      7.48910952,
+      -7.233734,
+      -28.7000122
+    ],
+    [
+      -7.57303762,
+      -13.3137093,
+      -28.7000122
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "environmentTime": 20.3382912,
+  "waterTime": 20.3382912,
+  "waterShader": "SkyBlock/IslandWaterUnlit",
+  "supported": true,
+  "boardSize": 8,
+  "pieces": 3
+}

@@ -1,0 +1,356 @@
+--- Assets/_Project/Scripts/Core/Managers/GameEvents.cs (task baseline)
++++ Assets/_Project/Scripts/Core/Managers/GameEvents.cs
+@@ -6,41 +6,46 @@
+ namespace BlockBlast.Core
+ {
+     /// <summary>
+-    /// Hệ thống Observer Pattern trung gian để truyền nhận các sự kiện toàn cục trong game
+-    /// </summary>
+-    public static class GameEvents
++        /// Hệ thống Observer Pattern trung gian để truyền nhận các sự kiện toàn cục trong game
++        /// </summary>
++            public static class GameEvents
+     {
+         // Sự kiện Dữ liệu (Điểm số, Điểm cao nhất, Số xu)
+         public static Action<int> OnScoreChanged;
+         public static Action<int> OnHighScoreChanged;
+         public static Action<int> OnCoinsChanged;
+         public static Action<int> OnComboChanged;
+-
+         // Sự kiện Trạng thái Game
+         public static Action<GameState> OnGameStateChanged;
+-
+         // Sự kiện Gameplay
+         public static Action<GridBoard, IReadOnlyList<ClearedCellInfo>> OnCellsCleared;
+         public static Action<GridBoard> OnBoardReset;
+         public static Action<int> OnLinesCleared; // Số lượng hàng/cột bị xóa cùng lúc
+         public static Action OnShapePlaced;
+         public static Action OnGameOver;
+-
+         // Sự kiện Âm thanh
+         public static Action OnPlayBlockPlaceSound;
+         public static Action OnPlayLineClearSound;
+ 
+         // Các hàm Trigger sự kiện
+         public static void TriggerScoreChanged(int newScore) => OnScoreChanged?.Invoke(newScore);
++
+         public static void TriggerHighScoreChanged(int highScore) => OnHighScoreChanged?.Invoke(highScore);
++
+         public static void TriggerCoinsChanged(int newCoins) => OnCoinsChanged?.Invoke(newCoins);
++
+         public static void TriggerGameStateChanged(GameState state) => OnGameStateChanged?.Invoke(state);
++
+         public static void TriggerLinesCleared(int lineCount) => OnLinesCleared?.Invoke(lineCount);
+-        public static void TriggerCellsCleared(GridBoard board, IReadOnlyList<ClearedCellInfo> cells) =>
+-            OnCellsCleared?.Invoke(board, cells);
++
++        public static void TriggerCellsCleared(GridBoard board, IReadOnlyList<ClearedCellInfo> cells) => OnCellsCleared?.Invoke(board, cells);
++
+         public static void TriggerShapePlaced() => OnShapePlaced?.Invoke();
++
+         public static void TriggerGameOver() => OnGameOver?.Invoke();
++
+         public static void TriggerPlayBlockPlaceSound() => OnPlayBlockPlaceSound?.Invoke();
++
+         public static void TriggerPlayLineClearSound() => OnPlayLineClearSound?.Invoke();
+     }
+ 
+--- Assets/_Project/Scripts/Core/Managers/GameManager.cs (task baseline)
++++ Assets/_Project/Scripts/Core/Managers/GameManager.cs
+@@ -4,33 +4,94 @@
+ namespace BlockBlast.Managers
+ {
+     /// <summary>
+-    /// Quản lý điểm số, xu và kỷ lục chơi game
+-    /// </summary>
+-    public class GameManager : MonoBehaviour
++        /// Quản lý điểm số, xu và kỷ lục chơi game
++        /// </summary>
++            public class GameManager : MonoBehaviour
+     {
+-        public static GameManager Instance { get; private set; }
+-
+-        public int CurrentScore { get; private set; }
+-        public int HighScore { get; private set; }
+-        public int CurrentCombo { get; private set; }
+-        public int ConsecutiveNoClearTurns { get; private set; }
+-        public int LastScoreGain { get; private set; }
+-        public bool LastPerfectClear { get; private set; }
+-        public int Coins { get; private set; }
+-        public int RoundStartHighScore { get; private set; }
+-        public int RunSequence { get; private set; }
+-        public int LastClearedLines { get; private set; }
++        public static GameManager Instance
++        {
++            get; private set;
++        }
++
++        public int CurrentScore
++        {
++            get; private set;
++        }
++
++        public int HighScore
++        {
++            get; private set;
++        }
++
++        public int CurrentCombo
++        {
++            get; private set;
++        }
++
++        public int ConsecutiveNoClearTurns
++        {
++            get; private set;
++        }
++
++        public int LastScoreGain
++        {
++            get; private set;
++        }
++
++        public bool LastPerfectClear
++        {
++            get; private set;
++        }
++
++        public int Coins
++        {
++            get; private set;
++        }
++
++        public int RoundStartHighScore
++        {
++            get; private set;
++        }
++
++        public int RunSequence
++        {
++            get; private set;
++        }
++
++        public int LastClearedLines
++        {
++            get; private set;
++        }
++
+         private bool inputLocked;
+-        public bool RewardModalOpen { get; set; }
+-        public bool IsInputLocked { get => inputLocked || RewardModalOpen; private set => inputLocked=value; }
+-        public bool IsGameOver { get; private set; }
++
++        public bool RewardModalOpen
++        {
++            get; set;
++        }
++
++        public bool IsInputLocked
++        {
++            get => inputLocked || RewardModalOpen; private set => inputLocked = value;
++        }
++
++        public bool IsGameOver
++        {
++            get; private set;
++        }
+ 
+         private const string HIGH_SCORE_KEY = "BlockBlast_HighScore";
+ 
+         private void Awake()
+         {
+-            if (Instance == null) Instance = this;
+-            else Destroy(gameObject);
++            if (Instance == null)
++            {
++                Instance = this;
++            }
++            else
++            {
++                Destroy(gameObject);
++            }
+ 
+             HighScore = PlayerPrefs.GetInt(HIGH_SCORE_KEY, 0);
+             RoundStartHighScore = HighScore;
+@@ -39,13 +100,11 @@
+ 
+         private void OnEnable()
+         {
+-
+             GameEvents.OnGameOver += HandleGameOver;
+         }
+ 
+         private void OnDisable()
+         {
+-
+             GameEvents.OnGameOver -= HandleGameOver;
+         }
+ 
+@@ -58,7 +117,11 @@
+ 
+         internal void ScorePlacement(int cellCount, int lineCount, bool boardEmpty)
+         {
+-            if (IsInputLocked || cellCount <= 0 || lineCount < 0) return;
++            if (IsInputLocked || cellCount <= 0 || lineCount < 0)
++            {
++                return;
++            }
++
+             int previousCombo = CurrentCombo;
+             LastClearedLines = lineCount;
+             if (lineCount > 0)
+@@ -69,17 +132,26 @@
+             else
+             {
+                 ConsecutiveNoClearTurns = Mathf.Min(3, ConsecutiveNoClearTurns + 1);
+-                if (ConsecutiveNoClearTurns == 3) CurrentCombo = 0;
+-            }
++                if (ConsecutiveNoClearTurns == 3)
++                {
++                    CurrentCombo = 0;
++                }
++            }
++
+             LastPerfectClear = lineCount > 0 && boardEmpty;
+             LastScoreGain = cellCount + 10 * lineCount * lineCount * CurrentCombo + (LastPerfectClear ? 300 : 0);
+             CurrentScore += LastScoreGain;
+-            if (CurrentCombo != previousCombo) GameEvents.OnComboChanged?.Invoke(CurrentCombo);
++            if (CurrentCombo != previousCombo)
++            {
++                GameEvents.OnComboChanged?.Invoke(CurrentCombo);
++            }
++
+             Coins += lineCount * 15;
+             UpdateRecord();
+             GameEvents.TriggerScoreChanged(CurrentScore);
+             GameEvents.TriggerCoinsChanged(Coins);
+         }
++
+         private void UpdateRecord()
+         {
+             int previous = HighScore;
+@@ -89,7 +161,11 @@
+                 PlayerPrefs.SetInt(HIGH_SCORE_KEY, HighScore);
+                 PlayerPrefs.Save();
+             }
+-            if (HighScore > previous) GameEvents.TriggerHighScoreChanged(HighScore);
++
++            if (HighScore > previous)
++            {
++                GameEvents.TriggerHighScoreChanged(HighScore);
++            }
+         }
+ 
+         private void HandleGameOver()
+@@ -98,13 +174,23 @@
+             IsGameOver = IsInputLocked = true;
+             PlayerPrefs.Save();
+             var state = BlockBlast.Core.StateMachine.GameStateManager.Instance;
+-            if (state != null) state.ChangeState(GameState.GameOver);
+-            else GameEvents.TriggerGameStateChanged(GameState.GameOver);
++            if (state != null)
++            {
++                state.ChangeState(GameState.GameOver);
++            }
++            else
++            {
++                GameEvents.TriggerGameStateChanged(GameState.GameOver);
++            }
+         }
+ 
+         public bool ConfirmGameOver()
+         {
+-            if (IsGameOver || IsInputLocked) return false;
++            if (IsGameOver || IsInputLocked)
++            {
++                return false;
++            }
++
+             UpdateRecord();
+             IsGameOver = IsInputLocked = true;
+             GameEvents.TriggerGameOver();
+@@ -113,10 +199,14 @@
+ 
+         public void PrepareRevive()
+         {
+-            IsInputLocked=true; IsGameOver=false; RewardModalOpen=false;
+-            CurrentCombo=ConsecutiveNoClearTurns=LastScoreGain=0; LastPerfectClear=false;
++            IsInputLocked = true;
++            IsGameOver = false;
++            RewardModalOpen = false;
++            CurrentCombo = ConsecutiveNoClearTurns = LastScoreGain = 0;
++            LastPerfectClear = false;
+             GameEvents.OnComboChanged?.Invoke(CurrentCombo);
+         }
++
+         public void ResetRound()
+         {
+             RunSequence++;
+@@ -136,14 +226,24 @@
+         public void UnlockNewRound()
+         {
+             var state = BlockBlast.Core.StateMachine.GameStateManager.Instance;
+-            if (state != null) state.ChangeState(GameState.Gameplay);
+-            else GameEvents.TriggerGameStateChanged(GameState.Gameplay);
++            if (state != null)
++            {
++                state.ChangeState(GameState.Gameplay);
++            }
++            else
++            {
++                GameEvents.TriggerGameStateChanged(GameState.Gameplay);
++            }
++
+             IsInputLocked = false;
+         }
+ 
+         private void OnDestroy()
+         {
+-            if (Instance == this) Instance = null;
++            if (Instance == this)
++            {
++                Instance = null;
++            }
+         }
+     }
+ }
+--- Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs (task baseline)
++++ Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs
+@@ -4,13 +4,19 @@
+ namespace BlockBlast.Core.StateMachine
+ {
+     /// <summary>
+-    /// Quản lý vòng đời và trạng thái hoạt động của trò chơi
+-    /// </summary>
+-    public class GameStateManager : MonoBehaviour
++        /// Quản lý vòng đời và trạng thái hoạt động của trò chơi
++        /// </summary>
++            public class GameStateManager : MonoBehaviour
+     {
+-        public static GameStateManager Instance { get; private set; }
++        public static GameStateManager Instance
++        {
++            get; private set;
++        }
+ 
+-        public GameState CurrentState { get; private set; }
++        public GameState CurrentState
++        {
++            get; private set;
++        }
+ 
+         private void Awake()
+         {
+@@ -34,7 +40,6 @@
+         {
+             CurrentState = newState;
+             GameEvents.TriggerGameStateChanged(newState);
+-
+             switch (newState)
+             {
+                 case GameState.MainMenu:
+@@ -52,4 +57,4 @@
+             }
+         }
+     }
+-}+}

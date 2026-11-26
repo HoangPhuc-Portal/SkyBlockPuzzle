@@ -1,0 +1,498 @@
+--- Assets/_Project/Editor/GameplayUIInstaller.cs (task baseline)
++++ Assets/_Project/Editor/GameplayUIInstaller.cs
+@@ -189,7 +189,7 @@
+     static Slider Slider(string name, Transform parent, Vector2 min, Vector2 max)
+     {
+         var r = Node(name, parent, min, max);
+-        var bg = Image("Track", r, new Color(.15f, .24f, .36f), theme.panelSprite);
++        Image("Track", r, new Color(.15f, .24f, .36f), theme.panelSprite);
+         var fill = Image("Fill", r, new Color(.29f, .87f, .5f), theme.panelSprite);
+         var handle = Image("Handle", r, Color.white, theme.panelSprite);
+         handle.rectTransform.anchorMin = handle.rectTransform.anchorMax = new Vector2(.5f, .5f);
+--- Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
+@@ -461,7 +461,6 @@
+ 
+         public void Reflow(Vector3 center, float spacing, float cellWidth)
+         {
+-            float old = cellSize;
+             transform.position = center;
+             cellSize = spacing;
+             Vector3 origin = center - new Vector3((GRID_SIZE - 1) * spacing / 2, (GRID_SIZE - 1) * spacing / 2, 0);
+--- Assets/_Project/Editor/GameOverChecks.cs (task baseline)
++++ Assets/_Project/Editor/GameOverChecks.cs
+@@ -77,6 +77,7 @@
+         {
+             Set(model, "<HighScore>k__BackingField", 100);
+             Set(model, "<RoundStartHighScore>k__BackingField", 100);
++            PlayerPrefs.SetInt(Key, 100);
+             var score = typeof(GameManager).GetMethod("ScorePlacement", Private);
+             score.Invoke(model, new object[] { 100, 0, false });
+             Check(model.CurrentScore == 100 && !(model.CurrentScore > model.RoundStartHighScore), "Tie counted as a record");
+--- Assets/_Project/Tests/Editor/GameOverTests.cs (task baseline)
++++ Assets/_Project/Tests/Editor/GameOverTests.cs
+@@ -1,9 +1,63 @@
+ using System;
+ using System.Reflection;
+ using NUnit.Framework;
++using UnityEngine;
+ 
+ public sealed class GameOverTests
+ {
++    private const string HighScoreKey = "BlockBlast_HighScore";
++
++    [TestCase(0)]
++    [TestCase(474)]
++    [TestCase(1000)]
++    public void RecordCheckRestoresExistingHighScore(int storedRecord)
++    {
++        bool existed = PlayerPrefs.HasKey(HighScoreKey);
++        int previous = PlayerPrefs.GetInt(HighScoreKey);
++        try
++        {
++            PlayerPrefs.SetInt(HighScoreKey, storedRecord);
++            RecordIsStrictAndResetPreservesHighScore();
++            Assert.That(PlayerPrefs.HasKey(HighScoreKey), Is.True);
++            Assert.That(PlayerPrefs.GetInt(HighScoreKey), Is.EqualTo(storedRecord));
++        }
++        finally
++        {
++            RestoreHighScore(existed, previous);
++        }
++    }
++
++    [Test]
++    public void RecordCheckRestoresMissingHighScoreKey()
++    {
++        bool existed = PlayerPrefs.HasKey(HighScoreKey);
++        int previous = PlayerPrefs.GetInt(HighScoreKey);
++        try
++        {
++            PlayerPrefs.DeleteKey(HighScoreKey);
++            RecordIsStrictAndResetPreservesHighScore();
++            Assert.That(PlayerPrefs.HasKey(HighScoreKey), Is.False);
++        }
++        finally
++        {
++            RestoreHighScore(existed, previous);
++        }
++    }
++
++    private static void RestoreHighScore(bool existed, int previous)
++    {
++        if (existed)
++        {
++            PlayerPrefs.SetInt(HighScoreKey, previous);
++        }
++        else
++        {
++            PlayerPrefs.DeleteKey(HighScoreKey);
++        }
++
++        PlayerPrefs.Save();
++    }
++
+     [Test]
+     public void RecordIsStrictAndResetPreservesHighScore()
+     {
+--- Assets/_Project/Editor/PrefabContractValidator.cs (task baseline)
++++ Assets/_Project/Editor/PrefabContractValidator.cs
+@@ -37,6 +37,14 @@
+         }
+     }
+ 
++    private static void RequiredFields(Component owner, string node, List<string> issues, string[] fields)
++    {
++        foreach (var field in fields)
++        {
++            Required(owner, field, node, issues);
++        }
++    }
++
+     public static string[] Inspect(GameObject root)
+     {
+         var issues = new List<string>();
+@@ -56,52 +64,18 @@
+ 
+             foreach (var component in components.Where(c => c != null))
+             {
+-                var so = new SerializedObject(component);
+-                var it = so.GetIterator();
+-                while (it.Next(true))
+-                {
+-                    if (it.propertyType == SerializedPropertyType.ObjectReference && it.objectReferenceValue == null &&
+-                        it.objectReferenceInstanceIDValue != 0)
+-                    {
+-                        issues.Add(node + ": broken reference " + component.GetType().Name + "." + it.propertyPath);
+-                    }
+-
+-                    if (it.propertyType == SerializedPropertyType.String && it.propertyPath.EndsWith(".m_MethodName", StringComparison.Ordinal) &&
+-                        !string.IsNullOrEmpty(it.stringValue))
+-                    {
+-                        string call = it.propertyPath.Substring(0, it.propertyPath.Length - ".m_MethodName".Length);
+-                        var target = so.FindProperty(call + ".m_Target")?.objectReferenceValue;
+-                        if (target == null)
+-                        {
+-                            issues.Add(node + ": UnityEvent target missing at " + call);
+-                        }
+-                        else if (!target.GetType()
+-                            .GetMethods(
+-                                System.Reflection.BindingFlags.Public |
+-                                System.Reflection.BindingFlags.NonPublic |
+-                                System.Reflection.BindingFlags.Instance)
+-                            .Any(m => m.Name == it.stringValue))
+-                        {
+-                            issues.Add(node + ": UnityEvent method not found " + it.stringValue);
+-                        }
+-                    }
+-                }
++                InspectSerializedProperties(component, node, issues);
+ 
+                 var cell = component as GridCell;
+                 if (cell != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(cell, node, issues, new[]
+                     {
+                         "cellBackgroundRenderer",
+                         "fillVisual",
+                         "fillRenderer",
+                         "highlightGlowVisual"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(cell, field, node, issues);
+-                    }
++                    });
+ 
+                     var fill = Reference(cell, "fillVisual") as GameObject;
+                     var renderer = Reference(cell, "fillRenderer") as Renderer;
+@@ -136,7 +110,7 @@
+                 var audio = component as BlockBlast.Managers.AudioManager;
+                 if (audio != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(audio, node, issues, new[]
+                     {
+                         "sfxSource",
+                         "bgmSource",
+@@ -145,30 +119,20 @@
+                         "gameOverClip",
+                         "buttonClip",
+                         "dragClip"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(audio, field, node, issues);
+-                    }
++                    });
+                 }
+ 
+                 var rewards = component as BlockBlast.UI.RewardedGameplay;
+                 if (rewards != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(rewards, node, issues, new[]
+                     {
+                         "provider",
+                         "continueButton",
+                         "gameOver",
+                         "settings",
+                         "reviveStatus"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(rewards, field, node, issues);
+-                    }
++                    });
+                 }
+ 
+                 var board = component as GridBoard;
+@@ -218,7 +182,7 @@
+                 var settings = component as BlockBlast.UI.SettingsPanel;
+                 if (settings != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(settings, node, issues, new[]
+                     {
+                         "popup",
+                         "music",
+@@ -226,34 +190,58 @@
+                         "haptic",
+                         "open",
+                         "close"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(settings, field, node, issues);
+-                    }
++                    });
+                 }
+ 
+                 var loader = component as BlockBlast.UI.PlaySceneLoader;
+                 if (loader != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(loader, node, issues, new[]
+                     {
+                         "playButton",
+                         "loadingPanel",
+                         "progressBar",
+                         "percentage"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(loader, field, node, issues);
+-                    }
++                    });
+                 }
+             }
+         }
+ 
+         return issues.ToArray();
++    }
++
++    private static void InspectSerializedProperties(Component component, string node, List<string> issues)
++    {
++        var so = new SerializedObject(component);
++        var it = so.GetIterator();
++        while (it.Next(true))
++        {
++            if (it.propertyType == SerializedPropertyType.ObjectReference && it.objectReferenceValue == null &&
++                it.objectReferenceInstanceIDValue != 0)
++            {
++                issues.Add(node + ": broken reference " + component.GetType().Name + "." + it.propertyPath);
++            }
++
++            if (it.propertyType == SerializedPropertyType.String && it.propertyPath.EndsWith(".m_MethodName", StringComparison.Ordinal) &&
++                !string.IsNullOrEmpty(it.stringValue))
++            {
++                string call = it.propertyPath.Substring(0, it.propertyPath.Length - ".m_MethodName".Length);
++                var target = so.FindProperty(call + ".m_Target")?.objectReferenceValue;
++                if (target == null)
++                {
++                    issues.Add(node + ": UnityEvent target missing at " + call);
++                }
++                else if (!target.GetType()
++                    .GetMethods(
++                        System.Reflection.BindingFlags.Public |
++                        System.Reflection.BindingFlags.NonPublic |
++                        System.Reflection.BindingFlags.Instance)
++                    .Any(m => m.Name == it.stringValue))
++                {
++                    issues.Add(node + ": UnityEvent method not found " + it.stringValue);
++                }
++            }
++        }
+     }
+ 
+     [MenuItem("Block Blast/Prefabs/Validate open scene contracts")]
+--- Assets/_Project/Scripts/UI/CellView.cs (task baseline)
++++ Assets/_Project/Scripts/UI/CellView.cs
+@@ -42,21 +42,7 @@
+             ResetAnimation();
+             animatedFill = fill;
+             restScale = fill.localScale;
+-            // Reuse the existing outline artwork/material, independently of line-preview glow.
+-            if (placementGlow == null && glowSource != null)
+-            {
+-                var go = new GameObject("PlacementGlow");
+-                go.transform.SetParent(transform, false);
+-                go.transform.localPosition = glowSource.transform.localPosition;
+-                go.transform.localScale = glowSource.transform.localScale;
+-                placementGlow = go.AddComponent<SpriteRenderer>();
+-                placementGlow.sprite = glowSource.sprite;
+-                placementGlow.drawMode = glowSource.drawMode;
+-                placementGlow.size = glowSource.size;
+-                placementGlow.sharedMaterial = glowSource.sharedMaterial;
+-                placementGlow.sortingLayerID = glowSource.sortingLayerID;
+-                placementGlow.sortingOrder = fill.GetComponent<SpriteRenderer>().sortingOrder + 1;
+-            }
++            EnsurePlacementGlow(fill, glowSource);
+ 
+             float bounce = Mathf.Max(.01f, theme.placementTime);
+             float flash = Mathf.Max(.01f, theme.placementHighlightDuration);
+@@ -77,6 +63,27 @@
+                 RestoreVisual();
+                 placement = null;
+             }));
++        }
++
++        private void EnsurePlacementGlow(Transform fill, SpriteRenderer glowSource)
++        {
++            if (placementGlow != null || glowSource == null)
++            {
++                return;
++            }
++
++            // Reuse the existing outline artwork/material, independently of line-preview glow.
++            var go = new GameObject("PlacementGlow");
++            go.transform.SetParent(transform, false);
++            go.transform.localPosition = glowSource.transform.localPosition;
++            go.transform.localScale = glowSource.transform.localScale;
++            placementGlow = go.AddComponent<SpriteRenderer>();
++            placementGlow.sprite = glowSource.sprite;
++            placementGlow.drawMode = glowSource.drawMode;
++            placementGlow.size = glowSource.size;
++            placementGlow.sharedMaterial = glowSource.sharedMaterial;
++            placementGlow.sortingLayerID = glowSource.sortingLayerID;
++            placementGlow.sortingOrder = fill.GetComponent<SpriteRenderer>().sortingOrder + 1;
+         }
+ 
+         private void RestoreVisual()
+--- Assets/_Project/Scripts/UI/PieceView.cs (task baseline)
++++ Assets/_Project/Scripts/UI/PieceView.cs
+@@ -69,6 +69,25 @@
+                 return;
+             }
+ 
++            ConfigureDragOutlines();
++
++            var owner = GetComponent<BlockBlast.Shape.DraggableShape>();
++            Color tint = Color.Lerp(owner != null ? theme.blockColors[owner.PaletteIndex] : Color.white, Color.white, .7f);
++            glowTween = StartCoroutine(UITween.RunRealtime(theme.dragLiftTime, t =>
++            {
++                tint.a = theme.dragGlowIntensity * UITween.Quad(t);
++                foreach (var outline in dragOutlines)
++                {
++                    if (outline != null)
++                    {
++                        outline.effectColor = tint;
++                    }
++                }
++            }, () => glowTween = null));
++        }
++
++        private void ConfigureDragOutlines()
++        {
+             dragOutlines.Clear();
+             foreach (var image in GetComponentsInChildren<Image>())
+             {
+@@ -88,20 +107,6 @@
+                 outline.enabled = true;
+                 dragOutlines.Add(outline);
+             }
+-
+-            var owner = GetComponent<BlockBlast.Shape.DraggableShape>();
+-            Color tint = Color.Lerp(owner != null ? theme.blockColors[owner.PaletteIndex] : Color.white, Color.white, .7f);
+-            glowTween = StartCoroutine(UITween.RunRealtime(theme.dragLiftTime, t =>
+-            {
+-                tint.a = theme.dragGlowIntensity * UITween.Quad(t);
+-                foreach (var outline in dragOutlines)
+-                {
+-                    if (outline != null)
+-                    {
+-                        outline.effectColor = tint;
+-                    }
+-                }
+-            }, () => glowTween = null));
+         }
+ 
+         void OnDisable() => SetDragging(false);
+--- Assets/_Project/Scripts/UI/ClearPresentation.cs (task baseline)
++++ Assets/_Project/Scripts/UI/ClearPresentation.cs
+@@ -100,31 +100,7 @@
+                 return;
+             }
+ 
+-            int size = board.Model.Size;
+-            int[] rows = new int[size], cols = new int[size];
+-            var unique = new HashSet<Vector2Int>();
+-            foreach (var cell in cells)
+-            {
+-                if (unique.Add(new Vector2Int(cell.Row, cell.Col)))
+-                {
+-                    rows[cell.Row]++;
+-                    cols[cell.Col]++;
+-                }
+-            }
+-
+-            int count = 0;
+-            for (int i = 0; i < size; i++)
+-            {
+-                if (rows[i] == size)
+-                {
+-                    Line(count++, board.CellPosition(i, 0), board.CellPosition(i, size - 1));
+-                }
+-
+-                if (cols[i] == size)
+-                {
+-                    Line(count++, board.CellPosition(0, i), board.CellPosition(size - 1, i));
+-                }
+-            }
++            int count = CreateLineSweeps(cells);
+ 
+             if (glow != null)
+             {
+@@ -181,6 +157,37 @@
+             Haptics.Pulse();
+         }
+ 
++        private int CreateLineSweeps(IReadOnlyList<ClearedCellInfo> cells)
++        {
++            int size = board.Model.Size;
++            int[] rows = new int[size], cols = new int[size];
++            var unique = new HashSet<Vector2Int>();
++            foreach (var cell in cells)
++            {
++                if (unique.Add(new Vector2Int(cell.Row, cell.Col)))
++                {
++                    rows[cell.Row]++;
++                    cols[cell.Col]++;
++                }
++            }
++
++            int count = 0;
++            for (int i = 0; i < size; i++)
++            {
++                if (rows[i] == size)
++                {
++                    Line(count++, board.CellPosition(i, 0), board.CellPosition(i, size - 1));
++                }
++
++                if (cols[i] == size)
++                {
++                    Line(count++, board.CellPosition(0, i), board.CellPosition(size - 1, i));
++                }
++            }
++
++            return count;
++        }
++
+         // Reuse the existing line renderers as moving energy streaks.
+         IEnumerator Sweep(int count)
+         {
+--- Assets/_Project/Scripts/Core/Managers/AudioManager.cs (task baseline)
++++ Assets/_Project/Scripts/Core/Managers/AudioManager.cs
+@@ -70,16 +70,21 @@
+ 
+             Instance = this;
+             DontDestroyOnLoad(gameObject);
++            ConfigureSources();
++            ReloadPreferences();
++            if (bgmSource.clip != null && MusicEnabled)
++            {
++                bgmSource.Play();
++            }
++        }
++
++        private void ConfigureSources()
++        {
+             sfxSource.playOnAwake = bgmSource.playOnAwake = false;
+             sfxSource.spatialBlend = bgmSource.spatialBlend = 0;
+             sfxSource.loop = false;
+             bgmSource.loop = true;
+             sfxSource.pitch = bgmSource.pitch = 1;
+-            ReloadPreferences();
+-            if (bgmSource.clip != null && MusicEnabled)
+-            {
+-                bgmSource.Play();
+-            }
+         }
+ 
+         public void ReloadPreferences()

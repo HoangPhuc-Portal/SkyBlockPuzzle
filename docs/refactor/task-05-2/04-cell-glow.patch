@@ -1,0 +1,53 @@
+--- Assets/_Project/Scripts/UI/CellView.cs (before group)
++++ Assets/_Project/Scripts/UI/CellView.cs
+@@ -42,21 +42,7 @@
+             ResetAnimation();
+             animatedFill = fill;
+             restScale = fill.localScale;
+-            // Reuse the existing outline artwork/material, independently of line-preview glow.
+-            if (placementGlow == null && glowSource != null)
+-            {
+-                var go = new GameObject("PlacementGlow");
+-                go.transform.SetParent(transform, false);
+-                go.transform.localPosition = glowSource.transform.localPosition;
+-                go.transform.localScale = glowSource.transform.localScale;
+-                placementGlow = go.AddComponent<SpriteRenderer>();
+-                placementGlow.sprite = glowSource.sprite;
+-                placementGlow.drawMode = glowSource.drawMode;
+-                placementGlow.size = glowSource.size;
+-                placementGlow.sharedMaterial = glowSource.sharedMaterial;
+-                placementGlow.sortingLayerID = glowSource.sortingLayerID;
+-                placementGlow.sortingOrder = fill.GetComponent<SpriteRenderer>().sortingOrder + 1;
+-            }
++            EnsurePlacementGlow(fill, glowSource);
+ 
+             float bounce = Mathf.Max(.01f, theme.placementTime);
+             float flash = Mathf.Max(.01f, theme.placementHighlightDuration);
+@@ -77,6 +63,27 @@
+                 RestoreVisual();
+                 placement = null;
+             }));
++        }
++
++        private void EnsurePlacementGlow(Transform fill, SpriteRenderer glowSource)
++        {
++            if (placementGlow != null || glowSource == null)
++            {
++                return;
++            }
++
++            // Reuse the existing outline artwork/material, independently of line-preview glow.
++            var go = new GameObject("PlacementGlow");
++            go.transform.SetParent(transform, false);
++            go.transform.localPosition = glowSource.transform.localPosition;
++            go.transform.localScale = glowSource.transform.localScale;
++            placementGlow = go.AddComponent<SpriteRenderer>();
++            placementGlow.sprite = glowSource.sprite;
++            placementGlow.drawMode = glowSource.drawMode;
++            placementGlow.size = glowSource.size;
++            placementGlow.sharedMaterial = glowSource.sharedMaterial;
++            placementGlow.sortingLayerID = glowSource.sortingLayerID;
++            placementGlow.sortingOrder = fill.GetComponent<SpriteRenderer>().sortingOrder + 1;
+         }
+ 
+         private void RestoreVisual()

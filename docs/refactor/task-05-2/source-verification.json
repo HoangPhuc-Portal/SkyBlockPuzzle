@@ -1,0 +1,290 @@
+[
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "configuration": "UNITY_EDITOR,UNITY_ANDROID,DEVELOPMENT_BUILD,DEBUG,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "configuration": "UNITY_ANDROID,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "configuration": "UNITY_IOS,UNITY_6000_0_OR_NEWER,UNITY_2022_1_OR_NEWER",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "configuration": "",
+    "existingApiPreserved": true,
+    "fieldSchemaPreserved": true,
+    "eventsAndCoroutinesPreserved": true,
+    "inlinedStatementsMatchApprovedBaseline": true
+  }
+]

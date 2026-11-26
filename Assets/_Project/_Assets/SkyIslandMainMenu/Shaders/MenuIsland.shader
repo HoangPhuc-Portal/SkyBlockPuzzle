@@ -9,9 +9,9 @@ Shader "SkyBlock/MenuIsland"
  #pragma fragment frag
  #include "UnityCG.cginc"
  struct a { float4 vertex:POSITION; float2 uv:TEXCOORD0; float4 color:COLOR; };
- struct v { float4 pos:SV_POSITION; float2 uv:TEXCOORD0; float4 color:COLOR; };
+ struct v { float4 pos:SV_POSITION; float2 uv:TEXCOORD0; float4 color:COLOR; float4 screen:TEXCOORD1; };
  sampler2D _MainTex;
- v vert(a i) { v o;o.pos=UnityObjectToClipPos(i.vertex);o.uv=i.uv;o.color=i.color;return o; }
+ v vert(a i) { v o;o.pos=UnityObjectToClipPos(i.vertex);o.uv=i.uv;o.color=i.color;o.screen=ComputeScreenPos(o.pos);return o; }
  float area(float2 p,float4 r) {float2 d=min(p-r.xy,r.zw-p);return smoothstep(0,.008,min(d.x,d.y));}
  float glow(float2 p,float2 c,float radius) { return exp(-dot(p-c,p-c)/(radius*radius)); }
  half4 frag(v i):SV_Target {
@@ -32,6 +32,14 @@ Shader "SkyBlock/MenuIsland"
  col.rgb+=crystals*float3(.12,.28,.3);
  float windows=area(uv,float4(.60,.535,.85,.648))*smoothstep(.15,.4,col.r-col.b);
  col.rgb+=windows*.035*(.5+.5*sin(t*1.3));
+ // Match the sky extension in texture color space; leave the logo untouched.
+ half3 skyLeft=tex2D(_MainTex,float2(.2,.998)).rgb;
+ half3 skyRight=tex2D(_MainTex,float2(.8,.998)).rgb;
+ half3 sky=lerp(skyLeft,skyRight,smoothstep(0,1,uv.x));
+ // Feather the clipped corner cloud without fading the central logo or Settings.
+ float corner=(1-smoothstep(.035,.16,uv.x))*smoothstep(.92,.985,uv.y);
+ float top=smoothstep(.985,1,uv.y);
+ col.rgb=lerp(col.rgb,sky,max(top,corner));
  return col*i.color;
  }
  ENDHLSL }

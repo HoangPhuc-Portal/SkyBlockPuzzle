@@ -1,0 +1,12 @@
+[
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "missingScripts": [],
+    "dirty": false
+  },
+  {
+    "scene": "Assets/Scenes/GamePlay.unity",
+    "missingScripts": [],
+    "dirty": false
+  }
+]

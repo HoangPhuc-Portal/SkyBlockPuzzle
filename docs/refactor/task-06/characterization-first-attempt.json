@@ -1,0 +1,266 @@
+{
+  "success": true,
+  "message": "Test job status retrieved.",
+  "error": null,
+  "data": {
+    "job_id": "4c8a0b60ab2c40c293387dd526b5a72b",
+    "status": "failed",
+    "mode": "EditMode",
+    "started_unix_ms": 1795252495980,
+    "finished_unix_ms": 1795252506223,
+    "last_update_unix_ms": 1795252506223,
+    "progress": {
+      "completed": 24,
+      "total": 24,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": null,
+      "last_finished_test_full_name": "LinePreviewTests.SeededBoardSnapshotsPreserveOccupancyAndCleanUpHighlights",
+      "last_finished_unix_ms": 1795252506012,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "run_in_background": false,
+      "focus_nudge_attempts": null,
+      "focus_nudge_limit": null,
+      "focus_nudge_status": null,
+      "blocked_reason": null,
+      "failures_so_far": [
+        {
+          "full_name": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"Shapes\")",
+          "message": "System.InvalidOperationException : Spawn chose unknown rotation"
+        }
+      ],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "EditMode",
+      "summary": {
+        "total": 24,
+        "passed": 23,
+        "failed": 1,
+        "skipped": 0,
+        "durationSeconds": 3.8078009,
+        "resultState": "Failed(Child)"
+      },
+      "results": [
+        {
+          "name": "PlacementPreviewClearAndScoreRemainSynchronized",
+          "fullName": "BlockBlastRegressionTests.PlacementPreviewClearAndScoreRemainSynchronized",
+          "state": "Passed",
+          "durationSeconds": 0.1462111,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS (8 groups):\nvalid placement and persistent opaque sprite\ninvalid occupied/out-of-bounds/empty placements remain atomic\nrow preview, cached target and cleanup on target change\ninvalid and outside target cleanup\ncolumn preview and explicit cancellation cleanup\ncross-line union, unique cells and synchronized clear (scoring covered by ScoringChecks)\nmultiple-row preview and board disable cleanup\nasymmetric edge orientation and consecutive placements\r\n"
+        },
+        {
+          "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"SpriteSelection\")",
+          "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"SpriteSelection\")",
+          "state": "Passed",
+          "durationSeconds": 0.0075556,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: six configured sprites; null skipping; deterministic index selection; empty/null fallback\r\n"
+        },
+        {
+          "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"EffectPool\")",
+          "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"EffectPool\")",
+          "state": "Passed",
+          "durationSeconds": 0.0247846,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: prewarm, bounded expansion, cap, reuse, double return, snapshot position/sprite, inflate/burst completion, cleanup\r\n"
+        },
+        {
+          "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"ClearSnapshots\")",
+          "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"ClearSnapshots\")",
+          "state": "Passed",
+          "durationSeconds": 0.023675,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: unique cross snapshots, score-before-VFX, occupancy cleared before event, immediate re-placement, immutable old sprite\r\n"
+        },
+        {
+          "name": "AllTouchedLinesAreReturnedInAscendingOrderWithoutMutatingInputs",
+          "fullName": "CompletedLinePreviewTests.AllTouchedLinesAreReturnedInAscendingOrderWithoutMutatingInputs",
+          "state": "Passed",
+          "durationSeconds": 0.0246229,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EmptyVirtualBoardAndEmptyFootprintHaveNoCompletedLines",
+          "fullName": "CompletedLinePreviewTests.EmptyVirtualBoardAndEmptyFootprintHaveNoCompletedLines",
+          "state": "Passed",
+          "durationSeconds": 0.0029024,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "IncompleteTouchedLinesAreNotReported",
+          "fullName": "CompletedLinePreviewTests.IncompleteTouchedLinesAreNotReported",
+          "state": "Passed",
+          "durationSeconds": 0.0008272,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ResultsAreReadOnlyAndDoNotFollowInputMutation",
+          "fullName": "CompletedLinePreviewTests.ResultsAreReadOnlyAndDoNotFollowInputMutation",
+          "state": "Passed",
+          "durationSeconds": 0.0100599,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "CoreBehaviorRemainsEquivalent(\"Model\")",
+          "fullName": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"Model\")",
+          "state": "Passed",
+          "durationSeconds": 0.2194214,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: 27648 seeded board/shape/coordinate cases; valid/invalid atomicity, touched forecast, all-axis clear and clone independence\r\n"
+        },
+        {
+          "name": "CoreBehaviorRemainsEquivalent(\"Cell\")",
+          "fullName": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"Cell\")",
+          "state": "Passed",
+          "durationSeconds": 0.0250133,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: bound model ownership, unbound compatibility, preview/highlight non-mutation and sync\r\n"
+        },
+        {
+          "name": "CoreBehaviorRemainsEquivalent(\"Placement\")",
+          "fullName": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"Placement\")",
+          "state": "Passed",
+          "durationSeconds": 0.1350988,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: 492 actual GridBoard edge/corner/rotation previews; bound/unbound parity, placement and invalid overlap\r\n"
+        },
+        {
+          "name": "CoreBehaviorRemainsEquivalent(\"ClearAndEvents\")",
+          "fullName": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"ClearAndEvents\")",
+          "state": "Passed",
+          "durationSeconds": 0.0386331,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: cross/16-line clear, unique sorted snapshots, score-before-VFX event order, reuse, full-board availability and reset\r\n"
+        },
+        {
+          "name": "CoreBehaviorRemainsEquivalent(\"Shapes\")",
+          "fullName": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"Shapes\")",
+          "state": "Failed:Error",
+          "durationSeconds": 0.0245206,
+          "message": "System.InvalidOperationException : Spawn chose unknown rotation",
+          "stackTrace": "  at CoreGameplay06Tests.CoreBehaviorRemainsEquivalent (System.String check) [0x00032] in C:\\unity\\BlockBlast\\Assets\\_Project\\Tests\\Editor\\CoreGameplay06Tests.cs:23 \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <d49d4cb128564ee1b54a84338c98d353>:0 ",
+          "output": ""
+        },
+        {
+          "name": "CoreBehaviorRemainsEquivalent(\"Scores\")",
+          "fullName": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"Scores\")",
+          "state": "Passed",
+          "durationSeconds": 1.2161605,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: 11016 score/combo/grace/perfect-clear cases; invalid and modal-lock guards; real PlayerPrefs unchanged\r\n"
+        },
+        {
+          "name": "CoreBehaviorRemainsEquivalent(\"States\")",
+          "fullName": "CoreGameplay06Tests.CoreBehaviorRemainsEquivalent(\"States\")",
+          "state": "Passed",
+          "durationSeconds": 0.0195795,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: GameOver idempotence/lock, Continue model semantics, pause/resume and Replay model reset without changing saved BEST\r\n"
+        },
+        {
+          "name": "BoardModelFindsClearPriorityWithoutMutatingState",
+          "fullName": "GameplayUITests.BoardModelFindsClearPriorityWithoutMutatingState",
+          "state": "Passed",
+          "durationSeconds": 0.0014162,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: model valid/invalid, row/column/cross completion scoring, simulation immutability\r\n"
+        },
+        {
+          "name": "MissingFillSpriteDoesNotBreakGhostOrPlacement",
+          "fullName": "GameplayUITests.MissingFillSpriteDoesNotBreakGhostOrPlacement",
+          "state": "Passed",
+          "durationSeconds": 0.0746394,
+          "message": null,
+          "stackTrace": null,
+          "output": "PASS: null fill sprite, supplied/theme/no sprite fallback, valid/invalid preview, sizing, reuse, placement and reset\r\n"
+        },
+        {
+          "name": "CrossingLinesHighlightIntersectionOnce",
+          "fullName": "LinePreviewTests.CrossingLinesHighlightIntersectionOnce",
+          "state": "Passed",
+          "durationSeconds": 0.0436138,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EmptyFootprintDoesNotHighlightEvenOnFullBoard",
+          "fullName": "LinePreviewTests.EmptyFootprintDoesNotHighlightEvenOnFullBoard",
+          "state": "Passed",
+          "durationSeconds": 0.0203906,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ExistingFullLineNotTouchedByPieceIsNotPreviewed",
+          "fullName": "LinePreviewTests.ExistingFullLineNotTouchedByPieceIsNotPreviewed",
+          "state": "Passed",
+          "durationSeconds": 0.01916,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MissingCellHighlightsEntireTouchedAxis(False)",
+          "fullName": "LinePreviewTests.MissingCellHighlightsEntireTouchedAxis(False)",
+          "state": "Passed",
+          "durationSeconds": 0.0337309,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MissingCellHighlightsEntireTouchedAxis(True)",
+          "fullName": "LinePreviewTests.MissingCellHighlightsEntireTouchedAxis(True)",
+          "state": "Passed",
+          "durationSeconds": 0.0236207,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MultipleRowsAndColumnsHighlightTheirUnion",
+          "fullName": "LinePreviewTests.MultipleRowsAndColumnsHighlightTheirUnion",
+          "state": "Passed",
+          "durationSeconds": 0.0244784,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "SeededBoardSnapshotsPreserveOccupancyAndCleanUpHighlights",
+          "fullName": "LinePreviewTests.SeededBoardSnapshotsPreserveOccupancyAndCleanUpHighlights",
+          "state": "Passed",
+          "durationSeconds": 0.8648804,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "hint": null
+}

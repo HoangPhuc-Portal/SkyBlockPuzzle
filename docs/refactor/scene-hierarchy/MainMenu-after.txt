@@ -1,0 +1,98 @@
+SceneLighting
+SceneLighting/Main Camera
+SceneLighting/Directional Light
+Environment
+Environment/Background
+Environment/MainMenuEnvironment
+Canvas
+Canvas/ExtendedSky
+Canvas/MenuSafeArea
+Canvas/MenuSafeArea/ReferenceComposition
+Canvas/MenuSafeArea/ReferenceComposition/MainIslandAndSky
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/AmbientVFX
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/AmbientVFX/Cloud_0
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/AmbientVFX/Cloud_1
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/AmbientVFX/Cloud_2
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/AmbientVFX/Cloud_3
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/Logo_img
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_character
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon/DragonSheetArtwork
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/Play_btn
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_0
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_1
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_2
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_3
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_4
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_5
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_6
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_7
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_8
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_9
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_10
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_11
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_12
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_13
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_14
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_15
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_16
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Mote_17
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/ChimneySmoke_0
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/ChimneySmoke_1
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/ChimneySmoke_2
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Leaf_0
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Leaf_1
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/Leaf_2
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_0
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_1
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_2
+Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/MagicAndMist/WaterfallMist_3
+Canvas/MenuSafeArea/SettingsButton
+Canvas/MenuSafeArea/AdPrivacyOptions
+Canvas/MenuSafeArea/AdPrivacyOptions/Label
+Canvas/MenuSafeArea/AdPrivacyOptions/Label/TMP SubMeshUI [LiberationSans SDF Material + LiberationSans SDF Atlas]
+Canvas/MenuSettingsPopup
+Canvas/MenuSettingsPopup/Panel
+Canvas/MenuSettingsPopup/Panel/Background
+Canvas/MenuSettingsPopup/Panel/Music
+Canvas/MenuSettingsPopup/Panel/Music/MusicLabel
+Canvas/MenuSettingsPopup/Panel/Music/MusicVolume
+Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Track
+Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Fill Area
+Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Fill Area/Fill
+Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Handle Slide Area
+Canvas/MenuSettingsPopup/Panel/Music/MusicVolume/Handle Slide Area/Handle
+Canvas/MenuSettingsPopup/Panel/Music/Image
+Canvas/MenuSettingsPopup/Panel/Music/Image/Image
+Canvas/MenuSettingsPopup/Panel/SFX
+Canvas/MenuSettingsPopup/Panel/SFX/SFXLabel
+Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume
+Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Track
+Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Fill Area
+Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Fill Area/Fill
+Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Handle Slide Area
+Canvas/MenuSettingsPopup/Panel/SFX/SFXVolume/Handle Slide Area/Handle
+Canvas/MenuSettingsPopup/Panel/SFX/Image (1)
+Canvas/MenuSettingsPopup/Panel/SFX/Image (1)/Image
+Canvas/MenuSettingsPopup/Panel/Haptic
+Canvas/MenuSettingsPopup/Panel/Haptic/Box
+Canvas/MenuSettingsPopup/Panel/Haptic/Box/Check
+Canvas/MenuSettingsPopup/Panel/Haptic/Label
+Canvas/MenuSettingsPopup/Panel/Haptic/Image (2)
+Canvas/MenuSettingsPopup/Panel/Haptic/Image (2)/Image
+Canvas/MenuSettingsPopup/Panel/Close
+Canvas/DepartureFade
+Canvas/LoadingPanel
+Canvas/LoadingPanel/LoadingTitle
+Canvas/LoadingPanel/ProgressBar
+Canvas/LoadingPanel/ProgressBar/Fill Area
+Canvas/LoadingPanel/ProgressBar/Fill Area/Fill
+Canvas/LoadingPanel/Percentage
+EventSystem
+AdsManager
+AudioManager
+AudioManager/SFX
+AudioManager/BGM

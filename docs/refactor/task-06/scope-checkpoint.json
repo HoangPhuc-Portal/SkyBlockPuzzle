@@ -1,0 +1,23 @@
+{
+  "changed": [
+    "Assets/_Project/Editor/BlockInteractionChecks.cs",
+    "Assets/_Project/Editor/MobileDragPlayChecks.cs",
+    "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+    "Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs",
+    "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs",
+    "Assets/_Project/Scripts/Core/Managers/GameManager.cs"
+  ],
+  "taskAdded": [
+    "Assets/_Project/Editor/CoreGameplay06Checks.cs",
+    "Assets/_Project/Editor/CoreGameplay06Checks.cs.meta",
+    "Assets/_Project/Scripts/Core/Managers/PlacementScore.cs",
+    "Assets/_Project/Scripts/Core/Managers/PlacementScore.cs.meta",
+    "Assets/_Project/Tests/Editor/CoreGameplay06Tests.cs",
+    "Assets/_Project/Tests/Editor/CoreGameplay06Tests.cs.meta"
+  ],
+  "externalAdded": [
+    "Assets/_Project/_Assets/SkyIslandMainMenu/giao dien moi.png",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/giao dien moi.png.meta"
+  ]
+}

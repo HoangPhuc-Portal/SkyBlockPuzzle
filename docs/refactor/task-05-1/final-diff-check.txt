@@ -1,0 +1,11 @@
+PASS
+warning: in the working copy of 'Assets/_Project/Editor/BubblePopRegressionChecks.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Editor/UIArtVariants.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Scripts/Data/BlockSpriteSet.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Scripts/UI/Haptics.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Scripts/UI/SafeArea.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Scripts/UI/UITween.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Tests/Editor/GameOverTests.cs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Assets/_Project/Tests/Editor/GameplayUITests.cs', LF will be replaced by CRLF the next time Git touches it

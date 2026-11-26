@@ -1,0 +1,2574 @@
+--- Assets/_Project/Editor/PrefabContractValidator.cs (task baseline)
++++ Assets/_Project/Editor/PrefabContractValidator.cs
+@@ -12,18 +12,30 @@
+ public static class PrefabContractValidator
+ {
+     public const string ReportFolder = "docs/refactor/prefab-system/";
+-    static readonly string[] ProtectedNames = {
+-        "SkyIslandSetting", "SkyIslandMainMenu", "SkyIslandLoading",
+-        "SkyIslandGameplay", "SkyIslandGameover", "SkyIsland"
++    static readonly string[] ProtectedNames =
++    {
++        "SkyIslandSetting",
++        "SkyIslandMainMenu",
++        "SkyIslandLoading",
++        "SkyIslandGameplay",
++        "SkyIslandGameover",
++        "SkyIsland"
+     };
+-    public static bool IsProtected(string path) => ProtectedNames.Any(n =>
+-        path == "Assets/_Project/_Assets/" + n || path.StartsWith("Assets/_Project/_Assets/" + n + "/", StringComparison.Ordinal));
+-    static UnityEngine.Object Reference(Component owner, string field)
+-        => new SerializedObject(owner).FindProperty(field)?.objectReferenceValue;
++
++    public static bool IsProtected(string path) =>
++        ProtectedNames.Any(n => path == "Assets/_Project/_Assets/" + n ||
++        path.StartsWith("Assets/_Project/_Assets/" + n + "/", StringComparison.Ordinal));
++
++    static UnityEngine.Object Reference(Component owner, string field) => new SerializedObject(owner).FindProperty(field)?.objectReferenceValue;
++
+     static void Required(Component owner, string field, string node, List<string> issues)
+     {
+-        if (Reference(owner, field) == null) issues.Add(node + ": required " + owner.GetType().Name + "." + field + " is missing");
+-    }
++        if (Reference(owner, field) == null)
++        {
++            issues.Add(node + ": required " + owner.GetType().Name + "." + field + " is missing");
++        }
++    }
++
+     public static string[] Inspect(GameObject root)
+     {
+         var issues = new List<string>();
+@@ -31,112 +43,276 @@
+         {
+             string node = AnimationUtility.CalculateTransformPath(tr, root.transform);
+             var components = tr.GetComponents<Component>();
+-            if (components.Any(c => c == null)) issues.Add(node + ": Missing Script");
++            if (components.Any(c => c == null))
++            {
++                issues.Add(node + ": Missing Script");
++            }
++
+             foreach (var group in components.Where(c => c != null).GroupBy(c => c.GetType()).Where(g => g.Count() > 1))
++            {
+                 issues.Add(node + ": review duplicate " + group.Key.Name + " x" + group.Count());
++            }
++
+             foreach (var component in components.Where(c => c != null))
+             {
+                 var so = new SerializedObject(component);
+                 var it = so.GetIterator();
+                 while (it.Next(true))
+                 {
+-                    if (it.propertyType == SerializedPropertyType.ObjectReference && it.objectReferenceValue == null && it.objectReferenceInstanceIDValue != 0)
++                    if (it.propertyType == SerializedPropertyType.ObjectReference && it.objectReferenceValue == null &&
++                        it.objectReferenceInstanceIDValue != 0)
++                    {
+                         issues.Add(node + ": broken reference " + component.GetType().Name + "." + it.propertyPath);
+-                    if (it.propertyType == SerializedPropertyType.String && it.propertyPath.EndsWith(".m_MethodName", StringComparison.Ordinal) && !string.IsNullOrEmpty(it.stringValue))
++                    }
++
++                    if (it.propertyType == SerializedPropertyType.String && it.propertyPath.EndsWith(".m_MethodName", StringComparison.Ordinal) &&
++                        !string.IsNullOrEmpty(it.stringValue))
+                     {
+                         string call = it.propertyPath.Substring(0, it.propertyPath.Length - ".m_MethodName".Length);
+                         var target = so.FindProperty(call + ".m_Target")?.objectReferenceValue;
+-                        if (target == null) issues.Add(node + ": UnityEvent target missing at " + call);
++                        if (target == null)
++                        {
++                            issues.Add(node + ": UnityEvent target missing at " + call);
++                        }
+                         else if (!target.GetType().GetMethods(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).Any(m => m.Name == it.stringValue))
++                        {
+                             issues.Add(node + ": UnityEvent method not found " + it.stringValue);
+-                    }
+-                }
++                        }
++                    }
++                }
++
+                 var cell = component as GridCell;
+                 if (cell != null)
+                 {
+-                    foreach (var field in new[] { "cellBackgroundRenderer", "fillVisual", "fillRenderer", "highlightGlowVisual" }) Required(cell, field, node, issues);
++                    foreach (var field in new[]
++                    {
++                        "cellBackgroundRenderer",
++                        "fillVisual",
++                        "fillRenderer",
++                        "highlightGlowVisual"
++                    }
++
++                    )
++                    {
++                        Required(cell, field, node, issues);
++                    }
++
+                     var fill = Reference(cell, "fillVisual") as GameObject;
+                     var renderer = Reference(cell, "fillRenderer") as Renderer;
+-                    if (fill != null && renderer != null && renderer.gameObject != fill) issues.Add(node + ": fillVisual/fillRenderer mismatch");
+-                }
++                    if (fill != null && renderer != null && renderer.gameObject != fill)
++                    {
++                        issues.Add(node + ": fillVisual/fillRenderer mismatch");
++                    }
++                }
++
+                 var piece = component as DraggableShape;
+                 if (piece != null)
+                 {
+                     Required(piece, "blockTilePrefab", node, issues);
+                     var tile = Reference(piece, "blockTilePrefab") as GameObject;
+-                    if (tile != null && tile.GetComponent<Image>() == null) issues.Add(node + ": UI tile requires Image");
+-                    if (piece.GetComponent<RectTransform>() == null || piece.GetComponent<CanvasGroup>() == null) issues.Add(node + ": draggable requires RectTransform and CanvasGroup");
+-                }
++                    if (tile != null && tile.GetComponent<Image>() == null)
++                    {
++                        issues.Add(node + ": UI tile requires Image");
++                    }
++
++                    if (piece.GetComponent<RectTransform>() == null || piece.GetComponent<CanvasGroup>() == null)
++                    {
++                        issues.Add(node + ": draggable requires RectTransform and CanvasGroup");
++                    }
++                }
++
+                 var effect = component as BlockBlast.Effects.BubblePopEffect;
+-                if (effect != null && !effect.IsConfigured) issues.Add(node + ": incomplete bubble effect renderers");
++                if (effect != null && !effect.IsConfigured)
++                {
++                    issues.Add(node + ": incomplete bubble effect renderers");
++                }
++
+                 var audio = component as BlockBlast.Managers.AudioManager;
+                 if (audio != null)
+-                    foreach (var field in new[] { "sfxSource", "bgmSource", "blockPlaceClip", "lineClearClip", "gameOverClip", "buttonClip", "dragClip" }) Required(audio, field, node, issues);
++                {
++                    foreach (var field in new[]
++                    {
++                        "sfxSource",
++                        "bgmSource",
++                        "blockPlaceClip",
++                        "lineClearClip",
++                        "gameOverClip",
++                        "buttonClip",
++                        "dragClip"
++                    }
++
++                    )
++                    {
++                        Required(audio, field, node, issues);
++                    }
++                }
++
+                 var rewards = component as BlockBlast.UI.RewardedGameplay;
+                 if (rewards != null)
+-                    foreach (var field in new[] { "provider", "continueButton", "gameOver", "settings", "reviveStatus" }) Required(rewards, field, node, issues);
++                {
++                    foreach (var field in new[]
++                    {
++                        "provider",
++                        "continueButton",
++                        "gameOver",
++                        "settings",
++                        "reviveStatus"
++                    }
++
++                    )
++                    {
++                        Required(rewards, field, node, issues);
++                    }
++                }
++
+                 var board = component as GridBoard;
+-                if (board != null) Required(board, "cellPrefab", node, issues);
++                if (board != null)
++                {
++                    Required(board, "cellPrefab", node, issues);
++                }
++
+                 var tray = component as TrayManager;
+                 if (tray != null)
+                 {
+                     Required(tray, "shapePrefab", node, issues);
+                     var data = new SerializedObject(tray);
+                     var slots = data.FindProperty("slots");
+-                    if (slots == null || slots.arraySize != 3) issues.Add(node + ": tray must have three slots");
+-                    else for (int i = 0; i < slots.arraySize; i++)
+-                        if (slots.GetArrayElementAtIndex(i).objectReferenceValue == null) issues.Add(node + ": missing tray slot " + i);
++                    if (slots == null || slots.arraySize != 3)
++                    {
++                        issues.Add(node + ": tray must have three slots");
++                    }
++                    else
++                    {
++                        for (int i = 0; i < slots.arraySize; i++)
++                        {
++                            if (slots.GetArrayElementAtIndex(i).objectReferenceValue == null)
++                            {
++                                issues.Add(node + ": missing tray slot " + i);
++                            }
++                        }
++                    }
++
+                     var shapes = data.FindProperty("availableShapes");
+-                    if (shapes == null || shapes.arraySize == 0) issues.Add(node + ": empty Available Shapes");
+-                    else for (int i = 0; i < shapes.arraySize; i++)
+-                        if (shapes.GetArrayElementAtIndex(i).objectReferenceValue == null) issues.Add(node + ": missing ShapeData " + i);
+-                }
++                    if (shapes == null || shapes.arraySize == 0)
++                    {
++                        issues.Add(node + ": empty Available Shapes");
++                    }
++                    else
++                    {
++                        for (int i = 0; i < shapes.arraySize; i++)
++                        {
++                            if (shapes.GetArrayElementAtIndex(i).objectReferenceValue == null)
++                            {
++                                issues.Add(node + ": missing ShapeData " + i);
++                            }
++                        }
++                    }
++                }
++
+                 var settings = component as BlockBlast.UI.SettingsPanel;
+                 if (settings != null)
+-                    foreach (var field in new[] { "popup", "music", "sfx", "haptic", "open", "close" }) Required(settings, field, node, issues);
++                {
++                    foreach (var field in new[]
++                    {
++                        "popup",
++                        "music",
++                        "sfx",
++                        "haptic",
++                        "open",
++                        "close"
++                    }
++
++                    )
++                    {
++                        Required(settings, field, node, issues);
++                    }
++                }
++
+                 var loader = component as BlockBlast.UI.PlaySceneLoader;
+                 if (loader != null)
+-                    foreach (var field in new[] { "playButton", "loadingPanel", "progressBar", "percentage" }) Required(loader, field, node, issues);
+-            }
+-        }
++                {
++                    foreach (var field in new[]
++                    {
++                        "playButton",
++                        "loadingPanel",
++                        "progressBar",
++                        "percentage"
++                    }
++
++                    )
++                    {
++                        Required(loader, field, node, issues);
++                    }
++                }
++            }
++        }
++
+         return issues.ToArray();
+     }
++
+     [MenuItem("Block Blast/Prefabs/Validate open scene contracts")]
+     public static void RunScene()
+     {
+         var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+         var issues = scene.GetRootGameObjects().SelectMany(r => Inspect(r).Select(i => r.name + "/" + i)).ToArray();
+         Directory.CreateDirectory(ReportFolder);
+-        File.WriteAllText(ReportFolder + scene.name + "-contracts.json", Newtonsoft.Json.JsonConvert.SerializeObject(new { scene = scene.path, issues }, Newtonsoft.Json.Formatting.Indented));
++        File.WriteAllText(ReportFolder + scene.name + "-contracts.json", Newtonsoft.Json.JsonConvert.SerializeObject(new
++        {
++            scene = scene.path,
++            issues
++        }, Newtonsoft.Json.Formatting.Indented));
+         Debug.Log(scene.name + ": " + issues.Length + " prefab/component contract issues. See " + ReportFolder);
+     }
++
+     [MenuItem("Block Blast/Prefabs/Validate project prefab contracts")]
+     public static void Run()
+     {
+-        if (EditorApplication.isPlaying) throw new InvalidOperationException("Run in Edit Mode.");
+-        var reports = AssetDatabase.FindAssets("t:Prefab", new[] { "Assets/_Project" }).Select(AssetDatabase.GUIDToAssetPath).OrderBy(p => p).Select(path => new {
+-            path, protectedAsset = IsProtected(path),
+-            issues = Inspect(AssetDatabase.LoadAssetAtPath<GameObject>(path))
+-        }).ToArray();
++        if (EditorApplication.isPlaying)
++        {
++            throw new InvalidOperationException("Run in Edit Mode.");
++        }
++
++        var reports = AssetDatabase.FindAssets("t:Prefab", new[] { "Assets/_Project" }).Select(AssetDatabase.GUIDToAssetPath).OrderBy(p => p).Select(path => new { path, protectedAsset = IsProtected(path), issues = Inspect(AssetDatabase.LoadAssetAtPath<GameObject>(path)) }).ToArray();
+         Directory.CreateDirectory(ReportFolder);
+-        File.WriteAllText(ReportFolder + "contract-validation.json", Newtonsoft.Json.JsonConvert.SerializeObject(reports, Newtonsoft.Json.Formatting.Indented));
+-        Debug.Log("Prefab contracts: " + reports.Length + " checked, " + reports.Sum(r => r.issues.Length) + " issues for review; report: " + ReportFolder + "contract-validation.json");
+-    }
++        File.WriteAllText(
++            ReportFolder + "contract-validation.json",
++            Newtonsoft.Json.JsonConvert.SerializeObject(reports, Newtonsoft.Json.Formatting.Indented));
++        Debug.Log("Prefab contracts: " + reports.Length + " checked, " + reports.Sum(r => r.issues.Length) +
++            " issues for review; report: " +
++            ReportFolder +
++            "contract-validation.json");
++    }
++
+     [MenuItem("Block Blast/Prefabs/Normalize audited references")]
+     public static void NormalizeAuditedReferences()
+     {
+-        if (EditorApplication.isPlaying) throw new InvalidOperationException("Edit Mode required.");
++        if (EditorApplication.isPlaying)
++        {
++            throw new InvalidOperationException("Edit Mode required.");
++        }
++
+         var changes = new List<string>();
+-        foreach (string path in new[] {
++        foreach (string path in new[]
++        {
+             "Assets/_Project/Prefabs/UI/BlockTileUI.prefab",
+             "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+             "Assets/_Project/Prefabs/Shapes/GridCell.prefab"
+-        })
+-        {
+-            if (IsProtected(path)) throw new InvalidOperationException("Protected prefab");
++        }
++
++        )
++        {
++            if (IsProtected(path))
++            {
++                throw new InvalidOperationException("Protected prefab");
++            }
++
+             Directory.CreateDirectory("Temp/PrefabRefactor");
+             string backup = "Temp/PrefabRefactor/" + Path.GetFileName(path);
+-            if (!File.Exists(backup)) File.Copy(path, backup);
++            if (!File.Exists(backup))
++            {
++                File.Copy(path, backup);
++            }
++
+             var root = PrefabUtility.LoadPrefabContents(path);
+             try
+             {
+@@ -144,31 +320,49 @@
+                 var image = root.GetComponent<Image>();
+                 if (image != null)
+                 {
+-                    var so = new SerializedObject(image); var material = so.FindProperty("m_Material");
++                    var so = new SerializedObject(image);
++                    var material = so.FindProperty("m_Material");
+                     if (material.objectReferenceValue == null && material.objectReferenceInstanceIDValue != 0)
+                     {
+                         var effective = image.material;
+                         material.objectReferenceValue = null;
+                         so.ApplyModifiedPropertiesWithoutUndo();
+-                        if (image.material != effective) throw new InvalidOperationException("Effective material changed");
+-                        changes.Add(path + ": cleared broken custom material; effective default material unchanged"); changed = true;
+-                    }
+-                }
++                        if (image.material != effective)
++                        {
++                            throw new InvalidOperationException("Effective material changed");
++                        }
++
++                        changes.Add(path + ": cleared broken custom material; effective default material unchanged");
++                        changed = true;
++                    }
++                }
++
+                 var view = root.GetComponent<BlockBlast.UI.CellView>();
+                 if (view != null)
+                 {
+-                    var so = new SerializedObject(view); var field = so.FindProperty("background");
++                    var so = new SerializedObject(view);
++                    var field = so.FindProperty("background");
+                     var renderer = root.GetComponent<SpriteRenderer>();
+                     if (field.objectReferenceValue == null && renderer != null)
+                     {
+-                        field.objectReferenceValue = renderer; so.ApplyModifiedPropertiesWithoutUndo();
+-                        changes.Add(path + ": CellView.background explicitly assigned to existing root SpriteRenderer (same Configure fallback)"); changed = true;
+-                    }
+-                }
+-                if (changed) PrefabUtility.SaveAsPrefabAsset(root, path);
+-            }
+-            finally { PrefabUtility.UnloadPrefabContents(root); }
+-        }
++                        field.objectReferenceValue = renderer;
++                        so.ApplyModifiedPropertiesWithoutUndo();
++                        changes.Add(path + ": CellView.background explicitly assigned to existing root SpriteRenderer (same Configure fallback)");
++                        changed = true;
++                    }
++                }
++
++                if (changed)
++                {
++                    PrefabUtility.SaveAsPrefabAsset(root, path);
++                }
++            }
++            finally
++            {
++                PrefabUtility.UnloadPrefabContents(root);
++            }
++        }
++
+         Directory.CreateDirectory(ReportFolder);
+         File.WriteAllLines(ReportFolder + "changes.txt", changes);
+         Run();
+--- Assets/_Project/Editor/ReferenceGameplayArt.cs (task baseline)
++++ Assets/_Project/Editor/ReferenceGameplayArt.cs
+@@ -1,102 +1,227 @@
+-
+ using System;
+ using System.IO;
+ using UnityEditor;
+ using UnityEngine;
++
+ public static class ReferenceGameplayArt
+ {
+-    public const string Folder="Assets/_Project/UI/ReferenceArt";
++    public const string Folder = "Assets/_Project/UI/ReferenceArt";
+     private static Texture2D source;
+-    private static Texture2D Crop(int x,int top,int w,int h)
+-    {
+-        var tex=new Texture2D(w,h,TextureFormat.RGBA32,false);
+-        var pixels=source.GetPixels(x,source.height-top-h,w,h);
+-        for(int i=0;i<pixels.Length;i++)if(pixels[i].a<.06f)pixels[i]=Color.clear;
+-        tex.SetPixels(pixels);tex.Apply();return tex;
+-    }
+-    private static void Clear(Texture2D tex,int x,int top,int w,int h)
+-    {
+-        for(int y=0;y<h;y++)for(int col=0;col<w;col++)
+-            if(x+col<tex.width&&top+y<tex.height)
+-                tex.SetPixel(x+col,tex.height-top-y-1,Color.clear);
++
++    private static Texture2D Crop(int x, int top, int w, int h)
++    {
++        var tex = new Texture2D(w, h, TextureFormat.RGBA32, false);
++        var pixels = source.GetPixels(x, source.height - top - h, w, h);
++        for (int i = 0; i < pixels.Length; i++)
++        {
++            if (pixels[i].a < .06f)
++            {
++                pixels[i] = Color.clear;
++            }
++        }
++
++        tex.SetPixels(pixels);
+         tex.Apply();
+-    }
+-    private static void Wood(Texture2D tex,int x,int top,int w,int h)
+-    {
+-        for(int y=0;y<h;y++)for(int col=0;col<w;col++){
+-            float dx=Mathf.Max(6-col,0,col-(w-7)),dy=Mathf.Max(6-y,0,y-(h-7));
+-            if(dx*dx+dy*dy>36)continue;
+-            float grain=Mathf.PerlinNoise(col*.07f,y*.3f)*.055f;
+-            tex.SetPixel(x+col,tex.height-top-y-1,new Color(.19f+grain,.14f+grain*.6f,.13f+grain*.5f,1));}
++        return tex;
++    }
++
++    private static void Clear(Texture2D tex, int x, int top, int w, int h)
++    {
++        for (int y = 0; y < h; y++)
++        {
++            for (int col = 0; col < w; col++)
++            {
++                if (x + col < tex.width && top + y < tex.height)
++                {
++                    tex.SetPixel(x + col, tex.height - top - y - 1, Color.clear);
++                }
++            }
++        }
++
+         tex.Apply();
+     }
+-    private static void Save(Texture2D tex,string name,Vector4 border)
+-    {
+-        string path=Folder+"/"+name+".png";File.WriteAllBytes(path,tex.EncodeToPNG());
+-        UnityEngine.Object.DestroyImmediate(tex);AssetDatabase.ImportAsset(path);
+-        var importer=(TextureImporter)AssetImporter.GetAtPath(path);
+-        importer.textureType=TextureImporterType.Sprite;importer.spriteImportMode=SpriteImportMode.Single;
+-        importer.spritePixelsPerUnit=100;importer.alphaIsTransparency=true;
+-        importer.mipmapEnabled=false;importer.filterMode=FilterMode.Bilinear;
+-        importer.textureCompression=TextureImporterCompression.Uncompressed;importer.spriteBorder=border;
+-        var settings=new TextureImporterSettings();importer.ReadTextureSettings(settings);
+-        settings.spriteMeshType=SpriteMeshType.FullRect;importer.SetTextureSettings(settings);importer.SaveAndReimport();
+-    }
++
++    private static void Wood(Texture2D tex, int x, int top, int w, int h)
++    {
++        for (int y = 0; y < h; y++)
++        {
++            for (int col = 0; col < w; col++)
++            {
++                float dx = Mathf.Max(6 - col, 0, col - (w - 7)), dy = Mathf.Max(6 - y, 0, y - (h - 7));
++                if (dx * dx + dy * dy > 36)
++                {
++                    continue;
++                }
++
++                float grain = Mathf.PerlinNoise(col * .07f, y * .3f) * .055f;
++                tex.SetPixel(x + col, tex.height - top - y - 1, new Color(.19f + grain, .14f + grain * .6f, .13f + grain * .5f, 1));
++            }
++        }
++
++        tex.Apply();
++    }
++
++    private static void Save(Texture2D tex, string name, Vector4 border)
++    {
++        string path = Folder + "/" + name + ".png";
++        File.WriteAllBytes(path, tex.EncodeToPNG());
++        UnityEngine.Object.DestroyImmediate(tex);
++        AssetDatabase.ImportAsset(path);
++        var importer = (TextureImporter)AssetImporter.GetAtPath(path);
++        importer.textureType = TextureImporterType.Sprite;
++        importer.spriteImportMode = SpriteImportMode.Single;
++        importer.spritePixelsPerUnit = 100;
++        importer.alphaIsTransparency = true;
++        importer.mipmapEnabled = false;
++        importer.filterMode = FilterMode.Bilinear;
++        importer.textureCompression = TextureImporterCompression.Uncompressed;
++        importer.spriteBorder = border;
++        var settings = new TextureImporterSettings();
++        importer.ReadTextureSettings(settings);
++        settings.spriteMeshType = SpriteMeshType.FullRect;
++        importer.SetTextureSettings(settings);
++        importer.SaveAndReimport();
++    }
++
+     [MenuItem("Block Blast/UI/Extract Reference Gameplay Art")]
+     public static void Generate()
+     {
+         Directory.CreateDirectory(Folder);
+-        source=new Texture2D(2,2);source.LoadImage(File.ReadAllBytes("Assets/_Project/sprite/Bộ giao diện game xếp khối .png"));
+-        try{
+-            Save(Crop(12,56,120,281),"BackgroundCliffs",Vector4.zero);
+-            var hud=Crop(17,376,432,97);
+-            Wood(hud,94,35,62,34);Wood(hud,180,35,117,34);
+-            Save(hud,"HUDWood",Vector4.zero);
+-            Save(Crop(329,395,47,57),"SettingsButton",Vector4.zero);
+-            var board=Crop(429,653,292,260);
+-            Clear(board,32,27,234,191);
+-            Save(board,"BoardStone",new Vector4(36,46,36,36));
+-            Save(Crop(719,665,77,78),"CellBlue",new Vector4(18,18,18,18));
+-            var tray=Crop(826,697,286,186);
+-            Wood(tray,24,54,69,95);Wood(tray,104,54,77,95);Wood(tray,188,54,76,95);
+-            Save(tray,"TrayWood",Vector4.zero);
+-            var crown=Crop(631,50,46,46);Clear(crown,0,32,46,14);
+-            Save(crown,"Crown",Vector4.zero);
+-            var crest=Crop(935,697,65,48);Clear(crest,0,43,65,5);
+-            Clear(crest,0,31,10,12);Clear(crest,55,31,10,12);
+-            for(int y=0;y<crest.height;y++)for(int x=0;x<crest.width;x++)
+-                if(Mathf.Abs((x-24)/24f)+Mathf.Abs((y-16)/17f)>1.08f)
+-                    crest.SetPixel(x,crest.height-y-1,Color.clear);
++        source = new Texture2D(2, 2);
++        source.LoadImage(File.ReadAllBytes("Assets/_Project/sprite/Bộ giao diện game xếp khối .png"));
++        try
++        {
++            Save(Crop(12, 56, 120, 281), "BackgroundCliffs", Vector4.zero);
++            var hud = Crop(17, 376, 432, 97);
++            Wood(hud, 94, 35, 62, 34);
++            Wood(hud, 180, 35, 117, 34);
++            Save(hud, "HUDWood", Vector4.zero);
++            Save(Crop(329, 395, 47, 57), "SettingsButton", Vector4.zero);
++            var board = Crop(429, 653, 292, 260);
++            Clear(board, 32, 27, 234, 191);
++            Save(board, "BoardStone", new Vector4(36, 46, 36, 36));
++            Save(Crop(719, 665, 77, 78), "CellBlue", new Vector4(18, 18, 18, 18));
++            var tray = Crop(826, 697, 286, 186);
++            Wood(tray, 24, 54, 69, 95);
++            Wood(tray, 104, 54, 77, 95);
++            Wood(tray, 188, 54, 76, 95);
++            Save(tray, "TrayWood", Vector4.zero);
++            var crown = Crop(631, 50, 46, 46);
++            Clear(crown, 0, 32, 46, 14);
++            Save(crown, "Crown", Vector4.zero);
++            var crest = Crop(935, 697, 65, 48);
++            Clear(crest, 0, 43, 65, 5);
++            Clear(crest, 0, 31, 10, 12);
++            Clear(crest, 55, 31, 10, 12);
++            for (int y = 0; y < crest.height; y++)
++            {
++                for (int x = 0; x < crest.width; x++)
++                {
++                    if (Mathf.Abs((x - 24) / 24f) + Mathf.Abs((y - 16) / 17f) > 1.08f)
++                    {
++                        crest.SetPixel(x, crest.height - y - 1, Color.clear);
++                    }
++                }
++            }
++
+             crest.Apply();
+-            Save(crest,"BoardCrest",Vector4.zero);
+-            int[] xs={1132,1210,1285,1361,1438};
+-            string[] names={"Red","Orange","Yellow","Green","Blue"};
+-            for(int i=0;i<xs.Length;i++)Save(Crop(xs[i],391,75,77),"Block"+names[i],Vector4.zero);
+-            Save(Crop(1132,481,75,78),"BlockCyan",Vector4.zero);
+-            Save(Crop(1210,481,75,78),"BlockPink",Vector4.zero);
+-            Save(Crop(1285,481,75,78),"BlockWhite",Vector4.zero);
+-        }finally{UnityEngine.Object.DestroyImmediate(source);source=null;}
++            Save(crest, "BoardCrest", Vector4.zero);
++            int[] xs =
++            {
++                1132,
++                1210,
++                1285,
++                1361,
++                1438
++            };
++            string[] names =
++            {
++                "Red",
++                "Orange",
++                "Yellow",
++                "Green",
++                "Blue"
++            };
++            for (int i = 0; i < xs.Length; i++)
++            {
++                Save(Crop(xs[i], 391, 75, 77), "Block" + names[i], Vector4.zero);
++            }
++
++            Save(Crop(1132, 481, 75, 78), "BlockCyan", Vector4.zero);
++            Save(Crop(1210, 481, 75, 78), "BlockPink", Vector4.zero);
++            Save(Crop(1285, 481, 75, 78), "BlockWhite", Vector4.zero);
++        }
++        finally
++        {
++            UnityEngine.Object.DestroyImmediate(source);
++            source = null;
++        }
++
+         Variants();
+         AssetDatabase.Refresh();
+     }
++
+     private static void Variants()
+     {
+-        var purple=new Texture2D(2,2);
+-        purple.LoadImage(File.ReadAllBytes(Folder+"/BlockPink.png"));
+-        var pixels=purple.GetPixels();
+-        for(int i=0;i<pixels.Length;i++){
+-            float h,s,v;Color.RGBToHSV(pixels[i],out h,out s,out v);
+-            if(s>.15f){var c=Color.HSVToRGB(.76f,s,v);c.a=pixels[i].a;pixels[i]=c;}
+-        }
+-        purple.SetPixels(pixels);purple.Apply();Save(purple,"BlockPurple",Vector4.zero);
+-        foreach(string name in new[]{"Blue","Yellow","Red","Green","Cyan","Purple","Orange","Pink","White"})
+-        foreach(string state in new[]{"Highlighted","Disabled"}){
+-            var tex=new Texture2D(2,2);tex.LoadImage(File.ReadAllBytes(Folder+"/Block"+name+".png"));
+-            var colors=tex.GetPixels();
+-            for(int i=0;i<colors.Length;i++){float alpha=colors[i].a;var c=colors[i];
+-                c=state=="Highlighted"?Color.Lerp(c,Color.white,.18f):Color.Lerp(c,new Color(c.grayscale,c.grayscale,c.grayscale),.65f)*.65f;
+-                c.a=alpha;colors[i]=c;}
+-            tex.SetPixels(colors);tex.Apply();Save(tex,"Block"+name+state,Vector4.zero);
++        var purple = new Texture2D(2, 2);
++        purple.LoadImage(File.ReadAllBytes(Folder + "/BlockPink.png"));
++        var pixels = purple.GetPixels();
++        for (int i = 0; i < pixels.Length; i++)
++        {
++            float h, s, v;
++            Color.RGBToHSV(pixels[i], out h, out s, out v);
++            if (s > .15f)
++            {
++                var c = Color.HSVToRGB(.76f, s, v);
++                c.a = pixels[i].a;
++                pixels[i] = c;
++            }
++        }
++
++        purple.SetPixels(pixels);
++        purple.Apply();
++        Save(purple, "BlockPurple", Vector4.zero);
++        foreach (string name in new[]
++        {
++            "Blue",
++            "Yellow",
++            "Red",
++            "Green",
++            "Cyan",
++            "Purple",
++            "Orange",
++            "Pink",
++            "White"
++        }
++
++        )
++        {
++            foreach (string state in new[]
++            {
++                "Highlighted",
++                "Disabled"
++            }
++
++            )
++            {
++                var tex = new Texture2D(2, 2);
++                tex.LoadImage(File.ReadAllBytes(Folder + "/Block" + name + ".png"));
++                var colors = tex.GetPixels();
++                for (int i = 0; i < colors.Length; i++)
++                {
++                    float alpha = colors[i].a;
++                    var c = colors[i];
++                    c = state == "Highlighted" ?
++                        Color.Lerp(c, Color.white, .18f) :
++                        Color.Lerp(c, new Color(c.grayscale, c.grayscale, c.grayscale), .65f) * .65f;
++                    c.a = alpha;
++                    colors[i] = c;
++                }
++
++                tex.SetPixels(colors);
++                tex.Apply();
++                Save(tex, "Block" + name + state, Vector4.zero);
++            }
+         }
+     }
+ }
+--- Assets/_Project/Editor/ReferenceGameplayInstaller.cs (task baseline)
++++ Assets/_Project/Editor/ReferenceGameplayInstaller.cs
+@@ -1,4 +1,3 @@
+-
+ using System;
+ using System.Linq;
+ using UnityEditor;
+@@ -14,93 +13,262 @@
+ 
+ public static class ReferenceGameplayInstaller
+ {
+-    private static Sprite Art(string name) => AssetDatabase.LoadAssetAtPath<Sprite>(ReferenceGameplayArt.Folder+"/"+name+".png");
+-    private static void Set(UnityEngine.Object obj,string field,UnityEngine.Object value)
+-    {var so=new SerializedObject(obj);so.FindProperty(field).objectReferenceValue=value;so.ApplyModifiedPropertiesWithoutUndo();}
+-    private static void Rect(Transform transform,Vector2 min,Vector2 max)
+-    {var r=(RectTransform)transform;r.anchorMin=min;r.anchorMax=max;r.offsetMin=r.offsetMax=Vector2.zero;r.localScale=Vector3.one;}
+-    private static RectTransform Node(string name,Transform parent)
+-    {var found=parent.Find(name);if(found!=null)return(RectTransform)found;var go=new GameObject(name,typeof(RectTransform));go.transform.SetParent(parent,false);Rect(go.transform,Vector2.zero,Vector2.one);return(RectTransform)go.transform;}
+-    private static void Text(TextMeshProUGUI text,float size)
+-    {text.fontSize=size;text.fontSizeMax=size;text.fontSizeMin=size*.65f;text.enableAutoSizing=true;text.fontStyle=FontStyles.Bold;text.color=Color.white;text.outlineWidth=.06f;}
+-    private static void SkinButton(Transform button,string art,Vector2 min,Vector2 max)
+-    {
+-        Rect(button,min,max);
+-        foreach(Transform child in button)child.gameObject.SetActive(false);
+-        var image=button.GetComponent<Image>();image.enabled=true;image.sprite=Art(art);image.type=Image.Type.Simple;image.color=Color.white;image.preserveAspect=false;
+-        button.GetComponent<Button>().targetGraphic=image;
+-    }
++    private static Sprite Art(string name) => AssetDatabase.LoadAssetAtPath<Sprite>(ReferenceGameplayArt.Folder + "/" + name + ".png");
++
++    private static void Set(UnityEngine.Object obj, string field, UnityEngine.Object value)
++    {
++        var so = new SerializedObject(obj);
++        so.FindProperty(field).objectReferenceValue = value;
++        so.ApplyModifiedPropertiesWithoutUndo();
++    }
++
++    private static void Rect(Transform transform, Vector2 min, Vector2 max)
++    {
++        var r = (RectTransform)transform;
++        r.anchorMin = min;
++        r.anchorMax = max;
++        r.offsetMin = r.offsetMax = Vector2.zero;
++        r.localScale = Vector3.one;
++    }
++
++    private static RectTransform Node(string name, Transform parent)
++    {
++        var found = parent.Find(name);
++        if (found != null)
++        {
++            return (RectTransform)found;
++        }
++
++        var go = new GameObject(name, typeof(RectTransform));
++        go.transform.SetParent(parent, false);
++        Rect(go.transform, Vector2.zero, Vector2.one);
++        return (RectTransform)go.transform;
++    }
++
++    private static void Text(TextMeshProUGUI text, float size)
++    {
++        text.fontSize = size;
++        text.fontSizeMax = size;
++        text.fontSizeMin = size * .65f;
++        text.enableAutoSizing = true;
++        text.fontStyle = FontStyles.Bold;
++        text.color = Color.white;
++        text.outlineWidth = .06f;
++    }
++
++    private static void SkinButton(Transform button, string art, Vector2 min, Vector2 max)
++    {
++        Rect(button, min, max);
++        foreach (Transform child in button)
++        {
++            child.gameObject.SetActive(false);
++        }
++
++        var image = button.GetComponent<Image>();
++        image.enabled = true;
++        image.sprite = Art(art);
++        image.type = Image.Type.Simple;
++        image.color = Color.white;
++        image.preserveAspect = false;
++        button.GetComponent<Button>().targetGraphic = image;
++    }
++
+     public static void Apply(GameObject root)
+     {
+-        var canvas=root.GetComponentInChildren<Canvas>(true);
+-        var scaler=canvas.GetComponent<CanvasScaler>();scaler.uiScaleMode=CanvasScaler.ScaleMode.ScaleWithScreenSize;
+-        scaler.referenceResolution=new Vector2(1080,2340);scaler.matchWidthOrHeight=.5f;
+-        var safe=canvas.transform.Find("SafeArea");
+-        var hud=safe.Find("HUD");Rect(hud,new Vector2(.025f,.80f),new Vector2(.975f,.95f));
+-        var surface=Node("ReferenceWoodHUD",hud);
+-        var aspect=surface.GetComponent<AspectRatioFitter>()??surface.gameObject.AddComponent<AspectRatioFitter>();
+-        aspect.aspectMode=AspectRatioFitter.AspectMode.FitInParent;aspect.aspectRatio=432f/97;
+-        foreach(string childName in new[]{"Pill","ScoreArea","HighScore","Settings"})
+-        {var child=hud.Find(childName);if(child!=null)child.SetParent(surface,false);}
+-        var pill=surface.Find("Pill");Rect(pill,Vector2.zero,Vector2.one);
+-        var art=pill.GetComponent<Image>();art.sprite=Art("HUDWood");art.type=Image.Type.Simple;art.color=Color.white;art.raycastTarget=false;
+-        var area=surface.Find("ScoreArea");Rect(area,new Vector2(.205f,.19f),new Vector2(.365f,.78f));
++        var canvas = root.GetComponentInChildren<Canvas>(true);
++        var scaler = canvas.GetComponent<CanvasScaler>();
++        scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
++        scaler.referenceResolution = new Vector2(1080, 2340);
++        scaler.matchWidthOrHeight = .5f;
++        var safe = canvas.transform.Find("SafeArea");
++        var hud = safe.Find("HUD");
++        Rect(hud, new Vector2(.025f, .80f), new Vector2(.975f, .95f));
++        var surface = Node("ReferenceWoodHUD", hud);
++        var aspect = surface.GetComponent<AspectRatioFitter>() ?? surface.gameObject.AddComponent<AspectRatioFitter>();
++        aspect.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
++        aspect.aspectRatio = 432f / 97;
++        foreach (string childName in new[]
++        {
++            "Pill",
++            "ScoreArea",
++            "HighScore",
++            "Settings"
++        }
++
++        )
++        {
++            var child = hud.Find(childName);
++            if (child != null)
++            {
++                child.SetParent(surface, false);
++            }
++        }
++
++        var pill = surface.Find("Pill");
++        Rect(pill, Vector2.zero, Vector2.one);
++        var art = pill.GetComponent<Image>();
++        art.sprite = Art("HUDWood");
++        art.type = Image.Type.Simple;
++        art.color = Color.white;
++        art.raycastTarget = false;
++        var area = surface.Find("ScoreArea");
++        Rect(area, new Vector2(.205f, .19f), new Vector2(.365f, .78f));
+         area.Find("Trophy").gameObject.SetActive(false);
+-        var score=area.Find("Score").GetComponent<TextMeshProUGUI>();Rect(score.transform,Vector2.zero,Vector2.one);Text(score,78);
+-        var high=surface.Find("HighScore").GetComponent<TextMeshProUGUI>();Rect(high.transform,new Vector2(.415f,.20f),new Vector2(.69f,.77f));Text(high,46);
+-        SkinButton(surface.Find("Settings"),"SettingsButton",new Vector2(.722f,.216f),new Vector2(.831f,.804f));
+-        var crown=Node("ReferenceCrown",surface);Rect(crown,new Vector2(.448f,.82f),new Vector2(.552f,1.18f));
+-        var crownImage=crown.GetComponent<Image>()??crown.gameObject.AddComponent<Image>();crownImage.sprite=Art("Crown");crownImage.color=Color.white;crownImage.preserveAspect=true;crownImage.raycastTarget=false;
+-
+-        var viewport=safe.Find("BoardRegion");Rect(viewport,new Vector2(.055f,.295f),new Vector2(.945f,.795f));
+-        var board=root.GetComponentInChildren<GridBoard>(true);
+-        var frame=board.transform.Find("StoneFrameView");
+-        if(frame!=null)frame.gameObject.SetActive(false);
+-        var crest=board.transform.Find("ReferenceBoardCrest");
+-        if(crest!=null)UnityEngine.Object.DestroyImmediate(crest.gameObject);
+-        var panel=board.transform.Find("BoardPanelView");
+-        if(panel!=null)panel.GetComponent<SpriteRenderer>().color=new Color32(13,25,49,255);
+-        var tray=safe.Find("TrayPanel");Rect(tray,new Vector2(.045f,.055f),new Vector2(.955f,.28f));
+-        var trayImage=tray.GetComponent<Image>();trayImage.sprite=Art("TrayWood");trayImage.type=Image.Type.Simple;trayImage.color=Color.white;
+-        var trayView=tray.GetComponent<TrayController>();var serialized=new SerializedObject(trayView);
+-        serialized.FindProperty("anchorToSafeBottom").boolValue=false;serialized.ApplyModifiedPropertiesWithoutUndo();
+-        float[] left={.085f,.355f,.665f},right={.33f,.635f,.925f};
+-        for(int i=0;i<3;i++){
+-            var slot=tray.Find("slot_"+i);Rect(slot,new Vector2(left[i],.21f),new Vector2(right[i],.71f));
+-            slot.GetComponent<Image>().enabled=false;
+-        }
++        var score = area.Find("Score").GetComponent<TextMeshProUGUI>();
++        Rect(score.transform, Vector2.zero, Vector2.one);
++        Text(score, 78);
++        var high = surface.Find("HighScore").GetComponent<TextMeshProUGUI>();
++        Rect(high.transform, new Vector2(.415f, .20f), new Vector2(.69f, .77f));
++        Text(high, 46);
++        SkinButton(surface.Find("Settings"), "SettingsButton", new Vector2(.722f, .216f), new Vector2(.831f, .804f));
++        var crown = Node("ReferenceCrown", surface);
++        Rect(crown, new Vector2(.448f, .82f), new Vector2(.552f, 1.18f));
++        var crownImage = crown.GetComponent<Image>() ?? crown.gameObject.AddComponent<Image>();
++        crownImage.sprite = Art("Crown");
++        crownImage.color = Color.white;
++        crownImage.preserveAspect = true;
++        crownImage.raycastTarget = false;
++        var viewport = safe.Find("BoardRegion");
++        Rect(viewport, new Vector2(.055f, .295f), new Vector2(.945f, .795f));
++        var board = root.GetComponentInChildren<GridBoard>(true);
++        var frame = board.transform.Find("StoneFrameView");
++        if (frame != null)
++        {
++            frame.gameObject.SetActive(false);
++        }
++
++        var crest = board.transform.Find("ReferenceBoardCrest");
++        if (crest != null)
++        {
++            UnityEngine.Object.DestroyImmediate(crest.gameObject);
++        }
++
++        var panel = board.transform.Find("BoardPanelView");
++        if (panel != null)
++        {
++            panel.GetComponent<SpriteRenderer>().color = new Color32(13, 25, 49, 255);
++        }
++
++        var tray = safe.Find("TrayPanel");
++        Rect(tray, new Vector2(.045f, .055f), new Vector2(.955f, .28f));
++        var trayImage = tray.GetComponent<Image>();
++        trayImage.sprite = Art("TrayWood");
++        trayImage.type = Image.Type.Simple;
++        trayImage.color = Color.white;
++        var trayView = tray.GetComponent<TrayController>();
++        var serialized = new SerializedObject(trayView);
++        serialized.FindProperty("anchorToSafeBottom").boolValue = false;
++        serialized.ApplyModifiedPropertiesWithoutUndo();
++        float[] left =
++        {
++            .085f,
++            .355f,
++            .665f
++        }, right =
++        {
++            .33f,
++            .635f,
++            .925f
++        };
++        for (int i = 0; i < 3; i++)
++        {
++            var slot = tray.Find("slot_" + i);
++            Rect(slot, new Vector2(left[i], .21f), new Vector2(right[i], .71f));
++            slot.GetComponent<Image>().enabled = false;
++        }
++
+         EditorUtility.SetDirty(root);
+     }
++
+     [MenuItem("Block Blast/UI/Apply Reference Gameplay")]
+     public static void Scene()
+     {
+         if (UnityEngine.SceneManagement.SceneManager.GetActiveScene().isDirty)
++        {
+             throw new InvalidOperationException("Unsaved scene changes: save or review them before running the installer.");
+-        var theme=AssetDatabase.LoadAssetAtPath<UITheme>("Assets/_Project/ScriptableObjects/UITheme.asset");
+-        theme.cellSprite=Art("CellBlue");theme.frameSprite=null;
+-        theme.boardCrest=null;
+-        theme.cellPixels=100;theme.gap=6;theme.padding=14;theme.frame=0;theme.boardMaxWidth=1024;theme.scaleFrameArtwork=false;
+-        theme.trayCellPixels=68;theme.overlay=new Color(27/255f,42/255f,58/255f,.10f);
+-        string[] names={"Blue","Yellow","Red","Green","Cyan","Purple","Orange","Pink"};
++        }
++
++        var theme = AssetDatabase.LoadAssetAtPath<UITheme>("Assets/_Project/ScriptableObjects/UITheme.asset");
++        theme.cellSprite = Art("CellBlue");
++        theme.frameSprite = null;
++        theme.boardCrest = null;
++        theme.cellPixels = 100;
++        theme.gap = 6;
++        theme.padding = 14;
++        theme.frame = 0;
++        theme.boardMaxWidth = 1024;
++        theme.scaleFrameArtwork = false;
++        theme.trayCellPixels = 68;
++        theme.overlay = new Color(27 / 255f, 42 / 255f, 58 / 255f, .10f);
++        string[] names =
++        {
++            "Blue",
++            "Yellow",
++            "Red",
++            "Green",
++            "Cyan",
++            "Purple",
++            "Orange",
++            "Pink"
++        };
+         theme.blockUsesTint = new bool[8];
+-        for(int i=0;i<8;i++){theme.blockSprites[i]=Art("Block"+names[i]);theme.highlightedSprites[i]=Art("Block"+names[i]+"Highlighted");theme.disabledSprites[i]=Art("Block"+names[i]+"Disabled");}
+-        theme.whiteBlock=Art("BlockWhite");
++        for (int i = 0; i < 8; i++)
++        {
++            theme.blockSprites[i] = Art("Block" + names[i]);
++            theme.highlightedSprites[i] = Art("Block" + names[i] + "Highlighted");
++            theme.disabledSprites[i] = Art("Block" + names[i] + "Disabled");
++        }
++
++        theme.whiteBlock = Art("BlockWhite");
+         EditorUtility.SetDirty(theme);
+-        var root=GameObject.Find("GameplayScreen");Undo.RegisterFullObjectHierarchyUndo(root,"Reference Gameplay");
++        var root = GameObject.Find("GameplayScreen");
++        Undo.RegisterFullObjectHierarchyUndo(root, "Reference Gameplay");
+         Apply(root);
+-        var bg=GameObject.Find("Background").GetComponent<SpriteRenderer>();bg.sprite=Art("BackgroundCliffs");bg.color=Color.white;
+-        var view=UnityEngine.Object.FindFirstObjectByType<BackgroundView>();Set(view,"background",bg);
++        var bg = GameObject.Find("Background").GetComponent<SpriteRenderer>();
++        bg.sprite = Art("BackgroundCliffs");
++        bg.color = Color.white;
++        var view = UnityEngine.Object.FindFirstObjectByType<BackgroundView>();
++        Set(view, "background", bg);
+         GameObject.Find("BackgroundSoftLayer").SetActive(false);
+-        var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);
+-        string prefab="Assets/_Project/Prefabs/UI/GameplayScreen.prefab";var contents=PrefabUtility.LoadPrefabContents(prefab);
+-        try{Apply(contents);PrefabUtility.SaveAsPrefabAsset(contents,prefab);}finally{PrefabUtility.UnloadPrefabContents(contents);}
+-        var cellPath="Assets/_Project/Prefabs/Shapes/GridCell.prefab";var cell=PrefabUtility.LoadPrefabContents(cellPath);
+-        try{var bgCell=cell.GetComponent<SpriteRenderer>();bgCell.sprite=theme.cellSprite;bgCell.drawMode=SpriteDrawMode.Sliced;bgCell.size=Vector2.one*.96f;
+-            var s=new SerializedObject(cell.GetComponent<GridCell>());var fill=(SpriteRenderer)s.FindProperty("fillRenderer").objectReferenceValue;
+-            fill.sprite=theme.whiteBlock;var scale=fill.transform.localScale;fill.transform.localScale=new Vector3(.96f/fill.sprite.bounds.size.x,.96f/fill.sprite.bounds.size.y,scale.z);
+-            PrefabUtility.SaveAsPrefabAsset(cell,cellPath);}finally{PrefabUtility.UnloadPrefabContents(cell);}
+-        var atlas=AssetDatabase.LoadAssetAtPath<SpriteAtlas>("Assets/_Project/UI/Gameplay.spriteatlas");
+-        SpriteAtlasExtensions.Add(atlas,new UnityEngine.Object[]{AssetDatabase.LoadAssetAtPath<DefaultAsset>(ReferenceGameplayArt.Folder)});
+-        EditorUtility.SetDirty(atlas);AssetDatabase.SaveAssets();EditorSceneManager.SaveScene(scene);
++        var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
++        EditorSceneManager.MarkSceneDirty(scene);
++        EditorSceneManager.SaveScene(scene);
++        string prefab = "Assets/_Project/Prefabs/UI/GameplayScreen.prefab";
++        var contents = PrefabUtility.LoadPrefabContents(prefab);
++        try
++        {
++            Apply(contents);
++            PrefabUtility.SaveAsPrefabAsset(contents, prefab);
++        }
++        finally
++        {
++            PrefabUtility.UnloadPrefabContents(contents);
++        }
++
++        var cellPath = "Assets/_Project/Prefabs/Shapes/GridCell.prefab";
++        var cell = PrefabUtility.LoadPrefabContents(cellPath);
++        try
++        {
++            var bgCell = cell.GetComponent<SpriteRenderer>();
++            bgCell.sprite = theme.cellSprite;
++            bgCell.drawMode = SpriteDrawMode.Sliced;
++            bgCell.size = Vector2.one * .96f;
++            var s = new SerializedObject(cell.GetComponent<GridCell>());
++            var fill = (SpriteRenderer)s.FindProperty("fillRenderer").objectReferenceValue;
++            fill.sprite = theme.whiteBlock;
++            var scale = fill.transform.localScale;
++            fill.transform.localScale = new Vector3(.96f / fill.sprite.bounds.size.x, .96f / fill.sprite.bounds.size.y, scale.z);
++            PrefabUtility.SaveAsPrefabAsset(cell, cellPath);
++        }
++        finally
++        {
++            PrefabUtility.UnloadPrefabContents(cell);
++        }
++
++        var atlas = AssetDatabase.LoadAssetAtPath<SpriteAtlas>("Assets/_Project/UI/Gameplay.spriteatlas");
++        SpriteAtlasExtensions.Add(atlas, new UnityEngine.Object[] { AssetDatabase.LoadAssetAtPath<DefaultAsset>(ReferenceGameplayArt.Folder) });
++        EditorUtility.SetDirty(atlas);
++        AssetDatabase.SaveAssets();
++        EditorSceneManager.SaveScene(scene);
+     }
+ }
+--- Assets/_Project/Editor/RewardedGameplayInstaller.cs (task baseline)
++++ Assets/_Project/Editor/RewardedGameplayInstaller.cs
+@@ -3,22 +3,93 @@
+ using UnityEditor;
+ using TMPro;
+ using BlockBlast.UI;
++
+ public static class RewardedGameplayInstaller
+ {
+- static void Set(Object o,string k,Object v){var s=new SerializedObject(o);s.FindProperty(k).objectReferenceValue=v;s.ApplyModifiedPropertiesWithoutUndo();}
+- static T Get<T>(Object o,string k) where T:Object{return new SerializedObject(o).FindProperty(k).objectReferenceValue as T;}
+- static RectTransform Node(string n,Transform p,Vector2 a,Vector2 b){var r=new GameObject(n,typeof(RectTransform)).GetComponent<RectTransform>();r.SetParent(p,false);r.anchorMin=a;r.anchorMax=b;r.offsetMin=r.offsetMax=Vector2.zero;return r;}
+- static TMP_Text Text(string n,Transform p,Vector2 a,Vector2 b,string value,TMP_FontAsset font,float size){var t=Node(n,p,a,b).gameObject.AddComponent<TextMeshProUGUI>();t.font=font;t.text=value;t.fontSize=size;t.enableAutoSizing=true;t.fontSizeMin=size*.65f;t.fontSizeMax=size;t.alignment=TextAlignmentOptions.Center;t.color=Color.white;t.raycastTarget=false;return t;}
+- static Button Button(string n,Transform p,Vector2 a,Vector2 b,string label,UITheme theme,TMP_FontAsset font){var r=Node(n,p,a,b);var i=r.gameObject.AddComponent<Image>();i.sprite=theme.panelSprite;i.type=Image.Type.Sliced;i.color=new Color(.12f,.6f,.38f);var bt=r.gameObject.AddComponent<Button>();bt.targetGraphic=i;r.gameObject.AddComponent<ButtonFeedback>();Text("Label",r,Vector2.zero,Vector2.one,label,font,36);return bt;}
+- public static void Install(GameObject root){
+- if(root.GetComponent<RewardedGameplay>()!=null)throw new System.InvalidOperationException("Already installed");
+- var game=root.GetComponentInChildren<GameOverController>(true);var settings=root.GetComponentInChildren<SettingsPanel>(true);var theme=Get<UITheme>(game,"theme");var font=Get<TextMeshProUGUI>(game,"finalScore").font;
+- var reward=root.AddComponent<RewardedGameplay>();var provider=root.AddComponent<AdMobRewardedProvider>();
+- var gp=Get<RectTransform>(game,"panel");var replay=Get<Button>(game,"replayButton");var rr=(RectTransform)replay.transform;rr.anchorMin=new Vector2(.08f,.035f);rr.anchorMax=new Vector2(.92f,.15f);
+- var old=Get<Button>(game,"viewBoardButton");if(old!=null)old.gameObject.SetActive(false);
+- var cont=Button("ContinueRewarded",gp,new Vector2(.08f,.18f),new Vector2(.92f,.30f),"TIẾP TỤC (XEM QUẢNG CÁO)",theme,font);
+- var reviveStatus=Text("RewardStatus",gp,new Vector2(.06f,.30f),new Vector2(.94f,.345f),"",font,24);
+- Set(reward,"provider",provider);Set(reward,"gameOver",game);Set(reward,"settings",settings);Set(settings,"rewards",reward);Set(reward,"continueButton",cont);Set(reward,"reviveStatus",reviveStatus);Set(game,"rewards",reward);
+- }
++    static void Set(Object o, string k, Object v)
++    {
++        var s = new SerializedObject(o);
++        s.FindProperty(k).objectReferenceValue = v;
++        s.ApplyModifiedPropertiesWithoutUndo();
++    }
++
++    static T Get<T>(Object o, string k)
++        where T : Object
++    {
++        return new SerializedObject(o).FindProperty(k).objectReferenceValue as T;
++    }
++
++    static RectTransform Node(string n, Transform p, Vector2 a, Vector2 b)
++    {
++        var r = new GameObject(n, typeof(RectTransform)).GetComponent<RectTransform>();
++        r.SetParent(p, false);
++        r.anchorMin = a;
++        r.anchorMax = b;
++        r.offsetMin = r.offsetMax = Vector2.zero;
++        return r;
++    }
++
++    static TMP_Text Text(string n, Transform p, Vector2 a, Vector2 b, string value, TMP_FontAsset font, float size)
++    {
++        var t = Node(n, p, a, b).gameObject.AddComponent<TextMeshProUGUI>();
++        t.font = font;
++        t.text = value;
++        t.fontSize = size;
++        t.enableAutoSizing = true;
++        t.fontSizeMin = size * .65f;
++        t.fontSizeMax = size;
++        t.alignment = TextAlignmentOptions.Center;
++        t.color = Color.white;
++        t.raycastTarget = false;
++        return t;
++    }
++
++    static Button Button(string n, Transform p, Vector2 a, Vector2 b, string label, UITheme theme, TMP_FontAsset font)
++    {
++        var r = Node(n, p, a, b);
++        var i = r.gameObject.AddComponent<Image>();
++        i.sprite = theme.panelSprite;
++        i.type = Image.Type.Sliced;
++        i.color = new Color(.12f, .6f, .38f);
++        var bt = r.gameObject.AddComponent<Button>();
++        bt.targetGraphic = i;
++        r.gameObject.AddComponent<ButtonFeedback>();
++        Text("Label", r, Vector2.zero, Vector2.one, label, font, 36);
++        return bt;
++    }
++
++    public static void Install(GameObject root)
++    {
++        if (root.GetComponent<RewardedGameplay>() != null)
++        {
++            throw new System.InvalidOperationException("Already installed");
++        }
++
++        var game = root.GetComponentInChildren<GameOverController>(true);
++        var settings = root.GetComponentInChildren<SettingsPanel>(true);
++        var theme = Get<UITheme>(game, "theme");
++        var font = Get<TextMeshProUGUI>(game, "finalScore").font;
++        var reward = root.AddComponent<RewardedGameplay>();
++        var provider = root.AddComponent<AdMobRewardedProvider>();
++        var gp = Get<RectTransform>(game, "panel");
++        var replay = Get<Button>(game, "replayButton");
++        var rr = (RectTransform)replay.transform;
++        rr.anchorMin = new Vector2(.08f, .035f);
++        rr.anchorMax = new Vector2(.92f, .15f);
++        var old = Get<Button>(game, "viewBoardButton");
++        if (old != null)
++        {
++            old.gameObject.SetActive(false);
++        }
++
++        var cont = Button("ContinueRewarded", gp, new Vector2(.08f, .18f), new Vector2(.92f, .30f), "TIẾP TỤC (XEM QUẢNG CÁO)", theme, font);
++        var reviveStatus = Text("RewardStatus", gp, new Vector2(.06f, .30f), new Vector2(.94f, .345f), "", font, 24);
++        Set(reward, "provider", provider);
++        Set(reward, "gameOver", game);
++        Set(reward, "settings", settings);
++        Set(settings, "rewards", reward);
++        Set(reward, "continueButton", cont);
++        Set(reward, "reviveStatus", reviveStatus);
++        Set(game, "rewards", reward);
++    }
+ }
+-
+--- Assets/_Project/Editor/SceneHierarchyOrganizer.cs (task baseline)
++++ Assets/_Project/Editor/SceneHierarchyOrganizer.cs
+@@ -12,46 +12,95 @@
+ public static class SceneHierarchyOrganizer
+ {
+     const string Folder = "docs/refactor/scene-hierarchy/";
+-    static readonly string[] Paths = { "Assets/Scenes/MainMenu.unity", "Assets/Scenes/GamePlay.unity" };
++    static readonly string[] Paths =
++    {
++        "Assets/Scenes/MainMenu.unity",
++        "Assets/Scenes/GamePlay.unity"
++    };
++
+     static string Id(UnityEngine.Object o) => GlobalObjectId.GetGlobalObjectIdSlow(o).ToString();
++
+     static IEnumerable<Transform> All(Scene scene) => scene.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<Transform>(true));
++
+     static string HierarchyPath(Transform t) => t.parent == null ? t.name : HierarchyPath(t.parent) + "/" + t.name;
++
+     static string Serialized(Component c)
+     {
+         var data = JObject.Parse(EditorJsonUtility.ToJson(c));
+         if (c is Transform)
+-            foreach (string key in new[] { "m_Father", "m_RootOrder" }) data.Remove(key);
++        {
++            foreach (string key in new[]
++            {
++                "m_Father",
++                "m_RootOrder"
++            }
++
++            )
++            {
++                data.Remove(key);
++            }
++        }
++
+         return data.ToString(Newtonsoft.Json.Formatting.None);
+     }
++
+     static JObject Snapshot(Scene scene)
+     {
+         var result = new JObject();
+         foreach (var t in All(scene))
+         {
+             var components = new JObject();
+-            foreach (var c in t.GetComponents<Component>()) if (c != null) components[Id(c)] = Serialized(c);
++            foreach (var c in t.GetComponents<Component>())
++            {
++                if (c != null)
++                {
++                    components[Id(c)] = Serialized(c);
++                }
++            }
++
+             var corners = new Vector3[4];
+-            if (t is RectTransform) ((RectTransform)t).GetWorldCorners(corners);
+-            result[Id(t.gameObject)] = JObject.FromObject(new {
+-                name = t.name, path = HierarchyPath(t), active = t.gameObject.activeSelf,
++            if (t is RectTransform)
++            {
++                ((RectTransform)t).GetWorldCorners(corners);
++            }
++
++            result[Id(t.gameObject)] = JObject.FromObject(new
++            {
++                name = t.name,
++                path = HierarchyPath(t),
++                active = t.gameObject.activeSelf,
+                 worldPosition = new[] { t.position.x, t.position.y, t.position.z },
+                 worldRotation = new[] { t.rotation.x, t.rotation.y, t.rotation.z, t.rotation.w },
+                 worldScale = new[] { t.lossyScale.x, t.lossyScale.y, t.lossyScale.z },
+-                corners = corners.Select(v => new[] { v.x, v.y, v.z }).ToArray(), components = components,
++                corners = corners.Select(v => new[] { v.x, v.y, v.z }).ToArray(),
++                components = components,
+                 prefab = PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(t.gameObject),
+                 prefabStatus = PrefabUtility.GetPrefabInstanceStatus(t.gameObject).ToString()
+             }, new Newtonsoft.Json.JsonSerializer { ReferenceLoopHandling = Newtonsoft.Json.ReferenceLoopHandling.Ignore });
+         }
++
+         return result;
+     }
++
+     static void Group(Scene scene, string label, string[] names)
+     {
+         var roots = scene.GetRootGameObjects();
+-        if (roots.Any(r => r.name == label)) throw new Exception("Group already exists: " + label);
++        if (roots.Any(r => r.name == label))
++        {
++            throw new Exception("Group already exists: " + label);
++        }
++
+         var children = roots.Where(r => names.Contains(r.name)).ToArray();
+-        if (children.Length != names.Length) throw new Exception("Expected roots not found for " + label);
++        if (children.Length != names.Length)
++        {
++            throw new Exception("Expected roots not found for " + label);
++        }
++
+         if (children.Any(r => r.GetComponent<RectTransform>() != null || r.GetComponentsInChildren<Animator>(true).Length > 0))
++        {
+             throw new Exception("Unsafe animated/UI root in " + label);
++        }
++
+         var group = new GameObject(label);
+         SceneManager.MoveGameObjectToScene(group, scene);
+         Undo.RegisterCreatedObjectUndo(group, "Organize scene roots");
+@@ -68,12 +117,23 @@
+             child.transform.localScale = scale;
+         }
+     }
++
+     [MenuItem("Block Blast/Hierarchy/Organize audited scene roots")]
+     public static void Run()
+     {
+-        if (EditorApplication.isPlaying) throw new Exception("Edit Mode required");
++        if (EditorApplication.isPlaying)
++        {
++            throw new Exception("Edit Mode required");
++        }
++
+         for (int i = 0; i < SceneManager.sceneCount; i++)
+-            if (SceneManager.GetSceneAt(i).isDirty) throw new Exception("Save/review existing scene changes first");
++        {
++            if (SceneManager.GetSceneAt(i).isDirty)
++            {
++                throw new Exception("Save/review existing scene changes first");
++            }
++        }
++
+         Directory.CreateDirectory(Folder);
+         var setup = EditorSceneManager.GetSceneManagerSetup();
+         var reports = new List<object>();
+@@ -85,35 +145,88 @@
+                 var before = Snapshot(scene);
+                 File.WriteAllText(Folder + scene.name + "-state-before.json", before.ToString());
+                 bool menu = scene.name == "MainMenu";
+-                Group(scene, "SceneLighting", menu ? new[] { "Main Camera", "Directional Light" } : new[] { "Main Camera", "Directional Light", "Global Volume" });
+-                Group(scene, "Environment", menu ? new[] { "Background", "MainMenuEnvironment" } : new[] { "Background", "BackgroundDimWorld", "BackgroundSoftLayer", "GamePlayEnvironment", "ComboEnvironment", "GameplayExtendedSky" });
++                Group(
++                    scene,
++                    "SceneLighting",
++                    menu ? new[] { "Main Camera", "Directional Light" } : new[] { "Main Camera", "Directional Light", "Global Volume" });
++                Group(
++                    scene,
++                    "Environment",
++                    menu ?
++                    new[] { "Background", "MainMenuEnvironment" } :
++                    new[] {
++                    "Background",
++                    "BackgroundDimWorld",
++                    "BackgroundSoftLayer",
++                    "GamePlayEnvironment",
++                    "ComboEnvironment",
++                    "GameplayExtendedSky" });
+                 if (!menu)
+                 {
+                     var state = scene.GetRootGameObjects().Single(r => r.name == "_Managers");
+-                    Undo.RecordObject(state, "Clarify GameStateManager root"); state.name = "GameStateManager";
+-                }
++                    Undo.RecordObject(state, "Clarify GameStateManager root");
++                    state.name = "GameStateManager";
++                }
++
+                 var after = Snapshot(scene);
+                 var errors = new List<string>();
+                 foreach (var pair in before)
+                 {
+                     var actual = after[pair.Key];
+-                    if (actual == null) { errors.Add("Missing object " + pair.Key); continue; }
++                    if (actual == null)
++                    {
++                        errors.Add("Missing object " + pair.Key);
++                        continue;
++                    }
++
+                     foreach (var property in ((JObject)pair.Value).Properties())
+                     {
+-                        if (property.Name == "path") continue;
+-                        if (property.Name == "name" && (string)property.Value == "_Managers" && (string)actual["name"] == "GameStateManager") continue;
+-                        if (!JToken.DeepEquals(property.Value, actual[property.Name])) errors.Add((string)pair.Value["path"] + ": changed " + property.Name);
++                        if (property.Name == "path")
++                        {
++                            continue;
++                        }
++
++                        if (property.Name == "name" && (string)property.Value == "_Managers" && (string)actual["name"] == "GameStateManager")
++                        {
++                            continue;
++                        }
++
++                        if (!JToken.DeepEquals(property.Value, actual[property.Name]))
++                        {
++                            errors.Add((string)pair.Value["path"] + ": changed " + property.Name);
++                        }
+                     }
+                 }
+-                if (errors.Count > 0) throw new Exception(string.Join("\n", errors));
+-                if (!EditorSceneManager.SaveScene(scene)) throw new Exception("Could not save " + path);
++
++                if (errors.Count > 0)
++                {
++                    throw new Exception(string.Join("\n", errors));
++                }
++
++                if (!EditorSceneManager.SaveScene(scene))
++                {
++                    throw new Exception("Could not save " + path);
++                }
++
+                 File.WriteAllText(Folder + scene.name + "-state-after.json", after.ToString());
+                 File.WriteAllLines(Folder + scene.name + "-after.txt", All(scene).Select(t => HierarchyPath(t)));
+-                reports.Add(new { scene = path, existingObjects = before.Count, addedGroups = 2, verified = true });
+-                File.WriteAllText(Folder + "verification.json", Newtonsoft.Json.JsonConvert.SerializeObject(reports, Newtonsoft.Json.Formatting.Indented));
+-            }
+-        }
+-        finally { EditorSceneManager.RestoreSceneManagerSetup(setup); }
++                reports.Add(new
++                {
++                    scene = path,
++                    existingObjects = before.Count,
++                    addedGroups = 2,
++                    verified = true
++                });
++                File.WriteAllText(
++                    Folder + "verification.json",
++                    Newtonsoft.Json.JsonConvert.SerializeObject(reports, Newtonsoft.Json.Formatting.Indented));
++            }
++        }
++        finally
++        {
++            EditorSceneManager.RestoreSceneManagerSetup(setup);
++        }
++
+         Debug.Log("Hierarchy organization verified: transforms, UI corners, component data/references and prefab links preserved.");
+     }
+ }
+--- Assets/_Project/Editor/ScoringChecks.cs (task baseline)
++++ Assets/_Project/Editor/ScoringChecks.cs
+@@ -3,32 +3,123 @@
+ using UnityEngine;
+ using UnityEditor;
+ using BlockBlast.Managers;
++
+ public static class ScoringChecks
+ {
+     [MenuItem("Block Blast/Run Scoring Checks")]
+     public static void RunMenu() => Debug.Log(Run());
++
+     public static string Run()
+     {
+-        if(Application.isPlaying)throw new Exception("Run in Edit Mode");
+-        const string key="BlockBlast_HighScore";
+-        bool exists=PlayerPrefs.HasKey(key);int saved=PlayerPrefs.GetInt(key);
+-        var go=new GameObject("Isolated scoring check");go.SetActive(false);
+-        var m=go.AddComponent<GameManager>();
+-        var flags=BindingFlags.NonPublic|BindingFlags.Instance;
+-        var method=typeof(GameManager).GetMethod("ScorePlacement",flags);
+-        Action<string,int> set=(n,v)=>typeof(GameManager).GetField("<"+n+">k__BackingField",flags).SetValue(m,v);
+-        Action<int,int,bool> turn=(cells,lines,empty)=>method.Invoke(m,new object[]{cells,lines,empty});
+-        Action<bool,string> check=(ok,msg)=>{if(!ok)throw new Exception(msg);};
+-        try {
+-            PlayerPrefs.SetInt(key,0);
+-            int[] cells={4,4,5,4,4,4};int[] lines={0,1,2,2,1,1};int[] combos={0,0,0,2,0,0};int[] gains={4,14,45,124,314,14};
+-            for(int i=0;i<cells.Length;i++){set("CurrentCombo",combos[i]);turn(cells[i],lines[i],i==4);check(m.LastScoreGain==gains[i],"Formula case "+i);}
+-            set("CurrentCombo",3);for(int i=0;i<3;i++){turn(1,0,false);check(m.CurrentCombo==(i==2?0:3),"Combo grace");}
+-            for(int i=0;i<12;i++)turn(1,1,false);check(m.CurrentCombo==8,"Combo cap");
+-            int before=m.CurrentScore;turn(0,1,true);check(m.CurrentScore==before,"Invalid count");
+-            set("CurrentScore",599);set("HighScore",500);PlayerPrefs.SetInt(key,500);turn(1,0,false);check(m.HighScore==600&&PlayerPrefs.GetInt(key)==600,"Persistence");
+-            m.ResetRound();check(m.CurrentScore==0&&m.CurrentCombo==0&&m.LastScoreGain==0&&m.ConsecutiveNoClearTurns==0&&m.HighScore==600,"Replay");
++        if (Application.isPlaying)
++        {
++            throw new Exception("Run in Edit Mode");
++        }
++
++        const string key = "BlockBlast_HighScore";
++        bool exists = PlayerPrefs.HasKey(key);
++        int saved = PlayerPrefs.GetInt(key);
++        var go = new GameObject("Isolated scoring check");
++        go.SetActive(false);
++        var m = go.AddComponent<GameManager>();
++        var flags = BindingFlags.NonPublic | BindingFlags.Instance;
++        var method = typeof(GameManager).GetMethod("ScorePlacement", flags);
++        Action<string, int> set = (n, v) => typeof(GameManager).GetField("<" + n + ">k__BackingField", flags).SetValue(m, v);
++        Action<int, int, bool> turn = (cells, lines, empty) => method.Invoke(m, new object[] { cells, lines, empty });
++        Action<bool, string> check = (ok, msg) =>
++        {
++            if (!ok)
++            {
++                throw new Exception(msg);
++            }
++        };
++        try
++        {
++            PlayerPrefs.SetInt(key, 0);
++            int[] cells =
++            {
++                4,
++                4,
++                5,
++                4,
++                4,
++                4
++            };
++            int[] lines =
++            {
++                0,
++                1,
++                2,
++                2,
++                1,
++                1
++            };
++            int[] combos =
++            {
++                0,
++                0,
++                0,
++                2,
++                0,
++                0
++            };
++            int[] gains =
++            {
++                4,
++                14,
++                45,
++                124,
++                314,
++                14
++            };
++            for (int i = 0; i < cells.Length; i++)
++            {
++                set("CurrentCombo", combos[i]);
++                turn(cells[i], lines[i], i == 4);
++                check(m.LastScoreGain == gains[i], "Formula case " + i);
++            }
++
++            set("CurrentCombo", 3);
++            for (int i = 0; i < 3; i++)
++            {
++                turn(1, 0, false);
++                check(m.CurrentCombo == (i == 2 ? 0 : 3), "Combo grace");
++            }
++
++            for (int i = 0; i < 12; i++)
++            {
++                turn(1, 1, false);
++            }
++
++            check(m.CurrentCombo == 8, "Combo cap");
++            int before = m.CurrentScore;
++            turn(0, 1, true);
++            check(m.CurrentScore == before, "Invalid count");
++            set("CurrentScore", 599);
++            set("HighScore", 500);
++            PlayerPrefs.SetInt(key, 500);
++            turn(1, 0, false);
++            check(m.HighScore == 600 && PlayerPrefs.GetInt(key) == 600, "Persistence");
++            m.ResetRound();
++            check(
++                m.CurrentScore == 0 && m.CurrentCombo == 0 && m.LastScoreGain == 0 && m.ConsecutiveNoClearTurns == 0 &&
++                m.HighScore == 600,
++                "Replay");
+             return "PASS: gains 4/14/45/124/314/14, 3-miss grace, x8 cap, invalid count, record 600, reset";
+-        } finally {UnityEngine.Object.DestroyImmediate(go);if(exists)PlayerPrefs.SetInt(key,saved);else PlayerPrefs.DeleteKey(key);PlayerPrefs.Save();}
++        }
++        finally
++        {
++            UnityEngine.Object.DestroyImmediate(go);
++            if (exists)
++            {
++                PlayerPrefs.SetInt(key, saved);
++            }
++            else
++            {
++                PlayerPrefs.DeleteKey(key);
++            }
++
++            PlayerPrefs.Save();
++        }
+     }
+ }
+--- Assets/_Project/Editor/ShapeDataEditor.cs (task baseline)
++++ Assets/_Project/Editor/ShapeDataEditor.cs
+@@ -1,33 +1,69 @@
+ using UnityEditor;
+ using UnityEngine;
+ using BlockBlast.Data;
++
+ [CustomEditor(typeof(ShapeData))]
+ public sealed class ShapeDataEditor : Editor
+ {
+     public override void OnInspectorGUI()
+     {
+-        serializedObject.Update();var shape=(ShapeData)target;
++        serializedObject.Update();
++        var shape = (ShapeData)target;
+         EditorGUILayout.PropertyField(serializedObject.FindProperty("blockColor"));
+         EditorGUILayout.PropertyField(serializedObject.FindProperty("rotationPolicy"));
+         EditorGUILayout.PropertyField(serializedObject.FindProperty("difficulty"));
+         EditorGUILayout.PropertyField(serializedObject.FindProperty("allowCornerConnections"));
+         serializedObject.ApplyModifiedProperties();
+-        int size=EditorGUILayout.IntSlider("Design grid size",shape.DesignSize,3,5);
+-        if(size!=shape.DesignSize)
++        int size = EditorGUILayout.IntSlider("Design grid size", shape.DesignSize, 3, 5);
++        if (size != shape.DesignSize)
+         {
+-            Undo.RecordObject(shape,"Resize shape design");
+-            try{shape.ResizeDesign(size);EditorUtility.SetDirty(shape);}
+-            catch(System.InvalidOperationException error){Debug.LogWarning(error.Message,shape);}
++            Undo.RecordObject(shape, "Resize shape design");
++            try
++            {
++                shape.ResizeDesign(size);
++                EditorUtility.SetDirty(shape);
++            }
++            catch (System.InvalidOperationException error)
++            {
++                Debug.LogWarning(error.Message, shape);
++            }
++
+             serializedObject.Update();
+         }
+-        size=shape.DesignSize;
+-        var m=shape.DesignMatrix();EditorGUILayout.LabelField(size+" x "+size+" — Row 0 at top",EditorStyles.boldLabel);
+-        for(int r=0;r<size;r++){EditorGUILayout.BeginHorizontal();GUILayout.Label("Row "+r,GUILayout.Width(55));for(int c=0;c<size;c++){
+-            bool value=GUILayout.Toggle(m[r,c],"",GUILayout.Width(35),GUILayout.Height(30));
+-            if(value!=m[r,c]){Undo.RecordObject(shape,"Edit shape cell");shape.Migrate();serializedObject.Update();serializedObject.FindProperty("cells").GetArrayElementAtIndex(r*size+c).boolValue=value;serializedObject.ApplyModifiedProperties();}
+-        }EditorGUILayout.EndHorizontal();}
++
++        size = shape.DesignSize;
++        var m = shape.DesignMatrix();
++        EditorGUILayout.LabelField(size + " x " + size + " — Row 0 at top", EditorStyles.boldLabel);
++        for (int r = 0; r < size; r++)
++        {
++            EditorGUILayout.BeginHorizontal();
++            GUILayout.Label("Row " + r, GUILayout.Width(55));
++            for (int c = 0; c < size; c++)
++            {
++                bool value = GUILayout.Toggle(m[r, c], "", GUILayout.Width(35), GUILayout.Height(30));
++                if (value != m[r, c])
++                {
++                    Undo.RecordObject(shape, "Edit shape cell");
++                    shape.Migrate();
++                    serializedObject.Update();
++                    serializedObject.FindProperty("cells").GetArrayElementAtIndex(r * size + c).boolValue = value;
++                    serializedObject.ApplyModifiedProperties();
++                }
++            }
++
++            EditorGUILayout.EndHorizontal();
++        }
++
+         serializedObject.ApplyModifiedProperties();
+-        if(!shape.IsValid)EditorGUILayout.HelpBox("Select connected cells. Edge connections are required unless Allow Corner Connections is enabled. Invalid shapes are excluded from spawning.",MessageType.Warning);
+-        else EditorGUILayout.LabelField("Allowed orientations: "+shape.Variants().Count);
++        if (!shape.IsValid)
++        {
++            EditorGUILayout.HelpBox(
++                "Select connected cells. Edge connections are required unless Allow Corner Connections is enabled. Invalid shapes are excluded from spawning.",
++                MessageType.Warning);
++        }
++        else
++        {
++            EditorGUILayout.LabelField("Allowed orientations: " + shape.Variants().Count);
++        }
+     }
+ }
+--- Assets/_Project/Editor/ShapeLibraryPlayChecks.cs (task baseline)
++++ Assets/_Project/Editor/ShapeLibraryPlayChecks.cs
+@@ -17,106 +17,257 @@
+ 
+ public static class ShapeLibraryPlayChecks
+ {
+-    const BindingFlags Flags=BindingFlags.Instance|BindingFlags.NonPublic;
++    const BindingFlags Flags = BindingFlags.Instance | BindingFlags.NonPublic;
+     static IEnumerator routine;
+     static double deadline;
+     static float next;
+-    static bool hadRecord,background;
++    static bool hadRecord, background;
+     static int record;
+     static UnityEngine.Random.State random;
+     static int tested;
+-    static T Field<T>(object o,string n)=>(T)o.GetType().GetField(n,Flags).GetValue(o);
+-    static void Check(bool value,string reason){if(!value)throw new Exception(reason);}
+-    static GridCell[] Cells=>GridBoard.Instance.GetComponentsInChildren<GridCell>();
+-    static void ForceVariant(DraggableShape piece,ShapeRuntimeData variant)
+-    {
+-        typeof(DraggableShape).GetProperty("ShapeData").SetValue(piece,variant);
+-        typeof(DraggableShape).GetMethod("BuildVisualShape",Flags).Invoke(piece,null);
++
++    static T Field<T>(object o, string n) => (T)o.GetType().GetField(n, Flags).GetValue(o);
++
++    static void Check(bool value, string reason)
++    {
++        if (!value)
++        {
++            throw new Exception(reason);
++        }
++    }
++
++    static GridCell[] Cells => GridBoard.Instance.GetComponentsInChildren<GridCell>();
++
++    static void ForceVariant(DraggableShape piece, ShapeRuntimeData variant)
++    {
++        typeof(DraggableShape).GetProperty("ShapeData").SetValue(piece, variant);
++        typeof(DraggableShape).GetMethod("BuildVisualShape", Flags).Invoke(piece, null);
+         piece.RefreshPlacementAvailability();
+     }
++
+     static void Fresh()
+     {
+-        TrayManager.Instance.ClearHand();GridBoard.Instance.ResetBoard();GameManager.Instance.ResetRound();GameManager.Instance.UnlockNewRound();TrayManager.Instance.SpawnNewHand();
+-    }
++        TrayManager.Instance.ClearHand();
++        GridBoard.Instance.ResetBoard();
++        GameManager.Instance.ResetRound();
++        GameManager.Instance.UnlockNewRound();
++        TrayManager.Instance.SpawnNewHand();
++    }
++
+     static Vector2 DropPoint(DraggableShape p)
+     {
+-        var board=GridBoard.Instance;
+-        var center=board.CellPosition(0,0)+new Vector3(p.ShapeData.columns-1,p.ShapeData.rows-1)*board.CellSize*.5f;
+-        return (Vector2)Camera.main.WorldToScreenPoint(center)-Vector2.up*Field<float>(p,"dragOffsetYScreen");
+-    }
++        var board = GridBoard.Instance;
++        var center = board.CellPosition(0, 0) + new Vector3(p.ShapeData.columns - 1, p.ShapeData.rows - 1) * board.CellSize * .5f;
++        return (Vector2)Camera.main.WorldToScreenPoint(center) - Vector2.up * Field<float>(p, "dragOffsetYScreen");
++    }
++
+     [MenuItem("Block Blast/Tests/Shape Library Play Checks")]
+     public static void Run()
+     {
+-        if(!EditorApplication.isPlaying||routine!=null)return;
+-        hadRecord=PlayerPrefs.HasKey("BlockBlast_HighScore");record=PlayerPrefs.GetInt("BlockBlast_HighScore");
+-        random=UnityEngine.Random.state;background=Application.runInBackground;Application.runInBackground=true;EditorApplication.isPaused=false;
+-        tested=0;routine=Exercise();deadline=EditorApplication.timeSinceStartup+180;next=0;EditorApplication.update+=Tick;
+-    }
++        if (!EditorApplication.isPlaying || routine != null)
++        {
++            return;
++        }
++
++        hadRecord = PlayerPrefs.HasKey("BlockBlast_HighScore");
++        record = PlayerPrefs.GetInt("BlockBlast_HighScore");
++        random = UnityEngine.Random.state;
++        background = Application.runInBackground;
++        Application.runInBackground = true;
++        EditorApplication.isPaused = false;
++        tested = 0;
++        routine = Exercise();
++        deadline = EditorApplication.timeSinceStartup + 180;
++        next = 0;
++        EditorApplication.update += Tick;
++    }
++
+     static void Tick()
+     {
+-        try{
+-            Check(EditorApplication.isPlaying&&EditorApplication.timeSinceStartup<deadline,"Play stopped/timeout");
+-            if(Time.unscaledTime<next)return;
+-            if(!routine.MoveNext()){Finish(null);return;}
+-            next=Time.unscaledTime+(routine.Current is float?(float)routine.Current:0);
+-        }catch(Exception error){Finish(error.ToString());}
+-    }
++        try
++        {
++            Check(EditorApplication.isPlaying && EditorApplication.timeSinceStartup < deadline, "Play stopped/timeout");
++            if (Time.unscaledTime < next)
++            {
++                return;
++            }
++
++            if (!routine.MoveNext())
++            {
++                Finish(null);
++                return;
++            }
++
++            next = Time.unscaledTime + (routine.Current is float ? (float)routine.Current : 0);
++        }
++        catch (Exception error)
++        {
++            Finish(error.ToString());
++        }
++    }
++
+     static IEnumerator Exercise()
+     {
+-        Check(ShapeLibraryRebuild.Validate().StartsWith("PASS"),"Catalog validation");
+-        SceneManager.LoadScene("GamePlay");yield return 1f;
+-        var shapes=ShapeLibraryRebuild.Load();
+-        Check(Field<List<ShapeData>>(TrayManager.Instance,"availableShapes").SequenceEqual(shapes),"Available Shapes differs from catalog");
+-        var randomKeys=new HashSet<string>();UnityEngine.Random.InitState(41037);
+-        foreach(var s in shapes)for(int i=0;i<100;i++){var v=s.CreateRuntime();Check(v.Source==s,"Wrong source");randomKeys.Add(v.Key);}
+-        Check(randomKeys.Count==41,"Random rotation cannot reach all 41 variants");
+-        foreach(var shape in shapes)foreach(var variant in shape.Variants())
+-        {
+-            Fresh();var p=TrayManager.Instance.Pieces[0];ForceVariant(p,variant);yield return .04f;
+-            Check(p.transform.childCount==variant.Cells.Count,"Rendered cell count: "+shape.name);
+-            Check(p.ShapeData==variant&&p.CanPlaceOnBoard,"Runtime shape invalid: "+shape.name);
+-            if(Math.Max(variant.rows,variant.columns)>3)
+-            {
+-                var slot=(RectTransform)p.transform.parent;var corners=new Vector3[4];
+-                foreach(RectTransform tile in p.transform){tile.GetWorldCorners(corners);foreach(var c in corners){var local=(Vector2)slot.InverseTransformPoint(c);Check(slot.rect.Contains(local),"Long line overflows tray slot: "+variant.Key);}}
+-            }
+-            var board=GridBoard.Instance;
+-            Check(!board.IsValid(variant,board.CellPosition(GridBoard.GRID_SIZE-1,GridBoard.GRID_SIZE-1))||variant.Cells.Count==1,"Out-of-bounds shape accepted");
+-            p.OnBeginDrag(new PointerEventData(EventSystem.current){position=RectTransformUtility.WorldToScreenPoint(null,p.transform.position)});
+-            var pointer=new PointerEventData(EventSystem.current){position=DropPoint(p)};
+-            p.OnDrag(pointer);
+-            Check(p.ShapeData==variant&&Field<List<GridCell>>(board,"currentPreviewCells").Count==variant.Cells.Count,"Preview lost/rotated cells: "+variant.Key);
+-            p.OnEndDrag(pointer);p.OnEndDrag(pointer);
+-            Check(Cells.Count(c=>c.IsOccupied)==variant.Cells.Count&&GameManager.Instance.CurrentScore==variant.Cells.Count,"Drag commit/score: "+variant.Key);
+-            foreach(var cell in Cells)Check(cell.IsOccupied==variant.Cells.Contains(new Vector2Int(cell.Row,cell.Col)),"Wrong occupancy orientation: "+variant.Key);
+-            Check(!board.TryPlaceShape(variant,board.CellPosition(0,0)),"Overlap accepted");
+-            Check(GameManager.Instance.CurrentScore==variant.Cells.Count,"Invalid placement changed score");
+-            tested++;yield return .02f;
+-        }
++        Check(ShapeLibraryRebuild.Validate().StartsWith("PASS"), "Catalog validation");
++        SceneManager.LoadScene("GamePlay");
++        yield return 1f;
++        var shapes = ShapeLibraryRebuild.Load();
++        Check(
++            Field<List<ShapeData>>(TrayManager.Instance, "availableShapes").SequenceEqual(shapes),
++            "Available Shapes differs from catalog");
++        var randomKeys = new HashSet<string>();
++        UnityEngine.Random.InitState(41037);
++        foreach (var s in shapes)
++        {
++            for (int i = 0; i < 100; i++)
++            {
++                var v = s.CreateRuntime();
++                Check(v.Source == s, "Wrong source");
++                randomKeys.Add(v.Key);
++            }
++        }
++
++        Check(randomKeys.Count == 41, "Random rotation cannot reach all 41 variants");
++        foreach (var shape in shapes)
++        {
++            foreach (var variant in shape.Variants())
++            {
++                Fresh();
++                var p = TrayManager.Instance.Pieces[0];
++                ForceVariant(p, variant);
++                yield return .04f;
++                Check(p.transform.childCount == variant.Cells.Count, "Rendered cell count: " + shape.name);
++                Check(p.ShapeData == variant && p.CanPlaceOnBoard, "Runtime shape invalid: " + shape.name);
++                if (Math.Max(variant.rows, variant.columns) > 3)
++                {
++                    var slot = (RectTransform)p.transform.parent;
++                    var corners = new Vector3[4];
++                    foreach (RectTransform tile in p.transform)
++                    {
++                        tile.GetWorldCorners(corners);
++                        foreach (var c in corners)
++                        {
++                            var local = (Vector2)slot.InverseTransformPoint(c);
++                            Check(slot.rect.Contains(local), "Long line overflows tray slot: " + variant.Key);
++                        }
++                    }
++                }
++
++                var board = GridBoard.Instance;
++                Check(
++                    !board.IsValid(variant, board.CellPosition(GridBoard.GRID_SIZE - 1, GridBoard.GRID_SIZE - 1)) ||
++                    variant.Cells.Count == 1,
++                    "Out-of-bounds shape accepted");
++                p.OnBeginDrag(new PointerEventData(EventSystem.current) { position = RectTransformUtility.WorldToScreenPoint(null, p.transform.position) });
++                var pointer = new PointerEventData(EventSystem.current)
++                {
++                    position = DropPoint(p)
++                };
++                p.OnDrag(pointer);
++                Check(
++                    p.ShapeData == variant && Field<List<GridCell>>(board, "currentPreviewCells").Count == variant.Cells.Count,
++                    "Preview lost/rotated cells: " + variant.Key);
++                p.OnEndDrag(pointer);
++                p.OnEndDrag(pointer);
++                Check(
++                    Cells.Count(c => c.IsOccupied) == variant.Cells.Count && GameManager.Instance.CurrentScore == variant.Cells.Count,
++                    "Drag commit/score: " + variant.Key);
++                foreach (var cell in Cells)
++                {
++                    Check(
++                        cell.IsOccupied == variant.Cells.Contains(new Vector2Int(cell.Row, cell.Col)),
++                        "Wrong occupancy orientation: " + variant.Key);
++                }
++
++                Check(!board.TryPlaceShape(variant, board.CellPosition(0, 0)), "Overlap accepted");
++                Check(GameManager.Instance.CurrentScore == variant.Cells.Count, "Invalid placement changed score");
++                tested++;
++                yield return .02f;
++            }
++        }
++
+         // New long shape completes real horizontal and vertical lines with unchanged scoring.
+-        foreach(var variant in shapes[4].Variants())
+-        {
+-            Fresh();var board=GridBoard.Instance;bool horizontal=variant.rows==1;
+-            foreach(var c in Cells)if(horizontal?c.Row==0&&c.Col>=5:c.Col==0&&c.Row>=5)c.SetOccupied(true);
+-            board.SyncModel();Check(board.TryPlaceShape(variant,board.CellPosition(0,0)),"Long line clear placement failed");
+-            Check(Cells.All(c=>!c.IsOccupied)&&GameManager.Instance.CurrentCombo==1&&GameManager.Instance.CurrentScore==315,"Long line clear/score changed");
+-        }
+-        Fresh();foreach(var c in Cells)c.SetOccupied(true);GridBoard.Instance.SyncModel();TrayManager.Instance.CheckGameOverCondition();
+-        Check(GameManager.Instance.IsGameOver,"Full board not Game Over with new library");yield return 1f;
+-        UnityEngine.Object.FindFirstObjectByType<GameOverController>().Replay();yield return .3f;
+-        Check(!GameManager.Instance.IsInputLocked&&Cells.All(c=>!c.IsOccupied)&&TrayManager.Instance.Pieces.Count(p=>p!=null)==3,"Replay regression");
++        foreach (var variant in shapes[4].Variants())
++        {
++            Fresh();
++            var board = GridBoard.Instance;
++            bool horizontal = variant.rows == 1;
++            foreach (var c in Cells)
++            {
++                if (horizontal ? c.Row == 0 && c.Col >= 5 : c.Col == 0 && c.Row >= 5)
++                {
++                    c.SetOccupied(true);
++                }
++            }
++
++            board.SyncModel();
++            Check(board.TryPlaceShape(variant, board.CellPosition(0, 0)), "Long line clear placement failed");
++            Check(
++                Cells.All(c => !c.IsOccupied) && GameManager.Instance.CurrentCombo == 1 && GameManager.Instance.CurrentScore == 315,
++                "Long line clear/score changed");
++        }
++
++        Fresh();
++        foreach (var c in Cells)
++        {
++            c.SetOccupied(true);
++        }
++
++        GridBoard.Instance.SyncModel();
++        TrayManager.Instance.CheckGameOverCondition();
++        Check(GameManager.Instance.IsGameOver, "Full board not Game Over with new library");
++        yield return 1f;
++        UnityEngine.Object.FindFirstObjectByType<GameOverController>().Replay();
++        yield return .3f;
++        Check(
++            !GameManager.Instance.IsInputLocked && Cells.All(c => !c.IsOccupied) &&
++            TrayManager.Instance.Pieces.Count(p => p != null) == 3,
++            "Replay regression");
+         // Review image: horizontal/vertical 5-cell line plus the optional 3-cell diagonal.
+-        Fresh();var lines=shapes[4].Variants();ForceVariant(TrayManager.Instance.Pieces[0],lines[0]);ForceVariant(TrayManager.Instance.Pieces[1],lines[1]);ForceVariant(TrayManager.Instance.Pieces[2],shapes[16].Variants()[0]);
+-        yield return .3f;ScreenCapture.CaptureScreenshot("Captures/shape-library-long-lines.png");yield return .3f;
+-    }
++        Fresh();
++        var lines = shapes[4].Variants();
++        ForceVariant(TrayManager.Instance.Pieces[0], lines[0]);
++        ForceVariant(TrayManager.Instance.Pieces[1], lines[1]);
++        ForceVariant(TrayManager.Instance.Pieces[2], shapes[16].Variants()[0]);
++        yield return .3f;
++        ScreenCapture.CaptureScreenshot("Captures/shape-library-long-lines.png");
++        yield return .3f;
++    }
++
+     static void Finish(string error)
+     {
+-        EditorApplication.update-=Tick;(routine as IDisposable)?.Dispose();routine=null;
+-        if(hadRecord)PlayerPrefs.SetInt("BlockBlast_HighScore",record);else PlayerPrefs.DeleteKey("BlockBlast_HighScore");PlayerPrefs.Save();
+-        UnityEngine.Random.state=random;Application.runInBackground=background;
+-        string result=error==null?"PASS: 17 catalog references; 41 unique random/runtime orientations; all 41 rendered with correct cell count, real OnBeginDrag/OnDrag/OnEndDrag, preview, exact occupancy, score and invalid overlap. Long lines fit tray, clear horizontal/vertical lines with score 315. Full-board Game Over and free Replay pass. Record restored.":"FAIL after "+tested+" orientations: "+error;
+-        Directory.CreateDirectory("Captures");File.WriteAllText("Captures/shape-library-play-checks.txt",result);
+-        if(error==null)Debug.Log(result);else Debug.LogError(result);
+-        if(EditorApplication.isPlaying)SceneManager.LoadScene("MainMenu");
++        EditorApplication.update -= Tick;
++        (routine as IDisposable)?.Dispose();
++        routine = null;
++        if (hadRecord)
++        {
++            PlayerPrefs.SetInt("BlockBlast_HighScore", record);
++        }
++        else
++        {
++            PlayerPrefs.DeleteKey("BlockBlast_HighScore");
++        }
++
++        PlayerPrefs.Save();
++        UnityEngine.Random.state = random;
++        Application.runInBackground = background;
++        string result = error == null ?
++            "PASS: 17 catalog references; 41 unique random/runtime orientations; all 41 rendered with correct cell count, real OnBeginDrag/OnDrag/OnEndDrag, preview, exact occupancy, score and invalid overlap. Long lines fit tray, clear horizontal/vertical lines with score 315. Full-board Game Over and free Replay pass. Record restored." :
++            "FAIL after " + tested + " orientations: " + error;
++        Directory.CreateDirectory("Captures");
++        File.WriteAllText("Captures/shape-library-play-checks.txt", result);
++        if (error == null)
++        {
++            Debug.Log(result);
++        }
++        else
++        {
++            Debug.LogError(result);
++        }
++
++        if (EditorApplication.isPlaying)
++        {
++            SceneManager.LoadScene("MainMenu");
++        }
+     }
+ }
+--- Assets/_Project/Editor/ShapeLibraryRebuild.cs (task baseline)
++++ Assets/_Project/Editor/ShapeLibraryRebuild.cs
+@@ -11,104 +11,343 @@
+ public static class ShapeLibraryRebuild
+ {
+     public const string Folder = "Assets/_Project/ScriptableObjects/Shapes";
+-    public static readonly string[] Names = {
+-        "Single", "Line_2", "Line_3", "Line_4", "Line_5", "Square_2x2", "Square_3x3", "Rectangle_2x3",
+-        "SmallCorner_3", "L_4", "J_4", "LargeCorner_5", "T_4", "S_4", "Z_4", "Diagonal_2", "Diagonal_3"
++    public static readonly string[] Names =
++    {
++        "Single",
++        "Line_2",
++        "Line_3",
++        "Line_4",
++        "Line_5",
++        "Square_2x2",
++        "Square_3x3",
++        "Rectangle_2x3",
++        "SmallCorner_3",
++        "L_4",
++        "J_4",
++        "LargeCorner_5",
++        "T_4",
++        "S_4",
++        "Z_4",
++        "Diagonal_2",
++        "Diagonal_3"
+     };
+-    public static readonly string[] Designs = {
+-        "1", "11", "111", "1111", "11111", "11/11", "111/111/111", "111/111",
+-        "10/11", "10/10/11", "01/01/11", "100/100/111", "111/010", "011/110", "110/011", "10/01", "100/010/001"
++    public static readonly string[] Designs =
++    {
++        "1",
++        "11",
++        "111",
++        "1111",
++        "11111",
++        "11/11",
++        "111/111/111",
++        "111/111",
++        "10/11",
++        "10/10/11",
++        "01/01/11",
++        "100/100/111",
++        "111/010",
++        "011/110",
++        "110/011",
++        "10/01",
++        "100/010/001"
+     };
+-    public static readonly int[] RotationCounts = {1,2,2,2,2,1,1,2,4,4,4,4,4,2,2,2,2};
+-    public static ShapeData[] Load() => Names.Select((name,i) => AssetDatabase.LoadAssetAtPath<ShapeData>(PathFor(i))).ToArray();
+-    public static string PathFor(int i) => Folder + (i<15?"/Core/":"/Diagonal/") + Names[i]+".asset";
++    public static readonly int[] RotationCounts =
++    {
++        1,
++        2,
++        2,
++        2,
++        2,
++        1,
++        1,
++        2,
++        4,
++        4,
++        4,
++        4,
++        4,
++        2,
++        2,
++        2,
++        2
++    };
++
++    public static ShapeData[] Load() => Names.Select((name, i) => AssetDatabase.LoadAssetAtPath<ShapeData>(PathFor(i))).ToArray();
++
++    public static string PathFor(int i) => Folder + (i < 15 ? "/Core/" : "/Diagonal/") + Names[i] + ".asset";
++
+     public static bool[,] Matrix(string design)
+     {
+-        var rows=design.Split('/');int size=Math.Max(3,Math.Max(rows.Length,rows[0].Length));
+-        var matrix=new bool[size,size];
+-        for(int r=0;r<rows.Length;r++)for(int c=0;c<rows[r].Length;c++)matrix[r,c]=rows[r][c]=='1';
++        var rows = design.Split('/');
++        int size = Math.Max(3, Math.Max(rows.Length, rows[0].Length));
++        var matrix = new bool[size, size];
++        for (int r = 0; r < rows.Length; r++)
++        {
++            for (int c = 0; c < rows[r].Length; c++)
++            {
++                matrix[r, c] = rows[r][c] == '1';
++            }
++        }
++
+         return matrix;
+     }
++
+     public static void Configure(ShapeData shape, string design, bool diagonal)
+     {
+-        var matrix=Matrix(design);int size=matrix.GetLength(0);
+-        var so=new SerializedObject(shape);
+-        so.FindProperty("designSize").intValue=size;
+-        so.FindProperty("migrated").boolValue=true;
+-        so.FindProperty("rows").intValue=size;so.FindProperty("columns").intValue=size;
+-        so.FindProperty("matrixData").arraySize=0;
+-        var cells=so.FindProperty("cells");cells.arraySize=size*size;
+-        for(int i=0;i<size*size;i++)cells.GetArrayElementAtIndex(i).boolValue=matrix[i/size,i%size];
+-        so.FindProperty("rotationPolicy").enumValueIndex=(int)RotationPolicy.UniqueRotations;
+-        so.FindProperty("allowCornerConnections").boolValue=diagonal;
+-        so.FindProperty("blockColor").colorValue=Color.white;
+-        so.ApplyModifiedPropertiesWithoutUndo();EditorUtility.SetDirty(shape);
+-    }
++        var matrix = Matrix(design);
++        int size = matrix.GetLength(0);
++        var so = new SerializedObject(shape);
++        so.FindProperty("designSize").intValue = size;
++        so.FindProperty("migrated").boolValue = true;
++        so.FindProperty("rows").intValue = size;
++        so.FindProperty("columns").intValue = size;
++        so.FindProperty("matrixData").arraySize = 0;
++        var cells = so.FindProperty("cells");
++        cells.arraySize = size * size;
++        for (int i = 0; i < size * size; i++)
++        {
++            cells.GetArrayElementAtIndex(i).boolValue = matrix[i / size, i % size];
++        }
++
++        so.FindProperty("rotationPolicy").enumValueIndex = (int)RotationPolicy.UniqueRotations;
++        so.FindProperty("allowCornerConnections").boolValue = diagonal;
++        so.FindProperty("blockColor").colorValue = Color.white;
++        so.ApplyModifiedPropertiesWithoutUndo();
++        EditorUtility.SetDirty(shape);
++    }
++
+     static void Assign(TrayManager tray, ShapeData[] shapes)
+     {
+-        var so=new SerializedObject(tray);var list=so.FindProperty("availableShapes");list.arraySize=shapes.Length;
+-        for(int i=0;i<shapes.Length;i++)list.GetArrayElementAtIndex(i).objectReferenceValue=shapes[i];
+-        so.ApplyModifiedPropertiesWithoutUndo();EditorUtility.SetDirty(tray);
+-    }
++        var so = new SerializedObject(tray);
++        var list = so.FindProperty("availableShapes");
++        list.arraySize = shapes.Length;
++        for (int i = 0; i < shapes.Length; i++)
++        {
++            list.GetArrayElementAtIndex(i).objectReferenceValue = shapes[i];
++        }
++
++        so.ApplyModifiedPropertiesWithoutUndo();
++        EditorUtility.SetDirty(tray);
++    }
++
+     // Intentionally not a menu command: replacement is an explicit one-time operation with external backup.
+     public static string Rebuild()
+     {
+-        if(EditorApplication.isPlaying)throw new InvalidOperationException("Stop Play Mode first.");
+-        if(!Directory.Exists("ShapeLibraryBackup_20261104/Shapes"))throw new InvalidOperationException("Original shape backup missing.");
+-        var old=Directory.GetFiles(Folder,"*.asset",SearchOption.TopDirectoryOnly).Select(p=>p.Replace('\\','/')).ToArray();
+-        var oldGuids=old.Select(AssetDatabase.AssetPathToGUID).ToArray();
+-        if(!AssetDatabase.IsValidFolder(Folder+"/Core"))AssetDatabase.CreateFolder(Folder,"Core");
+-        if(!AssetDatabase.IsValidFolder(Folder+"/Diagonal"))AssetDatabase.CreateFolder(Folder,"Diagonal");
+-        for(int i=0;i<Names.Length;i++)
+-        {
+-            if(AssetDatabase.LoadAssetAtPath<ShapeData>(PathFor(i))!=null)throw new InvalidOperationException("New catalog already exists; refusing overwrite: "+PathFor(i));
+-            var shape=ScriptableObject.CreateInstance<ShapeData>();shape.name=Names[i];Configure(shape,Designs[i],i>=15);
+-            AssetDatabase.CreateAsset(shape,PathFor(i));
+-        }
+-        AssetDatabase.SaveAssets();var shapes=Load();Validate();
+-        string prefabPath="Assets/_Project/Prefabs/UI/GameplayScreen.prefab";
+-        var prefab=PrefabUtility.LoadPrefabContents(prefabPath);
+-        try { foreach(var tray in prefab.GetComponentsInChildren<TrayManager>(true))Assign(tray,shapes);PrefabUtility.SaveAsPrefabAsset(prefab,prefabPath); }
+-        finally { PrefabUtility.UnloadPrefabContents(prefab); }
+-        foreach(string path in new[]{"Assets/Scenes/GamePlay.unity","Assets/_Project/Environment/Backups/GamePlay_BeforeTask01.unity"})
+-        {
+-            var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath(path);
+-            bool opened=!scene.isLoaded;
+-            if(opened)scene=EditorSceneManager.OpenScene(path,OpenSceneMode.Additive);
+-            foreach(var root in scene.GetRootGameObjects())foreach(var tray in root.GetComponentsInChildren<TrayManager>(true))Assign(tray,shapes);
+-            EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);
+-            if(opened)EditorSceneManager.CloseScene(scene,true);
+-        }
++        if (EditorApplication.isPlaying)
++        {
++            throw new InvalidOperationException("Stop Play Mode first.");
++        }
++
++        if (!Directory.Exists("ShapeLibraryBackup_20261104/Shapes"))
++        {
++            throw new InvalidOperationException("Original shape backup missing.");
++        }
++
++        var old = Directory.GetFiles(Folder, "*.asset", SearchOption.TopDirectoryOnly).Select(p => p.Replace('\\', '/')).ToArray();
++        var oldGuids = old.Select(AssetDatabase.AssetPathToGUID).ToArray();
++        if (!AssetDatabase.IsValidFolder(Folder + "/Core"))
++        {
++            AssetDatabase.CreateFolder(Folder, "Core");
++        }
++
++        if (!AssetDatabase.IsValidFolder(Folder + "/Diagonal"))
++        {
++            AssetDatabase.CreateFolder(Folder, "Diagonal");
++        }
++
++        for (int i = 0; i < Names.Length; i++)
++        {
++            if (AssetDatabase.LoadAssetAtPath<ShapeData>(PathFor(i)) != null)
++            {
++                throw new InvalidOperationException("New catalog already exists; refusing overwrite: " + PathFor(i));
++            }
++
++            var shape = ScriptableObject.CreateInstance<ShapeData>();
++            shape.name = Names[i];
++            Configure(shape, Designs[i], i >= 15);
++            AssetDatabase.CreateAsset(shape, PathFor(i));
++        }
++
++        AssetDatabase.SaveAssets();
++        var shapes = Load();
++        Validate();
++        string prefabPath = "Assets/_Project/Prefabs/UI/GameplayScreen.prefab";
++        var prefab = PrefabUtility.LoadPrefabContents(prefabPath);
++        try
++        {
++            foreach (var tray in prefab.GetComponentsInChildren<TrayManager>(true))
++            {
++                Assign(tray, shapes);
++            }
++
++            PrefabUtility.SaveAsPrefabAsset(prefab, prefabPath);
++        }
++        finally
++        {
++            PrefabUtility.UnloadPrefabContents(prefab);
++        }
++
++        foreach (string path in new[]
++        {
++            "Assets/Scenes/GamePlay.unity",
++            "Assets/_Project/Environment/Backups/GamePlay_BeforeTask01.unity"
++        }
++
++        )
++        {
++            var scene = UnityEngine.SceneManagement.SceneManager.GetSceneByPath(path);
++            bool opened = !scene.isLoaded;
++            if (opened)
++            {
++                scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Additive);
++            }
++
++            foreach (var root in scene.GetRootGameObjects())
++            {
++                foreach (var tray in root.GetComponentsInChildren<TrayManager>(true))
++                {
++                    Assign(tray, shapes);
++                }
++            }
++
++            EditorSceneManager.MarkSceneDirty(scene);
++            EditorSceneManager.SaveScene(scene);
++            if (opened)
++            {
++                EditorSceneManager.CloseScene(scene, true);
++            }
++        }
++
+         // Verify every serialized consumer was migrated before removing old assets.
+-        foreach(string p in AssetDatabase.GetAllAssetPaths().Where(p=>p.StartsWith("Assets/")&&(p.EndsWith(".unity")||p.EndsWith(".prefab")||p.EndsWith(".asset"))))
+-        {
+-            if(old.Contains(p))continue;
+-            var text=File.ReadAllText(p);
+-            if(oldGuids.Any(g=>text.Contains(g)))throw new InvalidOperationException("Old shape reference remains in "+p+"; originals were not removed.");
+-        }
+-        foreach(string path in old)if(!AssetDatabase.DeleteAsset(path))throw new InvalidOperationException("Could not remove old shape "+path);
++        foreach (string p in AssetDatabase.GetAllAssetPaths().Where(p => p.StartsWith("Assets/") && (p.EndsWith(".unity") || p.EndsWith(".prefab") || p.EndsWith(".asset"))))
++        {
++            if (old.Contains(p))
++            {
++                continue;
++            }
++
++            var text = File.ReadAllText(p);
++            if (oldGuids.Any(g => text.Contains(g)))
++            {
++                throw new InvalidOperationException("Old shape reference remains in " + p + "; originals were not removed.");
++            }
++        }
++
++        foreach (string path in old)
++        {
++            if (!AssetDatabase.DeleteAsset(path))
++            {
++                throw new InvalidOperationException("Could not remove old shape " + path);
++            }
++        }
++
+         AssetDatabase.SaveAssets();
+-        return "Replaced "+old.Length+" original assets; installed 17 roots / 41 unique orientations in prefab, GamePlay and archived scene. "+Validate();
+-    }
++        return "Replaced " + old.Length +
++            " original assets; installed 17 roots / 41 unique orientations in prefab, GamePlay and archived scene. " +
++            Validate();
++    }
++
+     [MenuItem("Block Blast/Tests/Validate Shape Catalog")]
+     public static void ValidateMenu() => Debug.Log(Validate());
++
+     public static string Validate()
+     {
+-        var shapes=Load();var keys=new HashSet<string>();int count=0;
+-        for(int i=0;i<shapes.Length;i++)
+-        {
+-            var s=shapes[i];if(s==null||!s.IsValid)throw new Exception("Invalid/missing "+Names[i]);
+-            if(s.rotationPolicy!=RotationPolicy.UniqueRotations)throw new Exception("Incorrect rotation policy "+s.name);
+-            var variants=s.Variants();if(variants.Count!=RotationCounts[i])throw new Exception("Wrong orientations "+s.name);
+-            int cells=Designs[i].Count(c=>c=='1');
+-            foreach(var v in variants)if(v.Cells.Count!=cells||!keys.Add(v.Key))throw new Exception("Wrong cell count/duplicate "+s.name);
+-            count+=variants.Count;
+-            if(i==14&&count!=37)throw new Exception("Core does not have 37 orientations");
+-        }
+-        if(count!=41)throw new Exception("Expected 41 with diagonals");
++        var shapes = Load();
++        var keys = new HashSet<string>();
++        int count = 0;
++        for (int i = 0; i < shapes.Length; i++)
++        {
++            var s = shapes[i];
++            if (s == null || !s.IsValid)
++            {
++                throw new Exception("Invalid/missing " + Names[i]);
++            }
++
++            if (s.rotationPolicy != RotationPolicy.UniqueRotations)
++            {
++                throw new Exception("Incorrect rotation policy " + s.name);
++            }
++
++            var variants = s.Variants();
++            if (variants.Count != RotationCounts[i])
++            {
++                throw new Exception("Wrong orientations " + s.name);
++            }
++
++            int cells = Designs[i].Count(c => c == '1');
++            foreach (var v in variants)
++            {
++                if (v.Cells.Count != cells || !keys.Add(v.Key))
++                {
++                    throw new Exception("Wrong cell count/duplicate " + s.name);
++                }
++            }
++
++            count += variants.Count;
++            if (i == 14 && count != 37)
++            {
++                throw new Exception("Core does not have 37 orientations");
++            }
++        }
++
++        if (count != 41)
++        {
++            throw new Exception("Expected 41 with diagonals");
++        }
++
+         // Independent fixed-orientation checklist supplied by the user.
+-        string[] reference={"1","11","1/1","111","1/1/1","1111","1/1/1/1","11111","1/1/1/1/1","11/11","111/111/111","111/111","11/11/11","10/11","01/11","11/10","11/01","10/10/11","01/01/11","111/100","111/001","11/01/01","11/10/10","001/111","100/111","100/100/111","001/001/111","111/100/100","111/001/001","111/010","010/111","10/11/10","01/11/01","110/011","011/110","10/11/01","01/11/10","10/01","01/10","100/010/001","001/010/100"};
+-        foreach(var design in reference)if(!keys.Contains(new ShapeRuntimeData(shapes[0],Matrix(design),0).Key))throw new Exception("Missing requested orientation: "+design);
++        string[] reference =
++        {
++            "1",
++            "11",
++            "1/1",
++            "111",
++            "1/1/1",
++            "1111",
++            "1/1/1/1",
++            "11111",
++            "1/1/1/1/1",
++            "11/11",
++            "111/111/111",
++            "111/111",
++            "11/11/11",
++            "10/11",
++            "01/11",
++            "11/10",
++            "11/01",
++            "10/10/11",
++            "01/01/11",
++            "111/100",
++            "111/001",
++            "11/01/01",
++            "11/10/10",
++            "001/111",
++            "100/111",
++            "100/100/111",
++            "001/001/111",
++            "111/100/100",
++            "111/001/001",
++            "111/010",
++            "010/111",
++            "10/11/10",
++            "01/11/01",
++            "110/011",
++            "011/110",
++            "10/11/01",
++            "01/11/10",
++            "10/01",
++            "01/10",
++            "100/010/001",
++            "001/010/100"
++        };
++        foreach (var design in reference)
++        {
++            if (!keys.Contains(new ShapeRuntimeData(shapes[0], Matrix(design), 0).Key))
++            {
++                throw new Exception("Missing requested orientation: " + design);
++            }
++        }
++
+         return "PASS: 15 core roots cover exactly 37 specified orientations; 2 diagonal roots add 4; all cell counts/rotation policies valid, no duplicates.";
+     }
+ }
+--- Assets/_Project/Editor/UIArtVariants.cs (task baseline)
++++ Assets/_Project/Editor/UIArtVariants.cs
+@@ -1,9 +1,142 @@
+-using System.IO;using System.Linq;using UnityEngine;using UnityEditor;using BlockBlast.UI;
+-public static class UIArtVariants {
+- const string Root="Assets/_Project/UI/Generated/";
+- static Texture2D Read(Texture source,int width,int height){var rt=RenderTexture.GetTemporary(width,height,0);Graphics.Blit(source,rt);var old=RenderTexture.active;RenderTexture.active=rt;var t=new Texture2D(width,height,TextureFormat.RGBA32,false);t.ReadPixels(new Rect(0,0,width,height),0,0);t.Apply();RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);return t;}
+- static Sprite Save(string name,Texture2D texture){var path=Root+name+".png";File.WriteAllBytes(path,texture.EncodeToPNG());Object.DestroyImmediate(texture);AssetDatabase.ImportAsset(path);var imp=(TextureImporter)AssetImporter.GetAtPath(path);imp.textureType=TextureImporterType.Sprite;imp.spriteImportMode=SpriteImportMode.Single;imp.filterMode=FilterMode.Bilinear;imp.textureCompression=TextureImporterCompression.Uncompressed;imp.mipmapEnabled=false;imp.spritePixelsPerUnit=100;var settings=new TextureImporterSettings();imp.ReadTextureSettings(settings);settings.spriteMeshType=SpriteMeshType.FullRect;imp.SetTextureSettings(settings);imp.SaveAndReimport();return AssetDatabase.LoadAssetAtPath<Sprite>(path);}
+- public static string Generate(){var theme=AssetDatabase.LoadAssetAtPath<UITheme>("Assets/_Project/ScriptableObjects/UITheme.asset");var source=Read(theme.blockSprites[0].texture,theme.blockSprites[0].texture.width,theme.blockSprites[0].texture.height);
+- for(int i=0;i<8;i++){var sprite=theme.blockSprites[i];Texture2D read=i<6?source:Read(sprite.texture,sprite.texture.width,sprite.texture.height);for(int state=1;state<=2;state++){var tex=new Texture2D(256,256,TextureFormat.RGBA32,false);var pixels=new Color[256*256];for(int y=0;y<256;y++)for(int x=0;x<256;x++){var r=sprite.rect;var c=read.GetPixel(Mathf.Clamp((int)(r.x+x/255f*(r.width-1)),0,read.width-1),Mathf.Clamp((int)(r.y+y/255f*(r.height-1)),0,read.height-1));if(state==1){float a=c.a;c=Color.Lerp(c,Color.white,.2f);c.a=a;}else{float v=c.grayscale;c=new Color(v*.65f,v*.65f,v*.65f,c.a);}pixels[y*256+x]=c;}tex.SetPixels(pixels);tex.Apply();var result=Save("Block"+i+(state==1?"Highlighted":"Disabled"),tex);if(state==1)theme.highlightedSprites[i]=result;else theme.disabledSprites[i]=result;}if(i>=6)Object.DestroyImmediate(read);}Object.DestroyImmediate(source);
+- var background=GameObject.Find("Background").GetComponent<SpriteRenderer>().sprite;var full=Read(background.texture,background.texture.width,background.texture.height);var region=new Texture2D((int)background.rect.width,(int)background.rect.height,TextureFormat.RGBA32,false);region.SetPixels(full.GetPixels((int)background.rect.x,(int)background.rect.y,region.width,region.height));region.Apply();Object.DestroyImmediate(full);var blur=Read(region,415,430);Object.DestroyImmediate(region);for(int pass=0;pass<3;pass++){var old=blur.GetPixels();var output=new Color[old.Length];for(int y=0;y<blur.height;y++)for(int x=0;x<blur.width;x++){Color sum=Color.clear;int count=0;for(int dy=-3;dy<=3;dy++)for(int dx=-3;dx<=3;dx++){sum+=old[Mathf.Clamp(y+dy,0,blur.height-1)*blur.width+Mathf.Clamp(x+dx,0,blur.width-1)];count++;}output[y*blur.width+x]=sum/count;}blur.SetPixels(output);blur.Apply();}Save("BackgroundSoft",blur);EditorUtility.SetDirty(theme);AssetDatabase.SaveAssets();return "16 state variants and baked blur";}
++using System.IO;
++using System.Linq;
++using UnityEngine;
++using UnityEditor;
++using BlockBlast.UI;
++
++public static class UIArtVariants
++{
++    const string Root = "Assets/_Project/UI/Generated/";
++
++    static Texture2D Read(Texture source, int width, int height)
++    {
++        var rt = RenderTexture.GetTemporary(width, height, 0);
++        Graphics.Blit(source, rt);
++        var old = RenderTexture.active;
++        RenderTexture.active = rt;
++        var t = new Texture2D(width, height, TextureFormat.RGBA32, false);
++        t.ReadPixels(new Rect(0, 0, width, height), 0, 0);
++        t.Apply();
++        RenderTexture.active = old;
++        RenderTexture.ReleaseTemporary(rt);
++        return t;
++    }
++
++    static Sprite Save(string name, Texture2D texture)
++    {
++        var path = Root + name + ".png";
++        File.WriteAllBytes(path, texture.EncodeToPNG());
++        Object.DestroyImmediate(texture);
++        AssetDatabase.ImportAsset(path);
++        var imp = (TextureImporter)AssetImporter.GetAtPath(path);
++        imp.textureType = TextureImporterType.Sprite;
++        imp.spriteImportMode = SpriteImportMode.Single;
++        imp.filterMode = FilterMode.Bilinear;
++        imp.textureCompression = TextureImporterCompression.Uncompressed;
++        imp.mipmapEnabled = false;
++        imp.spritePixelsPerUnit = 100;
++        var settings = new TextureImporterSettings();
++        imp.ReadTextureSettings(settings);
++        settings.spriteMeshType = SpriteMeshType.FullRect;
++        imp.SetTextureSettings(settings);
++        imp.SaveAndReimport();
++        return AssetDatabase.LoadAssetAtPath<Sprite>(path);
++    }
++
++    public static string Generate()
++    {
++        var theme = AssetDatabase.LoadAssetAtPath<UITheme>("Assets/_Project/ScriptableObjects/UITheme.asset");
++        var source = Read(theme.blockSprites[0].texture, theme.blockSprites[0].texture.width, theme.blockSprites[0].texture.height);
++        for (int i = 0; i < 8; i++)
++        {
++            var sprite = theme.blockSprites[i];
++            Texture2D read = i < 6 ? source : Read(sprite.texture, sprite.texture.width, sprite.texture.height);
++            for (int state = 1; state <= 2; state++)
++            {
++                var tex = new Texture2D(256, 256, TextureFormat.RGBA32, false);
++                var pixels = new Color[256 * 256];
++                for (int y = 0; y < 256; y++)
++                {
++                    for (int x = 0; x < 256; x++)
++                    {
++                        var r = sprite.rect;
++                        var c = read.GetPixel(
++                            Mathf.Clamp((int)(r.x + x / 255f * (r.width - 1)), 0, read.width - 1),
++                            Mathf.Clamp((int)(r.y + y / 255f * (r.height - 1)), 0, read.height - 1));
++                        if (state == 1)
++                        {
++                            float a = c.a;
++                            c = Color.Lerp(c, Color.white, .2f);
++                            c.a = a;
++                        }
++                        else
++                        {
++                            float v = c.grayscale;
++                            c = new Color(v * .65f, v * .65f, v * .65f, c.a);
++                        }
++
++                        pixels[y * 256 + x] = c;
++                    }
++                }
++
++                tex.SetPixels(pixels);
++                tex.Apply();
++                var result = Save("Block" + i + (state == 1 ? "Highlighted" : "Disabled"), tex);
++                if (state == 1)
++                {
++                    theme.highlightedSprites[i] = result;
++                }
++                else
++                {
++                    theme.disabledSprites[i] = result;
++                }
++            }
++
++            if (i >= 6)
++            {
++                Object.DestroyImmediate(read);
++            }
++        }
++
++        Object.DestroyImmediate(source);
++        var background = GameObject.Find("Background").GetComponent<SpriteRenderer>().sprite;
++        var full = Read(background.texture, background.texture.width, background.texture.height);
++        var region = new Texture2D((int)background.rect.width, (int)background.rect.height, TextureFormat.RGBA32, false);
++        region.SetPixels(full.GetPixels((int)background.rect.x, (int)background.rect.y, region.width, region.height));
++        region.Apply();
++        Object.DestroyImmediate(full);
++        var blur = Read(region, 415, 430);
++        Object.DestroyImmediate(region);
++        for (int pass = 0; pass < 3; pass++)
++        {
++            var old = blur.GetPixels();
++            var output = new Color[old.Length];
++            for (int y = 0; y < blur.height; y++)
++            {
++                for (int x = 0; x < blur.width; x++)
++                {
++                    Color sum = Color.clear;
++                    int count = 0;
++                    for (int dy = -3; dy <= 3; dy++)
++                    {
++                        for (int dx = -3; dx <= 3; dx++)
++                        {
++                            sum += old[Mathf.Clamp(y + dy, 0, blur.height - 1) * blur.width + Mathf.Clamp(x + dx, 0, blur.width - 1)];
++                            count++;
++                        }
++                    }
++
++                    output[y * blur.width + x] = sum / count;
++                }
++            }
++
++            blur.SetPixels(output);
++            blur.Apply();
++        }
++
++        Save("BackgroundSoft", blur);
++        EditorUtility.SetDirty(theme);
++        AssetDatabase.SaveAssets();
++        return "16 state variants and baked blur";
++    }
+ }

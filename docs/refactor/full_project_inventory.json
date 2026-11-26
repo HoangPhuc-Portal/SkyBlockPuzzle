@@ -1,0 +1,1167 @@
+{
+  "top": {
+    "(root)": {
+      "files": 19,
+      "bytes": 4010354,
+      "dirs": 20
+    },
+    ".git": {
+      "files": 2259,
+      "bytes": 537084101,
+      "dirs": 280
+    },
+    ".utmp": {
+      "files": 99,
+      "bytes": 8144039,
+      "dirs": 47
+    },
+    ".vs": {
+      "files": 13,
+      "bytes": 1352999,
+      "dirs": 5
+    },
+    ".vscode": {
+      "files": 3,
+      "bytes": 2219,
+      "dirs": 0
+    },
+    "Assets": {
+      "files": 1477,
+      "bytes": 146622256,
+      "dirs": 121
+    },
+    "Builds": {
+      "files": 1210,
+      "bytes": 1299654338,
+      "dirs": 55
+    },
+    "Captures": {
+      "files": 177,
+      "bytes": 181615582,
+      "dirs": 29
+    },
+    "docs": {
+      "files": 15,
+      "bytes": 3178059,
+      "dirs": 1
+    },
+    "EditModeSyncBackup_20261108": {
+      "files": 3,
+      "bytes": 373145,
+      "dirs": 0
+    },
+    "GameplayRedesignBackup_20261108": {
+      "files": 1,
+      "bytes": 291612,
+      "dirs": 0
+    },
+    "GameplayReferenceBackup_20261108": {
+      "files": 4,
+      "bytes": 326182,
+      "dirs": 0
+    },
+    "Library": {
+      "files": 94044,
+      "bytes": 14481257258,
+      "dirs": 4649
+    },
+    "Logs": {
+      "files": 11,
+      "bytes": 1172955,
+      "dirs": 0
+    },
+    "MainMenuBackup_20261108": {
+      "files": 13,
+      "bytes": 370312,
+      "dirs": 1
+    },
+    "Packages": {
+      "files": 2,
+      "bytes": 17306,
+      "dirs": 0
+    },
+    "ProjectSettings": {
+      "files": 28,
+      "bytes": 62142,
+      "dirs": 2
+    },
+    "RecoveryBackup_20261101": {
+      "files": 8,
+      "bytes": 6533,
+      "dirs": 2
+    },
+    "ShapeLibraryBackup_20261104": {
+      "files": 49,
+      "bytes": 855610,
+      "dirs": 1
+    },
+    "Temp": {
+      "files": 45,
+      "bytes": 1405518,
+      "dirs": 95
+    },
+    "UserSettings": {
+      "files": 13,
+      "bytes": 130628,
+      "dirs": 7
+    }
+  },
+  "large": [
+    {
+      "path": "Library/Bee/artifacts/Android/d8kzr/libil2cpp.so",
+      "bytes": 627936512
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/build/arm64-v8a/libil2cpp.dbg.so",
+      "bytes": 627936512
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_5lmi/libil2cpp.dbg.so",
+      "bytes": 627936512
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/build/armeabi-v7a/libil2cpp.dbg.so",
+      "bytes": 500531464
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/iz17e/libil2cpp.so",
+      "bytes": 500531464
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_b9ry/libil2cpp.dbg.so",
+      "bytes": 500531464
+    },
+    {
+      "path": "Library/ArtifactDB",
+      "bytes": 268435456
+    },
+    {
+      "path": "Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.196609.b.index",
+      "bytes": 222846976
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/libburst-llvm-21.dylib",
+      "bytes": 144359968
+    },
+    {
+      "path": "Builds/AdMobTest/SkyBlockPuzzle-AdMobTest.apk",
+      "bytes": 115439709
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/outputs/apk/debug/launcher-debug.apk",
+      "bytes": 115439709
+    },
+    {
+      "path": "Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/RelayApp~/relay_win.exe",
+      "bytes": 100741032
+    },
+    {
+      "path": "Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/RelayApp~/relay_linux",
+      "bytes": 96958592
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostmac/dsymutil",
+      "bytes": 85812032
+    },
+    {
+      "path": "Builds/GameOverReview/UnityPlayer.dll",
+      "bytes": 84391344
+    },
+    {
+      "path": "Builds/UIReview/UnityPlayer.dll",
+      "bytes": 84391344
+    },
+    {
+      "path": "Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/RelayApp~/gateway/codex-acp-darwin-x64",
+      "bytes": 75811248
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/libburst-llvm-21.so",
+      "bytes": 75393688
+    },
+    {
+      "path": "Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/RelayApp~/gateway/codex-acp.exe",
+      "bytes": 75316704
+    },
+    {
+      "path": "Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/RelayApp~/gateway/codex-acp-darwin-arm64",
+      "bytes": 71678880
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/arm64-v8a/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/library_jni/debug/copyDebugJniLibsProjectOnly/jni/arm64-v8a/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_jni_libs/debug/mergeDebugJniLibFolders/out/arm64-v8a/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/jniLibs/arm64-v8a/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/build/arm64-v8a/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_5lmi/libil2cpp.so",
+      "bytes": 68406160
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_5lmi/stripped/libil2cpp.so",
+      "bytes": 68406056
+    },
+    {
+      "path": ".git/objects/1b/978d242f4ec40baaee220aceb994523e6d8329",
+      "bytes": 66705557
+    },
+    {
+      "path": ".git/objects/8a/084cfb61052178420ab32f5eb73d1c1e75be60",
+      "bytes": 64055441
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/burst-llvm-21.dll",
+      "bytes": 63496616
+    },
+    {
+      "path": ".git/objects/61/7b559128c80c20993d45268ce89eb6386a6e47",
+      "bytes": 62156541
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/burst-llvm-21-arm64.dll",
+      "bytes": 59824048
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/symbols/arm64-v8a/libil2cpp.so",
+      "bytes": 58183096
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/build/arm64-v8a/libil2cpp.sym.so",
+      "bytes": 58183096
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_5lmi/libil2cpp.sym.so",
+      "bytes": 58183096
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/armeabi-v7a/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/armeabi-v7a/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/library_jni/debug/copyDebugJniLibsProjectOnly/jni/armeabi-v7a/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_jni_libs/debug/mergeDebugJniLibFolders/out/armeabi-v7a/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/armeabi-v7a/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/jniLibs/armeabi-v7a/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/build/armeabi-v7a/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_b9ry/libil2cpp.so",
+      "bytes": 55154896
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_b9ry/stripped/libil2cpp.so",
+      "bytes": 55154816
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/d8kzr/wtl4x6mwwlkt.o",
+      "bytes": 54323272
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/symbols/armeabi-v7a/libil2cpp.so",
+      "bytes": 51731100
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/build/armeabi-v7a/libil2cpp.sym.so",
+      "bytes": 51731100
+    },
+    {
+      "path": "Library/Bee/artifacts/objcopy_b9ry/libil2cpp.sym.so",
+      "bytes": 51731100
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostlin/dsymutil",
+      "bytes": 45829080
+    },
+    {
+      "path": "Library/Bee/1300b0aE.dag",
+      "bytes": 43288448
+    },
+    {
+      "path": "Library/Bee/1900b0aE.dag",
+      "bytes": 43258224
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/87lik/il2cpp.a",
+      "bytes": 41379670
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/iz17e/wtl4x6mwwlkt.o",
+      "bytes": 40580700
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/burst-llvm-B4B9E3881B00232E_21.dll",
+      "bytes": 40365090
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/burst-llvm-B4B9E3881B00232E_20.dll",
+      "bytes": 40033826
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/arm64-v8a/unstripped/libunity.so",
+      "bytes": 38927384
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/burst-llvm-B4B9E3881B00232E_19.dll",
+      "bytes": 38189090
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libunity.so",
+      "bytes": 37952280
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/arm64-v8a/libunity.so",
+      "bytes": 37952280
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/library_jni/debug/copyDebugJniLibsProjectOnly/jni/arm64-v8a/libunity.so",
+      "bytes": 37952280
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_jni_libs/debug/mergeDebugJniLibFolders/out/arm64-v8a/libunity.so",
+      "bytes": 37952280
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libunity.so",
+      "bytes": 37952280
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/jniLibs/arm64-v8a/libunity.so",
+      "bytes": 37952280
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/arm64-v8a/stripped/libunity.so",
+      "bytes": 37952008
+    },
+    {
+      "path": "Library/PlayerDataCache/Android/Data/sharedassets1.assets",
+      "bytes": 36568460
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/burst-llvm-43FFF67504C1B77C_18.dll",
+      "bytes": 33753122
+    },
+    {
+      "path": "Library/SourceAssetDB",
+      "bytes": 33554432
+    },
+    {
+      "path": "Library/Bee/1900b0aE.dag.json",
+      "bytes": 32961091
+    },
+    {
+      "path": "Library/Bee/1300b0aE.dag.json",
+      "bytes": 32925328
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostwin/dsymutil.exe",
+      "bytes": 32759216
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/armeabi-v7a/unstripped/libunity.so",
+      "bytes": 32109460
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostwin-arm64/dsymutil.exe",
+      "bytes": 31899048
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/x6ly2/il2cpp.a",
+      "bytes": 31462938
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/armeabi-v7a/libunity.so",
+      "bytes": 31210040
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/stripped_native_libs/debug/stripDebugDebugSymbols/out/lib/armeabi-v7a/libunity.so",
+      "bytes": 31210040
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/library_jni/debug/copyDebugJniLibsProjectOnly/jni/armeabi-v7a/libunity.so",
+      "bytes": 31210040
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_jni_libs/debug/mergeDebugJniLibFolders/out/armeabi-v7a/libunity.so",
+      "bytes": 31210040
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/armeabi-v7a/libunity.so",
+      "bytes": 31210040
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/jniLibs/armeabi-v7a/libunity.so",
+      "bytes": 31210040
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/armeabi-v7a/stripped/libunity.so",
+      "bytes": 31209820
+    },
+    {
+      "path": "Builds/AdMobTest/SkyBlockPuzzle-AdMobTest_BackUpThisFolder_ButDontShipItWithYourGame/il2cppOutput/Il2CppGenericMethodPointerTable.c",
+      "bytes": 28262749
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/il2cppOutput/Il2CppGenericMethodPointerTable.c",
+      "bytes": 28262749
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/cpp/Il2CppGenericMethodPointerTable.c",
+      "bytes": 28262749
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostmac/llvm-lipo",
+      "bytes": 27874048
+    },
+    {
+      "path": "Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/RelayApp~/relay_mac_x64",
+      "bytes": 27243811
+    },
+    {
+      "path": "Library/PackageCache/com.unity.ai.assistant@8d1e3e89e3a7/RelayApp~/relay_mac_arm64",
+      "bytes": 24679270
+    },
+    {
+      "path": "Library/PackageCache/com.unity.dt.app-ui@8ac7e730dd5d/Runtime/Core/Platform/Windows/Plugins/arm64/AppUINativePlugin.pdb",
+      "bytes": 24072192
+    },
+    {
+      "path": "Builds/AdMobTest/SkyBlockPuzzle-AdMobTest_BackUpThisFolder_ButDontShipItWithYourGame/il2cppOutput/Il2CppInvokerTable.cpp",
+      "bytes": 22395080
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/il2cppOutput/Il2CppInvokerTable.cpp",
+      "bytes": 22395080
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/cpp/Il2CppInvokerTable.cpp",
+      "bytes": 22395080
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build/intermediates/assets/debug/mergeDebugAssets/bin/Data/a612f75a6b65ab441a0d8045fbfe42f1",
+      "bytes": 20551812
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/assets/debug/mergeDebugAssets/bin/Data/a612f75a6b65ab441a0d8045fbfe42f1",
+      "bytes": 20551812
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/assets/bin/Data/a612f75a6b65ab441a0d8045fbfe42f1",
+      "bytes": 20551812
+    },
+    {
+      "path": "Library/PlayerDataCache/Android/Data/a612f75a6b65ab441a0d8045fbfe42f1",
+      "bytes": 20551812
+    },
+    {
+      "path": "Library/PackageCache/com.unity.dt.app-ui@8ac7e730dd5d/Runtime/Core/Platform/Windows/Plugins/x64/AppUINativePlugin.pdb",
+      "bytes": 19664896
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/d8kzr/smtyywmjzd55.o",
+      "bytes": 18874392
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/d8kzr/bjopg7ovglu3.o",
+      "bytes": 18255296
+    },
+    {
+      "path": ".git/objects/dd/ffde34e8f6b698e03cdef13cc0daf49ecb532f",
+      "bytes": 17643563
+    },
+    {
+      "path": "Library/Artifacts/bf/bfeb54f12318f7c2cf4eac0fba562559",
+      "bytes": 16827264
+    },
+    {
+      "path": "Builds/GameOverReview/BlockBlast_Data/sharedassets0.assets.resS",
+      "bytes": 15382944
+    },
+    {
+      "path": "Builds/UIReview/BlockBlast_Data/sharedassets0.assets.resS",
+      "bytes": 15382944
+    },
+    {
+      "path": "Library/PlayerDataCache/Win642/Data/sharedassets0.assets.resS",
+      "bytes": 15382944
+    },
+    {
+      "path": "Library/Bee/buildreport.json",
+      "bytes": 15362393
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/iz17e/bjopg7ovglu3.o",
+      "bytes": 14896384
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostlin/llvm-lipo",
+      "bytes": 14679616
+    },
+    {
+      "path": "Library/PackageCache/com.unity.shadergraph@30c2e3926b79/Samples~/Terrain/Textures/ground_rockgrass_fellsdirty/ground_rockgrass_fellsdirty_CS.png",
+      "bytes": 14286913
+    },
+    {
+      "path": "Builds/GameOverReview/DirectML.dll",
+      "bytes": 14021152
+    },
+    {
+      "path": "Builds/UIReview/DirectML.dll",
+      "bytes": 14021152
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostwin/llvm-lipo.exe",
+      "bytes": 13544872
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/d8kzr/0v9y6lfpocdo.o",
+      "bytes": 13316640
+    },
+    {
+      "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/.Runtime/hostwin-arm64/llvm-lipo.exe",
+      "bytes": 13272496
+    },
+    {
+      "path": "Builds/AdMobTest/SkyBlockPuzzle-AdMobTest_BackUpThisFolder_ButDontShipItWithYourGame/il2cppOutput/Il2CppTypeDefinitions.c",
+      "bytes": 13251297
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Il2CppBackup/il2cppOutput/Il2CppTypeDefinitions.c",
+      "bytes": 13251297
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/il2cppOutput/cpp/Il2CppTypeDefinitions.c",
+      "bytes": 13251297
+    },
+    {
+      "path": "Library/Bee/1300b0aE.dag.payloads",
+      "bytes": 13110906
+    },
+    {
+      "path": "Library/Bee/1900b0aE.dag.payloads",
+      "bytes": 13048853
+    },
+    {
+      "path": "Library/BurstCache/JIT/Hashes/1352b19bc91ac7d0697183b5fea907c0.bhc",
+      "bytes": 12746687
+    },
+    {
+      "path": "Library/PackageCache/com.unity.shadergraph@30c2e3926b79/Samples~/Terrain/Textures/dry_soil/dry_soil_NOH.png",
+      "bytes": 12617727
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/d8kzr/zvbktza6223s.o",
+      "bytes": 12482040
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/iz17e/smtyywmjzd55.o",
+      "bytes": 12421896
+    },
+    {
+      "path": "Library/Artifacts/4a/4a358dcf90dbba4dfa48194dac9ff2cd",
+      "bytes": 12417356
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/arm64-v8a/libunity.dbg.so",
+      "bytes": 11825656
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/armeabi-v7a/libunity.dbg.so",
+      "bytes": 11561404
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/symbols/armeabi-v7a/libunity.so",
+      "bytes": 11555060
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/armeabi-v7a/libunity.sym.so",
+      "bytes": 11555060
+    },
+    {
+      "path": "Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/symbols/arm64-v8a/libunity.so",
+      "bytes": 11506768
+    },
+    {
+      "path": "Library/Bee/artifacts/Android/libunity/arm64-v8a/libunity.sym.so",
+      "bytes": 11506768
+    },
+    {
+      "path": "Library/PackageCache/com.unity.shadergraph@30c2e3926b79/Samples~/Common/Textures/MipChecker.dds",
+      "bytes": 11184952
+    },
+    {
+      "path": "Library/PackageCache/com.unity.shadergraph@30c2e3926b79/Samples~/Common/Textures/cobblestones_n.png",
+      "bytes": 10870719
+    },
+    {
+      "path": "Library/Bee/buildreport.json_2.traceevents",
+      "bytes": 10815625
+    },
+    {
+      "path": "Library/Bee/1900b0aPDevDbg.dag",
+      "bytes": 10759568
+    },
+    {
+      "path": "Library/Bee/1300b0aPDevDbg.dag",
+      "bytes": 10676016
+    }
+  ],
+  "extensions": {
+    "(none)": 28203,
+    ".md": 1577,
+    ".csproj": 6,
+    ".png": 5096,
+    ".slnx": 1,
+    ".txt": 783,
+    ".json": 464,
+    ".ninja": 4,
+    ".cmake": 12,
+    ".bin": 11177,
+    ".check_cache": 2,
+    ".log": 13,
+    ".c": 239,
+    ".o": 1410,
+    ".cpp": 1318,
+    ".v2": 2,
+    ".vsidx": 5,
+    ".meta": 21566,
+    ".inputactions": 11,
+    ".asset": 274,
+    ".dll": 1973,
+    ".pdb": 1393,
+    ".xml": 181,
+    ".cs": 10913,
+    ".asmdef": 241,
+    ".prefab": 241,
+    ".aar": 2,
+    ".properties": 18,
+    ".gradle": 21,
+    ".h": 20,
+    ".xib": 2,
+    ".plist": 3,
+    ".unity": 104,
+    ".ttf": 19,
+    ".mat": 267,
+    ".hlsl": 422,
+    ".cginc": 12,
+    ".shader": 220,
+    ".shadergraph": 334,
+    ".wlt": 1,
+    ".anim": 17,
+    ".controller": 15,
+    ".mp3": 17,
+    ".fbx": 94,
+    ".spriteatlas": 1,
+    ".jpeg": 1,
+    ".apk": 2,
+    ".exe": 18,
+    ".info": 223,
+    ".config": 22,
+    ".assets": 12,
+    ".ress": 9,
+    ".ini": 2,
+    ".aspx": 6,
+    ".map": 7,
+    ".browser": 6,
+    ".rsp": 998,
+    ".diff": 1,
+    ".prefs": 1,
+    ".pid": 2,
+    ".buildreport": 1,
+    ".targets": 7,
+    ".db": 4,
+    ".catalog": 1,
+    ".graph": 1,
+    ".apiupaterconfigs": 8,
+    ".dag": 9,
+    ".outputdata": 9,
+    ".payloads": 9,
+    ".dag_derived": 9,
+    ".dag_fsmtime": 9,
+    ".traceevents": 15,
+    ".digestcache": 1,
+    ".scancache": 1,
+    ".state": 1,
+    ".probe": 1,
+    ".lock": 4,
+    ".html": 1,
+    ".split0": 12,
+    ".split1": 12,
+    ".split2": 12,
+    ".split3": 12,
+    ".split4": 12,
+    ".split5": 8,
+    ".split10": 4,
+    ".split11": 4,
+    ".split12": 4,
+    ".split13": 4,
+    ".split14": 4,
+    ".split15": 4,
+    ".split16": 4,
+    ".split17": 4,
+    ".split18": 4,
+    ".split19": 4,
+    ".split20": 4,
+    ".split21": 4,
+    ".split22": 4,
+    ".split23": 4,
+    ".split24": 4,
+    ".split25": 4,
+    ".split26": 4,
+    ".split27": 4,
+    ".split28": 4,
+    ".split29": 4,
+    ".split30": 4,
+    ".split31": 4,
+    ".split32": 4,
+    ".split33": 4,
+    ".split34": 4,
+    ".split6": 4,
+    ".split7": 4,
+    ".split8": 4,
+    ".split9": 4,
+    ".dat": 10,
+    ".jar": 229,
+    ".dex": 11,
+    ".ap_": 1,
+    ".so": 105,
+    ".flat": 114,
+    ".globals": 1,
+    ".bat": 6,
+    ".class": 10,
+    ".build_fingerprint": 2,
+    ".java": 6,
+    ".mvfrm": 947,
+    ".rsp2": 340,
+    ".a": 9,
+    ".hash": 2,
+    ".cm": 3,
+    ".bhc": 454,
+    ".gbc": 1165,
+    ".obj": 990,
+    ".bc": 658,
+    ".uss": 438,
+    ".uxml": 441,
+    ".overlay": 1,
+    ".yml": 13,
+    ".jpg": 8,
+    ".api": 42,
+    ".svg": 38,
+    ".tss": 18,
+    ".bytes": 7,
+    ".compute": 87,
+    ".wav": 22,
+    ".proto3": 1,
+    ".fbs": 1,
+    ".sln": 1,
+    ".cache": 25,
+    ".editorconfig": 9,
+    ".mm": 2,
+    ".onnx": 7,
+    ".sentis": 1,
+    ".docx": 4,
+    ".doc": 1,
+    ".lighting": 21,
+    ".terrainlayer": 13,
+    ".dylib": 6,
+    ".lib": 3,
+    ".asmref": 3,
+    ".gif": 15,
+    ".tt": 13,
+    ".device": 82,
+    ".shadervariants": 1,
+    ".rendertexture": 2,
+    ".tlh": 1,
+    ".code-workspace": 2,
+    ".dict": 1,
+    ".sdxml": 3,
+    ".modulecompilationtrigger": 36,
+    ".questionnaire": 1,
+    ".recommendations": 1,
+    ".mp4": 2,
+    ".template": 57,
+    ".urtshader": 9,
+    ".otf": 1,
+    ".shadersubgraph": 306,
+    ".scenetemplate": 3,
+    ".exr": 36,
+    ".tga": 9,
+    ".sgsubgraphdb": 1,
+    ".dds": 1,
+    ".po": 1,
+    ".playable": 3,
+    ".webm": 5,
+    ".signal": 1,
+    ".psd": 36,
+    ".unitypackage": 2,
+    ".release": 1,
+    ".defines": 4,
+    ".ai": 7,
+    ".afphoto": 8,
+    ".g": 1,
+    ".md5": 1,
+    ".yaml": 2,
+    ".props": 6,
+    ".index": 3,
+    ".index-lock": 2,
+    ".st": 2,
+    ".pref": 5,
+    ".jsonl": 1,
+    ".patch": 1,
+    ".backup": 1,
+    ".settings": 1,
+    ".dwlt": 2
+  },
+  "errors": [
+    "C:\\unity\\BlockBlast\\Library\\Bee\\Android\\Prj\\IL2CPP\\Gradle\\unityLibrary\\build\\.transforms\\75dfeef65822fe09f39dd917ec1f17d8\\transformed\\bundleLibRuntimeToDirDebug\\bundleLibRuntimeToDirDebug_dex\\com\\unity3d\\player\\UnityPlayerGameActivity$GameActivitySurfaceView.dex",
+    "C:\\unity\\BlockBlast\\Library\\Bee\\Android\\Prj\\IL2CPP\\Gradle\\unityLibrary\\build\\.transforms\\75dfeef65822fe09f39dd917ec1f17d8\\transformed\\bundleLibRuntimeToDirDebug\\bundleLibRuntimeToDirDebug_global-synthetics\\com\\unity3d\\player\\UnityPlayerGameActivity$$InternalSyntheticLambda$3$8ea56faff5c5a869ef8fd0c4d480785811c31f84b2710ddca101b7ced0baa771$0.globals"
+  ],
+  "protected": {
+    "Assets/_Project/_Assets/SkyIslandSetting.meta": "ae13f130603d9a4972d5939962c8ee2a93e6bc8361199c8b2dbe0a2cd22b366e",
+    "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel.meta": "2e505b82729acbfbcb63165a0987755ea88e4b9e745bf0cbe5b62b0652a21c6c",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds.meta": "ef6a3007125769aa1cfa3a47a316ff4690d98d5bd5619c8a331f8c0396a59558",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons.meta": "49436dd8f247356eec68ad91dec98a8313c5c06618b10c79d267bce3a6213fb0",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles.meta": "6789a02697bf7ae36a21e1d62527cbc59f1e3cce4f442ad904c42c5e8b88228c",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets.meta": "3fc4c528efd77fbb80ea9f25138ec5b582c18c69012b8c838d381b8c2968f35f",
+    "Assets/_Project/_Assets/SkyIslandSetting/Bộ giao diện Sky Block Puzzle 3D.png": "c9a835bf30c63d93f2895c123700f8845676b3b303d5f79bdb8be5a27b5bd239",
+    "Assets/_Project/_Assets/SkyIslandSetting/Bộ giao diện Sky Block Puzzle 3D.png.meta": "8943904cd5f38ee9950dc71b5e0ba5b96327614ca00a8eb300dddf77464135e8",
+    "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_empty.png": "bc1caa7293c78e90caeee8d5be937cde9bdbf494dca46e8cd471137ef258c85b",
+    "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_empty.png.meta": "7153b6b83595dc48dc180fc9e0234bded06c83d8b9718582c7a0db572431b354",
+    "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_settings.png": "606bfcaf5a1007c5aa2d9a3939c19a1d4ea64524d4c9b4084714b3401514f043",
+    "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_settings.png.meta": "a110ab7922049bbc0e3c59f1d63ecc640b3da50c4c363108db0122b1e25ed829",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button.png": "7a7253d893a3e7222edcd2f272863f96c59230880a27105474ac1353ddf0aa90",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button.png.meta": "eade35d95fe3073cf6893f973d19264408e363bd163b8cc9836b5c3b23ef3474",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home.png": "36ca888ab653a40c7009f893bca0bdcb3921484b06b283f21fd9ad435962488c",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home.png.meta": "9bbaf69da2864e80aa78f821bf386108474cde107cbbaf0c44c377efe1b95cbe",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home_with_icon.png": "a8c0c7e115ec4c6acbe9558434b935c368499d55bb1c8963c3832fca372f7a76",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home_with_icon.png.meta": "84ef12a88173ac69ae02dfdfa101c9b09ed9f7b27d475576d41964324c331bcc",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_navigation.png": "f4c120a9d5882704dab17cc44cc686c8fbe7dc1c7f2830220edaff70ac663005",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_navigation.png.meta": "36918c61115a9e4bc658e653ba0ea63d1cdf5f0bfc3d4e3d7a1cd4a1415ab4c5",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay.png": "0cfb8a061abaedb85cb33bb2a771ad32b0939dc521291a64f466564b79f0b8d1",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay.png.meta": "ddb74227c7764922b3d640392e4f78c7f68c3cc12690eb658c0c8b000f02fc26",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay_with_icon.png": "8665628a442cdf043c71a69462f69f319a27f199563a962173966d234612fd57",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay_with_icon.png.meta": "aa649dee28469b017b8324975f4186236e33108ef8af129d8bda4c5a1d734aee",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_round_blue.png": "8267e40ca2eb3ef8151cecd9d3f2e6028ab5793e37f620a5cb6c76c9f0deac2f",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_round_blue.png.meta": "1b598690ee4d58ea56e1621a037e8244040208876ca96d5860952887fc93601b",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close.png": "0c6e695fc891ff1cdc5ba2b58197325a6d4014b60b91b7e0b7e4b6a1a14cf874",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close.png.meta": "18a479545bdb2a3a2689e66524e70b511ab469d0a46e27873ecae39c75101f03",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close_labeled.png": "d20a7968a056dc0c3120ac45198caf7fb3c49fe4bacf6f259feb4757f02f9163",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close_labeled.png.meta": "04e9d3b809984c602d79af70c3eb44c420bda85c6a5f5593a12055a10430c0de",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/decoration_crystal_gold.png": "caf71c18daa9da731674092da13244dbc8784368175f031e27c1925d8d983e66",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/decoration_crystal_gold.png.meta": "fb1223bcc60e01d9bfd2638bf98b8de71a84ccaacf7157fadba6ef2e1d6f9bf6",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png": "2033b6134e3f4330a792514ee6f9f9ce8d854ea726ee7a64edeef7feec730075",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png.meta": "b39f0d5dfc127d2e7d4cbcccd2c375e259c842ed2eeb22cae257c5cc7dcab574",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/icon.png": "2ad7cf7937f0e6010c9f9f9176cd9b4e9010561a51a5305e6dd4ed1e9765f506",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/icon.png.meta": "05669afbda999291833e87811283812e5c3c35229b235a69304488172afc40d7",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/slider.png": "7bd09d482ef166b8489a2354ab113472a9f1df473df1e66041a41b8be1080756",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/slider.png.meta": "dd739fadabfa65b16ffa91697617f3dc6892e4b27164ad610df19178dfa60d37",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png": "aadfee3814794bf845b5bd5dd83affe31a4b24d0592ab3e019f2a09ba6fd8c4e",
+    "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png.meta": "abdb89f79f00f3dd9b14e61c13c6886c29c5788f226cc091c1c8409a11aab5f9",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_crystal.png": "9ded598cc801868467ee5d036359f8ceb3050c4612144550413d9b50796f6bcf",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_crystal.png.meta": "7571e2c8a16f5df1b4f911a34067a46d40eaa48534419985ae604eede8d7c739",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_home.png": "0eb78187abe5fdad5baad53a78e669b735b800732a9f81e4bcdd2c29b4b1f129",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_home.png.meta": "08ba81c346da69c0870ea38af2fab0682192327a43152ccb08b0cbf2cce19334",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png": "3c53885a7511b20afcdab646a740ca9922e8405e3f037a9c4faa30ee4e267d49",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png.meta": "ff84f33284ae663b402f1623ffe78ab1f44881c1107a5b7f5d2d67a2d10a3cc6",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_restart.png": "bf66243b80ea505f69f517cffdc45e8957b66b5d6bc84ab85a02428cc18b09af",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_restart.png.meta": "2026d517bf87a9abb752e0cddfc49edcf00cd0be2007db753f69d75653b77223",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_settings_gear.png": "3e0611a45bc295fa9ff67046248fe6163f93ce295914bdda0337c70c6e00bfb9",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_settings_gear.png.meta": "aaf1d18960212818f72514e30ba4222033dc51fdc0212c7fe72bcebe395bffd7",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png": "a4574fc943936fff4760a7ee5e6c1d0c826709001c6af733738c2a6c7ff9cb0c",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png.meta": "fb71fa073ba3f4ca138763712f9691323f0c1a2c6cbb9fc304bc8a08c0baf51e",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png": "3f462776748245daefee052faa3564def89caad96f6111af4fdd0dd3450218da",
+    "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png.meta": "2f3c085fdd67fe392f2355ca823c418da0946af0403e5530b5c499d5766a734c",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png": "8ad856604dde52a737e69cdabae4ea5222e3efefa89f059bdf9aa0dbee0a36a6",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png.meta": "251eebbbd0cc1de4a514d4ea1261828fd7f86c3ffbeff57a8f857e47e86ff08e",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png": "f3731bb690460d1b0a5a56272b22e00b4a6972a527654ba6ef4ebd2c640ec325",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png.meta": "23a555fdb9e4045e81d91699cd418aaaccb1b188dfe91e103d05726d26043b23",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png": "329434812d8144315b429c890ff0f551e4e1805bc304682fad960a5ae9e0eddf",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png.meta": "09daecf87461d4b1f8e234f83a4ad8fd4c6b6684e9aaabc7ad630464f3b2a273",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png": "66f58fdb2a09569b92d2874615c2a263913a1de2dc21eb8c831248c19ebf81cb",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png.meta": "862fcee9715902e304abc7233f9f776ec964334cc70f700ef8b5cc047383e380",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png": "c0ca338c4144b8bcd14bef9f5a02a84a216519ecae5ecfbd164d96c7ba1d657b",
+    "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png.meta": "46c7aa8746dddfa781225575bb7a43f0aaa2635e7f2f8679fedc78184bdbb783",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/buttons_sheet_transparent.png": "a62d42b7c754439dea7a5045a0c1c0d764313bbab0ef29896a9a3302233e43c8",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/buttons_sheet_transparent.png.meta": "5f2863a2ffc10438898814204c57f9d638bcd06468dbe193813de75d95a3775e",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/icons_sheet_transparent.png": "9dc7f992d70540811a866ba1ed233964a1f58e817a207b38cbe571020a149edc",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/icons_sheet_transparent.png.meta": "8c37ffa1e1e31074a5087cb597df05086b5823fb6884aa2a5ae8f4d1d97fb549",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/panel_transparent.png": "bc1caa7293c78e90caeee8d5be937cde9bdbf494dca46e8cd471137ef258c85b",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/panel_transparent.png.meta": "e771f183577b31773206d6dac031170e8fa3100dd20b99f85e8c7bf06c1e9c73",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/sliders_toggles_sheet_transparent.png": "ab1052cd0a631b0f31db56291eee14bff8e0f2a7e1994cf9b4e5430c45ea7f11",
+    "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/sliders_toggles_sheet_transparent.png.meta": "3bf615e857ad06053c3a1dfcc733bd1458f6885849545415445989d49f4cc3d3",
+    "Assets/_Project/_Assets/SkyIslandMainMenu.meta": "ec0ed9f97c8e1108a582c9423835a8871dd37cbba25a8b6b000263b8bc4404ae",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations.meta": "0c741be77eaf77899a74623b920e5fc86a015f5c3e71c4ee176a98ccdfca6c50",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Blink.png": "3fc3faca28b4bfdb47aa7a1ce0032272e1e1e4f042934b39cc4f76760e654d80",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Blink.png.meta": "4151826bbee48719f54144fec6d5220e8f30e0a2f5a69b881ea4a5717426bf56",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png": "07ae4c587523c650375fd3574b96029fd8851b5a52758007293a0deaa6eb3d37",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png.meta": "e328f1dd6c64ddc35e156b0152b710cf630aef4044682dcb02c00c5b5186d07d",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Play_Reaction.png": "2200e6474c57b41e2055c7b7aef6dc3d6b028c4002d4035cf0524648e69f0b33",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Play_Reaction.png.meta": "8180682c4070f4e96abcbf7c9431d8cfb801dd42cad394c3f89f9e4d99c8382a",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor.meta": "92f4d5d4a54661c238da9da835de6d79aa5165e8786f19eea8dcc0ba6f82d0de",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Explorer.png": "817127ab193d997c398310781b61eebeee4de139e16c21d2703c5fdf76de273a",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Explorer.png.meta": "8916c137d209b9e6e66e5f7d73ec40c4a2f4f56b8183baad5954bb63900f664a",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials.meta": "cad3984ba117975fb09d4d3cc5a2574d01634958fcca95dfe62f85a53fa2c871",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/MenuDragon.png": "e2b6caaaddbb3622f9904227a9b65465ee730602eecdc42c743322249a4f460b",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/MenuDragon.png.meta": "18a23316b1a134785f6f1014522f653e0da9dd9398cf244a6a3db1d070df9724",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/MenuIsland.png": "5483335d14eda9c9f1c9bfd3ab05c6ded17da34fbe58d4db8d54c7d3bde6dcd8",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/MenuIsland.png.meta": "e2834a1f3a51fd6e780917ee54ad2a68104dfa1df067a94322e3926774bb8e61",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/menu_fix.png": "b2a680a3e0adb22fe0daef9af62c746e5e926fbb4f7b5c7ba651f6e9271e0630",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/menu_fix.png.meta": "adf0053cc2b752d06a2bf26849f88dc298b9bd4c968fdd12e00cf27fb25125eb",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/PlayButton.png": "00e41f2a5cc0d156e5036b9777e975392e0f58342a2876c28aba413a4875ac0e",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/PlayButton.png.meta": "e2f4c2e0ac73c9640789e8da87cd36001a011d919f4286b4d935ad689b8d76e9",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Prefabs.meta": "f5ade0e3a150e3cd27bed75a0d7e8c4b88238969dd61e5e84b1ff1fdf219e0cb",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts.meta": "fd5aa854d62c0247875102de1d20bb35a696de193d995838767bfc566ab64932",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/SettingsButton.png": "7a57e38ab28faec6c7bebed75df9baae857c4553cae25b46b1ba0d88a254a5f2",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/SettingsButton.png.meta": "b96268f63ad7d02ae074721c716e09830fc5746fc0567ee721eb1153a35f459f",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders.meta": "fd29fafe94ba474b456377ab77de6ff1353ef65ac0a0ca3acdecd14c10e58858",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/TitleLogo.png": "d3c82144cdbef420742bee0cd8afc274f4270c91387b553664db6f4358820aa1",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/TitleLogo.png.meta": "e90de2cacb5485dfcfe6598fb9d9654df337b435fba3b790359ad010c599cadd",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/VFX.meta": "89a8fef3570bbc426382c1f53739c426f6e2da5900954db53e27c01f426fec5a",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonBlink.anim": "4df0b9232a0e315ea53d55793427a258800e18cf3af540cdcd4ccdf6b507802e",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonBlink.anim.meta": "33253dac7cf0faced068781691ea90748cf19e4dba90e0275cc5b8fcb2f756ba",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonIdle.anim": "e4c96aa439c6ada6b37e4ba3147b730626eb8cdb01581d93269035b601069274",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonIdle.anim.meta": "db7199711565dd2d68c0e5c1d40d04cbc4143c143805eef6fecab8f38e515520",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonPlayReaction.anim": "d12886b41632cb6e57060cbb48e1078e8a233424c17926f0ee7249f6b3e97d5a",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonPlayReaction.anim.meta": "302275202b1e967595e51724b57c29d89ee6bd269d4275ec5858e0e22d06133e",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerDepart.anim": "e9c809c522d4af2afb4cc8c53351acd57c7c53b5cd056eee2965dbce9d3f0321",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerDepart.anim.meta": "7def2a90a94b6f58b9483b4c673e0265bcbacd6af6191280183558cda0835b12",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerIdle.anim": "5c5a4f7033e7db2cddc3f7d0f483c012255ffa4e79f4b9d82287647aad8becdc",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerIdle.anim.meta": "780eaf5b5b2c15b248fa5f85b65ac84a1328741a08cf1e9d69556983f7a0ab28",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerMenu.controller": "b70585b4af073bc5277b126e53be8f86afca7b18224a9356c0e99b3097654a60",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerMenu.controller.meta": "093d19115908a3c960d248251fde3d25b63cf11037a19cd11fa2c99d9f5c92b7",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/MenuDragon.controller": "93c6bc82a16f392adc0a409cfae4dd65fd95ca26e6c8b5ba219e30ceeea3760e",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/MenuDragon.controller.meta": "5033d74cc93d6b01efee4a628e7a1c57896474ab52e19920d52cbbad03031818",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs": "4440882e9c56328765aaeb3580922fae1985befbaba43c45163a0bee931e75e9",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs.meta": "f822292c61766472f622a9110384d1a22b1218231c5a1d446f2572a1d9be0204",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs": "5df73d9497908ea63f4fb3ccbad5aac1a8fc0d34567ed5f36accf2f0b85dc12a",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs.meta": "faefaed698835c0ea09fd1f99c3c60839eaf7ea90369ef97766b2783ea10640a",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs": "b608793391314de6ac1aa8c815b48a3fdcce48a963c2ea47ada69c9ffcdd50b8",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs.meta": "afdcaa7dffb598ec69d45b72a8c6cf369c8f53985108aec80b3c212b544df499",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/ExtendedSky.mat": "74fa71ef9d0acaad97726aeafb32a1400392d52242ee58cc1a2d0adc436eda11",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/ExtendedSky.mat.meta": "c8b3c94c35190f39b782f39f0672e093e309c6806a9899fc5123526f805dc781",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/IslandFlow.mat": "9cd6b3de153473a69c6db00e04a8cd23f9123a39d707ec0fab14c4d39832b582",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/IslandFlow.mat.meta": "aeaeede5f634dfef5dd1c9b4a64909c3fe5edaf00f3c4f779275ecbc6290d52c",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/LogoShine.mat": "63536b3d2b6bd68e2f5f9e8a3fefc15ef8b8ad46f0c8f21d5baff22673d2a01b",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/LogoShine.mat.meta": "b1b7713272f21bca902c7c547ed33741c6c2e725531dfcb42dbc6ffb2ff1e27c",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/PlayShine.mat": "faae4210f781208e100f17928f8f715b400736a71a190d8e75a41bebc32ce87b",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/PlayShine.mat.meta": "ee0ca28342fcdcdd45d8ebce482fdbb829bf4268ab153a2c06a916bfafb44e87",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Prefabs/MenuSettingsPopup.prefab": "c5bdea0e1d884cba19a1ae4ef071c0bc4e6becb0ecf4f4a0260e736855173804",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Prefabs/MenuSettingsPopup.prefab.meta": "dc03504a6b8f89bf6e8c6c8718ce6d1b5250039aac77f13981177b6dc55d4d90",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs": "e814818004710cca7b8397ca734e76dbdacc19cf5f8771d0d3b289fe30695eeb",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs.meta": "b670d570d7d7ecba44fc1b5d845b12a60e3dace3373f7980a11053a81d22fc1e",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs": "299a1d3a5212982418c385f1021256b664d64cda8c2328eed24767ba02c91cf3",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs.meta": "e0347332aac496997c893d21fbbde5d2a8ef1ea8c9aff3c5dfe318cf25d655cb",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs": "58c5f4991f852cd48e40533f300acd154a2b1cc773970d0bd8429e3dcfd5294f",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs.meta": "116c3e3c59b1b749cefd2247f7f42ce30db54324babeec50f5efbbb98a055426",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs": "a4f0ee26435294085217583ce9f142f488077e60fe0ba9f06587d6062149c0d7",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs.meta": "9ab2a245259522028c3ddbd376caec50b8df7b0f0b0b17322edb8c5ad73d9525",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuIsland.shader": "c8aa679c4c14745c09b52b243edbd8349703d631bf173aa1c895f9250a26a0fd",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuIsland.shader.meta": "a0532430f9a44dc1ca4bcbdbe3d8ca965db4a4d8d9a3e1c50c52328f046d94d5",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuShine.shader": "4a24a1cb50b53bf3a763949b93bb3dfbff8a7dcb7f4f88b80977deec413c6b74",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuShine.shader.meta": "7029b500ea43cc90fd0a0ad9842fec706b2810c660ff892e4a427aaaedfe177c",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuSky.shader": "02a2f12c7e89ff5e9c3056b521034922659fb8f08939d737c889349f846f281e",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuSky.shader.meta": "fb5158e88092935b897bce73cc62809de267240aaa9c4afed5515c9dc820d924",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png": "512b83056aa4685f40a8780c74c4399c6495dde1be2489d8191b766c67b03c99",
+    "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png.meta": "cae8d232d1ca5de3c6eb842616a3f1f11750441d78da8a69572f9c1ec9a53600",
+    "Assets/_Project/_Assets/SkyIslandLoading.meta": "f2bfc76e8894568837517ff68a0c1c2d57ff90c3478037769c22e37a91b3223b",
+    "Assets/_Project/_Assets/SkyIslandLoading/loading_title_gold.png": "13510086a38e8b745507846569beb5028a886e866489b3eda1b5f123a26a8956",
+    "Assets/_Project/_Assets/SkyIslandLoading/loading_title_gold.png.meta": "c25259f57c346c5492e580782417fdeb152b576fc49950549f159e4cffccad0a",
+    "Assets/_Project/_Assets/SkyIslandLoading/progress_fill_gold.png": "862e9ac809ba5cdcab6d6724fcf536c491294923bedf61e1e6d4a28bd4067740",
+    "Assets/_Project/_Assets/SkyIslandLoading/progress_fill_gold.png.meta": "75378b416b3581da6a6482c1dc0e289257a9e5eaa343cd287121d93f0543c29a",
+    "Assets/_Project/_Assets/SkyIslandLoading/progress_track_empty.png": "b4fcd62e9a1e5e0217718c87a018031672dd935263b30ae5f327821f4bb80483",
+    "Assets/_Project/_Assets/SkyIslandLoading/progress_track_empty.png.meta": "fc6822f47ad9f002ac2e89a5ae951ffc487a5ab89c0cdaf5c245d134afb9f9ac",
+    "Assets/_Project/_Assets/SkyIslandGameplay.meta": "c72e464b2f2da5e11014e87c82d55fe207051c121583e38910d9834193fb66ad",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BestPlate.png": "0d9c43534dcbc002e81b5b7df291501a03c2df99141199a4dd001ceabcf0ec1d",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BestPlate.png.meta": "c53ab87374c54d68073a57db49bb46e0e7e0e89deeb3a8089c7cedd52b6bf7ab",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png": "735d1e7182c90eb666c4012b24bb06cdb55d458907d27e54602d54773a280e98",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png.meta": "0b59669f02a4283825b889aaf8575bff7ec83209553739c50c9b1758ff84157c",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockCoral.png": "b15e400a6fc42fe5662f7409d11b1d15daab019e54fe30f53555ebb3137e9f26",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockCoral.png.meta": "44fe6a63c9cab2a9188485332e60200cd0788a9e74e233b54aee76f8d4fe4dba",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockGold.png": "ff3dcce0eef10aa82852c58b7dc6cafcfa6e6620b10c75d9471d5b77029cc3af",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockGold.png.meta": "fa51888551ee6f4cfdc9a258ca2edd1c7554986fd7957220df5d62387cf19988",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockGreen.png": "61ef36be7a734770df47fd91fb062728375e051390a02484d6e399394c6f2293",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockGreen.png.meta": "608f7552e85eeb624891037313138bba4ba82b16a5adc2e51a0113636d5eb0a6",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockPurple.png": "3b88f8ccd5881f99ff237b63661e00fed3fe96f90cba764a6af7c9c2152b5536",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockPurple.png.meta": "b7cfdb266ed2307b79df73504492b3e04829854413897eeee77b18c0e4111395",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png": "e0ab8653eb300361211f45eeff4c05642276bbb00b48a2923908e9ffa395fdcf",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png.meta": "d34884b628d1e94a65dbae676c1a2ceab865e4f91fed344d1bb268180513b877",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png": "6a55b6de46ca210b5d07be9f92cbedaac65fe0a0ad93dc6dc17d40e7655c5127",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png.meta": "4f43f4a40dc4f6144ae9c47a9bcd4b3ef47c29f5e7c9e7fdf81567345f34295e",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png": "86e13619aec7a6af9aa83dfa4157a91a9eae1dd99fe2a0403f897a3ad0779992",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png.meta": "03b7e056a37f31d32dc9a6f6fbc58ba1d0b682c20ca783c657e4aa9fc80bcacb",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BoardTraySteps.png": "628cbfda0c4685ac7a5fe871a6d57bbc97d90b4a2c865742896596b9ec4f7020",
+    "Assets/_Project/_Assets/SkyIslandGameplay/BoardTraySteps.png.meta": "a3b4a2dcd9ca6c2ac0c1469b58f3c64f1728661fbea1667cc1f11421e5bd1f75",
+    "Assets/_Project/_Assets/SkyIslandGameplay/ButtercupPatch.png": "8915bbd486935b01a61517d3fbb0b8693a7d9a785d8bb466af88f72eb3e8f256",
+    "Assets/_Project/_Assets/SkyIslandGameplay/ButtercupPatch.png.meta": "116c292acca0eaf2f92d3c73622615f27e58f5fd8ce43936678a67c233caf699",
+    "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png": "2cbb4318b00d5502e1273c3305233f3887164d99742ecf365aa3346c7fe09a79",
+    "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png.meta": "9b75b806b18d9751e79e5501b64fa83e8597b23f86b0fa5f805975c2eaf537a1",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudBank.png": "0b033f9bca2d0cbd02a5218e59cd1c1963fa81801364310fdb2261a769d751ae",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudBank.png.meta": "c5d4d411ad34e30c5dc73055fe82dd185adca6b8271eabe26eded4a52b4e8353",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudCorner.png": "ee6c1b9570895b6392c47a22d240924ef6a7511cc8bc154bb7837375ac493e1c",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudCorner.png.meta": "d1db82104b9aa388848c28948cfa61db041f597a17ff1aad7546094df7f0bb9f",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudCumulus.png": "30a0d01bd9efc73fc19c2c75d3cf043e4ab1dc4e7bdd097fda3aebf19e75ac40",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudCumulus.png.meta": "61d28e14212af9c7a7aa556a66f493816db1a1fac9231591bdb429ca2d2336ea",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudWisps.png": "44e7b4be533322d8c6853305abeb18074621d3783c52cdd61b137437147247c8",
+    "Assets/_Project/_Assets/SkyIslandGameplay/CloudWisps.png.meta": "0240a00be28a33b08157627d65fd3c29790053a1049eaba9a8b117fc33bd5726",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs.meta": "a73074ff876318e17f387a17a57f415971819abfa5306fb0c6305590d6a6429e",
+    "Assets/_Project/_Assets/SkyIslandGameplay/DaisyBorder.png": "1b228b132371e71dae7583bfe49cee8a36dd3e33363085f53a8f11a1c26328f5",
+    "Assets/_Project/_Assets/SkyIslandGameplay/DaisyBorder.png.meta": "e4407d905bb08f74efe00350179c25db3cdceb42322f5efe2152d94e8f729ee6",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Dragon.png": "3ac76e0aecec2538d3f971e551a908737f4d8101fb6ba8b492afb5b520ad6a0e",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Dragon.png.meta": "c759be2896d9d359ced6e7372de34d8650c9426c3b019a08ef5774dcf3a2e6aa",
+    "Assets/_Project/_Assets/SkyIslandGameplay/DragonPerch.png": "a0a003b90449bbe60c1a1a90d0332c193ee5ae593b60031ea31685cea6b6d6b8",
+    "Assets/_Project/_Assets/SkyIslandGameplay/DragonPerch.png.meta": "14b83bd673b7f225444e57df9723f0916556cf8c5b5a3409b7c1783e8e6728db",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor.meta": "ea1538238a94bd7478021f94f580503b77d7ae6cf71621620d5880bfa1e44850",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices.meta": "e2af85604da4acb6a8685433c3c42ea274f48fea5b3d010808941a5fff07f52e",
+    "Assets/_Project/_Assets/SkyIslandGameplay/gameplay.png": "25da2f8a8ec93bcdd7250ae90b804b35e2d8fc3d973b6de355c6257d1d85deea",
+    "Assets/_Project/_Assets/SkyIslandGameplay/gameplay.png.meta": "c8840af6760f9d508d2878ec7f9f0a4316df71e9fda16608bd27e0abec991e96",
+    "Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader": "722c5014087f1048985455bcfb5c4b87a929fb70cde82746f162882e6312358f",
+    "Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader.meta": "262f31011664a1ad872eaa2ff3e8aff5fbb25c94004d5d24314335d8af3dfa1f",
+    "Assets/_Project/_Assets/SkyIslandGameplay/GrassTuft.png": "e07f1a3c41deb20f62c7a06cebcfd2d050a817e83ecbab208dc3960e32627d8a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/GrassTuft.png.meta": "efc43da519c140453018fde82a4ff4a212a093d9d24ec5a1526f26661780eefc",
+    "Assets/_Project/_Assets/SkyIslandGameplay/IslandBackground.png": "603e5316933e06459e2d8aae19aadf96f5e2bf386611344db5252f5f8c1132cb",
+    "Assets/_Project/_Assets/SkyIslandGameplay/IslandBackground.png.meta": "00da805ba121854ffedd958db7fd6b8c3459eb13adf73606979832f7bc58750a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png": "c4d949b753637d84f63431b77ae92dfed62f8313822ec06230238a8369990187",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png.meta": "ccdc04698d7a1ef16d2398c3ca59953be59b736409a5a2fd587c1eaa5d86a5fd",
+    "Assets/_Project/_Assets/SkyIslandGameplay/PieceTray.png": "f06194265a30163d3e0a57c94d9ae794c360b7ac7722386f5883f17bfb7e5a10",
+    "Assets/_Project/_Assets/SkyIslandGameplay/PieceTray.png.meta": "ec10a762df513965194081568eec0d7873a21969c0b6d442200d6000cfc58441",
+    "Assets/_Project/_Assets/SkyIslandGameplay/PinkPurpleFlowers.png": "5da93016b57c3a19046e5b71a29415a7f6b3aa890c10f794c0fb719df2104a7a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/PinkPurpleFlowers.png.meta": "70fac2b1aa445b66157e03765456a1f8285fbb3f41570779fb9cab8bff2be840",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs.meta": "7e9ae70106fef9ce8eb903b41dd8be33341eef188a57ae67f62cdec86d8dbc3f",
+    "Assets/_Project/_Assets/SkyIslandGameplay/ScorePlate.png": "66cafc4cb3ecafac03ed2a12f4bcbce4742301be40b6ca49134e9288e658c6c1",
+    "Assets/_Project/_Assets/SkyIslandGameplay/ScorePlate.png.meta": "eabff725b35190e5c9d5a8ad80b331c56ef4cceb1153616a78d5fade2f3839d0",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Settings.png": "1cc547935129b43365b3b4cb3e73dd0a56d76984c43cb4bce18d8d02d6256115",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Settings.png.meta": "d52a4276014d1b051a0b638a0f8a8c38bb183db8ba188b5910e0b6482ce9fbd6",
+    "Assets/_Project/_Assets/SkyIslandGameplay/SquareParticle.png": "36f928a89ac2aad088c3d7a54957710d9289346b9753810676557e78185c2bc9",
+    "Assets/_Project/_Assets/SkyIslandGameplay/SquareParticle.png.meta": "ec08cd59889297598b9d34bb38e9c8d82159e9f71a319ccf3217f262551cd537",
+    "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png": "d56ca0b9a55cafdb3e78322e142848a07d16eb0ed00ef53cc47170bbe0c65a68",
+    "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png.meta": "20bc244361820aad7c649fa80f72ef2940c9c8d95a382aced3ecea5fa46888a1",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset": "3fef2180fc50bd817818b178a9ef920c299edaadbb8f9c41634529800aed8d9c",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset.meta": "1e4d84026da1b0fba07659ea4ec886f8d9e47ce9f3dd4f75f1fbde304f8fb8b9",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset": "27d6073cea482fef8010ec8974f7058ebc5f35ab0a609032ee13ae47e7e2bdac",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset.meta": "09ab345889dcfb05914bbef5889d882947b3ba3929d777459263304c764f98f0",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferencePostProcessing.asset": "a8d60f822bdbc5ca5c1c801e38901be32e44f1f9fca85b520363d885d8cef3f4",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferencePostProcessing.asset.meta": "034d52099dfeaac16120c72374eb61940df04f4ba087d36455c46aa04dcc16d0",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat": "59a9a01b2f91292907778d94ce891dcfd555582d3e577be3255ef5b9014a3da5",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat.meta": "5cabf18710b2f9ce5d5e637f64a2534e52bea57cebc0cad9760b1c57c53afdad",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs": "2ad7c9a2f0ef770861d751cb076fb7627b227143f2540d363720ea8aa332f098",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs.meta": "534878d1ce7a183d994caadb631be7133c246b70bf0d501d8ed531f006fc2ad0",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs": "f0265d7488a71f0b9ccf4581783477ffe953d4849b1d7807e9767f13d244d5be",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs.meta": "c375795e05b1def50ed06078f03e023c99015eb8499bd6bd06151282f2b07067",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs": "1f8f2fff756af7bf9019fd22aea8b8bb46925efb7467a72c0294c20991f8b6c3",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs.meta": "01663e8afee08f13a4aaa56f0c600d153543365608a40a4738c84a2901270210",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs": "d6d85338cd68cce839fc6519752b0b474c53ef4130bc1cc940629420d3b64852",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs.meta": "cacb489f8b180182be6ab562bb67781732699f7771993e151b6f8f9a83c4b1ce",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs": "ded537b1a868873e1cb0e60b8d1783a3e5eac56c35e45dda11ee84ba003eeb61",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs.meta": "430477f9fc32a068f06050def724bd1bfda0a4b5bb0a1ac4d13c2a04512d559e",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs": "639d7fca8cee75ef77eadf8866f0dcedf29ddb30b5c54f5194c015ce277ebf07",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs.meta": "10d9ac8b4c985e95e28c15ed1fdb4be1979ddd829617daf6f140608f93188cee",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_0.asset": "439e3d631396005460cb100c11038743d841805daa9381dc2ca21f63889c0335",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_0.asset.meta": "3e6c2a3b8dad07f77d5ae4a5b3a5d4fb55953a5191e200e3dfc1074b3f5130d8",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_1.asset": "614d5007bb092a410c4d62ed7d6593662b131b91496971bc8f879ebcce96c9f0",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_1.asset.meta": "79f428b8916d69a835fa579f599cc944c8690faf84f1bf9fdb606390480b3609",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_2.asset": "da7800ed60bb24fb573e5d2cfddc170af43637fe247261522103ad3338a88521",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_2.asset.meta": "55ff83e2f8086ba971c5c5adcd2d7f3dc49c7b2e16123e53730465935d6f088e",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_3.asset": "e8fb3d29ff29b89fb56593fbc2590e0bc8dc669f4cb494798561e18e9eef0f34",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_3.asset.meta": "5a6104b3f3ac64180f4c545d99282dc20df06dfac8c92b44d8fe97c81a283e6b",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_4.asset": "7190febd8a83dc58aa9a19e6b344d27aa6bbcb0e606619d450fbc6b9d0bc9ace",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_4.asset.meta": "403d51ded449ecfc2df4f5560f09c9add1c953dabe455752bbb3e38568bcea9a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_5.asset": "39ce195c0eb5152de45e8d1c02978a818065a18927c1b6637c3d79e218a4d9f9",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_5.asset.meta": "716f84009647e985f390c5101f00ac5d6359ffc218182258175c9cac40875c2d",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_6.asset": "334ddeac13630607519d592756891dfbbd1d0cde4efb006dba9632f66b2b11bf",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_6.asset.meta": "fc8dfa8cf6e0d79504f5e78099292282c722461e1d3f227f996a348ec855ec34",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_0.asset": "9289e5428f6090abac7302a6a8ba7bb589ebbe97bce94309498bc4203939682f",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_0.asset.meta": "89d0cd21c4b143d0b5d99950d3c66e97a1eb5515bc4eadf0042ee7b0f5bc3218",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_6.asset": "363fa5c17a3e02a9bb62961689cac887eb20451c66e5f12b47a6df81a83c0972",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_6.asset.meta": "3d0c7df6d008ca9d8b0ba0e94d70b100a85675a049f86e270f8a237e35807b99",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_0.asset": "a085f77b9d6d8221b72cd2163a2d4edbb1ec2cfbfa96c9ab6ae8d7e0b441aa43",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_0.asset.meta": "0b486b136b964f01513cea31514e17266289f394aad7aad60363b03b14cb5643",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_6.asset": "0305bc4e3437042340c3107a7e9a90d6ac31f7250481b1d066463f671fb3fccd",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_6.asset.meta": "24c6ee3b24c046b35bbb6424c81311abf2196023dc130de82019f67e24391d3a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_0.asset": "14ed69620499a9fe95cdc86cf2090c139b0a8225800dc8e0bbd2d70f67ae4f89",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_0.asset.meta": "c73c2cb023c2e20d2cfc7478d8d3db3aa44a92fe30d71b5d0ec2a6efd5883337",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_6.asset": "f929fa4e721742a51f77c9a7e27608156b7efd3a779567e1eb661a3442a2ad5a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_6.asset.meta": "efe9bd0266f20549843f3945384d8972362c9f3a7f733701b8da87845e102130",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_0.asset": "2ce70c5fb466d4eb4a54329818a2ef7d6bad6b0008de99df8ae46e09cff950aa",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_0.asset.meta": "6837d7bf72ff69e5264e8d2a94c54463ff1370b56cd0d15495ce322ba05d95d2",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_1.asset": "8cb8f69791fa34636581813e0ea8debdaacd960bf948437976e3d930b3918c9c",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_1.asset.meta": "ca5e320db34d282f17108b884fc8df0303f111e5d284dc5288f0151fc5af5a71",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_2.asset": "6886b9232729efa363913364dd84c627827d1d145340f551260ef5c063edfe6a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_2.asset.meta": "d557f5abedba50951093af3ed295080dbf5973106f081fc0ce7a79e1d3ad565b",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_3.asset": "f0db3a89ab9b8b00d704f810909b660e3d13d0dfb0fd9ae608a4c921effb5b68",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_3.asset.meta": "0ffeb0c67003e76000f6b26c7de510bc8a5823937c2fc0e31a306b093ebf5994",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_4.asset": "ce5b160bc4c76a51f9c048bd34eba1679f838acc85263a858ffe389ad7627445",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_4.asset.meta": "6ae05dfbf797a1cb0353237498fae543ae276639d1e78394e697b54f103c7d3a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_5.asset": "097b647d1b796e4f8387f796a42521f4cdba1aa8324c670c5eae8257be74e232",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_5.asset.meta": "163d39760c9516a41ac9ce17f7d0121fdbd5ea7c4011974664a0cfda196cacc5",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_6.asset": "35fb8ca2121f43d782d84d8f11259bb3ad1d91b1814ab87902c1d2d36ae29504",
+    "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_6.asset.meta": "a3da533cb1934bb9cce93f13d6556ddd5391553e583d422f11de3619ce7c3993",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab": "d426d805d56ecd5fd9883367939612100f8a1361847539c6f915cdf7b4f27251",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab.meta": "60b163978c4904632f423f18c07c5556ac0aad0fdab20263c0d5383819f2996a",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab": "2c0641277dc6e0f1140737f5dd495974c2bf263dc7b5499307cbfe2c06db161f",
+    "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab.meta": "954e1a8a942332af3abc3d5bdb096f28595a47fcc29c6a74fc82015103384daa",
+    "Assets/_Project/_Assets/SkyIslandGameover.meta": "7851e36d5ec2628114ef2bc5459ba696a4a0c1ec3dcf2343075c88241821c6df",
+    "Assets/_Project/_Assets/SkyIslandGameover/button.png": "9b46330863ef1cfdbad0981bebfe602e66d2204c9476c500f41021d3768bd352",
+    "Assets/_Project/_Assets/SkyIslandGameover/button.png.meta": "ceac6f5ee568af5364043c0007777f5c1f4ac4560b236d59fb2658a51c3ee5b5",
+    "Assets/_Project/_Assets/SkyIslandGameover/frame.png": "94275178f21ca16230ce778b4273a98d171da4c695c82f8d00e4da372082f200",
+    "Assets/_Project/_Assets/SkyIslandGameover/frame.png.meta": "a0b60f35690a58ded566485e744b271e48cae837c79e637a8105ea2bba2fb05d",
+    "Assets/_Project/_Assets/SkyIslandGameover/giao dien gmaeover .png": "256e8e94e80efc432b58c6af82c810bdd9e49b7889f0043482e8f2ec2376f84d",
+    "Assets/_Project/_Assets/SkyIslandGameover/giao dien gmaeover .png.meta": "39e99935efe82308f55a83d0daa902633723c86b4d04789c532cfffe45b0448f",
+    "Assets/_Project/_Assets/SkyIslandGameover/icon.png": "fe7cd329bff95bb3cd6a466042b6445870c1042304230b14fd079ff98fcc7876",
+    "Assets/_Project/_Assets/SkyIslandGameover/icon.png.meta": "8fed9db7184ae110c07befb901d61fb7b91c858d3ad66e60069a4f22ae7677fc",
+    "Assets/_Project/_Assets/SkyIsland.meta": "3b8744dfc7e708ce02f9ab68cbdd39784e6e5508615a601a7b284f46ec7f450b",
+    "Assets/_Project/_Assets/SkyIsland/Animations.meta": "2a1d5c22bfe0d36de2ae35b0c35910cd731dde89786031790d95d927d2eda9b2",
+    "Assets/_Project/_Assets/SkyIsland/cell.png": "38dd5aa2d9e3728a42981a9cb844156ac2445b8c25811874c1ea3bb4c52aa3e1",
+    "Assets/_Project/_Assets/SkyIsland/cell.png.meta": "1ee0815ff629d9bbf8f6b7f21fb9c6f7f37c38489209a1f06bb7c2b71142556a",
+    "Assets/_Project/_Assets/SkyIsland/sprite.meta": "71c1a64e6f7485e8321d897c66c2372ec26b5b98a84604cdff9e7fea746321af",
+    "Assets/_Project/_Assets/SkyIsland/_Menu.meta": "a91fd4c9ebf3e2aee51dd9c0c41178f12960051c3ba1dff9c22312c0e4ad9731",
+    "Assets/_Project/_Assets/SkyIsland/Animations/waterfall_sheet_transparent.png": "1ba1b7e87c4f8068d86976ce5a8aae432c84ec201b947ba997aed6dab37459d2",
+    "Assets/_Project/_Assets/SkyIsland/Animations/waterfall_sheet_transparent.png.meta": "5c27e80bfb1f02ca0ee1cd797907d717b888e2abe24b8bf9aae996c21f614534",
+    "Assets/_Project/_Assets/SkyIsland/sprite/blockblast_assets.meta": "c51626dabf80e0f4579673e6f5ba8ea29cfdd5a951986f307c3dedba3dfca638",
+    "Assets/_Project/_Assets/SkyIsland/sprite/setting.png": "74b67467194b6d674c9d2e02a5a0f9d7de9bafcba5ab52dd473cd9187a42c28f",
+    "Assets/_Project/_Assets/SkyIsland/sprite/setting.png.meta": "97db3f709e9d21f17508edf1496ff7af6b89f220911cd3901987d8c5b517b582",
+    "Assets/_Project/_Assets/SkyIsland/sprite/sky_block_sheet_transparent.png": "779fb7ba03efa55104b77d3d8b1db4491fa244b0cb39558a9c9cc00983ca2129",
+    "Assets/_Project/_Assets/SkyIsland/sprite/sky_block_sheet_transparent.png.meta": "f8eebf5cd66e5404be35ee1a7b01e5b5adec9e193866499c30561b813a0893c0",
+    "Assets/_Project/_Assets/SkyIsland/_Menu/Menu.png": "86807764cb43bd98ca37af404469767c4c2f0dadee4784fbf72cbfdf7cfac93e",
+    "Assets/_Project/_Assets/SkyIsland/_Menu/Menu.png.meta": "5b7d4f1db95401333c48295fd180bad0ccd51968e6ac3c8a551b8201d3c0c73f",
+    "Assets/_Project/_Assets/SkyIsland/sprite/blockblast_assets/board_frame.png": "1c2c4f9d4998ec6bd662d9568fca9ee1f3c4938971c740afd969a9ecc47ac066",
+    "Assets/_Project/_Assets/SkyIsland/sprite/blockblast_assets/board_frame.png.meta": "f88d93f351fa7edfe2d954f294ffca1f6885700bca5887fa8a64bc15c66c4aac"
+  }
+}

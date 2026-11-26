@@ -1,0 +1,3106 @@
+--- Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs
+@@ -2,100 +2,265 @@
+ using BlockBlast.Data;
+ using BlockBlast.Grid;
+ using UnityEngine;
++
+ namespace BlockBlast.Difficulty
+ {
+     public sealed class ShapeCandidate
+     {
+         public ShapeRuntimeData shape;
+-        public int legal,possible,sourceVariants;
+-        public float ContextDifficulty=>1-(float)legal/Mathf.Max(1,possible);
++        public int legal, possible, sourceVariants;
++
++        public float ContextDifficulty => 1 - (float)legal / Mathf.Max(1, possible);
+     }
++
+     public sealed class BoardOpportunity
+     {
+-        public float occupancy,legalRatio,largestEmptyRatio,largeShapeAvailability,danger;
+-        public int totalLegal,largestEmptyRegion,dangerLevel;
++        public float occupancy, legalRatio, largestEmptyRatio, largeShapeAvailability, danger;
++        public int totalLegal, largestEmptyRegion, dangerLevel;
++
+         public static float Occupancy(BoardModel board)
+-        {int count=0;for(int r=0;r<board.Size;r++)for(int c=0;c<board.Size;c++)if(board.Occupied(r,c))count++;return (float)count/(board.Size*board.Size);}
+-        public static int CountLegal(BoardModel board,ShapeRuntimeData shape)
+-        {int count=0;for(int r=0;r<=board.Size-shape.rows;r++)for(int c=0;c<=board.Size-shape.columns;c++)if(board.CanPlace(shape.GetMatrix(),r,c))count++;return count;}
+-        public static BoardOpportunity Evaluate(BoardModel board,List<ShapeCandidate> candidates,DifficultyConfig config)
+-        {
+-            var result=new BoardOpportunity{occupancy=Occupancy(board)};int possible=0,large=0,largeFit=0;
+-            foreach(var candidate in candidates)
+-            {
+-                var s=candidate.shape;candidate.possible=Mathf.Max(0,board.Size-s.rows+1)*Mathf.Max(0,board.Size-s.columns+1);
+-                candidate.legal=CountLegal(board,s);result.totalLegal+=candidate.legal;possible+=candidate.possible;
+-                if(s.Cells.Count>=5||s.Source.difficulty==ShapeDifficulty.Hard){large++;if(candidate.legal>0)largeFit++;}
+-            }
+-            result.legalRatio=(float)result.totalLegal/Mathf.Max(1,possible);result.largeShapeAvailability=large==0?1:(float)largeFit/large;
+-            var seen=new bool[board.Size,board.Size];var queue=new Queue<Vector2Int>();
+-            var directions=new[]{Vector2Int.up,Vector2Int.down,Vector2Int.left,Vector2Int.right};int empty=0;
+-            for(int r=0;r<board.Size;r++)for(int c=0;c<board.Size;c++)
+-            {
+-                if(board.Occupied(r,c)){continue;}empty++;if(seen[r,c])continue;
+-                int area=0;queue.Enqueue(new Vector2Int(r,c));seen[r,c]=true;
+-                while(queue.Count>0)
+-                {
+-                    var p=queue.Dequeue();area++;
+-                    foreach(var d in directions){var n=p+d;if(n.x<0||n.y<0||n.x>=board.Size||n.y>=board.Size||seen[n.x,n.y]||board.Occupied(n.x,n.y))continue;seen[n.x,n.y]=true;queue.Enqueue(n);}
+-                }
+-                result.largestEmptyRegion=Mathf.Max(result.largestEmptyRegion,area);
+-            }
+-            result.largestEmptyRatio=(float)result.largestEmptyRegion/Mathf.Max(1,empty);
+-            Vector4 w=config.dangerWeights;float sum=Mathf.Max(.001f,w.x+w.y+w.z+w.w);
+-            float scarcity=1-Mathf.Clamp01((float)result.totalLegal/Mathf.Max(1,candidates.Count)/Mathf.Max(1,config.legalPlacementReference));
+-            result.danger=Mathf.Clamp01((w.x*Mathf.InverseLerp(config.occupancyRange.x,config.occupancyRange.y,result.occupancy)+w.y*scarcity+w.z*(1-result.largestEmptyRatio)+w.w*(1-result.largeShapeAvailability))/sum);
+-            result.dangerLevel=result.danger>=config.dangerThresholds.z?3:result.danger>=config.dangerThresholds.y?2:result.danger>=config.dangerThresholds.x?1:0;
++        {
++            int count = 0;
++            for (int r = 0; r < board.Size; r++)
++            {
++                for (int c = 0; c < board.Size; c++)
++                {
++                    if (board.Occupied(r, c))
++                    {
++                        count++;
++                    }
++                }
++            }
++
++            return (float)count / (board.Size * board.Size);
++        }
++
++        public static int CountLegal(BoardModel board, ShapeRuntimeData shape)
++        {
++            int count = 0;
++            for (int r = 0; r <= board.Size - shape.rows; r++)
++            {
++                for (int c = 0; c <= board.Size - shape.columns; c++)
++                {
++                    if (board.CanPlace(shape.GetMatrix(), r, c))
++                    {
++                        count++;
++                    }
++                }
++            }
++
++            return count;
++        }
++
++        public static BoardOpportunity Evaluate(BoardModel board, List<ShapeCandidate> candidates, DifficultyConfig config)
++        {
++            var result = new BoardOpportunity
++            {
++                occupancy = Occupancy(board)
++            };
++            int possible = 0, large = 0, largeFit = 0;
++            foreach (var candidate in candidates)
++            {
++                var s = candidate.shape;
++                candidate.possible = Mathf.Max(0, board.Size - s.rows + 1) * Mathf.Max(0, board.Size - s.columns + 1);
++                candidate.legal = CountLegal(board, s);
++                result.totalLegal += candidate.legal;
++                possible += candidate.possible;
++                if (s.Cells.Count >= 5 || s.Source.difficulty == ShapeDifficulty.Hard)
++                {
++                    large++;
++                    if (candidate.legal > 0)
++                    {
++                        largeFit++;
++                    }
++                }
++            }
++
++            result.legalRatio = (float)result.totalLegal / Mathf.Max(1, possible);
++            result.largeShapeAvailability = large == 0 ? 1 : (float)largeFit / large;
++            var seen = new bool[board.Size, board.Size];
++            var queue = new Queue<Vector2Int>();
++            var directions = new[]
++            {
++                Vector2Int.up,
++                Vector2Int.down,
++                Vector2Int.left,
++                Vector2Int.right
++            };
++            int empty = 0;
++            for (int r = 0; r < board.Size; r++)
++            {
++                for (int c = 0; c < board.Size; c++)
++                {
++                    if (board.Occupied(r, c))
++                    {
++                        continue;
++                    }
++
++                    empty++;
++                    if (seen[r, c])
++                    {
++                        continue;
++                    }
++
++                    int area = 0;
++                    queue.Enqueue(new Vector2Int(r, c));
++                    seen[r, c] = true;
++                    while (queue.Count > 0)
++                    {
++                        var p = queue.Dequeue();
++                        area++;
++                        foreach (var d in directions)
++                        {
++                            var n = p + d;
++                            if (n.x < 0 || n.y < 0 || n.x >= board.Size || n.y >= board.Size || seen[n.x, n.y] || board.Occupied(n.x, n.y))
++                            {
++                                continue;
++                            }
++
++                            seen[n.x, n.y] = true;
++                            queue.Enqueue(n);
++                        }
++                    }
++
++                    result.largestEmptyRegion = Mathf.Max(result.largestEmptyRegion, area);
++                }
++            }
++
++            result.largestEmptyRatio = (float)result.largestEmptyRegion / Mathf.Max(1, empty);
++            Vector4 w = config.dangerWeights;
++            float sum = Mathf.Max(.001f, w.x + w.y + w.z + w.w);
++            float scarcity = 1 - Mathf.Clamp01((float)result.totalLegal / Mathf.Max(1, candidates.Count) / Mathf.Max(1, config.legalPlacementReference));
++            result.danger = Mathf.Clamp01((w.x * Mathf.InverseLerp(config.occupancyRange.x, config.occupancyRange.y, result.occupancy) + w.y * scarcity +
++                w.z * (1 - result.largestEmptyRatio) +
++                w.w * (1 - result.largeShapeAvailability)) / sum);
++            result.dangerLevel = result.danger >= config.dangerThresholds.z ?
++                3 :
++                result.danger >= config.dangerThresholds.y ? 2 : result.danger >= config.dangerThresholds.x ? 1 : 0;
+             return result;
+         }
+     }
++
+     public sealed class DifficultyDecision
+     {
+-        public float progress,index,performance;
++        public float progress, index, performance;
+         public Vector3 weights;
+         public string tier;
+         public ViabilityPolicy policy;
+         public bool relief;
+-        public static DifficultyDecision Evaluate(int score,DifficultyState state,BoardOpportunity board,DifficultyConfig config)
+-        {
+-            var d=new DifficultyDecision();
++
++        public static DifficultyDecision Evaluate(int score, DifficultyState state, BoardOpportunity board, DifficultyConfig config)
++        {
++            var d = new DifficultyDecision();
+             float p;
+-            if(state.BestScoreAtRunStart>0)
+-            {
+-                d.progress=(float)score/state.BestScoreAtRunStart;
+-                var t=config.scoreRatios;
+-                if(d.progress<t.x)p=.25f*Mathf.InverseLerp(0,t.x,d.progress);
+-                else if(d.progress<t.y)p=Mathf.Lerp(.25f,.5f,Mathf.InverseLerp(t.x,t.y,d.progress));
+-                else if(d.progress<t.z)p=Mathf.Lerp(.5f,.75f,Mathf.InverseLerp(t.y,t.z,d.progress));
+-                else p=Mathf.Lerp(.75f,1,Mathf.InverseLerp(t.z,t.w,d.progress));
++            if (state.BestScoreAtRunStart > 0)
++            {
++                d.progress = (float)score / state.BestScoreAtRunStart;
++                var t = config.scoreRatios;
++                if (d.progress < t.x)
++                {
++                    p = .25f * Mathf.InverseLerp(0, t.x, d.progress);
++                }
++                else if (d.progress < t.y)
++                {
++                    p = Mathf.Lerp(.25f, .5f, Mathf.InverseLerp(t.x, t.y, d.progress));
++                }
++                else if (d.progress < t.z)
++                {
++                    p = Mathf.Lerp(.5f, .75f, Mathf.InverseLerp(t.y, t.z, d.progress));
++                }
++                else
++                {
++                    p = Mathf.Lerp(.75f, 1, Mathf.InverseLerp(t.z, t.w, d.progress));
++                }
+             }
+             else
+             {
+-                d.progress=-1;var w=DifficultyConfig.Normalize(config.firstRunWeights);
+-                p=w.x*Mathf.Clamp01(score/Mathf.Max(1,config.firstRunScore))+w.y*Mathf.Clamp01(state.Placements/Mathf.Max(1,config.firstRunPlacements))+w.z*Mathf.Clamp01(state.Lines/Mathf.Max(1,config.firstRunLines));
+-            }
+-            d.performance=state.Performance(config);float opportunity=1-board.danger;
+-            bool challenge=d.performance>=config.performanceForChallenge&&opportunity>=config.opportunityForChallenge&&board.dangerLevel<2;
+-            if(!challenge)p=Mathf.Min(p,.55f);
+-            var weights=DifficultyConfig.Normalize(config.indexWeights);
+-            float maturity=Mathf.Clamp01((float)state.Placements/Mathf.Max(1,config.historyLength));
+-            float target=weights.x*p+weights.y*d.performance+weights.z*opportunity*maturity-config.pressureAdjustment*board.danger;
+-            bool struggle=state.NoClearStreak>=config.noClearReliefTurns||(state.RecentCount>=3&&state.ClearRate<config.struggleClearRate)||state.LastContextPressure>.85f;
+-            if(struggle||board.dangerLevel>=2)state.ReliefRemaining=Mathf.Max(state.ReliefRemaining,config.reliefHands);
+-            d.relief=state.ReliefRemaining>0;if(d.relief){target-=config.pressureAdjustment*.5f;state.ReliefRemaining--;}
+-            state.Index=Mathf.MoveTowards(state.Index,Mathf.Clamp01(target),target>state.Index?config.increaseStep:config.decreaseStep);d.index=state.Index;
+-            var bands=config.bands;
+-            if(bands==null||bands.Length==0){d.weights=Vector3.right;d.tier="Safe default";return d;}
+-            int lower=0;while(lower+1<bands.Length&&bands[lower+1].index<=d.index)lower++;
+-            var a=bands[lower];var b=bands[Mathf.Min(lower+1,bands.Length-1)];
+-            d.weights=DifficultyConfig.Normalize(Vector3.Lerp(a.weights,b.weights,Mathf.InverseLerp(a.index,b.index,d.index)));
+-            d.tier=a.name;d.policy=a.viability;
+-            float pressure=Mathf.Max(board.danger,d.relief?.6f:0);
+-            float removed=d.weights.z*Mathf.Clamp01(config.hardRelief*pressure);d.weights.z-=removed;d.weights.x+=removed*.65f;d.weights.y+=removed*.35f;
+-            if(state.HardHands>0){float transfer=d.weights.z*.5f;d.weights.z-=transfer;d.weights.y+=transfer;}
+-            if(state.TinyHands>=config.tinyHandLimit&&board.dangerLevel<2){float transfer=d.weights.x*.2f;d.weights.x-=transfer;d.weights.y+=transfer;}
+-            d.weights=DifficultyConfig.Normalize(d.weights);
+-            if(d.weights.x<config.easyFloor){float remaining=1-config.easyFloor;float other=d.weights.y+d.weights.z;d.weights=new Vector3(config.easyFloor,other>0?remaining*d.weights.y/other:remaining,other>0?remaining*d.weights.z/other:0);}
++                d.progress = -1;
++                var w = DifficultyConfig.Normalize(config.firstRunWeights);
++                p = w.x * Mathf.Clamp01(score / Mathf.Max(1, config.firstRunScore)) +
++                    w.y * Mathf.Clamp01(state.Placements / Mathf.Max(1, config.firstRunPlacements)) +
++                    w.z * Mathf.Clamp01(state.Lines / Mathf.Max(1, config.firstRunLines));
++            }
++
++            d.performance = state.Performance(config);
++            float opportunity = 1 - board.danger;
++            bool challenge = d.performance >= config.performanceForChallenge && opportunity >= config.opportunityForChallenge &&
++                board.dangerLevel < 2;
++            if (!challenge)
++            {
++                p = Mathf.Min(p, .55f);
++            }
++
++            var weights = DifficultyConfig.Normalize(config.indexWeights);
++            float maturity = Mathf.Clamp01((float)state.Placements / Mathf.Max(1, config.historyLength));
++            float target = weights.x * p + weights.y * d.performance + weights.z * opportunity * maturity - config.pressureAdjustment * board.danger;
++            bool struggle = state.NoClearStreak >= config.noClearReliefTurns ||
++                (state.RecentCount >= 3 && state.ClearRate < config.struggleClearRate) ||
++                state.LastContextPressure > .85f;
++            if (struggle || board.dangerLevel >= 2)
++            {
++                state.ReliefRemaining = Mathf.Max(state.ReliefRemaining, config.reliefHands);
++            }
++
++            d.relief = state.ReliefRemaining > 0;
++            if (d.relief)
++            {
++                target -= config.pressureAdjustment * .5f;
++                state.ReliefRemaining--;
++            }
++
++            state.Index = Mathf.MoveTowards(state.Index, Mathf.Clamp01(target), target > state.Index ? config.increaseStep : config.decreaseStep);
++            d.index = state.Index;
++            var bands = config.bands;
++            if (bands == null || bands.Length == 0)
++            {
++                d.weights = Vector3.right;
++                d.tier = "Safe default";
++                return d;
++            }
++
++            int lower = 0;
++            while (lower + 1 < bands.Length && bands[lower + 1].index <= d.index)
++            {
++                lower++;
++            }
++
++            var a = bands[lower];
++            var b = bands[Mathf.Min(lower + 1, bands.Length - 1)];
++            d.weights = DifficultyConfig.Normalize(Vector3.Lerp(a.weights, b.weights, Mathf.InverseLerp(a.index, b.index, d.index)));
++            d.tier = a.name;
++            d.policy = a.viability;
++            float pressure = Mathf.Max(board.danger, d.relief ? .6f : 0);
++            float removed = d.weights.z * Mathf.Clamp01(config.hardRelief * pressure);
++            d.weights.z -= removed;
++            d.weights.x += removed * .65f;
++            d.weights.y += removed * .35f;
++            if (state.HardHands > 0)
++            {
++                float transfer = d.weights.z * .5f;
++                d.weights.z -= transfer;
++                d.weights.y += transfer;
++            }
++
++            if (state.TinyHands >= config.tinyHandLimit && board.dangerLevel < 2)
++            {
++                float transfer = d.weights.x * .2f;
++                d.weights.x -= transfer;
++                d.weights.y += transfer;
++            }
++
++            d.weights = DifficultyConfig.Normalize(d.weights);
++            if (d.weights.x < config.easyFloor)
++            {
++                float remaining = 1 - config.easyFloor;
++                float other = d.weights.y + d.weights.z;
++                d.weights = new Vector3(
++                    config.easyFloor,
++                    other > 0 ? remaining * d.weights.y / other : remaining,
++                    other > 0 ? remaining * d.weights.z / other : 0);
++            }
++
+             return d;
+         }
+     }
+--- Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs
+@@ -1,71 +1,129 @@
+ using System;
+ using UnityEngine;
++
+ namespace BlockBlast.Difficulty
+ {
+-    public enum ViabilityPolicy { CompleteHand, PreferThreeMinimumTwo, PreferThreeInitialMove }
+-    [Serializable] public class DifficultyBand
++    public enum ViabilityPolicy
++    {
++        CompleteHand,
++        PreferThreeMinimumTwo,
++        PreferThreeInitialMove
++    }
++
++    [Serializable]
++    public class DifficultyBand
+     {
+         public string name;
+-        [Range(0,1)] public float index;
++        [Range(0, 1)]
++        public float index;
+         public Vector3 weights;
+-        public ViabilityPolicy viability=ViabilityPolicy.CompleteHand;
+-        public DifficultyBand(string n,float d,Vector3 w){name=n;index=d;weights=w;}
++        public ViabilityPolicy viability = ViabilityPolicy.CompleteHand;
++
++        public DifficultyBand(string n, float d, Vector3 w)
++        {
++            name = n;
++            index = d;
++            weights = w;
++        }
+     }
+-    [CreateAssetMenu(menuName="Block Blast/Difficulty Configuration")]
++
++    [CreateAssetMenu(menuName = "Block Blast/Difficulty Configuration")]
+     public sealed class DifficultyConfig : ScriptableObject
+     {
+-        public bool enabledDda=true;
++        public bool enabledDda = true;
+         [Header("Score progression: Developing, Skilled, Near Record, Advanced")]
+-        public Vector4 scoreRatios=new Vector4(.45f,.75f,.93f,1.10f);
++        public Vector4 scoreRatios = new Vector4(.45f, .75f, .93f, 1.10f);
+         [Tooltip("First-run endpoints. Typical placement=1-9, one-line clear=10*combo, perfect clear adds 300.")]
+-        public float firstRunScore=600, firstRunPlacements=45, firstRunLines=12;
+-        public Vector3 firstRunWeights=new Vector3(.4f,.35f,.25f);
+-        public Vector3 indexWeights=new Vector3(.45f,.35f,.20f);
++        public float firstRunScore = 600, firstRunPlacements = 45, firstRunLines = 12;
++        public Vector3 firstRunWeights = new Vector3(.4f, .35f, .25f);
++        public Vector3 indexWeights = new Vector3(.45f, .35f, .20f);
+         [Header("Recent successful placements (no persistent/personal telemetry)")]
+-        [Range(3,20)] public int historyLength=6;
+-        public bool useSpeed=false;
+-        [Min(.1f)] public float fastSeconds=4.2f;
+-        [Range(0,.15f)] public float speedInfluence=.05f;
+-        [Range(0,1)] public float performanceForChallenge=.55f, opportunityForChallenge=.45f;
+-        public float comboReference=8;
++        [Range(3, 20)]
++        public int historyLength = 6;
++        public bool useSpeed = false;
++        [Min(.1f)]
++        public float fastSeconds = 4.2f;
++        [Range(0, .15f)]
++        public float speedInfluence = .05f;
++        [Range(0, 1)]
++        public float performanceForChallenge = .55f, opportunityForChallenge = .45f;
++        public float comboReference = 8;
+         [Header("Board pressure")]
+-        public Vector2 occupancyRange=new Vector2(.45f,.9f);
+-        public Vector3 dangerThresholds=new Vector3(.35f,.6f,.8f);
+-        public Vector4 dangerWeights=new Vector4(.4f,.3f,.15f,.15f);
+-        [Min(1)] public float legalPlacementReference=12;
++        public Vector2 occupancyRange = new Vector2(.45f, .9f);
++        public Vector3 dangerThresholds = new Vector3(.35f, .6f, .8f);
++        public Vector4 dangerWeights = new Vector4(.4f, .3f, .15f, .15f);
++        [Min(1)]
++        public float legalPlacementReference = 12;
+         [Header("Smoothing and relief (per new hand)")]
+-        [Range(.01f,1)] public float increaseStep=.12f, decreaseStep=.25f;
+-        [Range(0,1)] public float pressureAdjustment=.4f, hardRelief=.85f, easyFloor=.10f;
+-        [Min(1)] public int noClearReliefTurns=4, reliefHands=2;
+-        [Range(0,1)] public float struggleClearRate=.2f;
+-        [Min(1)] public int tinyHandLimit=3;
+-        [Range(1,3)] public int maxHardPerHand=2;
+-        [Range(0,1)] public float contextFloor=.15f;
++        [Range(.01f, 1)]
++        public float increaseStep = .12f, decreaseStep = .25f;
++        [Range(0, 1)]
++        public float pressureAdjustment = .4f, hardRelief = .85f, easyFloor = .10f;
++        [Min(1)]
++        public int noClearReliefTurns = 4, reliefHands = 2;
++        [Range(0, 1)]
++        public float struggleClearRate = .2f;
++        [Min(1)]
++        public int tinyHandLimit = 3;
++        [Range(1, 3)]
++        public int maxHardPerHand = 2;
++        [Range(0, 1)]
++        public float contextFloor = .15f;
+         [Header("Bounded candidate and placement search")]
+-        [Range(1,30)] public int candidateAttempts=10;
+-        [Range(100,50000)] public int searchNodeBudget=5000;
+-        [Range(1,50)] public float searchMilliseconds=8;
++        [Range(1, 30)]
++        public int candidateAttempts = 10;
++        [Range(100, 50000)]
++        public int searchNodeBudget = 5000;
++        [Range(1, 50)]
++        public float searchMilliseconds = 8;
+         public bool logDecisions;
+-        public DifficultyBand[] bands={
+-            new DifficultyBand("Starter",0,new Vector3(.75f,.25f,0)),
+-            new DifficultyBand("Developing",.25f,new Vector3(.55f,.35f,.10f)),
+-            new DifficultyBand("Skilled",.5f,new Vector3(.35f,.45f,.20f)){viability=ViabilityPolicy.PreferThreeMinimumTwo},
+-            new DifficultyBand("Advanced",.75f,new Vector3(.20f,.45f,.35f)){viability=ViabilityPolicy.PreferThreeMinimumTwo},
+-            new DifficultyBand("Expert",1,new Vector3(.15f,.40f,.45f)){viability=ViabilityPolicy.PreferThreeInitialMove}
++        public DifficultyBand[] bands =
++        {
++            new DifficultyBand("Starter", 0, new Vector3(.75f, .25f, 0)),
++            new DifficultyBand("Developing", .25f, new Vector3(.55f, .35f, .10f)),
++            new DifficultyBand("Skilled", .5f, new Vector3(.35f, .45f, .20f))
++            {
++                viability = ViabilityPolicy.PreferThreeMinimumTwo
++            },
++            new DifficultyBand("Advanced", .75f, new Vector3(.20f, .45f, .35f))
++            {
++                viability = ViabilityPolicy.PreferThreeMinimumTwo
++            },
++            new DifficultyBand("Expert", 1, new Vector3(.15f, .40f, .45f))
++            {
++                viability = ViabilityPolicy.PreferThreeInitialMove
++            }
+         };
++
+         public static Vector3 Normalize(Vector3 weights)
+         {
+-            weights=new Vector3(Mathf.Max(0,weights.x),Mathf.Max(0,weights.y),Mathf.Max(0,weights.z));
+-            float total=weights.x+weights.y+weights.z;return total>0?weights/total:Vector3.right;
++            weights = new Vector3(Mathf.Max(0, weights.x), Mathf.Max(0, weights.y), Mathf.Max(0, weights.z));
++            float total = weights.x + weights.y + weights.z;
++            return total > 0 ? weights / total : Vector3.right;
+         }
++
+         void OnValidate()
+         {
+-            scoreRatios.x=Mathf.Max(.01f,scoreRatios.x);scoreRatios.y=Mathf.Max(scoreRatios.x+.01f,scoreRatios.y);
+-            scoreRatios.z=Mathf.Max(scoreRatios.y+.01f,scoreRatios.z);scoreRatios.w=Mathf.Max(scoreRatios.z+.01f,scoreRatios.w);
+-            firstRunScore=Mathf.Max(1,firstRunScore);firstRunPlacements=Mathf.Max(1,firstRunPlacements);firstRunLines=Mathf.Max(1,firstRunLines);
+-            historyLength=Mathf.Clamp(historyLength,3,20);candidateAttempts=Mathf.Clamp(candidateAttempts,1,30);searchNodeBudget=Mathf.Clamp(searchNodeBudget,100,50000);
+-            searchMilliseconds=Mathf.Clamp(searchMilliseconds,1,50);maxHardPerHand=Mathf.Clamp(maxHardPerHand,1,3);
+-            if(bands!=null){Array.Sort(bands,(a,b)=>a.index.CompareTo(b.index));foreach(var band in bands)band.weights=Normalize(band.weights);}
++            scoreRatios.x = Mathf.Max(.01f, scoreRatios.x);
++            scoreRatios.y = Mathf.Max(scoreRatios.x + .01f, scoreRatios.y);
++            scoreRatios.z = Mathf.Max(scoreRatios.y + .01f, scoreRatios.z);
++            scoreRatios.w = Mathf.Max(scoreRatios.z + .01f, scoreRatios.w);
++            firstRunScore = Mathf.Max(1, firstRunScore);
++            firstRunPlacements = Mathf.Max(1, firstRunPlacements);
++            firstRunLines = Mathf.Max(1, firstRunLines);
++            historyLength = Mathf.Clamp(historyLength, 3, 20);
++            candidateAttempts = Mathf.Clamp(candidateAttempts, 1, 30);
++            searchNodeBudget = Mathf.Clamp(searchNodeBudget, 100, 50000);
++            searchMilliseconds = Mathf.Clamp(searchMilliseconds, 1, 50);
++            maxHardPerHand = Mathf.Clamp(maxHardPerHand, 1, 3);
++            if (bands != null)
++            {
++                Array.Sort(bands, (a, b) => a.index.CompareTo(b.index));
++                foreach (var band in bands)
++                {
++                    band.weights = Normalize(band.weights);
++                }
++            }
+         }
+     }
+ }
+--- Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs
+@@ -1,60 +1,198 @@
+ using System.Collections.Generic;
+ using UnityEngine;
++
+ namespace BlockBlast.Difficulty
+ {
+     public sealed class DifficultyState
+     {
+-        struct Turn { public int lines,combo; public float seconds,occupancy; }
+-        readonly Queue<Turn> recent=new Queue<Turn>();
+-        public int BestScoreAtRunStart {get;private set;}
+-        public int Placements {get;private set;}
+-        public int Lines {get;private set;}
+-        public int MultiClears {get;private set;}
+-        public int NoClearStreak {get;private set;}
+-        public int NoMoveEvents {get;private set;}
+-        public int DangerHands {get;private set;}
+-        public int ReliefRemaining {get;set;}
+-        public int TinyHands {get;set;}
+-        public int HardHands {get;set;}
+-        public float Index {get;set;}
+-        public float ActiveSeconds {get;private set;}
+-        public float LastHandSeconds {get;private set;}
+-        public float LastContextPressure {get;set;}
+-        float lastPlacement,handStarted;
+-        public int RecentCount=>recent.Count;
++        struct Turn
++        {
++            public int lines, combo;
++            public float seconds, occupancy;
++        }
++
++        readonly Queue<Turn> recent = new Queue<Turn>();
++
++        public int BestScoreAtRunStart
++        {
++            get; private set;
++        }
++
++        public int Placements
++        {
++            get; private set;
++        }
++
++        public int Lines
++        {
++            get; private set;
++        }
++
++        public int MultiClears
++        {
++            get; private set;
++        }
++
++        public int NoClearStreak
++        {
++            get; private set;
++        }
++
++        public int NoMoveEvents
++        {
++            get; private set;
++        }
++
++        public int DangerHands
++        {
++            get; private set;
++        }
++
++        public int ReliefRemaining
++        {
++            get; set;
++        }
++
++        public int TinyHands
++        {
++            get; set;
++        }
++
++        public int HardHands
++        {
++            get; set;
++        }
++
++        public float Index
++        {
++            get; set;
++        }
++
++        public float ActiveSeconds
++        {
++            get; private set;
++        }
++
++        public float LastHandSeconds
++        {
++            get; private set;
++        }
++
++        public float LastContextPressure
++        {
++            get; set;
++        }
++
++        float lastPlacement, handStarted;
++
++        public int RecentCount => recent.Count;
++
+         public void Reset(int best)
+         {
+-            BestScoreAtRunStart=Mathf.Max(0,best);Placements=Lines=MultiClears=NoClearStreak=NoMoveEvents=DangerHands=0;
+-            ReliefRemaining=TinyHands=HardHands=0;Index=ActiveSeconds=lastPlacement=handStarted=LastHandSeconds=LastContextPressure=0;recent.Clear();
++            BestScoreAtRunStart = Mathf.Max(0, best);
++            Placements = Lines = MultiClears = NoClearStreak = NoMoveEvents = DangerHands = 0;
++            ReliefRemaining = TinyHands = HardHands = 0;
++            Index = ActiveSeconds = lastPlacement = handStarted = LastHandSeconds = LastContextPressure = 0;
++            recent.Clear();
+         }
+-        public void Tick(float seconds){ActiveSeconds+=Mathf.Clamp(seconds,0,1);}
+-        public void StartHand(){handStarted=ActiveSeconds;lastPlacement=ActiveSeconds;}
+-        public void CompleteHand(){LastHandSeconds=ActiveSeconds-handStarted;}
+-        public void Continue(){recent.Clear();NoClearStreak=0;ReliefRemaining=TinyHands=HardHands=0;LastContextPressure=0;Index=Mathf.Min(Index,.25f);lastPlacement=handStarted=ActiveSeconds;}
+-        public void NoMoves(){NoMoveEvents++;}
+-        public void Danger(){DangerHands++;}
+-        public void Record(int lines,int combo,float occupancy,DifficultyConfig config)
++
++        public void Tick(float seconds)
+         {
+-            Placements++;Lines+=lines;if(lines>1)MultiClears++;
+-            NoClearStreak=lines==0?NoClearStreak+1:0;
+-            recent.Enqueue(new Turn{lines=lines,combo=combo,seconds=ActiveSeconds-lastPlacement,occupancy=occupancy});
+-            lastPlacement=ActiveSeconds;while(recent.Count>Mathf.Max(1,config.historyLength))recent.Dequeue();
++            ActiveSeconds += Mathf.Clamp(seconds, 0, 1);
+         }
++
++        public void StartHand()
++        {
++            handStarted = ActiveSeconds;
++            lastPlacement = ActiveSeconds;
++        }
++
++        public void CompleteHand()
++        {
++            LastHandSeconds = ActiveSeconds - handStarted;
++        }
++
++        public void Continue()
++        {
++            recent.Clear();
++            NoClearStreak = 0;
++            ReliefRemaining = TinyHands = HardHands = 0;
++            LastContextPressure = 0;
++            Index = Mathf.Min(Index, .25f);
++            lastPlacement = handStarted = ActiveSeconds;
++        }
++
++        public void NoMoves()
++        {
++            NoMoveEvents++;
++        }
++
++        public void Danger()
++        {
++            DangerHands++;
++        }
++
++        public void Record(int lines, int combo, float occupancy, DifficultyConfig config)
++        {
++            Placements++;
++            Lines += lines;
++            if (lines > 1)
++            {
++                MultiClears++;
++            }
++
++            NoClearStreak = lines == 0 ? NoClearStreak + 1 : 0;
++            recent.Enqueue(new Turn { lines = lines, combo = combo, seconds = ActiveSeconds - lastPlacement, occupancy = occupancy });
++            lastPlacement = ActiveSeconds;
++            while (recent.Count > Mathf.Max(1, config.historyLength))
++            {
++                recent.Dequeue();
++            }
++        }
++
+         public float ClearRate
+         {
+-            get{if(recent.Count==0)return 0;int cleared=0;foreach(var t in recent)if(t.lines>0)cleared++;return (float)cleared/recent.Count;}
++            get
++            {
++                if (recent.Count == 0)
++                {
++                    return 0;
++                }
++
++                int cleared = 0;
++                foreach (var t in recent)
++                {
++                    if (t.lines > 0)
++                    {
++                        cleared++;
++                    }
++                }
++
++                return (float)cleared / recent.Count;
++            }
+         }
++
+         public float Performance(DifficultyConfig config)
+         {
+-            if(recent.Count==0)return 0;
+-            float sum=0;
+-            foreach(var t in recent)
++            if (recent.Count == 0)
+             {
+-                float value=(t.lines>0?.45f:0)+(t.lines>1?.15f:0)+.2f*Mathf.Clamp01(t.combo/Mathf.Max(1,config.comboReference))+.2f*(1-t.occupancy);
+-                if(config.useSpeed&&t.lines>0&&t.seconds>0&&t.seconds<config.fastSeconds)value+=config.speedInfluence;
+-                sum+=value;
++                return 0;
+             }
+-            return Mathf.Clamp01(sum/recent.Count)*Mathf.Clamp01((float)recent.Count/Mathf.Max(1,config.historyLength));
++
++            float sum = 0;
++            foreach (var t in recent)
++            {
++                float value = (t.lines > 0 ? .45f : 0) + (t.lines > 1 ? .15f : 0) + .2f * Mathf.Clamp01(t.combo / Mathf.Max(1, config.comboReference)) +
++                    .2f * (1 - t.occupancy);
++                if (config.useSpeed && t.lines > 0 && t.seconds > 0 && t.seconds < config.fastSeconds)
++                {
++                    value += config.speedInfluence;
++                }
++
++                sum += value;
++            }
++
++            return Mathf.Clamp01(sum / recent.Count) * Mathf.Clamp01((float)recent.Count / Mathf.Max(1, config.historyLength));
+         }
+     }
+ }
+--- Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs
+@@ -4,6 +4,7 @@
+ using BlockBlast.Data;
+ using BlockBlast.Grid;
+ using UnityEngine;
++
+ namespace BlockBlast.Difficulty
+ {
+     public sealed class HandSelection
+@@ -12,141 +13,406 @@
+         public PlacementStep[] path;
+         public BoardOpportunity board;
+         public DifficultyDecision decision;
+-        public int rejected,searchNodes;
+-        public bool fallback,complete,policyRelaxed,noLegalMoves;
++        public int rejected, searchNodes;
++        public bool fallback, complete, policyRelaxed, noLegalMoves;
+         public double milliseconds;
++
+         public string Summary()
+         {
+-            string names=hand==null?"none":string.Join(", ",Array.ConvertAll(hand,s=>s.Source.name+"@"+s.Rotation));
++            string names = hand == null ? "none" : string.Join(", ", Array.ConvertAll(hand, s => s.Source.name + "@" + s.Rotation));
+             return $"{decision.tier} DDI={decision.index:F2} progress={decision.progress:F2} performance={decision.performance:F2} occupancy={board.occupancy:F2} legal={board.totalLegal} danger={board.danger:F2} weights={decision.weights} rejected={rejected} fallback={fallback} complete={complete} relaxed={policyRelaxed} nodes={searchNodes} ms={milliseconds:F2} [{names}]";
+         }
+     }
++
+     // Pure selector: no GameObjects, events, Score writes or Ads dependency.
+     public sealed class HandSelector
+     {
+-        readonly List<ShapeCandidate> candidates=new List<ShapeCandidate>();
++        readonly List<ShapeCandidate> candidates = new List<ShapeCandidate>();
+         readonly System.Random random;
+-        readonly HandViability viability=new HandViability();
+-        public IReadOnlyList<ShapeCandidate> Candidates=>candidates;
+-        public HandSelector(IEnumerable<ShapeData> shapes,int seed)
++        readonly HandViability viability = new HandViability();
++
++        public IReadOnlyList<ShapeCandidate> Candidates => candidates;
++
++        public HandSelector(IEnumerable<ShapeData> shapes, int seed)
+         {
+-            random=new System.Random(seed);var sources=new HashSet<ShapeData>();
+-            foreach(var shape in shapes)
+-            {
+-                if(shape==null||!shape.IsValid||!sources.Add(shape))continue;
+-                var unique=new HashSet<string>();var variants=shape.Variants();int count=0;
+-                foreach(var v in variants)if(unique.Add(v.Key))count++;
+-                unique.Clear();foreach(var v in variants)if(unique.Add(v.Key))candidates.Add(new ShapeCandidate{shape=v,sourceVariants=count});
++            random = new System.Random(seed);
++            var sources = new HashSet<ShapeData>();
++            foreach (var shape in shapes)
++            {
++                if (shape == null || !shape.IsValid || !sources.Add(shape))
++                {
++                    continue;
++                }
++
++                var unique = new HashSet<string>();
++                var variants = shape.Variants();
++                int count = 0;
++                foreach (var v in variants)
++                {
++                    if (unique.Add(v.Key))
++                    {
++                        count++;
++                    }
++                }
++
++                unique.Clear();
++                foreach (var v in variants)
++                {
++                    if (unique.Add(v.Key))
++                    {
++                        candidates.Add(new ShapeCandidate { shape = v, sourceVariants = count });
++                    }
++                }
+             }
+         }
+-        ShapeCandidate Pick(Vector3 weights,DifficultyConfig config,bool onlyLegal=false)
++
++        ShapeCandidate Pick(Vector3 weights, DifficultyConfig config, bool onlyLegal = false)
+         {
+-            float[] totals=new float[3];
+-            foreach(var c in candidates)if(!onlyLegal||c.legal>0)totals[(int)c.shape.Source.difficulty]+=1;
+-            for(int i=0;i<3;i++)if(totals[i]==0)weights[i]=0;
+-            weights=DifficultyConfig.Normalize(weights);
+-            double roll=random.NextDouble();int tier=roll<weights.x?0:roll<weights.x+weights.y?1:2;
+-            if(totals[tier]==0){for(int i=0;i<3;i++)if(totals[i]>0){tier=i;break;}}
+-            float total=0;
+-            foreach(var c in candidates)if((int)c.shape.Source.difficulty==tier&&(!onlyLegal||c.legal>0))total+=ContextWeight(c,config);
+-            if(total<=0)return null;
+-            float target=(float)random.NextDouble()*total;ShapeCandidate last=null;
+-            foreach(var c in candidates)
+-            {
+-                if((int)c.shape.Source.difficulty!=tier||(onlyLegal&&c.legal==0))continue;
+-                last=c;target-=ContextWeight(c,config);if(target<=0)return c;
+-            }
++            float[] totals = new float[3];
++            foreach (var c in candidates)
++            {
++                if (!onlyLegal || c.legal > 0)
++                {
++                    totals[(int)c.shape.Source.difficulty] += 1;
++                }
++            }
++
++            for (int i = 0; i < 3; i++)
++            {
++                if (totals[i] == 0)
++                {
++                    weights[i] = 0;
++                }
++            }
++
++            weights = DifficultyConfig.Normalize(weights);
++            double roll = random.NextDouble();
++            int tier = roll < weights.x ? 0 : roll < weights.x + weights.y ? 1 : 2;
++            if (totals[tier] == 0)
++            {
++                for (int i = 0; i < 3; i++)
++                {
++                    if (totals[i] > 0)
++                    {
++                        tier = i;
++                        break;
++                    }
++                }
++            }
++
++            float total = 0;
++            foreach (var c in candidates)
++            {
++                if ((int)c.shape.Source.difficulty == tier && (!onlyLegal || c.legal > 0))
++                {
++                    total += ContextWeight(c, config);
++                }
++            }
++
++            if (total <= 0)
++            {
++                return null;
++            }
++
++            float target = (float)random.NextDouble() * total;
++            ShapeCandidate last = null;
++            foreach (var c in candidates)
++            {
++                if ((int)c.shape.Source.difficulty != tier || (onlyLegal && c.legal == 0))
++                {
++                    continue;
++                }
++
++                last = c;
++                target -= ContextWeight(c, config);
++                if (target <= 0)
++                {
++                    return c;
++                }
++            }
++
+             return last;
+         }
+-        static float ContextWeight(ShapeCandidate c,DifficultyConfig config)=>Mathf.Lerp(Mathf.Max(.01f,config.contextFloor),1,(float)c.legal/Mathf.Max(1,c.possible))/Mathf.Max(1,c.sourceVariants);
+-        public HandSelection Select(BoardModel realBoard,int score,DifficultyState state,DifficultyConfig config)
++
++        static float ContextWeight(ShapeCandidate c, DifficultyConfig config) =>
++            Mathf.Lerp(Mathf.Max(.01f, config.contextFloor), 1, (float)c.legal / Mathf.Max(1, c.possible)) / Mathf.Max(1, c.sourceVariants);
++
++        public HandSelection Select(BoardModel realBoard, int score, DifficultyState state, DifficultyConfig config)
+         {
+-            var watch=Stopwatch.StartNew();
+-            var board=realBoard.Clone(); // Never mutate the real board, even during fallback.
+-            var result=new HandSelection();result.board=BoardOpportunity.Evaluate(board,candidates,config);
+-            result.decision=DifficultyDecision.Evaluate(score,state,result.board,config);
+-            if(result.board.dangerLevel>=2)state.Danger();
+-            if(candidates.Count==0){result.noLegalMoves=true;result.milliseconds=watch.Elapsed.TotalMilliseconds;return result;}
+-            if(result.board.totalLegal==0)
++            var watch = Stopwatch.StartNew();
++            var board = realBoard.Clone(); // Never mutate the real board, even during fallback.
++            var result = new HandSelection();
++            result.board = BoardOpportunity.Evaluate(board, candidates, config);
++            result.decision = DifficultyDecision.Evaluate(score, state, result.board, config);
++            if (result.board.dangerLevel >= 2)
++            {
++                state.Danger();
++            }
++
++            if (candidates.Count == 0)
++            {
++                result.noLegalMoves = true;
++                result.milliseconds = watch.Elapsed.TotalMilliseconds;
++                return result;
++            }
++
++            if (result.board.totalLegal == 0)
+             {
+                 // Library genuinely has no legal move. Existing Tray GameOver detection remains authoritative.
+-                result.noLegalMoves=true;result.hand=new[]{candidates[0].shape,candidates[0].shape,candidates[0].shape};
+-                result.milliseconds=watch.Elapsed.TotalMilliseconds;return result;
+-            }
+-            Vector3 weights=result.decision.weights;
+-            ShapeRuntimeData[] partialHand=null;PlacementStep[] partialPath=null;
+-            int attempts=Mathf.Max(1,config.candidateAttempts);
+-            for(int attempt=0;attempt<attempts&&watch.Elapsed.TotalMilliseconds<config.searchMilliseconds;attempt++)
+-            {
+-                var hand=new ShapeRuntimeData[3];int hard=0,initial=0;
+-                for(int i=0;i<3;i++)
+-                {
+-                    var w=weights;if(hard>=config.maxHardPerHand)w.z=0;
+-                    var pick=Pick(w,config);hand[i]=pick.shape;if(pick.legal>0)initial++;if(pick.shape.Source.difficulty==ShapeDifficulty.Hard)hard++;
+-                }
+-                if(initial==0){result.rejected++;continue;}
+-                int remaining=config.searchNodeBudget-result.searchNodes;if(remaining<=0)break;
+-                var proof=viability.Check(board,hand,remaining,watch,config.searchMilliseconds);result.searchNodes+=proof.nodes;
+-                int minimum=result.decision.policy==ViabilityPolicy.CompleteHand?3:result.decision.policy==ViabilityPolicy.PreferThreeMinimumTwo?2:1;
+-                if(proof.complete)
+-                {
+-                    result.hand=hand;result.complete=true;result.path=proof.path;break;
+-                }
+-                if(proof.exhausted&&proof.depth>=minimum){partialHand=hand;partialPath=proof.path;}
++                result.noLegalMoves = true;
++                result.hand = new[]
++                {
++                    candidates[0].shape,
++                    candidates[0].shape,
++                    candidates[0].shape
++                };
++                result.milliseconds = watch.Elapsed.TotalMilliseconds;
++                return result;
++            }
++
++            Vector3 weights = result.decision.weights;
++            ShapeRuntimeData[] partialHand = null;
++            PlacementStep[] partialPath = null;
++            int attempts = Mathf.Max(1, config.candidateAttempts);
++            for (int attempt = 0; attempt < attempts && watch.Elapsed.TotalMilliseconds < config.searchMilliseconds; attempt++)
++            {
++                var hand = new ShapeRuntimeData[3];
++                int hard = 0, initial = 0;
++                for (int i = 0; i < 3; i++)
++                {
++                    var w = weights;
++                    if (hard >= config.maxHardPerHand)
++                    {
++                        w.z = 0;
++                    }
++
++                    var pick = Pick(w, config);
++                    hand[i] = pick.shape;
++                    if (pick.legal > 0)
++                    {
++                        initial++;
++                    }
++
++                    if (pick.shape.Source.difficulty == ShapeDifficulty.Hard)
++                    {
++                        hard++;
++                    }
++                }
++
++                if (initial == 0)
++                {
++                    result.rejected++;
++                    continue;
++                }
++
++                int remaining = config.searchNodeBudget - result.searchNodes;
++                if (remaining <= 0)
++                {
++                    break;
++                }
++
++                var proof = viability.Check(board, hand, remaining, watch, config.searchMilliseconds);
++                result.searchNodes += proof.nodes;
++                int minimum = result.decision.policy == ViabilityPolicy.CompleteHand ?
++                    3 :
++                    result.decision.policy == ViabilityPolicy.PreferThreeMinimumTwo ? 2 : 1;
++                if (proof.complete)
++                {
++                    result.hand = hand;
++                    result.complete = true;
++                    result.path = proof.path;
++                    break;
++                }
++
++                if (proof.exhausted && proof.depth >= minimum)
++                {
++                    partialHand = hand;
++                    partialPath = proof.path;
++                }
++
+                 result.rejected++;
+                 // Reject proven impossible candidates at EVERY tier. Retry with less Hard, never force a loss.
+-                float transfer=weights.z*.35f;weights.z-=transfer;weights.x+=transfer*.7f;weights.y+=transfer*.3f;
+-                if(proof.exhausted)break;
+-            }
+-            if(result.hand==null)
+-            {
+-                result.fallback=true;
++                float transfer = weights.z * .35f;
++                weights.z -= transfer;
++                weights.x += transfer * .7f;
++                weights.y += transfer * .3f;
++                if (proof.exhausted)
++                {
++                    break;
++                }
++            }
++
++            if (result.hand == null)
++            {
++                result.fallback = true;
+                 // Construct a witnessed path on a private board, with a bounded number of attempts.
+-                for(int attempt=0;attempt<2&&result.hand==null;attempt++)
+-                {
+-                    var simulation=board.Clone();var hand=new ShapeRuntimeData[3];var path=new PlacementStep[3];bool success=true;int hard=0;
+-                    for(int i=0;i<3;i++)
+-                    {
+-                        foreach(var c in candidates)c.legal=BoardOpportunity.CountLegal(simulation,c.shape);
+-                        var fallbackWeights=state.TinyHands>=config.tinyHandLimit&&result.board.dangerLevel<2
+-                            ? new Vector3(.35f,.6f,.05f) : new Vector3(.65f,.3f,.05f);
+-                        if(hard>=config.maxHardPerHand)fallbackWeights.z=0;
+-                        var chosen=Pick(fallbackWeights,config,true);
+-                        if(chosen==null){success=false;break;}
+-                        if(chosen.shape.Source.difficulty==ShapeDifficulty.Hard)hard++;
+-                        hand[i]=chosen.shape;int count=chosen.legal;int position=random.Next(count);bool placed=false;
+-                        for(int r=0;r<=simulation.Size-chosen.shape.rows&&!placed;r++)for(int c=0;c<=simulation.Size-chosen.shape.columns;c++)
+-                            if(simulation.CanPlace(chosen.shape.GetMatrix(),r,c)&&position--==0){simulation.PlaceAndClear(chosen.shape.GetMatrix(),r,c);path[i]=new PlacementStep{piece=i,row=r,column=c};placed=true;break;}
+-                    }
+-                    if(success){result.hand=hand;result.path=path;result.complete=true;}
+-                }
+-                if(result.hand==null)
+-                {
+-                    var single=candidates.Find(c=>c.shape.Cells.Count==1);
+-                    if(single!=null)
+-                    {
+-                        var simulation=board.Clone();var hand=new[]{single.shape,single.shape,single.shape};var path=new PlacementStep[3];int placed=0;
+-                        for(int i=0;i<3;i++)for(int r=0;r<simulation.Size;r++){bool done=false;for(int c=0;c<simulation.Size;c++)if(simulation.CanPlace(single.shape.GetMatrix(),r,c)){simulation.PlaceAndClear(single.shape.GetMatrix(),r,c);path[i]=new PlacementStep{piece=i,row=r,column=c};placed++;done=true;break;}if(done)break;}
+-                        if(placed==3){result.hand=hand;result.path=path;result.complete=true;}
+-                    }
+-                    if(result.hand==null)
+-                    {
+-                        if(partialHand!=null){result.hand=partialHand;result.path=partialPath;result.policyRelaxed=true;}
++                for (int attempt = 0; attempt < 2 && result.hand == null; attempt++)
++                {
++                    var simulation = board.Clone();
++                    var hand = new ShapeRuntimeData[3];
++                    var path = new PlacementStep[3];
++                    bool success = true;
++                    int hard = 0;
++                    for (int i = 0; i < 3; i++)
++                    {
++                        foreach (var c in candidates)
++                        {
++                            c.legal = BoardOpportunity.CountLegal(simulation, c.shape);
++                        }
++
++                        var fallbackWeights = state.TinyHands >= config.tinyHandLimit && result.board.dangerLevel < 2 ?
++                            new Vector3(.35f, .6f, .05f) :
++                            new Vector3(.65f, .3f, .05f);
++                        if (hard >= config.maxHardPerHand)
++                        {
++                            fallbackWeights.z = 0;
++                        }
++
++                        var chosen = Pick(fallbackWeights, config, true);
++                        if (chosen == null)
++                        {
++                            success = false;
++                            break;
++                        }
++
++                        if (chosen.shape.Source.difficulty == ShapeDifficulty.Hard)
++                        {
++                            hard++;
++                        }
++
++                        hand[i] = chosen.shape;
++                        int count = chosen.legal;
++                        int position = random.Next(count);
++                        bool placed = false;
++                        for (int r = 0; r <= simulation.Size - chosen.shape.rows && !placed; r++)
++                        {
++                            for (int c = 0; c <= simulation.Size - chosen.shape.columns; c++)
++                            {
++                                if (simulation.CanPlace(chosen.shape.GetMatrix(), r, c) && position-- == 0)
++                                {
++                                    simulation.PlaceAndClear(chosen.shape.GetMatrix(), r, c);
++                                    path[i] = new PlacementStep
++                                    {
++                                        piece = i,
++                                        row = r,
++                                        column = c
++                                    };
++                                    placed = true;
++                                    break;
++                                }
++                            }
++                        }
++                    }
++
++                    if (success)
++                    {
++                        result.hand = hand;
++                        result.path = path;
++                        result.complete = true;
++                    }
++                }
++
++                if (result.hand == null)
++                {
++                    var single = candidates.Find(c => c.shape.Cells.Count == 1);
++                    if (single != null)
++                    {
++                        var simulation = board.Clone();
++                        var hand = new[]
++                        {
++                            single.shape,
++                            single.shape,
++                            single.shape
++                        };
++                        var path = new PlacementStep[3];
++                        int placed = 0;
++                        for (int i = 0; i < 3; i++)
++                        {
++                            for (int r = 0; r < simulation.Size; r++)
++                            {
++                                bool done = false;
++                                for (int c = 0; c < simulation.Size; c++)
++                                {
++                                    if (simulation.CanPlace(single.shape.GetMatrix(), r, c))
++                                    {
++                                        simulation.PlaceAndClear(single.shape.GetMatrix(), r, c);
++                                        path[i] = new PlacementStep
++                                        {
++                                            piece = i,
++                                            row = r,
++                                            column = c
++                                        };
++                                        placed++;
++                                        done = true;
++                                        break;
++                                    }
++                                }
++
++                                if (done)
++                                {
++                                    break;
++                                }
++                            }
++                        }
++
++                        if (placed == 3)
++                        {
++                            result.hand = hand;
++                            result.path = path;
++                            result.complete = true;
++                        }
++                    }
++
++                    if (result.hand == null)
++                    {
++                        if (partialHand != null)
++                        {
++                            result.hand = partialHand;
++                            result.path = partialPath;
++                            result.policyRelaxed = true;
++                        }
+                         else
+                         {
+-                        // Misconfigured/custom catalog without a safe triple: at least preserve a real initial move.
+-                        foreach(var c in candidates)c.legal=BoardOpportunity.CountLegal(board,c.shape);
+-                        var legal=Pick(Vector3.right,config,true);result.hand=new[]{legal.shape,legal.shape,legal.shape};result.policyRelaxed=true;
+-                        }
+-                    }
+-                }
++                            // Misconfigured/custom catalog without a safe triple: at least preserve a real initial move.
++                            foreach (var c in candidates)
++                            {
++                                c.legal = BoardOpportunity.CountLegal(board, c.shape);
++                            }
++
++                            var legal = Pick(Vector3.right, config, true);
++                            result.hand = new[]
++                            {
++                                legal.shape,
++                                legal.shape,
++                                legal.shape
++                            };
++                            result.policyRelaxed = true;
++                        }
++                    }
++                }
++
+                 // Restore metrics to the actual initial board after constructive simulations.
+-                foreach(var c in candidates)c.legal=BoardOpportunity.CountLegal(board,c.shape);
+-            }
+-            bool tiny=true,allHard=true;float pressure=0;
+-            foreach(var s in result.hand){tiny&=s.Cells.Count<=2;allHard&=s.Source.difficulty==ShapeDifficulty.Hard;var c=candidates.Find(x=>x.shape==s);pressure+=c.ContextDifficulty;}
+-            state.TinyHands=tiny?state.TinyHands+1:0;state.HardHands=allHard?state.HardHands+1:0;state.LastContextPressure=pressure/3;
+-            result.milliseconds=watch.Elapsed.TotalMilliseconds;return result;
++                foreach (var c in candidates)
++                {
++                    c.legal = BoardOpportunity.CountLegal(board, c.shape);
++                }
++            }
++
++            bool tiny = true, allHard = true;
++            float pressure = 0;
++            foreach (var s in result.hand)
++            {
++                tiny &= s.Cells.Count <= 2;
++                allHard &= s.Source.difficulty == ShapeDifficulty.Hard;
++                var c = candidates.Find(x => x.shape == s);
++                pressure += c.ContextDifficulty;
++            }
++
++            state.TinyHands = tiny ? state.TinyHands + 1 : 0;
++            state.HardHands = allHard ? state.HardHands + 1 : 0;
++            state.LastContextPressure = pressure / 3;
++            result.milliseconds = watch.Elapsed.TotalMilliseconds;
++            return result;
+         }
+     }
+ }
+--- Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs
+@@ -1,53 +1,124 @@
+ using System.Diagnostics;
+ using BlockBlast.Data;
+ using BlockBlast.Grid;
++
+ namespace BlockBlast.Difficulty
+ {
+-    public struct PlacementStep { public int piece,row,column; }
++    public struct PlacementStep
++    {
++        public int piece, row, column;
++    }
++
+     public sealed class ViabilityResult
+     {
+-        public bool complete,exhausted;
+-        public int depth,nodes;
++        public bool complete, exhausted;
++        public int depth, nodes;
+         public PlacementStep[] path;
+     }
++
+     // Bounded DFS checks all piece orders and legal positions; a timeout is UNKNOWN, not impossible.
+     public sealed class HandViability
+     {
+         BoardModel[] boards;
+-        readonly PlacementStep[] path=new PlacementStep[3];
++        readonly PlacementStep[] path = new PlacementStep[3];
+         ShapeRuntimeData[] hand;
+         ViabilityResult result;
+         int limit;
+         Stopwatch clock;
+         double deadline;
+-        public ViabilityResult Check(BoardModel board,ShapeRuntimeData[] selected,int nodeLimit,Stopwatch timer,double deadlineMilliseconds)
++
++        public ViabilityResult Check(BoardModel board, ShapeRuntimeData[] selected, int nodeLimit, Stopwatch timer, double deadlineMilliseconds)
+         {
+-            if(boards==null||boards[0].Size!=board.Size){boards=new BoardModel[4];for(int i=0;i<4;i++)boards[i]=new BoardModel(board.Size);}
+-            boards[0].CopyFrom(board);hand=selected;limit=nodeLimit;clock=timer;deadline=deadlineMilliseconds;
+-            result=new ViabilityResult{path=new PlacementStep[3]};
+-            result.complete=Search(0,0);return result;
+-        }
+-        bool Search(int depth,int used)
+-        {
+-            if(depth>result.depth){result.depth=depth;System.Array.Copy(path,result.path,depth);}
+-            if(depth==3)return true;
+-            for(int i=0;i<3;i++)
++            if (boards == null || boards[0].Size != board.Size)
+             {
+-                if((used&(1<<i))!=0)continue;
+-                var matrix=hand[i].GetMatrix();var board=boards[depth];
+-                // Clear-producing moves first. Both passes remain bounded by node/time budgets.
+-                for(int pass=0;pass<2;pass++)for(int r=0;r<=board.Size-hand[i].rows;r++)for(int c=0;c<=board.Size-hand[i].columns;c++)
++                boards = new BoardModel[4];
++                for (int i = 0; i < 4; i++)
+                 {
+-                    if(++result.nodes>limit||clock.Elapsed.TotalMilliseconds>=deadline){result.exhausted=true;return false;}
+-                    if(!board.CanPlace(matrix,r,c))continue;
+-                    int lines=board.CompletedBy(matrix,r,c);
+-                    if((pass==0)!=(lines>0))continue;
+-                    boards[depth+1].CopyFrom(board);boards[depth+1].PlaceAndClear(matrix,r,c);
+-                    path[depth]=new PlacementStep{piece=i,row=r,column=c};
+-                    if(Search(depth+1,used|(1<<i)))return true;
+-                    if(result.exhausted)return false;
++                    boards[i] = new BoardModel(board.Size);
+                 }
+             }
++
++            boards[0].CopyFrom(board);
++            hand = selected;
++            limit = nodeLimit;
++            clock = timer;
++            deadline = deadlineMilliseconds;
++            result = new ViabilityResult
++            {
++                path = new PlacementStep[3]
++            };
++            result.complete = Search(0, 0);
++            return result;
++        }
++
++        bool Search(int depth, int used)
++        {
++            if (depth > result.depth)
++            {
++                result.depth = depth;
++                System.Array.Copy(path, result.path, depth);
++            }
++
++            if (depth == 3)
++            {
++                return true;
++            }
++
++            for (int i = 0; i < 3; i++)
++            {
++                if ((used & (1 << i)) != 0)
++                {
++                    continue;
++                }
++
++                var matrix = hand[i].GetMatrix();
++                var board = boards[depth];
++                // Clear-producing moves first. Both passes remain bounded by node/time budgets.
++                for (int pass = 0; pass < 2; pass++)
++                {
++                    for (int r = 0; r <= board.Size - hand[i].rows; r++)
++                    {
++                        for (int c = 0; c <= board.Size - hand[i].columns; c++)
++                        {
++                            if (++result.nodes > limit || clock.Elapsed.TotalMilliseconds >= deadline)
++                            {
++                                result.exhausted = true;
++                                return false;
++                            }
++
++                            if (!board.CanPlace(matrix, r, c))
++                            {
++                                continue;
++                            }
++
++                            int lines = board.CompletedBy(matrix, r, c);
++                            if ((pass == 0) != (lines > 0))
++                            {
++                                continue;
++                            }
++
++                            boards[depth + 1].CopyFrom(board);
++                            boards[depth + 1].PlaceAndClear(matrix, r, c);
++                            path[depth] = new PlacementStep
++                            {
++                                piece = i,
++                                row = r,
++                                column = c
++                            };
++                            if (Search(depth + 1, used | (1 << i)))
++                            {
++                                return true;
++                            }
++
++                            if (result.exhausted)
++                            {
++                                return false;
++                            }
++                        }
++                    }
++                }
++            }
++
+             return false;
+         }
+     }
+--- Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs
+@@ -1,26 +1,177 @@
+-using System.Collections.Generic;using UnityEngine;
+-namespace BlockBlast.Grid {
+-public sealed class BoardModel {
+- readonly bool[,] occupied; readonly bool[] clearRows,clearCols; public int Size {get;}
+- public BoardModel(int size){Size=size;occupied=new bool[size,size];clearRows=new bool[size];clearCols=new bool[size];}
+- public bool Occupied(int r,int c)=>occupied[r,c];
+- public void Set(int r,int c,bool value)=>occupied[r,c]=value;
+- // Simulation helpers operate on independent copies, with no gameplay events or score.
+- public BoardModel Clone(){var copy=new BoardModel(Size);copy.CopyFrom(this);return copy;}
+- public void CopyFrom(BoardModel source){if(source.Size!=Size)throw new System.ArgumentException("Board size mismatch");System.Array.Copy(source.occupied,occupied,occupied.Length);}
+- public int PlaceAndClear(bool[,] shape,int row,int col)
+- {
+-  if(!CanPlace(shape,row,col))return -1;
+-  for(int r=0;r<shape.GetLength(0);r++)for(int c=0;c<shape.GetLength(1);c++)if(shape[r,c])occupied[row+r,col+c]=true;
+-  // Mark both axes before clearing intersections, matching GridBoard.ProcessCompletedLines.
+-  int count=0;System.Array.Clear(clearRows,0,Size);System.Array.Clear(clearCols,0,Size);
+-  for(int r=0;r<Size;r++){bool full=true;for(int c=0;c<Size;c++)full&=occupied[r,c];if(full){clearRows[r]=true;count++;}}
+-  for(int c=0;c<Size;c++){bool full=true;for(int r=0;r<Size;r++)full&=occupied[r,c];if(full){clearCols[c]=true;count++;}}
+-  for(int r=0;r<Size;r++)for(int c=0;c<Size;c++)if(clearRows[r]||clearCols[c])occupied[r,c]=false;
+-  return count;
+- }
+- public bool CanPlace(bool[,] shape,int row,int col){bool any=false;for(int r=0;r<shape.GetLength(0);r++)for(int c=0;c<shape.GetLength(1);c++)if(shape[r,c]){any=true;int y=row+r,x=col+c;if(y<0||x<0||y>=Size||x>=Size||occupied[y,x])return false;}return any;}
+- public int CompletedBy(bool[,] shape,int row,int col){if(!CanPlace(shape,row,col))return -1;int count=0;
+- for(int r=0;r<Size;r++){bool full=true,touched=false;for(int c=0;c<Size;c++){bool add=r>=row&&r<row+shape.GetLength(0)&&c>=col&&c<col+shape.GetLength(1)&&shape[r-row,c-col];full&=occupied[r,c]||add;touched|=add;}if(full&&touched)count++;}
+- for(int c=0;c<Size;c++){bool full=true,touched=false;for(int r=0;r<Size;r++){bool add=r>=row&&r<row+shape.GetLength(0)&&c>=col&&c<col+shape.GetLength(1)&&shape[r-row,c-col];full&=occupied[r,c]||add;touched|=add;}if(full&&touched)count++;}return count;}
+-}}
++using System.Collections.Generic;
++using UnityEngine;
++
++namespace BlockBlast.Grid
++{
++    public sealed class BoardModel
++    {
++        readonly bool[,] occupied;
++        readonly bool[] clearRows, clearCols;
++
++        public int Size
++        {
++            get;
++        }
++
++        public BoardModel(int size)
++        {
++            Size = size;
++            occupied = new bool[size, size];
++            clearRows = new bool[size];
++            clearCols = new bool[size];
++        }
++
++        public bool Occupied(int r, int c) => occupied[r, c];
++
++        public void Set(int r, int c, bool value) => occupied[r, c] = value;
++
++        // Simulation helpers operate on independent copies, with no gameplay events or score.
++        public BoardModel Clone()
++        {
++            var copy = new BoardModel(Size);
++            copy.CopyFrom(this);
++            return copy;
++        }
++
++        public void CopyFrom(BoardModel source)
++        {
++            if (source.Size != Size)
++            {
++                throw new System.ArgumentException("Board size mismatch");
++            }
++
++            System.Array.Copy(source.occupied, occupied, occupied.Length);
++        }
++
++        public int PlaceAndClear(bool[,] shape, int row, int col)
++        {
++            if (!CanPlace(shape, row, col))
++            {
++                return -1;
++            }
++
++            for (int r = 0; r < shape.GetLength(0); r++)
++            {
++                for (int c = 0; c < shape.GetLength(1); c++)
++                {
++                    if (shape[r, c])
++                    {
++                        occupied[row + r, col + c] = true;
++                    }
++                }
++            }
++
++            // Mark both axes before clearing intersections, matching GridBoard.ProcessCompletedLines.
++            int count = 0;
++            System.Array.Clear(clearRows, 0, Size);
++            System.Array.Clear(clearCols, 0, Size);
++            for (int r = 0; r < Size; r++)
++            {
++                bool full = true;
++                for (int c = 0; c < Size; c++)
++                {
++                    full &= occupied[r, c];
++                }
++
++                if (full)
++                {
++                    clearRows[r] = true;
++                    count++;
++                }
++            }
++
++            for (int c = 0; c < Size; c++)
++            {
++                bool full = true;
++                for (int r = 0; r < Size; r++)
++                {
++                    full &= occupied[r, c];
++                }
++
++                if (full)
++                {
++                    clearCols[c] = true;
++                    count++;
++                }
++            }
++
++            for (int r = 0; r < Size; r++)
++            {
++                for (int c = 0; c < Size; c++)
++                {
++                    if (clearRows[r] || clearCols[c])
++                    {
++                        occupied[r, c] = false;
++                    }
++                }
++            }
++
++            return count;
++        }
++
++        public bool CanPlace(bool[,] shape, int row, int col)
++        {
++            bool any = false;
++            for (int r = 0; r < shape.GetLength(0); r++)
++            {
++                for (int c = 0; c < shape.GetLength(1); c++)
++                {
++                    if (shape[r, c])
++                    {
++                        any = true;
++                        int y = row + r, x = col + c;
++                        if (y < 0 || x < 0 || y >= Size || x >= Size || occupied[y, x])
++                        {
++                            return false;
++                        }
++                    }
++                }
++            }
++
++            return any;
++        }
++
++        public int CompletedBy(bool[,] shape, int row, int col)
++        {
++            if (!CanPlace(shape, row, col))
++            {
++                return -1;
++            }
++
++            int count = 0;
++            for (int r = 0; r < Size; r++)
++            {
++                bool full = true, touched = false;
++                for (int c = 0; c < Size; c++)
++                {
++                    bool add = r >= row && r < row + shape.GetLength(0) && c >= col && c < col + shape.GetLength(1) && shape[r - row, c - col];
++                    full &= occupied[r, c] || add;
++                    touched |= add;
++                }
++
++                if (full && touched)
++                {
++                    count++;
++                }
++            }
++
++            for (int c = 0; c < Size; c++)
++            {
++                bool full = true, touched = false;
++                for (int r = 0; r < Size; r++)
++                {
++                    bool add = r >= row && r < row + shape.GetLength(0) && c >= col && c < col + shape.GetLength(1) && shape[r - row, c - col];
++                    full &= occupied[r, c] || add;
++                    touched |= add;
++                }
++
++                if (full && touched)
++                {
++                    count++;
++                }
++            }
++
++            return count;
++        }
++    }
++}
+--- Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
+@@ -6,11 +6,14 @@
+ namespace BlockBlast.Grid
+ {
+     /// <summary>
+-    /// Quản lý logic bàn chơi 8x8, kiểm tra vị trí đặt khối và nhận diện xóa hàng/cột real-time
+-    /// </summary>
+-    public class GridBoard : MonoBehaviour
++        /// Quản lý logic bàn chơi 8x8, kiểm tra vị trí đặt khối và nhận diện xóa hàng/cột real-time
++        /// </summary>
++            public class GridBoard : MonoBehaviour
+     {
+-        public static GridBoard Instance { get; private set; }
++        public static GridBoard Instance
++        {
++            get; private set;
++        }
+ 
+         public const int GRID_SIZE = 8;
+ 
+@@ -23,37 +26,59 @@
+         public float CellSize => cellSize;
+ 
+         [Header("Board Settings")]
+-        [SerializeField] private GridCell cellPrefab;
+-        [SerializeField] private Transform boardParent;
+-        [SerializeField] private float cellSize = 1.1f;
+-        [SerializeField] private GridCell[] authoredCells = new GridCell[0];
++        [SerializeField]
++        private GridCell cellPrefab;
++        [SerializeField]
++        private Transform boardParent;
++        [SerializeField]
++        private float cellSize = 1.1f;
++        [SerializeField]
++        private GridCell[] authoredCells = new GridCell[0];
++
+         public bool HasAuthoredCells => authoredCells != null && authoredCells.Length == GRID_SIZE * GRID_SIZE;
+ 
+-        public BoardModel Model { get; private set; }
+-        public bool IsInputLocked => BlockBlast.Managers.GameManager.Instance != null &&
+-            BlockBlast.Managers.GameManager.Instance.IsInputLocked;
++        public BoardModel Model
++        {
++            get; private set;
++        }
++
++        public bool IsInputLocked => BlockBlast.Managers.GameManager.Instance != null && BlockBlast.Managers.GameManager.Instance.IsInputLocked;
+ 
+         public void ResetBoard()
+         {
+             GameEvents.OnBoardReset?.Invoke(this);
+             ClearPreviewAndHighlights();
+             for (int r = 0; r < GRID_SIZE; r++)
+-            for (int c = 0; c < GRID_SIZE; c++)
+-            {
+-                var cell = grid[r,c];
+-                if (cell == null) continue;
+-                cell.GetComponent<BlockBlast.UI.CellView>()?.ResetAnimation();
+-                cell.SetOccupied(false);
+-            }
+-        }
++            {
++                for (int c = 0; c < GRID_SIZE; c++)
++                {
++                    var cell = grid[r, c];
++                    if (cell == null)
++                    {
++                        continue;
++                    }
++
++                    cell.GetComponent<BlockBlast.UI.CellView>()?.ResetAnimation();
++                    cell.SetOccupied(false);
++                }
++            }
++        }
++
+         private GridCell[,] grid = new GridCell[GRID_SIZE, GRID_SIZE];
+         private List<GridCell> currentPreviewCells = new List<GridCell>();
+         private List<GridCell> currentHighlightedLineCells = new List<GridCell>();
+ 
+         private void Awake()
+         {
+-            if (Instance == null) Instance = this;
+-            else { Destroy(gameObject); return; }
++            if (Instance == null)
++            {
++                Instance = this;
++            }
++            else
++            {
++                Destroy(gameObject);
++                return;
++            }
+ 
+             Model = new BoardModel(GRID_SIZE);
+             GenerateBoard();
+@@ -65,14 +90,19 @@
+         private int previewCol = int.MinValue;
+ 
+         private void OnEnable() => GameEvents.OnGameOver += ClearPreviewAndHighlights;
++
+         private void OnDisable()
+         {
+             GameEvents.OnGameOver -= ClearPreviewAndHighlights;
+             ClearPreviewAndHighlights();
+         }
++
+         private void OnDestroy()
+         {
+-            if (Instance == this) Instance = null;
++            if (Instance == this)
++            {
++                Instance = null;
++            }
+         }
+ 
+         private void GenerateBoard()
+@@ -86,15 +116,22 @@
+                     enabled = false;
+                     return;
+                 }
+-                for (int r = 0; r < GRID_SIZE; r++) for (int c = 0; c < GRID_SIZE; c++)
+-                {
+-                    var cell = authoredCells[r * GRID_SIZE + c];
+-                    cell.Init(r, c); cell.BindModel(Model); grid[r, c] = cell;
+-                }
++
++                for (int r = 0; r < GRID_SIZE; r++)
++                {
++                    for (int c = 0; c < GRID_SIZE; c++)
++                    {
++                        var cell = authoredCells[r * GRID_SIZE + c];
++                        cell.Init(r, c);
++                        cell.BindModel(Model);
++                        grid[r, c] = cell;
++                    }
++                }
++
+                 return;
+             }
++
+             Vector3 origin = transform.position - new Vector3((GRID_SIZE - 1) * cellSize / 2f, (GRID_SIZE - 1) * cellSize / 2f, 0);
+-
+             for (int r = 0; r < GRID_SIZE; r++)
+             {
+                 for (int c = 0; c < GRID_SIZE; c++)
+@@ -118,16 +155,19 @@
+                 ClearPreviewAndHighlights();
+                 return;
+             }
+-            if (previewShape == shapeData && previewSprite == sprite && previewRow == startRow && previewCol == startCol) return;
++
++            if (previewShape == shapeData && previewSprite == sprite && previewRow == startRow && previewCol == startCol)
++            {
++                return;
++            }
++
+             ClearPreviewAndHighlights();
+             previewShape = shapeData;
+             previewSprite = sprite;
+             previewRow = startRow;
+             previewCol = startCol;
+-
+             bool[,] matrix = shapeData.GetMatrix();
+             bool canPlace = CanPlaceShape(matrix, startRow, startCol);
+-
+             // Show a green preview when valid; otherwise mark the in-bounds empty cells red.
+             List<Vector2Int> shapeFootprint = new List<Vector2Int>();
+             for (int r = 0; r < shapeData.rows; r++)
+@@ -143,13 +183,14 @@
+                             GridCell cell = grid[targetR, targetC];
+                             if (canPlace)
+                             {
+-                                cell.SetStatePreview(new Color(.29f,.871f,.502f,.6f), sprite);
++                                cell.SetStatePreview(new Color(.29f, .871f, .502f, .6f), sprite);
+                                 shapeFootprint.Add(new Vector2Int(targetR, targetC));
+                             }
+                             else
+                             {
+                                 cell.SetStateInvalidPreview();
+                             }
++
+                             currentPreviewCells.Add(cell);
+                         }
+                     }
+@@ -157,7 +198,9 @@
+             }
+ 
+             if (canPlace)
++            {
+                 SimulateAndHighlightLines(shapeFootprint);
++            }
+         }
+ 
+         private void SimulateAndHighlightLines(List<Vector2Int> footprint)
+@@ -178,15 +221,22 @@
+ 
+             List<int> fullRows = new List<int>();
+             List<int> fullCols = new List<int>();
+-
+             for (int r = 0; r < GRID_SIZE; r++)
+             {
+                 bool isFull = true;
+                 for (int c = 0; c < GRID_SIZE; c++)
+                 {
+-                    if (!virtualBoard[r, c]) { isFull = false; break; }
+-                }
+-                if (isFull && footprint.Exists(pos => pos.x == r)) fullRows.Add(r);
++                    if (!virtualBoard[r, c])
++                    {
++                        isFull = false;
++                        break;
++                    }
++                }
++
++                if (isFull && footprint.Exists(pos => pos.x == r))
++                {
++                    fullRows.Add(r);
++                }
+             }
+ 
+             for (int c = 0; c < GRID_SIZE; c++)
+@@ -194,19 +244,34 @@
+                 bool isFull = true;
+                 for (int r = 0; r < GRID_SIZE; r++)
+                 {
+-                    if (!virtualBoard[r, c]) { isFull = false; break; }
+-                }
+-                if (isFull && footprint.Exists(pos => pos.y == c)) fullCols.Add(c);
++                    if (!virtualBoard[r, c])
++                    {
++                        isFull = false;
++                        break;
++                    }
++                }
++
++                if (isFull && footprint.Exists(pos => pos.y == c))
++                {
++                    fullCols.Add(c);
++                }
+             }
+ 
+             HashSet<GridCell> cellsToHighlight = new HashSet<GridCell>();
+             foreach (int r in fullRows)
+             {
+-                for (int c = 0; c < GRID_SIZE; c++) cellsToHighlight.Add(grid[r, c]);
+-            }
++                for (int c = 0; c < GRID_SIZE; c++)
++                {
++                    cellsToHighlight.Add(grid[r, c]);
++                }
++            }
++
+             foreach (int c in fullCols)
+             {
+-                for (int r = 0; r < GRID_SIZE; r++) cellsToHighlight.Add(grid[r, c]);
++                for (int r = 0; r < GRID_SIZE; r++)
++                {
++                    cellsToHighlight.Add(grid[r, c]);
++                }
+             }
+ 
+             foreach (var cell in cellsToHighlight)
+@@ -221,8 +286,22 @@
+             previewShape = null;
+             previewSprite = null;
+             previewRow = previewCol = int.MinValue;
+-            foreach (var cell in currentPreviewCells) if (cell != null) cell.SetStateNormal();
+-            foreach (var cell in currentHighlightedLineCells) if (cell != null) cell.SetStateNormal();
++            foreach (var cell in currentPreviewCells)
++            {
++                if (cell != null)
++                {
++                    cell.SetStateNormal();
++                }
++            }
++
++            foreach (var cell in currentHighlightedLineCells)
++            {
++                if (cell != null)
++                {
++                    cell.SetStateNormal();
++                }
++            }
++
+             currentPreviewCells.Clear();
+             currentHighlightedLineCells.Clear();
+         }
+@@ -232,17 +311,27 @@
+         // ----------------------------------------------------------------------
+         public bool TryPlaceShape(ShapeRuntimeData shapeData, Vector3 worldPosition, Sprite sprite = null, Color? tint = null)
+         {
+-            if (IsInputLocked) return false;
++            if (IsInputLocked)
++            {
++                return false;
++            }
++
+             ClearPreviewAndHighlights();
+-
+-            if (shapeData == null) return false;
++            if (shapeData == null)
++            {
++                return false;
++            }
+ 
+             if (!GetGridCoordinatesFromWorld(worldPosition, out int startRow, out int startCol))
++            {
+                 return false;
++            }
+ 
+             bool[,] matrix = shapeData.GetMatrix();
+             if (!CanPlaceShape(matrix, startRow, startCol))
++            {
+                 return false;
++            }
+ 
+             for (int r = 0; r < shapeData.rows; r++)
+             {
+@@ -250,7 +339,7 @@
+                 {
+                     if (matrix[r, c])
+                     {
+-                        Model.Set(startRow+r,startCol+c,true);
++                        Model.Set(startRow + r, startCol + c, true);
+                         grid[startRow + r, startCol + c].SetOccupied(true, sprite != null ? tint ?? Color.white : shapeData.blockColor, sprite);
+                     }
+                 }
+@@ -265,57 +354,151 @@
+         {
+             List<int> rowsToClear = new List<int>();
+             List<int> colsToClear = new List<int>();
+-
+             for (int r = 0; r < GRID_SIZE; r++)
+             {
+                 bool full = true;
+-                for (int c = 0; c < GRID_SIZE; c++) if (!grid[r, c].IsOccupied) full = false;
+-                if (full) rowsToClear.Add(r);
++                for (int c = 0; c < GRID_SIZE; c++)
++                {
++                    if (!grid[r, c].IsOccupied)
++                    {
++                        full = false;
++                    }
++                }
++
++                if (full)
++                {
++                    rowsToClear.Add(r);
++                }
+             }
+ 
+             for (int c = 0; c < GRID_SIZE; c++)
+             {
+                 bool full = true;
+-                for (int r = 0; r < GRID_SIZE; r++) if (!grid[r, c].IsOccupied) full = false;
+-                if (full) colsToClear.Add(c);
++                for (int r = 0; r < GRID_SIZE; r++)
++                {
++                    if (!grid[r, c].IsOccupied)
++                    {
++                        full = false;
++                    }
++                }
++
++                if (full)
++                {
++                    colsToClear.Add(c);
++                }
+             }
+ 
+             int totalCleared = rowsToClear.Count + colsToClear.Count;
+             if (totalCleared > 0)
+             {
+                 HashSet<GridCell> targetCells = new HashSet<GridCell>();
+-                foreach (int r in rowsToClear) for (int c = 0; c < GRID_SIZE; c++) targetCells.Add(grid[r, c]);
+-                foreach (int c in colsToClear) for (int r = 0; r < GRID_SIZE; r++) targetCells.Add(grid[r, c]);
++                foreach (int r in rowsToClear)
++                {
++                    for (int c = 0; c < GRID_SIZE; c++)
++                    {
++                        targetCells.Add(grid[r, c]);
++                    }
++                }
++
++                foreach (int c in colsToClear)
++                {
++                    for (int r = 0; r < GRID_SIZE; r++)
++                    {
++                        targetCells.Add(grid[r, c]);
++                    }
++                }
+ 
+                 var snapshots = new List<ClearedCellInfo>(targetCells.Count);
+-                foreach (var cell in targetCells) snapshots.Add(cell.CaptureVisual());
++                foreach (var cell in targetCells)
++                {
++                    snapshots.Add(cell.CaptureVisual());
++                }
++
+                 snapshots.Sort((a, b) => a.Row != b.Row ? a.Row.CompareTo(b.Row) : a.Col.CompareTo(b.Col));
+-                foreach (var cell in targetCells) { cell.SetOccupied(false); Model.Set(cell.Row, cell.Col, false); }
++                foreach (var cell in targetCells)
++                {
++                    cell.SetOccupied(false);
++                    Model.Set(cell.Row, cell.Col, false);
++                }
+ 
+                 bool empty = true;
+-                foreach (var cell in grid) if (cell.IsOccupied) { empty = false; break; }
++                foreach (var cell in grid)
++                {
++                    if (cell.IsOccupied)
++                    {
++                        empty = false;
++                        break;
++                    }
++                }
++
+                 BlockBlast.Managers.GameManager.Instance?.ScorePlacement(placedCells, totalCleared, empty);
+                 // Audio and VFX do not award score.
+                 GameEvents.TriggerLinesCleared(totalCleared);
+                 GameEvents.TriggerCellsCleared(this, snapshots.AsReadOnly());
+             }
+-            else BlockBlast.Managers.GameManager.Instance?.ScorePlacement(placedCells, 0, false);
+-        }
+-
+-        public bool IsValid(ShapeRuntimeData shape,Vector3 world){int r,c;return shape!=null&&GetGridCoordinatesFromWorld(world,out r,out c)&&CanPlaceShape(shape.GetMatrix(),r,c);}
+-        public Vector3 SnapCenter(ShapeRuntimeData shape,Vector3 world){int r,c;if(!GetGridCoordinatesFromWorld(world,out r,out c))return world;return CellPosition(r,c)+new Vector3((shape.columns-1)*CellSize*.5f,(shape.rows-1)*CellSize*.5f,0);}
+-        public void Reflow(Vector3 center,float spacing,float cellWidth) {
+-            float old=cellSize; transform.position=center;cellSize=spacing;
+-            Vector3 origin=center-new Vector3((GRID_SIZE-1)*spacing/2,(GRID_SIZE-1)*spacing/2,0);
+-            for(int r=0;r<GRID_SIZE;r++)for(int col=0;col<GRID_SIZE;col++){
+-                var cell=grid[r,col]!=null?grid[r,col]:(HasAuthoredCells?authoredCells[r*GRID_SIZE+col]:null);
+-                if(cell==null)continue;
+-                cell.transform.position=origin+new Vector3(col*spacing,r*spacing,0);
+-                cell.transform.localScale=Vector3.one*(cellWidth/.96f);
+-            }
+-        }
+-        public Vector3 CellPosition(int r,int c)=>transform.position+new Vector3((c-(GRID_SIZE-1)*.5f)*cellSize,(r-(GRID_SIZE-1)*.5f)*cellSize,0);
+-        public void SyncModel(){if(Model==null)Model=new BoardModel(GRID_SIZE);for(int r=0;r<GRID_SIZE;r++)for(int c=0;c<GRID_SIZE;c++)Model.Set(r,c,grid[r,c].IsOccupied);}
++            else
++            {
++                BlockBlast.Managers.GameManager.Instance?.ScorePlacement(placedCells, 0, false);
++            }
++        }
++
++        public bool IsValid(ShapeRuntimeData shape, Vector3 world)
++        {
++            int r, c;
++            return shape != null && GetGridCoordinatesFromWorld(world, out r, out c) && CanPlaceShape(shape.GetMatrix(), r, c);
++        }
++
++        public Vector3 SnapCenter(ShapeRuntimeData shape, Vector3 world)
++        {
++            int r, c;
++            if (!GetGridCoordinatesFromWorld(world, out r, out c))
++            {
++                return world;
++            }
++
++            return CellPosition(r, c) + new Vector3((shape.columns - 1) * CellSize * .5f, (shape.rows - 1) * CellSize * .5f, 0);
++        }
++
++        public void Reflow(Vector3 center, float spacing, float cellWidth)
++        {
++            float old = cellSize;
++            transform.position = center;
++            cellSize = spacing;
++            Vector3 origin = center - new Vector3((GRID_SIZE - 1) * spacing / 2, (GRID_SIZE - 1) * spacing / 2, 0);
++            for (int r = 0; r < GRID_SIZE; r++)
++            {
++                for (int col = 0; col < GRID_SIZE; col++)
++                {
++                    var cell = grid[r, col] != null ? grid[r, col] : (HasAuthoredCells ? authoredCells[r * GRID_SIZE + col] : null);
++                    if (cell == null)
++                    {
++                        continue;
++                    }
++
++                    cell.transform.position = origin + new Vector3(col * spacing, r * spacing, 0);
++                    cell.transform.localScale = Vector3.one * (cellWidth / .96f);
++                }
++            }
++        }
++
++        public Vector3 CellPosition(int r, int c) => transform.position + new Vector3((c - (GRID_SIZE - 1) * .5f) * cellSize, (r - (GRID_SIZE - 1) * .5f) * cellSize, 0);
++
++        public void SyncModel()
++        {
++            if (Model == null)
++            {
++                Model = new BoardModel(GRID_SIZE);
++            }
++
++            for (int r = 0; r < GRID_SIZE; r++)
++            {
++                for (int c = 0; c < GRID_SIZE; c++)
++                {
++                    Model.Set(r, c, grid[r, c].IsOccupied);
++                }
++            }
++        }
++
+         public bool CanPlaceShapeAnywhere(ShapeRuntimeData shapeData)
+         {
+             // Phòng ngừa trường hợp shapeData chưa được gán vào TrayManager
+@@ -324,29 +507,35 @@
+                 Debug.Log("ShapeRuntimeData is null. Cannot check placement.");
+                 return false;
+             }
++
+             bool[,] matrix = shapeData.GetMatrix();
+             for (int r = 0; r < GRID_SIZE; r++)
+             {
+                 for (int c = 0; c < GRID_SIZE; c++)
+                 {
+-                    if (CanPlaceShape(matrix, r, c)) return true;
+-                }
+-            }
++                    if (CanPlaceShape(matrix, r, c))
++                    {
++                        return true;
++                    }
++                }
++            }
++
+             return false;
+         }
+ 
+         private bool CanPlaceShape(bool[,] matrix, int startRow, int startCol)
+         {
+-            SyncModel(); return Model.CanPlace(matrix,startRow,startCol);
++            SyncModel();
++            return Model.CanPlace(matrix, startRow, startCol);
+         }
+ 
+         private bool GetGridCoordinatesFromWorld(Vector3 worldPos, out int row, out int col)
+         {
+             Vector3 origin = transform.position - new Vector3((GRID_SIZE - 1) * cellSize / 2f, (GRID_SIZE - 1) * cellSize / 2f, 0);
+             Vector3 relPos = worldPos - origin;
+-            if (float.IsNaN(relPos.x) || float.IsNaN(relPos.y) ||
+-                relPos.x < -cellSize * .5f || relPos.y < -cellSize * .5f ||
+-                relPos.x >= (GRID_SIZE - .5f) * cellSize || relPos.y >= (GRID_SIZE - .5f) * cellSize)
++            if (float.IsNaN(relPos.x) || float.IsNaN(relPos.y) || relPos.x < -cellSize * .5f || relPos.y < -cellSize * .5f ||
++                relPos.x >= (GRID_SIZE - .5f) * cellSize ||
++                relPos.y >= (GRID_SIZE - .5f) * cellSize)
+             {
+                 row = col = -1;
+                 return false;
+@@ -354,11 +543,12 @@
+ 
+             col = Mathf.RoundToInt(relPos.x / cellSize);
+             row = Mathf.RoundToInt(relPos.y / cellSize);
+-
+-            if (row >= 0 && row < GRID_SIZE && col >= 0 && col < GRID_SIZE) return true;
++            if (row >= 0 && row < GRID_SIZE && col >= 0 && col < GRID_SIZE)
++            {
++                return true;
++            }
++
+             return false;
+         }
+     }
+ }
+-
+-
+--- Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs
+@@ -5,19 +5,49 @@
+     public class GridCell : MonoBehaviour
+     {
+         [Header("Renderers")]
+-        [SerializeField] private Renderer cellBackgroundRenderer;
+-        [SerializeField] private GameObject fillVisual;
+-        [SerializeField] private Renderer fillRenderer;
+-        [SerializeField] private GameObject highlightGlowVisual;
+-
+-        public int Row { get; private set; }
+-        public int Col { get; private set; }
++        [SerializeField]
++        private Renderer cellBackgroundRenderer;
++        [SerializeField]
++        private GameObject fillVisual;
++        [SerializeField]
++        private Renderer fillRenderer;
++        [SerializeField]
++        private GameObject highlightGlowVisual;
++
++        public int Row
++        {
++            get; private set;
++        }
++
++        public int Col
++        {
++            get; private set;
++        }
++
+         private BoardModel model;
+         private bool localOccupied;
+-        public bool IsOccupied => model!=null ? model.Occupied(Row,Col) : localOccupied;
+-        public void BindModel(BoardModel value){model=value;if(model!=null)model.Set(Row,Col,localOccupied);}
+-        public Color CurrentColor { get; private set; }
+-        public Sprite CurrentSprite { get; private set; }
++
++        public bool IsOccupied => model != null ? model.Occupied(Row, Col) : localOccupied;
++
++        public void BindModel(BoardModel value)
++        {
++            model = value;
++            if (model != null)
++            {
++                model.Set(Row, Col, localOccupied);
++            }
++        }
++
++        public Color CurrentColor
++        {
++            get; private set;
++        }
++
++        public Sprite CurrentSprite
++        {
++            get; private set;
++        }
++
+         private SpriteRenderer ghost;
+         private Sprite defaultFillSprite;
+         private Vector3 defaultFillScale;
+@@ -26,11 +56,17 @@
+ 
+         private void InitializeVisual()
+         {
+-            if (initializedVisual || !(fillRenderer is SpriteRenderer renderer)) return;
++            if (initializedVisual || !(fillRenderer is SpriteRenderer renderer))
++            {
++                return;
++            }
++
+             defaultFillSprite = renderer.sprite;
+             defaultFillScale = renderer.transform.localScale;
+             if (defaultFillSprite != null)
++            {
+                 defaultFillSize = Vector3.Scale(defaultFillSprite.bounds.size, defaultFillScale);
++            }
+             else
+             {
+                 // Reimports can invalidate the prefab's sprite sub-asset reference.
+@@ -38,55 +74,81 @@
+                 var background = cellBackgroundRenderer as SpriteRenderer;
+                 if (background != null)
+                 {
+-                    Vector3 size = background.drawMode == SpriteDrawMode.Simple
+-                        ? (background.sprite != null ? background.sprite.bounds.size : Vector3.zero)
+-                        : (Vector3)background.size;
+-                    Vector3 parentScale = renderer.transform.parent != null
+-                        ? renderer.transform.parent.lossyScale : Vector3.one;
++                    Vector3 size = background.drawMode == SpriteDrawMode.Simple ?
++                        (background.sprite != null ? background.sprite.bounds.size : Vector3.zero) :
++                        (Vector3)background.size;
++                    Vector3 parentScale = renderer.transform.parent != null ? renderer.transform.parent.lossyScale : Vector3.one;
+                     Vector3 worldSize = Vector3.Scale(size, background.transform.lossyScale);
+                     defaultFillSize = new Vector3(
+                         Mathf.Abs(parentScale.x) > Mathf.Epsilon ? worldSize.x / parentScale.x : 0,
+-                        Mathf.Abs(parentScale.y) > Mathf.Epsilon ? worldSize.y / parentScale.y : 0, 0);
++                        Mathf.Abs(parentScale.y) > Mathf.Epsilon ? worldSize.y / parentScale.y : 0,
++                        0);
+                 }
++
+                 var theme = GetComponent<BlockBlast.UI.CellView>()?.Theme;
+                 defaultFillSprite = theme != null ? theme.whiteBlock : null;
+             }
++
+             initializedVisual = true;
+         }
+ 
+         private void ShowSprite(Sprite sprite)
+         {
+             InitializeVisual();
+-            if (!(fillRenderer is SpriteRenderer renderer)) return;
++            if (!(fillRenderer is SpriteRenderer renderer))
++            {
++                return;
++            }
++
+             renderer.sprite = sprite != null ? sprite : defaultFillSprite;
+-            if (renderer.sprite == null) return;
++            if (renderer.sprite == null)
++            {
++                return;
++            }
++
+             Vector3 bounds = renderer.sprite.bounds.size;
+             Vector3 size = defaultFillSize;
+-            if (size.x <= 0 || size.y <= 0) return;
++            if (size.x <= 0 || size.y <= 0)
++            {
++                return;
++            }
++
+             renderer.transform.localScale = new Vector3(
+                 bounds.x > 0f ? size.x / bounds.x : defaultFillScale.x,
+-                bounds.y > 0f ? size.y / bounds.y : defaultFillScale.y, defaultFillScale.z);
++                bounds.y > 0f ? size.y / bounds.y : defaultFillScale.y,
++                defaultFillScale.z);
+         }
+ 
+         public Core.ClearedCellInfo CaptureVisual()
+         {
+             GetComponent<BlockBlast.UI.CellView>()?.ResetAnimation();
+             var renderer = fillRenderer as SpriteRenderer;
+-            return new Core.ClearedCellInfo(Row, Col, renderer != null ? renderer.transform.position : transform.position,
+-                CurrentSprite, CurrentColor, renderer != null ? renderer.transform.lossyScale : transform.lossyScale,
++            return new Core.ClearedCellInfo(
++                Row,
++                Col,
++                renderer != null ? renderer.transform.position : transform.position,
++                CurrentSprite,
++                CurrentColor,
++                renderer != null ? renderer.transform.lossyScale : transform.lossyScale,
+                 renderer != null ? renderer.transform.rotation : transform.rotation,
+-                fillRenderer != null ? fillRenderer.sortingLayerID : 0, fillRenderer != null ? fillRenderer.sortingOrder : 0);
++                fillRenderer != null ? fillRenderer.sortingLayerID : 0,
++                fillRenderer != null ? fillRenderer.sortingOrder : 0);
+         }
+ 
+         private void Awake()
+         {
+             if (cellBackgroundRenderer == null || fillVisual == null || fillRenderer == null || highlightGlowVisual == null)
++            {
+                 Debug.LogError("GridCell requires background, fill and highlight references.", this);
++            }
+         }
+ 
+         private static void SetColor(Renderer renderer, Color color)
+         {
+-            if (renderer is SpriteRenderer sprite) sprite.color = color;
++            if (renderer is SpriteRenderer sprite)
++            {
++                sprite.color = color;
++            }
+             else if (renderer != null)
+             {
+                 var properties = new MaterialPropertyBlock();
+@@ -110,40 +172,79 @@
+             InitializeVisual();
+             CurrentSprite = occupied ? (sprite != null ? sprite : defaultFillSprite) : null;
+             localOccupied = occupied;
+-            if(model!=null)model.Set(Row,Col,occupied);
++            if (model != null)
++            {
++                model.Set(Row, Col, occupied);
++            }
++
+             CurrentColor = color;
+             SetStateNormal();
+-            if(occupied){var view=GetComponent<BlockBlast.UI.CellView>();if(view!=null)view.AnimatePlacement(fillRenderer.transform, highlightGlowVisual != null ? highlightGlowVisual.GetComponent<SpriteRenderer>() : null);}
++            if (occupied)
++            {
++                var view = GetComponent<BlockBlast.UI.CellView>();
++                if (view != null)
++                {
++                    view.AnimatePlacement(fillRenderer.transform, highlightGlowVisual != null ? highlightGlowVisual.GetComponent<SpriteRenderer>() : null);
++                }
++            }
+         }
+ 
+         public void SetStateNormal()
+         {
+-            if(ghost!=null)ghost.enabled=false;
+-            if (highlightGlowVisual != null) highlightGlowVisual.SetActive(false);
+-            if (fillVisual != null) fillVisual.SetActive(IsOccupied);
++            if (ghost != null)
++            {
++                ghost.enabled = false;
++            }
++
++            if (highlightGlowVisual != null)
++            {
++                highlightGlowVisual.SetActive(false);
++            }
++
++            if (fillVisual != null)
++            {
++                fillVisual.SetActive(IsOccupied);
++            }
++
+             if (GetComponent<BlockBlast.UI.CellView>()?.IsAnimating != true)
++            {
+                 ShowSprite(IsOccupied ? CurrentSprite : defaultFillSprite);
+-            if (IsOccupied) SetColor(fillRenderer, CurrentColor);
++            }
++
++            if (IsOccupied)
++            {
++                SetColor(fillRenderer, CurrentColor);
++            }
+         }
+ 
+         public void SetStatePreview(Color color, Sprite sprite = null)
+         {
+-            var theme=GetComponent<BlockBlast.UI.CellView>()?.Theme;
+-            ShowGhost(theme!=null?theme.ghostValid:color,theme!=null?theme.whiteBlock:sprite);
+-        }
++            var theme = GetComponent<BlockBlast.UI.CellView>()?.Theme;
++            ShowGhost(theme != null ? theme.ghostValid : color, theme != null ? theme.whiteBlock : sprite);
++        }
++
+         private void ShowGhost(Color color, Sprite sprite)
+         {
+             InitializeVisual();
+             var source = fillRenderer as SpriteRenderer;
+-            if (source == null) return;
++            if (source == null)
++            {
++                return;
++            }
++
+             Sprite previewSprite = sprite != null ? sprite : defaultFillSprite;
+-            if (previewSprite == null || previewSprite.bounds.size.x <= Mathf.Epsilon ||
+-                previewSprite.bounds.size.y <= Mathf.Epsilon ||
+-                defaultFillSize.x <= 0 || defaultFillSize.y <= 0)
+-            {
+-                if (ghost != null) ghost.enabled = false;
+-                return;
+-            }
++            if (previewSprite == null || previewSprite.bounds.size.x <= Mathf.Epsilon || previewSprite.bounds.size.y <= Mathf.Epsilon ||
++                defaultFillSize.x <= 0 ||
++                defaultFillSize.y <= 0)
++            {
++                if (ghost != null)
++                {
++                    ghost.enabled = false;
++                }
++
++                return;
++            }
++
+             if (ghost == null)
+             {
+                 var go = new GameObject("Ghost");
+@@ -153,17 +254,26 @@
+                 ghost.sortingLayerID = source.sortingLayerID;
+                 ghost.sortingOrder = source.sortingOrder + 2;
+             }
++
+             ghost.sprite = previewSprite;
+             ghost.color = color;
+-            ghost.transform.localScale = new Vector3(
+-                defaultFillSize.x / previewSprite.bounds.size.x,
+-                defaultFillSize.y / previewSprite.bounds.size.y, 1);
++            ghost.transform.localScale = new Vector3(defaultFillSize.x / previewSprite.bounds.size.x, defaultFillSize.y / previewSprite.bounds.size.y, 1);
+             ghost.enabled = true;
+         }
+-        public void SetStateInvalidPreview(){var theme=GetComponent<BlockBlast.UI.CellView>()?.Theme;ShowGhost(theme!=null?theme.ghostInvalid:new Color(.937f,.267f,.267f,.6f),theme!=null?theme.whiteBlock:null);}
++
++        public void SetStateInvalidPreview()
++        {
++            var theme = GetComponent<BlockBlast.UI.CellView>()?.Theme;
++            ShowGhost(theme != null ? theme.ghostInvalid : new Color(.937f, .267f, .267f, .6f), theme != null ? theme.whiteBlock : null);
++        }
++
+         public void SetStateHighlightLine()
+         {
+-            if (highlightGlowVisual == null) return;
++            if (highlightGlowVisual == null)
++            {
++                return;
++            }
++
+             var glow = highlightGlowVisual.GetComponent<SpriteRenderer>();
+             if (glow != null && fillRenderer != null)
+             {
+@@ -173,6 +283,7 @@
+                 glow.sortingOrder = fillRenderer.sortingOrder + 3;
+                 glow.enabled = true;
+             }
++
+             highlightGlowVisual.SetActive(true);
+         }
+     }
+--- Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs
+@@ -4,25 +4,23 @@
+ namespace BlockBlast.Shape
+ {
+     /// <summary>
+-    /// Visual của một ô block trong UI Tray.
+-    /// Class này chỉ có nhiệm vụ hiển thị Sprite.
+-    /// </summary>
+-    public class BlockTileUI : MonoBehaviour
++        /// Visual của một ô block trong UI Tray.
++        /// Class này chỉ có nhiệm vụ hiển thị Sprite.
++        /// </summary>
++            public class BlockTileUI : MonoBehaviour
+     {
+         [Header("References")]
+         [SerializeField]
+         private Image image;
+ 
+         /// <summary>
+-        /// Sprite hiện tại đang được hiển thị.
+-        /// </summary>
+-        public Sprite Sprite
++                /// Sprite hiện tại đang được hiển thị.
++                /// </summary>
++                        public Sprite Sprite
+         {
+             get
+             {
+-                return image != null
+-                    ? image.sprite
+-                    : null;
++                return image != null ? image.sprite : null;
+             }
+         }
+ 
+@@ -31,47 +29,43 @@
+             // Tự tìm Image nếu chưa kéo vào Inspector.
+             if (image == null)
+             {
+-                image =
+-                    GetComponent<Image>();
++                image = GetComponent<Image>();
+             }
+         }
+ 
+         /// <summary>
+-        /// Gán sprite cho tile.
+-        /// </summary>
+-        public void SetSprite(Sprite sprite)
++                /// Gán sprite cho tile.
++                /// </summary>
++                        public void SetSprite(Sprite sprite)
+         {
+             if (image == null)
+             {
+-                image =
+-                    GetComponent<Image>();
++                image = GetComponent<Image>();
+             }
+ 
+             if (image == null)
+             {
+-                Debug.LogError(
+-                    $"BlockTileUI trên {name} không có Image."
+-                );
+-
++                Debug.LogError($"BlockTileUI trên {name} không có Image.");
+                 return;
+             }
+ 
+             image.sprite = sprite;
+-
+             // Sprite quyết định visual,
+             // không tint thêm màu khác.
+             image.color = Color.white;
+         }
+ 
+         /// <summary>
+-        /// Xóa sprite hiện tại.
+-        /// </summary>
+-        public void Clear()
++                /// Xóa sprite hiện tại.
++                /// </summary>
++                        public void Clear()
+         {
+             if (image == null)
++            {
+                 return;
++            }
+ 
+             image.sprite = null;
+         }
+     }
+-}+}
+--- Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs (task baseline)
++++ Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs
+@@ -12,32 +12,50 @@
+     public class DraggableShape : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, ICancelHandler
+     {
+         [Header("Drag Settings")]
+-        [SerializeField] private float dragOffsetYScreen = 100f;
+-
++        [SerializeField]
++        private float dragOffsetYScreen = 100f;
+         [Header("Tray Display")]
+-        [SerializeField] private float trayTileSize = 60f;
+-        [SerializeField, Range(0.8f, 1f)] private float tileFillRatio = 0.92f;
+-        [SerializeField] private float hitAreaPadding = 40f;
+-
++        [SerializeField]
++        private float trayTileSize = 60f;
++        [SerializeField, Range(0.8f, 1f)]
++        private float tileFillRatio = 0.92f;
++        [SerializeField]
++        private float hitAreaPadding = 40f;
+         [Header("Prefab for UI Tiles")]
+-        [SerializeField] private GameObject blockTilePrefab;
+-
+-        public ShapeRuntimeData ShapeData { get; private set; }
+-        public Sprite BlockSprite { get; private set; }
++        [SerializeField]
++        private GameObject blockTilePrefab;
++
++        public ShapeRuntimeData ShapeData
++        {
++            get; private set;
++        }
++
++        public Sprite BlockSprite
++        {
++            get; private set;
++        }
++
+         public bool CanPlaceOnBoard { get; private set; } = true;
+ 
+         public void RefreshPlacementAvailability()
+         {
+-            CanPlaceOnBoard = ShapeData != null && GridBoard.Instance != null &&
+-                GridBoard.Instance.CanPlaceShapeAnywhere(ShapeData);
+-            if (!CanPlaceOnBoard) CancelDrag();
++            CanPlaceOnBoard = ShapeData != null && GridBoard.Instance != null && GridBoard.Instance.CanPlaceShapeAnywhere(ShapeData);
++            if (!CanPlaceOnBoard)
++            {
++                CancelDrag();
++            }
++
+             if (canvasGroup != null)
+             {
+                 canvasGroup.interactable = CanPlaceOnBoard;
+                 canvasGroup.blocksRaycasts = CanPlaceOnBoard && !isDragging && !returning;
+             }
++
+             var view = GetComponent<BlockBlast.UI.PieceView>();
+-            if (view != null) view.Appearance(PaletteIndex, false, !CanPlaceOnBoard);
++            if (view != null)
++            {
++                view.Appearance(PaletteIndex, false, !CanPlaceOnBoard);
++            }
+         }
+ 
+         private RectTransform rectTransform;
+@@ -52,16 +70,24 @@
+         private bool returning;
+         private Coroutine motion;
+         private bool restoreOnEnable;
+-        public Color BlockTint {get;private set;}=Color.white;
+-        public int PaletteIndex {get;private set;}
+-        private BlockBlast.UI.UITheme Theme=>GetComponent<BlockBlast.UI.PieceView>()?.Theme;
++
++        public Color BlockTint { get; private set; } = Color.white;
++
++        public int PaletteIndex
++        {
++            get; private set;
++        }
++
++        private BlockBlast.UI.UITheme Theme => GetComponent<BlockBlast.UI.PieceView>()?.Theme;
+ 
+         private void Awake()
+         {
+             rectTransform = (RectTransform)transform;
+             canvasGroup = GetComponent<CanvasGroup>();
+             if (canvasGroup == null)
++            {
+                 canvasGroup = gameObject.AddComponent<CanvasGroup>();
++            }
+         }
+ 
+         public void Setup(ShapeData data, Sprite blockSprite = null)
+@@ -83,7 +109,16 @@
+ 
+             var fallbackImage = blockTilePrefab.GetComponent<Image>();
+             BlockSprite = blockSprite != null ? blockSprite : fallbackImage != null ? fallbackImage.sprite : null;
+-            var view=GetComponent<BlockBlast.UI.PieceView>();if(view!=null&&view.Theme!=null){PaletteIndex=Random.Range(0,8);BlockSprite=view.Theme.blockSprites[PaletteIndex];BlockTint=view.Theme.TintFor(PaletteIndex);trayTileSize=view.Theme.trayCellPixels;dragOffsetYScreen=view.Theme.dragOffset;}
++            var view = GetComponent<BlockBlast.UI.PieceView>();
++            if (view != null && view.Theme != null)
++            {
++                PaletteIndex = Random.Range(0, 8);
++                BlockSprite = view.Theme.blockSprites[PaletteIndex];
++                BlockTint = view.Theme.TintFor(PaletteIndex);
++                trayTileSize = view.Theme.trayCellPixels;
++                dragOffsetYScreen = view.Theme.dragOffset;
++            }
++
+             BlockTint = ShapeData.blockColor;
+             BuildVisualShape();
+             RememberTrayTransform();
+@@ -92,7 +127,9 @@
+         private void BuildVisualShape()
+         {
+             for (int i = transform.childCount - 1; i >= 0; i--)
++            {
+                 Destroy(transform.GetChild(i).gameObject);
++            }
+ 
+             int rows = ShapeData.rows;
+             int cols = ShapeData.columns;
+@@ -105,74 +142,108 @@
+                 {
+                     // Fit each axis separately. Hit-area padding belongs to the invisible input
+                     // rect, not to the artwork: a horizontal line may use the full slot width.
+-                    currentTileSize = Mathf.Min(trayTileSize,
+-                        Mathf.Max(1, slotRect.rect.width - 12) / cols,
+-                        Mathf.Max(1, slotRect.rect.height - 12) / rows);
++                    currentTileSize = Mathf.Min(trayTileSize, Mathf.Max(1, slotRect.rect.width - 12) / cols, Mathf.Max(1, slotRect.rect.height - 12) / rows);
+                 }
+             }
+ 
+             Image rootImage = GetComponent<Image>();
+-            if (rootImage != null) rootImage.color = new Color(1f, 1f, 1f, 0f);
++            if (rootImage != null)
++            {
++                rootImage.color = new Color(1f, 1f, 1f, 0f);
++            }
++
+             rectTransform.sizeDelta = new Vector2(cols * currentTileSize + hitAreaPadding, rows * currentTileSize + hitAreaPadding);
+-
+             bool[,] matrix = ShapeData.GetMatrix();
+             for (int row = 0; row < rows; row++)
+-            for (int col = 0; col < cols; col++)
+-            {
+-                if (!matrix[row, col]) continue;
+-                GameObject tile = Instantiate(blockTilePrefab, transform);
+-                RectTransform tileRect = tile.GetComponent<RectTransform>();
+-                tileRect.sizeDelta = Vector2.one * currentTileSize * tileFillRatio;
+-                tileRect.anchoredPosition = new Vector2((col - (cols - 1) * .5f) * currentTileSize, (row - (rows - 1) * .5f) * currentTileSize);
+-
+-                Image image = tile.GetComponent<Image>();
+-                if (image != null)
++            {
++                for (int col = 0; col < cols; col++)
+                 {
+-                    image.sprite = BlockSprite;
+-                    image.color = BlockSprite != null ? BlockTint : ShapeData.blockColor;
+-                    image.raycastTarget = false;
++                    if (!matrix[row, col])
++                    {
++                        continue;
++                    }
++
++                    GameObject tile = Instantiate(blockTilePrefab, transform);
++                    RectTransform tileRect = tile.GetComponent<RectTransform>();
++                    tileRect.sizeDelta = Vector2.one * currentTileSize * tileFillRatio;
++                    tileRect.anchoredPosition = new Vector2((col - (cols - 1) * .5f) * currentTileSize, (row - (rows - 1) * .5f) * currentTileSize);
++                    Image image = tile.GetComponent<Image>();
++                    if (image != null)
++                    {
++                        image.sprite = BlockSprite;
++                        image.color = BlockSprite != null ? BlockTint : ShapeData.blockColor;
++                        image.raycastTarget = false;
++                    }
+                 }
+             }
+         }
+ 
+         public void OnBeginDrag(PointerEventData eventData)
+         {
+-            if (isDragging || returning) return;
++            if (isDragging || returning)
++            {
++                return;
++            }
++
+             RefreshPlacementAvailability();
+-            if (isDragging || returning || !CanDrag()) return;
++            if (isDragging || returning || !CanDrag())
++            {
++                return;
++            }
++
+             GridBoard.Instance.ClearPreviewAndHighlights();
+             RememberTrayTransform();
+             isDragging = true;
+             GetComponent<BlockBlast.UI.PieceView>()?.SetDragging(true);
+             BlockBlast.Managers.AudioManager.Instance?.PlayDragSound();
+             canvasGroup.blocksRaycasts = false;
+-            canvasGroup.alpha=Theme!=null?Theme.dragAlpha:.9f;
++            canvasGroup.alpha = Theme != null ? Theme.dragAlpha : .9f;
+             transform.SetParent(parentCanvas.transform, true);
+             transform.SetAsLastSibling();
+             StopMotion();
+             Vector3 liftFrom = transform.localScale;
+             Vector3 liftTo = originalScale * GetBoardScaleFactor() * (Theme != null ? Theme.dragScale : 1.1f);
+-            motion = StartCoroutine(BlockBlast.UI.UITween.RunRealtime(Theme != null ? Theme.dragLiftTime : .1f,
+-                t => transform.localScale = Vector3.Lerp(liftFrom, liftTo, BlockBlast.UI.UITween.Quad(t)),
+-                () => { transform.localScale = liftTo; motion = null; }));
++            motion = StartCoroutine(BlockBlast.UI.UITween.RunRealtime(Theme != null ? Theme.dragLiftTime : .1f, t => transform.localScale = Vector3.Lerp(liftFrom, liftTo, BlockBlast.UI.UITween.Quad(t)), () =>
++            {
++                transform.localScale = liftTo;
++                motion = null;
++            }));
+             UpdateDrag(eventData.position);
+         }
+ 
+         public void OnDrag(PointerEventData eventData)
+         {
+-            if (!CanDrag()) { CancelDrag(); return; }
+-            if (isDragging) UpdateDrag(eventData.position);
++            if (!CanDrag())
++            {
++                CancelDrag();
++                return;
++            }
++
++            if (isDragging)
++            {
++                UpdateDrag(eventData.position);
++            }
+         }
+ 
+         public void OnEndDrag(PointerEventData eventData)
+         {
+-            if (!CanDrag()) { CancelDrag(); return; }
+-            if (!isDragging) return;
++            if (!CanDrag())
++            {
++                CancelDrag();
++                return;
++            }
++
++            if (!isDragging)
++            {
++                return;
++            }
++
+             isDragging = false;
+             StopMotion();
+             GetComponent<BlockBlast.UI.PieceView>()?.SetDragging(false);
+             Vector2 screenPosition = eventData.position + Vector2.up * dragOffsetYScreen;
+-            bool placed = GridBoard.Instance != null && GridBoard.Instance.TryPlaceShape(ShapeData, GetShapeAnchorWorldPosition(screenPosition), BlockSprite, BlockTint);
++            bool placed = GridBoard.Instance != null &&
++                GridBoard.Instance.TryPlaceShape(ShapeData, GetShapeAnchorWorldPosition(screenPosition), BlockSprite, BlockTint);
+             if (placed)
+             {
+                 // Board already owns the committed visuals and its bounce. Do not draw a second piece.
+@@ -191,57 +262,101 @@
+         {
+             BlockBlast.Core.GameEvents.OnGameOver += CancelDrag;
+         }
++
+         private void LateUpdate()
+         {
+-            if (restoreOnEnable) { RestoreTray(); restoreOnEnable = false; }
+-        }
++            if (restoreOnEnable)
++            {
++                RestoreTray();
++                restoreOnEnable = false;
++            }
++        }
++
+         private void OnDisable()
+         {
+             BlockBlast.Core.GameEvents.OnGameOver -= CancelDrag;
+             StopMotion();
+             bool needsRestore = isDragging || returning;
+-            if (isDragging) GridBoard.Instance?.ClearPreviewAndHighlights();
++            if (isDragging)
++            {
++                GridBoard.Instance?.ClearPreviewAndHighlights();
++            }
++
+             isDragging = returning = false;
+             // Unity forbids reparenting/sibling changes during hierarchy deactivation/unload.
+             if (needsRestore && originalParent != null)
+             {
+-                if (gameObject.activeInHierarchy) RestoreTray();
+-                else restoreOnEnable = true;
+-            }
+-        }
++                if (gameObject.activeInHierarchy)
++                {
++                    RestoreTray();
++                }
++                else
++                {
++                    restoreOnEnable = true;
++                }
++            }
++        }
++
+         private void OnApplicationFocus(bool focused)
+         {
+-            if (!focused) CancelDrag();
+-        }
++            if (!focused)
++            {
++                CancelDrag();
++            }
++        }
++
+         public void OnCancel(BaseEventData eventData) => CancelDrag();
++
+         private void CancelDrag()
+         {
+-            if (!isDragging && !returning) return;
++            if (!isDragging && !returning)
++            {
++                return;
++            }
++
+             isDragging = false;
+             StopMotion();
+             GridBoard.Instance?.ClearPreviewAndHighlights();
+-            if (originalParent != null) ReturnToTray();
++            if (originalParent != null)
++            {
++                ReturnToTray();
++            }
+         }
+ 
+         public void Discard()
+         {
+             StopMotion();
+             isDragging = returning = false;
+-            if (canvasGroup != null) canvasGroup.blocksRaycasts = false;
++            if (canvasGroup != null)
++            {
++                canvasGroup.blocksRaycasts = false;
++            }
++
+             gameObject.SetActive(false);
+             Destroy(gameObject);
+         }
+ 
+-        private bool CanDrag() => !restoreOnEnable && CanPlaceOnBoard && ShapeData != null && parentCanvas != null &&
+-            GridBoard.Instance != null && !GridBoard.Instance.IsInputLocked && TrayManager.Instance != null;
++        private bool CanDrag() =>
++            !restoreOnEnable && CanPlaceOnBoard && ShapeData != null && parentCanvas != null && GridBoard.Instance != null &&
++            !GridBoard.Instance.IsInputLocked &&
++            TrayManager.Instance != null;
+ 
+         private void UpdateDrag(Vector2 pointerPosition)
+         {
+             Vector2 screenPosition = pointerPosition + Vector2.up * dragOffsetYScreen;
+             if (RectTransformUtility.ScreenPointToWorldPointInRectangle(parentCanvas.transform as RectTransform, screenPosition, GetUICamera(), out Vector3 worldPosition))
++            {
+                 transform.position = worldPosition;
+-            var anchor=GetShapeAnchorWorldPosition(screenPosition);GridBoard.Instance.UpdateDragPreview(ShapeData, anchor, BlockSprite);
+-            var view=GetComponent<BlockBlast.UI.PieceView>();if(view!=null){bool valid=GridBoard.Instance.IsValid(ShapeData,anchor);view.Appearance(PaletteIndex,valid,false);}
++            }
++
++            var anchor = GetShapeAnchorWorldPosition(screenPosition);
++            GridBoard.Instance.UpdateDragPreview(ShapeData, anchor, BlockSprite);
++            var view = GetComponent<BlockBlast.UI.PieceView>();
++            if (view != null)
++            {
++                bool valid = GridBoard.Instance.IsValid(ShapeData, anchor);
++                view.Appearance(PaletteIndex, valid, false);
++            }
+         }
+ 
+         private void RememberTrayTransform()
+@@ -256,25 +371,41 @@
+         {
+             GetComponent<BlockBlast.UI.PieceView>()?.SetDragging(false);
+             StopMotion();
+-            GetComponent<BlockBlast.UI.PieceView>()?.Appearance(PaletteIndex,false,false);
+-            canvasGroup.alpha=1;returning=true;
+-            Vector3 from=transform.position;Vector3 scale=transform.localScale;
+-            transform.SetParent(originalParent,true);transform.SetSiblingIndex(originalSiblingIndex);
+-            rectTransform.anchoredPosition=originalAnchoredPosition;Vector3 target=transform.position;transform.position=from;
++            GetComponent<BlockBlast.UI.PieceView>()?.Appearance(PaletteIndex, false, false);
++            canvasGroup.alpha = 1;
++            returning = true;
++            Vector3 from = transform.position;
++            Vector3 scale = transform.localScale;
++            transform.SetParent(originalParent, true);
++            transform.SetSiblingIndex(originalSiblingIndex);
++            rectTransform.anchoredPosition = originalAnchoredPosition;
++            Vector3 target = transform.position;
++            transform.position = from;
+             if (!isActiveAndEnabled || (GridBoard.Instance != null && GridBoard.Instance.IsInputLocked))
+-            { RestoreTray(); return; }
++            {
++                RestoreTray();
++                return;
++            }
++
+             motion = StartCoroutine(BlockBlast.UI.UITween.RunRealtime(Theme != null ? Theme.returnTime : .25f, t =>
+             {
+-                float eased = Theme != null && Theme.returnWithOvershoot
+-                    ? BlockBlast.UI.UITween.Back(t) : BlockBlast.UI.UITween.Quad(t);
++                float eased = Theme != null && Theme.returnWithOvershoot ? BlockBlast.UI.UITween.Back(t) : BlockBlast.UI.UITween.Quad(t);
+                 transform.position = Vector3.LerpUnclamped(from, target, eased);
+                 transform.localScale = Vector3.LerpUnclamped(scale, originalScale, eased);
+-            }, () => { motion = null; RestoreTray(); }));
++            }, () =>
++            {
++                motion = null;
++                RestoreTray();
++            }));
+         }
+ 
+         private void StopMotion()
+         {
+-            if (motion != null) StopCoroutine(motion);
++            if (motion != null)
++            {
++                StopCoroutine(motion);
++            }
++
+             motion = null;
+         }
+ 
+@@ -287,17 +418,28 @@
+                 rectTransform.anchoredPosition = originalAnchoredPosition;
+                 transform.localScale = originalScale;
+             }
++
+             returning = false;
+-            if (canvasGroup != null) { canvasGroup.alpha = 1; canvasGroup.blocksRaycasts = CanPlaceOnBoard; }
++            if (canvasGroup != null)
++            {
++                canvasGroup.alpha = 1;
++                canvasGroup.blocksRaycasts = CanPlaceOnBoard;
++            }
+         }
+ 
+         private float GetBoardScaleFactor()
+         {
+             Camera camera = Camera.main;
+             GridBoard board = GridBoard.Instance;
+-            if (camera == null || board == null || currentTileSize <= 0f) return 1f;
++            if (camera == null || board == null || currentTileSize <= 0f)
++            {
++                return 1f;
++            }
++
+             float halfCell = board.CellSize * .5f;
+-            float boardCellPixels = Vector2.Distance(camera.WorldToScreenPoint(board.transform.position - Vector3.right * halfCell), camera.WorldToScreenPoint(board.transform.position + Vector3.right * halfCell));
++            float boardCellPixels = Vector2.Distance(
++                camera.WorldToScreenPoint(board.transform.position - Vector3.right * halfCell),
++                camera.WorldToScreenPoint(board.transform.position + Vector3.right * halfCell));
+             return boardCellPixels > 0f ? boardCellPixels / (currentTileSize * parentCanvas.scaleFactor * originalScale.x) : 1f;
+         }
+ 
+@@ -307,10 +449,17 @@
+         {
+             Camera camera = Camera.main;
+             GridBoard board = GridBoard.Instance;
+-            if (camera == null || board == null) return new Vector3(float.MaxValue, float.MaxValue, 0f);
++            if (camera == null || board == null)
++            {
++                return new Vector3(float.MaxValue, float.MaxValue, 0f);
++            }
++
+             Plane boardPlane = new Plane(Vector3.forward, new Vector3(0f, 0f, board.BoardZ));
+             Ray ray = camera.ScreenPointToRay(screenPosition);
+-            if (!boardPlane.Raycast(ray, out float distance)) return new Vector3(float.MaxValue, float.MaxValue, 0f);
++            if (!boardPlane.Raycast(ray, out float distance))
++            {
++                return new Vector3(float.MaxValue, float.MaxValue, 0f);
++            }
+ 
+             Vector3 center = ray.GetPoint(distance);
+             center.x -= (ShapeData.columns - 1) * .5f * board.CellSize;

@@ -1,0 +1,128 @@
+[
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab",
+    "protectedAsset": true,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab",
+    "protectedAsset": true,
+    "issues": [
+      ": broken reference Image.m_Material"
+    ]
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Prefabs/MenuSettingsPopup.prefab",
+    "protectedAsset": true,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Environment/Prefabs/ComboEnvironment.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Environment/Prefabs/GamePlayEnvironment.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Environment/Prefabs/MainMenuEnvironment.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Audio/AudioManager.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_27.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_28.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_29.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_30.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_31.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_32.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Effects/BubblePopEffect.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Environment/Flowers/ButtercupPatch.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Environment/Flowers/DaisyBorder.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Environment/Flowers/PinkPurpleFlowers.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/Block_1x1.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/BlockCell2D.prefab",
+    "protectedAsset": false,
+    "issues": [
+      ": broken reference SpriteRenderer.m_Sprite"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/GridCell.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/Square.prefab",
+    "protectedAsset": false,
+    "issues": [
+      ": broken reference SpriteRenderer.m_Sprite"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Prefabs/UI/BlockTileUI.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+    "protectedAsset": false,
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+    "protectedAsset": false,
+    "issues": []
+  }
+]

@@ -5,10 +5,12 @@ namespace BlockBlast.Effects
 {
     public sealed class BubblePopEffect : MonoBehaviour
     {
-        [SerializeField] private SpriteRenderer blockVisual;
-        [SerializeField] private SpriteRenderer[] bubbleVisuals;
-        [SerializeField] private SpriteRenderer ringVisual;
-
+        [SerializeField]
+        private SpriteRenderer blockVisual;
+        [SerializeField]
+        private SpriteRenderer[] bubbleVisuals;
+        [SerializeField]
+        private SpriteRenderer ringVisual;
         private BubblePopConfig config;
         private ClearedCellInfo snapshot;
         private float elapsed;
@@ -18,8 +20,8 @@ namespace BlockBlast.Effects
         private float intensity = 1f;
         private LineRenderer outline;
 
-        public bool IsConfigured => blockVisual != null && ringVisual != null &&
-            bubbleVisuals != null && bubbleVisuals.Length > 0;
+        public bool IsConfigured => blockVisual != null && ringVisual != null && bubbleVisuals != null && bubbleVisuals.Length > 0;
+
         public int BubbleCapacity => bubbleVisuals != null ? bubbleVisuals.Length : 0;
 
         public void Initialize(BubblePopConfig settings)
@@ -36,10 +38,12 @@ namespace BlockBlast.Effects
                 outline.positionCount = 16;
                 outline.numCornerVertices = 3;
             }
+
             for (int i = 0; i < bubbleVisuals.Length; i++)
             {
                 bubbleVisuals[i].sprite = config.bubbleSprite;
             }
+
             ringVisual.sprite = config.ringSprite;
             ResetVisuals();
         }
@@ -53,11 +57,19 @@ namespace BlockBlast.Effects
             elapsed = 0f;
             transform.SetPositionAndRotation(cell.Position, cell.Rotation);
             transform.localScale = Vector3.one;
-            extent = cell.Sprite != null
-                ? Mathf.Max(Mathf.Abs(cell.Sprite.bounds.size.x * cell.Scale.x),
-                    Mathf.Abs(cell.Sprite.bounds.size.y * cell.Scale.y)) : 1f;
-            burstColor=cell.Color;
-            if(config.theme!=null){int index=System.Array.IndexOf(config.theme.blockSprites,cell.Sprite);if(index>=0&&index<6)burstColor=config.theme.blockColors[index];}
+            extent = cell.Sprite != null ?
+                Mathf.Max(Mathf.Abs(cell.Sprite.bounds.size.x * cell.Scale.x), Mathf.Abs(cell.Sprite.bounds.size.y * cell.Scale.y)) :
+                1f;
+            burstColor = cell.Color;
+            if (config.theme != null)
+            {
+                int index = System.Array.IndexOf(config.theme.blockSprites, cell.Sprite);
+                if (index >= 0 && index < 6)
+                {
+                    burstColor = config.theme.blockColors[index];
+                }
+            }
+
             blockVisual.sprite = cell.Sprite;
             blockVisual.color = cell.Color;
             blockVisual.transform.localScale = cell.Scale;
@@ -68,6 +80,7 @@ namespace BlockBlast.Effects
                 SetSorting(bubbleVisuals[i], cell);
                 bubbleVisuals[i].enabled = false;
             }
+
             SetSorting(ringVisual, cell);
             outline.sortingLayerID = cell.SortingLayerID;
             outline.sortingOrder = cell.SortingOrder + config.sortingOrderOffset + 1;
@@ -77,14 +90,14 @@ namespace BlockBlast.Effects
             for (int corner = 0; corner < 4; corner++)
             {
                 float angle = corner * Mathf.PI * .5f;
-                Vector3 center = new Vector3(corner == 0 || corner == 3 ? 1 : -1,
-                    corner < 2 ? 1 : -1, 0) * (half - radius);
+                Vector3 center = new Vector3(corner == 0 || corner == 3 ? 1 : -1, corner < 2 ? 1 : -1, 0) * (half - radius);
                 for (int step = 0; step < 4; step++)
                 {
                     float a = angle + step * Mathf.PI / 6f;
                     outline.SetPosition(corner * 4 + step, center + new Vector3(Mathf.Cos(a), Mathf.Sin(a), 0) * radius);
                 }
             }
+
             ringVisual.enabled = false;
             gameObject.SetActive(true);
         }
@@ -97,7 +110,11 @@ namespace BlockBlast.Effects
 
         private static void SetSize(SpriteRenderer renderer, float size)
         {
-            if (renderer.sprite == null) return;
+            if (renderer.sprite == null)
+            {
+                return;
+            }
+
             Vector3 bounds = renderer.sprite.bounds.size;
             renderer.transform.localScale = new Vector3(size / bounds.x, size / bounds.y, 1f);
         }
@@ -125,7 +142,12 @@ namespace BlockBlast.Effects
                 SetSize(ringVisual, extent * config.clearEffectScale * 1.05f);
                 return false;
             }
-            if (time >= config.duration) return true;
+
+            if (time >= config.duration)
+            {
+                return true;
+            }
+
             float inflateTime = config.duration * config.inflateFraction;
             if (time < inflateTime)
             {
@@ -148,13 +170,18 @@ namespace BlockBlast.Effects
             {
                 var bubble = bubbleVisuals[i];
                 bubble.enabled = i < Mathf.Min(bubbleVisuals.Length, Mathf.CeilToInt(config.bubbleCount * intensity));
-                if (!bubble.enabled) continue;
+                if (!bubble.enabled)
+                {
+                    continue;
+                }
+
                 Color shard = i % 3 == 0 ? config.energyColor : i % 3 == 1 ? Color.white : color;
                 shard.a = color.a;
                 bubble.color = shard;
                 float angle = i * Mathf.PI * 2f / Mathf.Min(bubbleVisuals.Length, Mathf.CeilToInt(config.bubbleCount * intensity));
                 Vector3 direction = new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0);
-                bubble.transform.localPosition = direction * (extent * config.travelDistance * movement * config.clearEffectScale * intensity)+Vector3.down*(config.gravity*extent*fraction*fraction);
+                bubble.transform.localPosition = direction * (extent * config.travelDistance * movement * config.clearEffectScale * intensity) +
+                    Vector3.down * (config.gravity * extent * fraction * fraction);
                 SetSize(bubble, extent * config.bubbleSize * config.clearEffectScale * (1f - fraction));
                 bubble.transform.localRotation = Quaternion.Euler(0, 0, i * 67f + fraction * 160f);
                 bubble.transform.localScale = Vector3.Scale(bubble.transform.localScale, new Vector3(.65f, 1f, 1f));
@@ -167,8 +194,11 @@ namespace BlockBlast.Effects
                 color = config.energyColor;
                 color.a *= 1f - ringFraction;
                 ringVisual.color = color;
-                SetSize(ringVisual, extent * config.clearEffectScale * Mathf.Lerp(config.ringStartSize, config.ringEndSize * intensity, ringFraction));
+                SetSize(
+                    ringVisual,
+                    extent * config.clearEffectScale * Mathf.Lerp(config.ringStartSize, config.ringEndSize * intensity, ringFraction));
             }
+
             return false;
         }
 
@@ -177,8 +207,16 @@ namespace BlockBlast.Effects
             blockVisual.enabled = false;
             blockVisual.sprite = null;
             ringVisual.enabled = false;
-            if (outline != null) outline.enabled = false;
-            foreach (var bubble in bubbleVisuals) bubble.enabled = false;
+            if (outline != null)
+            {
+                outline.enabled = false;
+            }
+
+            foreach (var bubble in bubbleVisuals)
+            {
+                bubble.enabled = false;
+            }
+
             gameObject.SetActive(false);
         }
     }

@@ -8,9 +8,17 @@ namespace BlockBlast.Core.StateMachine
     /// </summary>
     public class GameStateManager : MonoBehaviour
     {
-        public static GameStateManager Instance { get; private set; }
+        public static GameStateManager Instance
+        {
+            get;
+            private set;
+        }
 
-        public GameState CurrentState { get; private set; }
+        public GameState CurrentState
+        {
+            get;
+            private set;
+        }
 
         private void Awake()
         {
@@ -34,7 +42,6 @@ namespace BlockBlast.Core.StateMachine
         {
             CurrentState = newState;
             GameEvents.TriggerGameStateChanged(newState);
-
             switch (newState)
             {
                 case GameState.MainMenu:

@@ -1,0 +1,49 @@
+--- Assets/_Project/Scripts/UI/PieceView.cs (before group)
++++ Assets/_Project/Scripts/UI/PieceView.cs
+@@ -69,6 +69,25 @@
+                 return;
+             }
+ 
++            ConfigureDragOutlines();
++
++            var owner = GetComponent<BlockBlast.Shape.DraggableShape>();
++            Color tint = Color.Lerp(owner != null ? theme.blockColors[owner.PaletteIndex] : Color.white, Color.white, .7f);
++            glowTween = StartCoroutine(UITween.RunRealtime(theme.dragLiftTime, t =>
++            {
++                tint.a = theme.dragGlowIntensity * UITween.Quad(t);
++                foreach (var outline in dragOutlines)
++                {
++                    if (outline != null)
++                    {
++                        outline.effectColor = tint;
++                    }
++                }
++            }, () => glowTween = null));
++        }
++
++        private void ConfigureDragOutlines()
++        {
+             dragOutlines.Clear();
+             foreach (var image in GetComponentsInChildren<Image>())
+             {
+@@ -88,20 +107,6 @@
+                 outline.enabled = true;
+                 dragOutlines.Add(outline);
+             }
+-
+-            var owner = GetComponent<BlockBlast.Shape.DraggableShape>();
+-            Color tint = Color.Lerp(owner != null ? theme.blockColors[owner.PaletteIndex] : Color.white, Color.white, .7f);
+-            glowTween = StartCoroutine(UITween.RunRealtime(theme.dragLiftTime, t =>
+-            {
+-                tint.a = theme.dragGlowIntensity * UITween.Quad(t);
+-                foreach (var outline in dragOutlines)
+-                {
+-                    if (outline != null)
+-                    {
+-                        outline.effectColor = tint;
+-                    }
+-                }
+-            }, () => glowTween = null));
+         }
+ 
+         void OnDisable() => SetDragging(false);

@@ -1,0 +1,3 @@
+Assets/_Project/Prefabs/UI/BlockTileUI.prefab: cleared broken custom material; effective default material unchanged
+Assets/_Project/Prefabs/UI/DraggableShape.prefab: cleared broken custom material; effective default material unchanged
+Assets/_Project/Prefabs/Shapes/GridCell.prefab: CellView.background explicitly assigned to existing root SpriteRenderer (same Configure fallback)

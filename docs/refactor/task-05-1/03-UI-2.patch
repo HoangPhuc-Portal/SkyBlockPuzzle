@@ -1,0 +1,929 @@
+--- Assets/_Project/Scripts/UI/PlaySceneLoader.cs (task baseline)
++++ Assets/_Project/Scripts/UI/PlaySceneLoader.cs
+@@ -9,90 +9,166 @@
+ {
+     public sealed class PlaySceneLoader : MonoBehaviour
+     {
+-        [SerializeField] string destination = "GamePlay";
+-        [SerializeField] Button playButton;
+-        [SerializeField] GameObject loadingPanel;
+-        [SerializeField] Slider progressBar;
+-        [SerializeField] TMP_Text percentage;
+-        [SerializeField] BlockBlast.Menu.MenuPresentation menuPresentation;
++        [SerializeField]
++        string destination = "GamePlay";
++        [SerializeField]
++        Button playButton;
++        [SerializeField]
++        GameObject loadingPanel;
++        [SerializeField]
++        Slider progressBar;
++        [SerializeField]
++        TMP_Text percentage;
++        [SerializeField]
++        BlockBlast.Menu.MenuPresentation menuPresentation;
+         bool loading;
+         AsyncOperation operation;
+ 
+         void Awake()
+         {
+-            if (loadingPanel != null) loadingPanel.SetActive(false);
++            if (loadingPanel != null)
++            {
++                loadingPanel.SetActive(false);
++            }
++
+             if (playButton == null || loadingPanel == null || progressBar == null || percentage == null)
++            {
+                 Debug.LogWarning("PlaySceneLoader: assign all loading UI references in Inspector.", this);
++            }
+         }
+ 
+         public void Play()
+         {
+-            if (!isActiveAndEnabled || loading || (playButton != null && !playButton.interactable)) return;
++            if (!isActiveAndEnabled || loading || (playButton != null && !playButton.interactable))
++            {
++                return;
++            }
++
+             if (!Application.CanStreamedLevelBeLoaded(destination))
+             {
+                 Debug.LogError("Scene is missing or disabled in Build Settings: " + destination, this);
+                 return;
+             }
++
+             AdsManager.Instance?.LeaveMainMenu();
+             loading = true;
+-            if (playButton != null) playButton.interactable = false;
++            if (playButton != null)
++            {
++                playButton.interactable = false;
++            }
++
+             ShowProgress(0);
+             StartCoroutine(Load());
+         }
+ 
+         IEnumerator Load()
+         {
+-            if (menuPresentation != null) yield return menuPresentation.PlayReaction();
+-            if (loadingPanel != null) { loadingPanel.SetActive(true); loadingPanel.transform.SetAsLastSibling(); }
++            if (menuPresentation != null)
++            {
++                yield return menuPresentation.PlayReaction();
++            }
++
++            if (loadingPanel != null)
++            {
++                loadingPanel.SetActive(true);
++                loadingPanel.transform.SetAsLastSibling();
++            }
++
+             // Render the overlay before starting the load.
+             yield return null;
+-            try { operation = SceneManager.LoadSceneAsync(destination, LoadSceneMode.Single); }
+-            catch (Exception error) { Debug.LogException(error, this); }
++            try
++            {
++                operation = SceneManager.LoadSceneAsync(destination, LoadSceneMode.Single);
++            }
++            catch (Exception error)
++            {
++                Debug.LogException(error, this);
++            }
++
+             if (operation == null)
+             {
+                 RestoreMenu();
+                 yield break;
+             }
++
+             operation.allowSceneActivation = false;
+             while (operation.progress < .9f)
+             {
+                 ShowProgress(operation.progress);
+                 yield return null;
+             }
++
+             // 90% means ready for activation, not an already activated scene.
+             ShowProgress(.9f);
+             yield return null;
+             operation.allowSceneActivation = true;
+-            while (!operation.isDone) yield return null;
++            while (!operation.isDone)
++            {
++                yield return null;
++            }
++
+             ShowProgress(1);
+         }
+ 
+         void ShowProgress(float value)
+         {
+-            if (progressBar != null) progressBar.value = Mathf.Clamp01(value);
+-            if (percentage != null) percentage.text = Mathf.RoundToInt(value * 100) + "%";
++            if (progressBar != null)
++            {
++                progressBar.value = Mathf.Clamp01(value);
++            }
++
++            if (percentage != null)
++            {
++                percentage.text = Mathf.RoundToInt(value * 100) + "%";
++            }
+         }
+ 
+         void OnDestroy()
+         {
+-            if (operation != null && !operation.isDone) operation.allowSceneActivation = true;
++            if (operation != null && !operation.isDone)
++            {
++                operation.allowSceneActivation = true;
++            }
+         }
++
+         void RestoreMenu()
+         {
+             loading = false;
+-            if (playButton != null) playButton.interactable = true;
+-            if (loadingPanel != null) loadingPanel.SetActive(false);
+-            if (menuPresentation != null) menuPresentation.Restore();
++            if (playButton != null)
++            {
++                playButton.interactable = true;
++            }
++
++            if (loadingPanel != null)
++            {
++                loadingPanel.SetActive(false);
++            }
++
++            if (menuPresentation != null)
++            {
++                menuPresentation.Restore();
++            }
++
+             AdsManager.Instance?.ResumeMainMenu();
+         }
++
+         void OnDisable()
+         {
+-            if (!loading) return;
++            if (!loading)
++            {
++                return;
++            }
++
+             StopAllCoroutines();
+             // Native scene loads cannot be cancelled. Never strand one at the 90% activation gate.
+-            if (operation != null && !operation.isDone) operation.allowSceneActivation = true;
+-            else if (operation == null) RestoreMenu();
++            if (operation != null && !operation.isDone)
++            {
++                operation.allowSceneActivation = true;
++            }
++            else if (operation == null)
++            {
++                RestoreMenu();
++            }
+         }
+     }
+ }
+-
+--- Assets/_Project/Scripts/UI/RewardedGameplay.cs (task baseline)
++++ Assets/_Project/Scripts/UI/RewardedGameplay.cs
+@@ -8,54 +8,81 @@
+     // Owns one reward request at a time. The provider reports the final result after closing.
+     public sealed class RewardedGameplay : MonoBehaviour
+     {
+-        [SerializeField] private RewardedProvider provider;
+-        [SerializeField] private GameOverController gameOver;
+-        [SerializeField] private SettingsPanel settings;
+-        [SerializeField] private Button continueButton;
+-        [SerializeField] private TMP_Text reviveStatus;
++        [SerializeField]
++        private RewardedProvider provider;
++        [SerializeField]
++        private GameOverController gameOver;
++        [SerializeField]
++        private SettingsPanel settings;
++        [SerializeField]
++        private Button continueButton;
++        [SerializeField]
++        private TMP_Text reviveStatus;
+         private bool busy;
+         private bool awaitingResult;
+         private int request;
++
+         public bool IsBusy => busy;
+ 
+         private void OnEnable()
+         {
+             continueButton.onClick.AddListener(WatchRevive);
+         }
++
+         private void OnDisable()
+         {
+             continueButton.onClick.RemoveListener(WatchRevive);
+             ResetRequests();
+         }
+ 
++        private void WatchRevive() => Watch();
+ 
+-        private void WatchRevive() => Watch();
+         // Compatibility for old UnityEvents: replay never requests an advertisement.
+         public void WatchReplay() => gameOver.Replay();
++
+         public void WatchSettingsReplay() => gameOver.RestartFromSettings();
++
+         private void SetBusy(bool value)
+         {
+             busy = value;
+             settings.SetNavigationBusy(value);
+-            if (continueButton != null) continueButton.interactable = !value;
+-            if (gameOver != null) gameOver.SetReplayInteractable(!value);
++            if (continueButton != null)
++            {
++                continueButton.interactable = !value;
++            }
++
++            if (gameOver != null)
++            {
++                gameOver.SetReplayInteractable(!value);
++            }
+         }
++
+         private void Watch()
+         {
+-            if (busy) return;
+-            if (!gameOver.CanRequestRevive) return;
++            if (busy)
++            {
++                return;
++            }
++
++            if (!gameOver.CanRequestRevive)
++            {
++                return;
++            }
++
+             var status = reviveStatus;
+             if (provider != null && !provider.HasNetwork)
+             {
+                 status.text = "Bạn cần kết nối Internet để xem quảng cáo và tiếp tục ván chơi.";
+                 return;
+             }
++
+             if (provider == null || !provider.IsReady)
+             {
+                 provider?.Prepare();
+                 status.text = provider != null ? provider.UnavailableMessage : "Quảng cáo chưa sẵn sàng. Vui lòng thử lại sau.";
+                 return;
+             }
++
+             SetBusy(true);
+             awaitingResult = true;
+             int token = ++request;
+@@ -64,7 +91,11 @@
+             {
+                 provider.Show(result => Complete(token, status, result), () =>
+                 {
+-                    if (this == null || !isActiveAndEnabled || token != request || !awaitingResult) return;
++                    if (this == null || !isActiveAndEnabled || token != request || !awaitingResult)
++                    {
++                        return;
++                    }
++
+                     SetBusy(false);
+                     status.text = "Chưa nhận thưởng. Bạn có thể thử lại.";
+                 });
+@@ -76,10 +107,15 @@
+                 Debug.LogWarning("Rewarded provider could not show: " + exception.Message, this);
+             }
+         }
++
+         private void Complete(int token, TMP_Text status, RewardResult result)
+         {
+             // A replay, unload or completed request invalidates duplicate/late callbacks.
+-            if (this == null || !isActiveAndEnabled || token != request || !awaitingResult) return;
++            if (this == null || !isActiveAndEnabled || token != request || !awaitingResult)
++            {
++                return;
++            }
++
+             awaitingResult = false;
+             request++;
+             SetBusy(false);
+@@ -88,18 +124,33 @@
+                 status.text = "";
+                 gameOver.Revive();
+             }
+-            else status.text = result == RewardResult.Cancelled
+-                ? "Chưa nhận thưởng. Bạn có thể thử lại."
+-                : "Không thể hoàn tất quảng cáo. Vui lòng thử lại.";
++            else
++            {
++                status.text = result == RewardResult.Cancelled ?
++                    "Chưa nhận thưởng. Bạn có thể thử lại." :
++                    "Không thể hoàn tất quảng cáo. Vui lòng thử lại.";
++            }
+         }
++
+         public void ResetRequests()
+         {
+             awaitingResult = false;
+             request++;
+             SetBusy(false);
+-            if (provider != null) provider.Cancel();
+-            if (reviveStatus != null) reviveStatus.text = "";
+-            if (GameManager.Instance != null) GameManager.Instance.RewardModalOpen = false;
++            if (provider != null)
++            {
++                provider.Cancel();
++            }
++
++            if (reviveStatus != null)
++            {
++                reviveStatus.text = "";
++            }
++
++            if (GameManager.Instance != null)
++            {
++                GameManager.Instance.RewardModalOpen = false;
++            }
+         }
+     }
+ }
+--- Assets/_Project/Scripts/UI/RewardedProvider.cs (task baseline)
++++ Assets/_Project/Scripts/UI/RewardedProvider.cs
+@@ -1,19 +1,38 @@
+ using System;
+ using UnityEngine;
++
+ namespace BlockBlast.UI
+ {
+-    public enum RewardResult { Earned, Cancelled, Failed, Unavailable }
++    public enum RewardResult
++    {
++        Earned,
++        Cancelled,
++        Failed,
++        Unavailable
++    }
++
+     public abstract class RewardedProvider : MonoBehaviour
+     {
+-        public abstract bool IsReady { get; }
++        public abstract bool IsReady
++        {
++            get;
++        }
++
+         // Reachability only detects definite offline; readiness still comes from the SDK.
+         public virtual bool HasNetwork => Application.internetReachability != NetworkReachability.NotReachable;
++
+         public virtual string UnavailableMessage => "Quảng cáo chưa sẵn sàng. Vui lòng thử lại sau.";
+-        public virtual void Prepare() { }
++
++        public virtual void Prepare()
++        {
++        }
++
+         // Invoke once on Unity's main thread, after the ad closes; Earned requires SDK reward confirmation.
+         public abstract void Show(Action<RewardResult> completed);
++
+         // Display closure releases UI independently of asynchronous reward confirmation.
+         public virtual void Show(Action<RewardResult> completed, Action displayClosed) => Show(completed);
++
+         public abstract void Cancel();
+     }
+ }
+--- Assets/_Project/Scripts/UI/SettingsPanel.cs (task baseline)
++++ Assets/_Project/Scripts/UI/SettingsPanel.cs
+@@ -8,32 +8,54 @@
+ {
+     public sealed class SettingsPanel : MonoBehaviour
+     {
+-        [SerializeField] private GameObject popup;
+-        [SerializeField] private Slider music, sfx;
+-        [SerializeField] private Toggle haptic;
+-        [SerializeField] private Button open, close;
++        [SerializeField]
++        private GameObject popup;
++        [SerializeField]
++        private Slider music, sfx;
++        [SerializeField]
++        private Toggle haptic;
++        [SerializeField]
++        private Button open, close;
+         private ButtonFeedback feedback;
+         private bool wasOpen, leaving;
+-        [SerializeField] private Button home, replay;
+-        [SerializeField] private TMP_Text replayStatus;
+-        [SerializeField] private RewardedGameplay rewards;
++        [SerializeField]
++        private Button home, replay;
++        [SerializeField]
++        private TMP_Text replayStatus;
++        [SerializeField]
++        private RewardedGameplay rewards;
+         private GameOverController roundController;
++
+         public bool IsOpen => popup != null && popup.activeInHierarchy;
++
+         public TMP_Text ReplayStatus => replayStatus;
++
+         private bool Busy => leaving || (rewards != null && rewards.IsBusy);
+ 
+         // Build from the existing Settings button style for both scene and prefab instances.
+         private void BuildNavigation()
+         {
+-            if (home != null && replay != null && replayStatus != null) return;
++            if (home != null && replay != null && replayStatus != null)
++            {
++                return;
++            }
++
+             var parent = close.transform.parent;
+             foreach (RectTransform child in parent)
+             {
+-                if (child.name == "Background") continue;
+-                var min = child.anchorMin; var max = child.anchorMax;
+-                min.y = .28f + .72f * min.y; max.y = .28f + .72f * max.y;
+-                child.anchorMin = min; child.anchorMax = max;
+-            }
++                if (child.name == "Background")
++                {
++                    continue;
++                }
++
++                var min = child.anchorMin;
++                var max = child.anchorMax;
++                min.y = .28f + .72f * min.y;
++                max.y = .28f + .72f * max.y;
++                child.anchorMin = min;
++                child.anchorMax = max;
++            }
++
+             home = NavigationButton("Home", "HOME", .07f, .43f);
+             replay = NavigationButton("Replay", "CHƠI LẠI", .47f, .93f);
+             var label = close.GetComponentInChildren<TMP_Text>(true);
+@@ -41,66 +63,111 @@
+             replayStatus.name = "ReplayStatus";
+             replayStatus.text = "";
+             replayStatus.enableAutoSizing = true;
+-            replayStatus.fontSizeMin = 18; replayStatus.fontSizeMax = 28;
++            replayStatus.fontSizeMin = 18;
++            replayStatus.fontSizeMax = 28;
+             var rect = replayStatus.rectTransform;
+-            rect.anchorMin = new Vector2(.05f, .19f); rect.anchorMax = new Vector2(.95f, .28f);
++            rect.anchorMin = new Vector2(.05f, .19f);
++            rect.anchorMax = new Vector2(.95f, .28f);
+             rect.offsetMin = rect.offsetMax = Vector2.zero;
+         }
++
+         private Button NavigationButton(string name, string label, float left, float right)
+         {
+             var button = Instantiate(close, close.transform.parent);
+             button.name = name;
+             button.onClick = new Button.ButtonClickedEvent();
+             var rect = (RectTransform)button.transform;
+-            rect.anchorMin = new Vector2(left, .04f); rect.anchorMax = new Vector2(right, .17f);
++            rect.anchorMin = new Vector2(left, .04f);
++            rect.anchorMax = new Vector2(right, .17f);
+             rect.offsetMin = rect.offsetMax = Vector2.zero;
+             var text = button.GetComponentInChildren<TMP_Text>(true);
+-            text.text = label; text.enableAutoSizing = true; text.fontSizeMin = 18; text.fontSizeMax = 36;
++            text.text = label;
++            text.enableAutoSizing = true;
++            text.fontSizeMin = 18;
++            text.fontSizeMax = 36;
+             return button;
+         }
++
+         public void SetNavigationBusy(bool value)
+         {
+-            if (home != null) home.interactable = !value && !leaving;
+-            if (replay != null) replay.interactable = !value && !leaving;
++            if (home != null)
++            {
++                home.interactable = !value && !leaving;
++            }
++
++            if (replay != null)
++            {
++                replay.interactable = !value && !leaving;
++            }
++
+             close.interactable = !value && !leaving;
+         }
++
+         public void Home()
+         {
+-            if (!IsOpen || Busy) return;
++            if (!IsOpen || Busy)
++            {
++                return;
++            }
++
+             if (!Application.CanStreamedLevelBeLoaded("MainMenu"))
+-            { replayStatus.text = "Không tìm thấy MainMenu trong Build Settings."; return; }
+-            leaving = true; SetNavigationBusy(true);
++            {
++                replayStatus.text = "Không tìm thấy MainMenu trong Build Settings.";
++                return;
++            }
++
++            leaving = true;
++            SetNavigationBusy(true);
+             PlayerPrefs.Save();
+             // Navigation never requests a fullscreen ad.
+-            try { SceneManager.LoadSceneAsync("MainMenu", LoadSceneMode.Single); }
++            try
++            {
++                SceneManager.LoadSceneAsync("MainMenu", LoadSceneMode.Single);
++            }
+             catch (System.Exception error)
+             {
+-                leaving = false; SetNavigationBusy(false);
++                leaving = false;
++                SetNavigationBusy(false);
+                 replayStatus.text = "Không thể trở về menu. Vui lòng thử lại.";
+                 Debug.LogException(error, this);
+             }
+         }
++
+         public void Replay()
+         {
+-            if (!IsOpen || Busy) return;
++            if (!IsOpen || Busy)
++            {
++                return;
++            }
++
+             if (roundController == null)
+             {
+                 replayStatus.text = "Không tìm thấy bộ điều khiển ván chơi.";
+                 Debug.LogError("SettingsPanel requires GameOverController in this scene.", this);
+                 return;
+             }
++
+             roundController.RestartFromSettings();
+         }
++
+         public static bool HapticEnabled => PlayerPrefs.GetInt("UI.Haptic", 1) == 1;
+ 
+         private void Awake()
+         {
+             BuildNavigation();
+             // GameplayScreen owns Rewards above the nested UI Canvas, not inside it.
+-            if (rewards == null) rewards = GetComponentInParent<RewardedGameplay>(true);
++            if (rewards == null)
++            {
++                rewards = GetComponentInParent<RewardedGameplay>(true);
++            }
++
+             roundController = FindFirstObjectByType<GameOverController>();
+             feedback = open.GetComponent<ButtonFeedback>();
+-            if (feedback == null) feedback = open.gameObject.AddComponent<ButtonFeedback>();
++            if (feedback == null)
++            {
++                feedback = open.gameObject.AddComponent<ButtonFeedback>();
++            }
++
+             feedback.UseControlledFeedback();
+             music.wholeNumbers = sfx.wholeNumbers = false;
+             music.normalizedValue = Mathf.Clamp01(PlayerPrefs.GetFloat("UI.Music", .7f));
+@@ -108,6 +175,7 @@
+             haptic.SetIsOnWithoutNotify(HapticEnabled);
+             popup.SetActive(false);
+         }
++
+         private void OnEnable()
+         {
+             home.onClick.AddListener(Home);
+@@ -118,13 +186,27 @@
+             sfx.onValueChanged.AddListener(Sfx);
+             haptic.onValueChanged.AddListener(Haptic);
+         }
++
+         private void Start() => AudioManager.Instance?.ReloadPreferences();
++
+         private void OnDisable()
+         {
+             // A controller disabled while its sibling popup is open must release its modal.
+-            if (wasOpen && GameManager.Instance != null && !Busy) GameManager.Instance.RewardModalOpen = false;
+-            if (popup != null) popup.SetActive(false);
+-            if (feedback != null) feedback.ResetScale();
++            if (wasOpen && GameManager.Instance != null && !Busy)
++            {
++                GameManager.Instance.RewardModalOpen = false;
++            }
++
++            if (popup != null)
++            {
++                popup.SetActive(false);
++            }
++
++            if (feedback != null)
++            {
++                feedback.ResetScale();
++            }
++
+             wasOpen = false;
+             home.onClick.RemoveListener(Home);
+             replay.onClick.RemoveListener(Replay);
+@@ -135,55 +217,93 @@
+             haptic.onValueChanged.RemoveListener(Haptic);
+             PlayerPrefs.Save();
+         }
++
+         private void Open()
+         {
+-            if (!isActiveAndEnabled || IsOpen || Busy || GameManager.Instance == null ||
+-                GameManager.Instance.IsGameOver || GameManager.Instance.RewardModalOpen) return;
++            if (!isActiveAndEnabled || IsOpen || Busy || GameManager.Instance == null || GameManager.Instance.IsGameOver ||
++                GameManager.Instance.RewardModalOpen)
++            {
++                return;
++            }
++
+             GameManager.Instance.RewardModalOpen = true;
+             foreach (var piece in BlockBlast.Shape.TrayManager.Instance.Pieces)
+-                if (piece != null) piece.OnCancel(null);
++            {
++                if (piece != null)
++                {
++                    piece.OnCancel(null);
++                }
++            }
++
+             replayStatus.text = "";
+             // Keep the modal and its backdrop above the authored gameplay artwork.
+             popup.transform.SetAsLastSibling();
+             popup.SetActive(true);
+             SynchronizeVisibility(true);
+         }
++
+         public void Close()
+         {
+-            if (Busy) return;
++            if (Busy)
++            {
++                return;
++            }
++
+             popup.SetActive(false);
+             SynchronizeVisibility(false);
+             PlayerPrefs.Save();
+         }
++
+         private void SynchronizeVisibility(bool visible)
+         {
+             // Only release the lock this popup owned; a reward/navigation transition may own it.
+             if (GameManager.Instance != null && !Busy && (visible || wasOpen))
++            {
+                 GameManager.Instance.RewardModalOpen = visible;
++            }
++
+             wasOpen = visible;
+             feedback.SetExpanded(visible);
+         }
++
+         private void LateUpdate()
+         {
+             bool visible = popup.activeInHierarchy;
+-            if (visible == wasOpen) return;
++            if (visible == wasOpen)
++            {
++                return;
++            }
++
+             SynchronizeVisibility(visible);
+         }
++
+         private void Music(float value)
+         {
+             PlayerPrefs.SetFloat("UI.Music", music.normalizedValue);
+             AudioManager.Instance?.SetMusicVolume(music.normalizedValue);
+         }
++
+         private void Sfx(float value)
+         {
+             PlayerPrefs.SetFloat("UI.SFX", sfx.normalizedValue);
+             AudioManager.Instance?.SetSfxVolume(sfx.normalizedValue);
+         }
++
+         private void Haptic(bool value)
+         {
+             PlayerPrefs.SetInt("UI.Haptic", value ? 1 : 0);
+-            if (value) Haptics.Pulse();
+-        }
+-        private void OnApplicationPause(bool paused) { if (paused) PlayerPrefs.Save(); }
++            if (value)
++            {
++                Haptics.Pulse();
++            }
++        }
++
++        private void OnApplicationPause(bool paused)
++        {
++            if (paused)
++            {
++                PlayerPrefs.Save();
++            }
++        }
+     }
+ }
+--- Assets/_Project/Scripts/UI/TrayController.cs (task baseline)
++++ Assets/_Project/Scripts/UI/TrayController.cs
+@@ -6,18 +6,25 @@
+ {
+     public sealed class TrayController : MonoBehaviour
+     {
+-        [SerializeField] private UITheme theme;
+-        [SerializeField] private TrayManager tray;
+-        [SerializeField] private CanvasGroup[] slots;
+-        [SerializeField] private float slotFadeSeconds = .2f;
+-        [SerializeField] private bool anchorToSafeBottom = true;
++        [SerializeField]
++        private UITheme theme;
++        [SerializeField]
++        private TrayManager tray;
++        [SerializeField]
++        private CanvasGroup[] slots;
++        [SerializeField]
++        private float slotFadeSeconds = .2f;
++        [SerializeField]
++        private bool anchorToSafeBottom = true;
+ 
+         private void OnEnable() => tray.HandChanged += Refresh;
++
+         private void OnDisable()
+         {
+             tray.HandChanged -= Refresh;
+             StopAllCoroutines();
+         }
++
+         private void Start()
+         {
+             var rect = (RectTransform)transform;
+@@ -26,8 +33,10 @@
+                 rect.anchorMin = new Vector2(rect.anchorMin.x, 0);
+                 rect.offsetMin = new Vector2(rect.offsetMin.x, theme.bottomInset);
+             }
++
+             Refresh();
+         }
++
+         private void Refresh()
+         {
+             StopAllCoroutines();
+@@ -36,9 +45,12 @@
+                 bool filled = i < tray.Pieces.Count && tray.Pieces[i] != null;
+                 var group = slots[i];
+                 float from = group.alpha;
+-                StartCoroutine(UITween.Run(slotFadeSeconds,
+-                    t => group.alpha = Mathf.Lerp(from, filled ? 1 : 0, t)));
+-                if (!filled) continue;
++                StartCoroutine(UITween.Run(slotFadeSeconds, t => group.alpha = Mathf.Lerp(from, filled ? 1 : 0, t)));
++                if (!filled)
++                {
++                    continue;
++                }
++
+                 var piece = tray.Pieces[i];
+                 var view = piece.GetComponent<PieceView>();
+                 view.Configure(theme);
+--- Assets/_Project/Scripts/UI/UIManager.cs (task baseline)
++++ Assets/_Project/Scripts/UI/UIManager.cs
+@@ -6,25 +6,29 @@
+ namespace BlockBlast.UI
+ {
+     /// <summary>
+-    /// Điều khiển toàn bộ giao diện người dùng UI (Thanh điểm, Xu, Bảng Game Over)
+-    /// </summary>
+-    public class UIManager : MonoBehaviour
++        /// Điều khiển toàn bộ giao diện người dùng UI (Thanh điểm, Xu, Bảng Game Over)
++        /// </summary>
++            public class UIManager : MonoBehaviour
+     {
+         [Header("Top Bar UI Elements")]
+-        [SerializeField] private TextMeshProUGUI coinText;
+-        [SerializeField] private TextMeshProUGUI scoreText;
+-        [SerializeField] private TextMeshProUGUI highScoreText;
+-
++        [SerializeField]
++        private TextMeshProUGUI coinText;
++        [SerializeField]
++        private TextMeshProUGUI scoreText;
++        [SerializeField]
++        private TextMeshProUGUI highScoreText;
+         [Header("Game Over Modal")]
+-        [SerializeField] private GameObject gameOverPanel;
+-        [SerializeField] private TextMeshProUGUI finalScoreText;
++        [SerializeField]
++        private GameObject gameOverPanel;
++        [SerializeField]
++        private TextMeshProUGUI finalScoreText;
+ 
+         private void OnEnable()
+         {
+             GameEvents.OnScoreChanged += UpdateScore;
+             GameEvents.OnHighScoreChanged += UpdateHighScore;
+             GameEvents.OnCoinsChanged += UpdateCoins;
+-            GameEvents.OnGameOver += ShowGameOverModal;
++            GameEvents.OnGameOver += ShowGameOverModal;
+             RefreshFromModel();
+         }
+ 
+@@ -36,34 +40,52 @@
+             GameEvents.OnGameOver -= ShowGameOverModal;
+         }
+ 
+-        private void Start() => RefreshFromModel();
+-        private void RefreshFromModel()
+-        {
+-            var model = BlockBlast.Managers.GameManager.Instance;
+-            if (model == null) return;
+-            UpdateScore(model.CurrentScore);
+-            UpdateHighScore(model.HighScore);
+-            UpdateCoins(model.Coins);
+-        }
+-
++        private void Start() => RefreshFromModel();
++
++        private void RefreshFromModel()
++        {
++            var model = BlockBlast.Managers.GameManager.Instance;
++            if (model == null)
++            {
++                return;
++            }
++
++            UpdateScore(model.CurrentScore);
++            UpdateHighScore(model.HighScore);
++            UpdateCoins(model.Coins);
++        }
++
+         private void UpdateScore(int score)
+         {
+-            if (scoreText != null) scoreText.text = score.ToString();
++            if (scoreText != null)
++            {
++                scoreText.text = score.ToString();
++            }
+         }
+ 
+         private void UpdateHighScore(int highScore)
+         {
+-            if (highScoreText != null) highScoreText.text = highScore.ToString();
++            if (highScoreText != null)
++            {
++                highScoreText.text = highScore.ToString();
++            }
+         }
+ 
+         private void UpdateCoins(int coins)
+         {
+-            if (coinText != null) coinText.text = coins.ToString("N0");
++            if (coinText != null)
++            {
++                coinText.text = coins.ToString("N0");
++            }
+         }
+ 
+-        private void ShowGameOverModal()
+-        {
+-            if (FindFirstObjectByType<GameOverController>() != null) return;
++        private void ShowGameOverModal()
++        {
++            if (FindFirstObjectByType<GameOverController>() != null)
++            {
++                return;
++            }
++
+             if (gameOverPanel != null)
+             {
+                 gameOverPanel.SetActive(true);
+@@ -76,9 +98,15 @@
+ 
+         public void OnClickRestartButton()
+         {
+-            var flow = FindFirstObjectByType<GameOverController>();
+-            if (flow != null) flow.Replay();
+-            else SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
++            var flow = FindFirstObjectByType<GameOverController>();
++            if (flow != null)
++            {
++                flow.Replay();
++            }
++            else
++            {
++                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
++            }
+         }
+     }
+-}
++}

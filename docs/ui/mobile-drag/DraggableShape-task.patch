@@ -1,0 +1,299 @@
+--- a/Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs
++++ b/Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs
+@@ -10,7 +10,7 @@
+     /// <summary>UI shape and input adapter. GridBoard owns validation and placement.</summary>
+     [RequireComponent(typeof(RectTransform))]
+     [RequireComponent(typeof(CanvasGroup))]
+-    public class DraggableShape : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, ICancelHandler
++    public class DraggableShape : MonoBehaviour, IInitializePotentialDragHandler, IBeginDragHandler, IDragHandler, IEndDragHandler, ICancelHandler
+     {
+         [Header("Drag Settings")]
+         [SerializeField]
+@@ -71,6 +71,12 @@
+         private Vector3 originalScale;
+         private float currentTileSize;
+         private readonly List<RectTransform> visualTiles = new List<RectTransform>();
++        private bool pendingDrag;
++        private int dragPointerId;
++        private Vector2 dragPressPosition;
++        private Vector2 dragPointerPosition;
++        private Vector2 initialDragOffset;
++        private float dragLiftProgress;
+         private bool isDragging;
+         private bool returning;
+         private Coroutine motion;
+@@ -223,9 +229,15 @@
+             RememberTrayTransform();
+         }
+ 
++        public void OnInitializePotentialDrag(PointerEventData eventData)
++        {
++            // Let this piece apply its own pixel threshold without changing the EventSystem globally.
++            eventData.useDragThreshold = false;
++        }
++
+         public void OnBeginDrag(PointerEventData eventData)
+         {
+-            if (isDragging || returning)
++            if (eventData == null || pendingDrag || isDragging || returning)
+             {
+                 return;
+             }
+@@ -236,8 +248,27 @@
+                 return;
+             }
+ 
++            pendingDrag = true;
++            dragPointerId = eventData.pointerId;
++            dragPressPosition = eventData.pressPosition;
++            TryBeginDrag(eventData.position);
++        }
++
++        private void TryBeginDrag(Vector2 pointerPosition)
++        {
++            float threshold = Theme != null ? Mathf.Max(0, Theme.dragStartThreshold) :
++                EventSystem.current != null ? EventSystem.current.pixelDragThreshold : 10;
++            if ((pointerPosition - dragPressPosition).sqrMagnitude < threshold * threshold)
++            {
++                return;
++            }
++
++            pendingDrag = false;
+             GridBoard.Instance.ClearPreviewAndHighlights();
+             RememberTrayTransform();
++            initialDragOffset = RectTransformUtility.WorldToScreenPoint(GetUICamera(), transform.position) - pointerPosition;
++            dragPointerPosition = pointerPosition;
++            dragLiftProgress = 0;
+             isDragging = true;
+             GetComponent<BlockBlast.UI.PieceView>()?.SetDragging(true);
+             BlockBlast.Managers.AudioManager.Instance?.PlayDragSound();
+@@ -250,48 +281,72 @@
+             Vector3 liftTo = Vector3.one * GetBoardScaleFactor() * (Theme != null ? Theme.dragScale : 1.1f);
+             motion = StartCoroutine(BlockBlast.UI.UITween.RunRealtime(
+                 Theme != null ? Theme.dragLiftTime : .1f,
+-                t => transform.localScale = Vector3.Lerp(liftFrom, liftTo, BlockBlast.UI.UITween.Quad(t)),
++                t =>
++                {
++                    dragLiftProgress = BlockBlast.UI.UITween.Quad(t);
++                    transform.localScale = Vector3.Lerp(liftFrom, liftTo, dragLiftProgress);
++                },
+                 () =>
+                 {
++                    dragLiftProgress = 1;
+                     transform.localScale = liftTo;
+                     motion = null;
+                 }));
++            UpdateDrag(pointerPosition);
++        }
++
++        public void OnDrag(PointerEventData eventData)
++        {
++            if (eventData == null || (!pendingDrag && !isDragging) || eventData.pointerId != dragPointerId)
++            {
++                return;
++            }
++
++            if (!CanDrag())
++            {
++                CancelDrag();
++                return;
++            }
++
++            if (pendingDrag)
++            {
++                TryBeginDrag(eventData.position);
++            }
++
++            if (isDragging)
++            {
++                UpdateDrag(eventData.position);
++            }
++        }
++
++        public void OnEndDrag(PointerEventData eventData)
++        {
++            if (eventData == null || (!pendingDrag && !isDragging) || eventData.pointerId != dragPointerId)
++            {
++                return;
++            }
++
++            pendingDrag = false;
++            if (!CanDrag())
++            {
++                CancelDrag();
++                return;
++            }
++
++            if (!isDragging)
++            {
++                return;
++            }
++
++            // Consume the release sample using the same visible-position path as preview.
++            // With follow smoothing, commit where the block is actually drawn, never its unseen target.
+             UpdateDrag(eventData.position);
+-        }
+-
+-        public void OnDrag(PointerEventData eventData)
+-        {
+-            if (!CanDrag())
+-            {
+-                CancelDrag();
+-                return;
+-            }
+-
+-            if (isDragging)
+-            {
+-                UpdateDrag(eventData.position);
+-            }
+-        }
+-
+-        public void OnEndDrag(PointerEventData eventData)
+-        {
+-            if (!CanDrag())
+-            {
+-                CancelDrag();
+-                return;
+-            }
+-
+-            if (!isDragging)
+-            {
+-                return;
+-            }
+-
++            Vector3 anchor = GetDisplayedShapeAnchorWorldPosition();
+             isDragging = false;
+             StopMotion();
+             GetComponent<BlockBlast.UI.PieceView>()?.SetDragging(false);
+-            Vector2 screenPosition = eventData.position + Vector2.up * dragOffsetYScreen;
+             bool placed = GridBoard.Instance != null &&
+-                GridBoard.Instance.TryPlaceShape(ShapeData, GetShapeAnchorWorldPosition(screenPosition), BlockSprite, BlockTint);
++                GridBoard.Instance.TryPlaceShape(ShapeData, anchor, BlockSprite, BlockTint);
+             if (placed)
+             {
+                 // Board already owns the committed visuals and its bounce. Do not draw a second piece.
+@@ -319,12 +374,27 @@
+                 restoreOnEnable = false;
+             }
+ 
+-            RefreshTrayLayout();
++            if (isDragging)
++            {
++                if (!CanDrag())
++                {
++                    CancelDrag();
++                    return;
++                }
++
++                float speed = Theme != null ? Mathf.Max(0, Theme.dragFollowSpeed) : 0;
++                MoveDraggedBlock(speed > 0 ? 1f - Mathf.Exp(-speed * Time.unscaledDeltaTime) : 1f);
++            }
++            else
++            {
++                RefreshTrayLayout();
++            }
+         }
+ 
+         private void OnDisable()
+         {
+             BlockBlast.Core.GameEvents.OnGameOver -= CancelDrag;
++            pendingDrag = false;
+             StopMotion();
+             bool needsRestore = isDragging || returning;
+             if (isDragging)
+@@ -355,10 +425,19 @@
+             }
+         }
+ 
++        private void OnApplicationPause(bool paused)
++        {
++            if (paused)
++            {
++                CancelDrag();
++            }
++        }
++
+         public void OnCancel(BaseEventData eventData) => CancelDrag();
+ 
+         private void CancelDrag()
+         {
++            pendingDrag = false;
+             if (!isDragging && !returning)
+             {
+                 return;
+@@ -376,7 +455,7 @@
+         public void Discard()
+         {
+             StopMotion();
+-            isDragging = returning = false;
++            pendingDrag = isDragging = returning = false;
+             if (canvasGroup != null)
+             {
+                 canvasGroup.blocksRaycasts = false;
+@@ -393,13 +472,64 @@
+ 
+         private void UpdateDrag(Vector2 pointerPosition)
+         {
+-            Vector2 screenPosition = pointerPosition + Vector2.up * dragOffsetYScreen;
++            dragPointerPosition = pointerPosition;
++            if (Theme == null || Theme.dragFollowSpeed <= 0)
++            {
++                MoveDraggedBlock(1f);
++            }
++            else
++            {
++                RefreshDragPreview();
++            }
++        }
++
++        private void MoveDraggedBlock(float follow)
++        {
++            Vector2 offset = Vector2.Lerp(initialDragOffset, GetDragScreenOffset(), dragLiftProgress);
++            Vector2 current = RectTransformUtility.WorldToScreenPoint(GetUICamera(), transform.position);
++            Vector2 screenPosition = Vector2.Lerp(current, dragPointerPosition + offset, follow);
++            if (dragLiftProgress >= 1f)
++            {
++                // Upward pointer movement must not overtake a smoothed block and hide it.
++                screenPosition.y = Mathf.Max(screenPosition.y, dragPointerPosition.y + offset.y);
++            }
++
+             if (RectTransformUtility.ScreenPointToWorldPointInRectangle(parentCanvas.transform as RectTransform, screenPosition, GetUICamera(), out Vector3 worldPosition))
+             {
+                 transform.position = worldPosition;
+             }
+ 
+-            var anchor = GetShapeAnchorWorldPosition(screenPosition);
++            RefreshDragPreview();
++        }
++
++        private Vector2 GetDragScreenOffset()
++        {
++            float clearance = Mathf.Max(0, Theme != null ? Theme.dragOffset : dragOffsetYScreen);
++            float unit = currentTileSize * GetBoardScaleFactor() * (Theme != null ? Theme.dragScale : 1.1f);
++            float halfWidth = (ShapeData.columns - 1 + tileFillRatio) * unit * .5f;
++            float halfHeight = (ShapeData.rows - 1 + tileFillRatio) * unit * .5f;
++            Camera camera = GetUICamera();
++            float centerY = RectTransformUtility.WorldToScreenPoint(camera, transform.position).y;
++            float bottomY = centerY;
++            for (int x = -1; x <= 1; x += 2)
++            {
++                for (int y = -1; y <= 1; y += 2)
++                {
++                    var local = transform.localRotation * new Vector3(x * halfWidth, y * halfHeight, 0);
++                    Vector3 world = transform.position + parentCanvas.transform.TransformVector(local);
++                    bottomY = Mathf.Min(bottomY, RectTransformUtility.WorldToScreenPoint(camera, world).y);
++                }
++            }
++
++            return Vector2.up * (clearance + centerY - bottomY);
++        }
++
++        private Vector3 GetDisplayedShapeAnchorWorldPosition() => GetShapeAnchorWorldPosition(
++            RectTransformUtility.WorldToScreenPoint(GetUICamera(), transform.position));
++
++        private void RefreshDragPreview()
++        {
++            var anchor = GetDisplayedShapeAnchorWorldPosition();
+             GridBoard.Instance.UpdateDragPreview(ShapeData, anchor, BlockSprite);
+             var view = GetComponent<BlockBlast.UI.PieceView>();
+             if (view != null)

@@ -12,13 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41eda43666e18f543bee07e258780d16, type: 3}
   m_Name: ReferenceEnvironment
   m_EditorClassIdentifier: Assembly-CSharp::BlockBlast.Environment.IslandEnvironmentSettings
-  cloudSprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
   leafSprite: {fileID: -2516684815595071745, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
   waterMaterial: {fileID: 2100000, guid: 6c68e6cffdf44e24481943e7742a4372, type: 2}
-  cloudSpeed: 0.006
-  cloudMovementRange: {x: 0.38, y: 0.012}
-  cloudOpacity: 0.14
-  cloudWidth: 0.38
   waterAnimationSpeed: 1
   waterStrength: 0.18
   waterAreas:

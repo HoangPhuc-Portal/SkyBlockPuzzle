@@ -1,0 +1,138 @@
+{
+  "job_id": "ae416b3aa87849f6a488d78efd26f2ed",
+  "status": "succeeded",
+  "mode": "EditMode",
+  "started_unix_ms": 1795176058071,
+  "finished_unix_ms": 1795176063615,
+  "last_update_unix_ms": 1795176063615,
+  "progress": {
+    "completed": 11,
+    "total": 11,
+    "current_test_full_name": null,
+    "current_test_started_unix_ms": null,
+    "last_finished_test_full_name": "GameplayUITests.MissingFillSpriteDoesNotBreakGhostOrPlacement",
+    "last_finished_unix_ms": 1795176063394,
+    "stuck_suspected": false,
+    "editor_is_focused": false,
+    "run_in_background": false,
+    "focus_nudge_attempts": null,
+    "focus_nudge_limit": null,
+    "focus_nudge_status": null,
+    "blocked_reason": null,
+    "failures_so_far": [],
+    "failures_capped": false
+  },
+  "error": null,
+  "result": {
+    "mode": "EditMode",
+    "summary": {
+      "total": 11,
+      "passed": 11,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 0.9245782,
+      "resultState": "Passed"
+    },
+    "results": [
+      {
+        "name": "PlacementPreviewClearAndScoreRemainSynchronized",
+        "fullName": "BlockBlastRegressionTests.PlacementPreviewClearAndScoreRemainSynchronized",
+        "state": "Passed",
+        "durationSeconds": 0.0692881,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS (8 groups):\nvalid placement and persistent opaque sprite\ninvalid occupied/out-of-bounds/empty placements remain atomic\nrow preview, cached target and cleanup on target change\ninvalid and outside target cleanup\ncolumn preview and explicit cancellation cleanup\ncross-line union, unique cells and synchronized clear (scoring covered by ScoringChecks)\nmultiple-row preview and board disable cleanup\nasymmetric edge orientation and consecutive placements\r\n"
+      },
+      {
+        "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"SpriteSelection\")",
+        "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"SpriteSelection\")",
+        "state": "Passed",
+        "durationSeconds": 0.0070981,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: six configured sprites; null skipping; deterministic index selection; empty/null fallback\r\n"
+      },
+      {
+        "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"EffectPool\")",
+        "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"EffectPool\")",
+        "state": "Passed",
+        "durationSeconds": 0.0179928,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: prewarm, bounded expansion, cap, reuse, double return, snapshot position/sprite, inflate/burst completion, cleanup\r\n"
+      },
+      {
+        "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"ClearSnapshots\")",
+        "fullName": "BubblePopTests.RandomSpritesAndBubblePopRemainIndependentOfGameplay(\"ClearSnapshots\")",
+        "state": "Passed",
+        "durationSeconds": 0.0150547,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: unique cross snapshots, score-before-VFX, occupancy cleared before event, immediate re-placement, immutable old sprite\r\n"
+      },
+      {
+        "name": "RecordCheckRestoresExistingHighScore(0)",
+        "fullName": "GameOverTests.RecordCheckRestoresExistingHighScore(0)",
+        "state": "Passed",
+        "durationSeconds": 0.0166191,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+      },
+      {
+        "name": "RecordCheckRestoresExistingHighScore(474)",
+        "fullName": "GameOverTests.RecordCheckRestoresExistingHighScore(474)",
+        "state": "Passed",
+        "durationSeconds": 0.0008552,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+      },
+      {
+        "name": "RecordCheckRestoresExistingHighScore(1000)",
+        "fullName": "GameOverTests.RecordCheckRestoresExistingHighScore(1000)",
+        "state": "Passed",
+        "durationSeconds": 0.0007927,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+      },
+      {
+        "name": "RecordCheckRestoresMissingHighScoreKey",
+        "fullName": "GameOverTests.RecordCheckRestoresMissingHighScoreKey",
+        "state": "Passed",
+        "durationSeconds": 0.0017075,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+      },
+      {
+        "name": "RecordIsStrictAndResetPreservesHighScore",
+        "fullName": "GameOverTests.RecordIsStrictAndResetPreservesHighScore",
+        "state": "Passed",
+        "durationSeconds": 0.0005158,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: strict record, persistence, one event, score lock, reset baseline\r\n"
+      },
+      {
+        "name": "BoardModelFindsClearPriorityWithoutMutatingState",
+        "fullName": "GameplayUITests.BoardModelFindsClearPriorityWithoutMutatingState",
+        "state": "Passed",
+        "durationSeconds": 0.0017673,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: model valid/invalid, row/column/cross completion scoring, simulation immutability\r\n"
+      },
+      {
+        "name": "MissingFillSpriteDoesNotBreakGhostOrPlacement",
+        "fullName": "GameplayUITests.MissingFillSpriteDoesNotBreakGhostOrPlacement",
+        "state": "Passed",
+        "durationSeconds": 0.0545692,
+        "message": null,
+        "stackTrace": null,
+        "output": "PASS: null fill sprite, supplied/theme/no sprite fallback, valid/invalid preview, sizing, reuse, placement and reset\r\n"
+      }
+    ]
+  }
+}

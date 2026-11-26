@@ -1,0 +1,26 @@
+{
+  "baselineFiles": 1337,
+  "changed": [
+    "Assets/_Project/Prefabs/Shapes/GridCell.prefab",
+    "Assets/_Project/Prefabs/UI/BlockTileUI.prefab",
+    "Assets/_Project/Prefabs/UI/DraggableShape.prefab"
+  ],
+  "deleted": [],
+  "protectedFiles": 308,
+  "protectedChanges": [],
+  "metaChanges": [],
+  "prefabFileIDs": [
+    {
+      "path": "Assets/_Project/Prefabs/Shapes/GridCell.prefab",
+      "sameObjectFileIds": true
+    },
+    {
+      "path": "Assets/_Project/Prefabs/UI/BlockTileUI.prefab",
+      "sameObjectFileIds": true
+    },
+    {
+      "path": "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+      "sameObjectFileIds": true
+    }
+  ]
+}

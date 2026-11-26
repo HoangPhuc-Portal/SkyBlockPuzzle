@@ -1,0 +1,197 @@
+--- Assets/_Project/Editor/PrefabContractValidator.cs (before group)
++++ Assets/_Project/Editor/PrefabContractValidator.cs
+@@ -37,6 +37,14 @@
+         }
+     }
+ 
++    private static void RequiredFields(Component owner, string node, List<string> issues, string[] fields)
++    {
++        foreach (var field in fields)
++        {
++            Required(owner, field, node, issues);
++        }
++    }
++
+     public static string[] Inspect(GameObject root)
+     {
+         var issues = new List<string>();
+@@ -56,52 +64,18 @@
+ 
+             foreach (var component in components.Where(c => c != null))
+             {
+-                var so = new SerializedObject(component);
+-                var it = so.GetIterator();
+-                while (it.Next(true))
+-                {
+-                    if (it.propertyType == SerializedPropertyType.ObjectReference && it.objectReferenceValue == null &&
+-                        it.objectReferenceInstanceIDValue != 0)
+-                    {
+-                        issues.Add(node + ": broken reference " + component.GetType().Name + "." + it.propertyPath);
+-                    }
+-
+-                    if (it.propertyType == SerializedPropertyType.String && it.propertyPath.EndsWith(".m_MethodName", StringComparison.Ordinal) &&
+-                        !string.IsNullOrEmpty(it.stringValue))
+-                    {
+-                        string call = it.propertyPath.Substring(0, it.propertyPath.Length - ".m_MethodName".Length);
+-                        var target = so.FindProperty(call + ".m_Target")?.objectReferenceValue;
+-                        if (target == null)
+-                        {
+-                            issues.Add(node + ": UnityEvent target missing at " + call);
+-                        }
+-                        else if (!target.GetType()
+-                            .GetMethods(
+-                                System.Reflection.BindingFlags.Public |
+-                                System.Reflection.BindingFlags.NonPublic |
+-                                System.Reflection.BindingFlags.Instance)
+-                            .Any(m => m.Name == it.stringValue))
+-                        {
+-                            issues.Add(node + ": UnityEvent method not found " + it.stringValue);
+-                        }
+-                    }
+-                }
++                InspectSerializedProperties(component, node, issues);
+ 
+                 var cell = component as GridCell;
+                 if (cell != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(cell, node, issues, new[]
+                     {
+                         "cellBackgroundRenderer",
+                         "fillVisual",
+                         "fillRenderer",
+                         "highlightGlowVisual"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(cell, field, node, issues);
+-                    }
++                    });
+ 
+                     var fill = Reference(cell, "fillVisual") as GameObject;
+                     var renderer = Reference(cell, "fillRenderer") as Renderer;
+@@ -136,7 +110,7 @@
+                 var audio = component as BlockBlast.Managers.AudioManager;
+                 if (audio != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(audio, node, issues, new[]
+                     {
+                         "sfxSource",
+                         "bgmSource",
+@@ -145,30 +119,20 @@
+                         "gameOverClip",
+                         "buttonClip",
+                         "dragClip"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(audio, field, node, issues);
+-                    }
++                    });
+                 }
+ 
+                 var rewards = component as BlockBlast.UI.RewardedGameplay;
+                 if (rewards != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(rewards, node, issues, new[]
+                     {
+                         "provider",
+                         "continueButton",
+                         "gameOver",
+                         "settings",
+                         "reviveStatus"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(rewards, field, node, issues);
+-                    }
++                    });
+                 }
+ 
+                 var board = component as GridBoard;
+@@ -218,7 +182,7 @@
+                 var settings = component as BlockBlast.UI.SettingsPanel;
+                 if (settings != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(settings, node, issues, new[]
+                     {
+                         "popup",
+                         "music",
+@@ -226,34 +190,58 @@
+                         "haptic",
+                         "open",
+                         "close"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(settings, field, node, issues);
+-                    }
++                    });
+                 }
+ 
+                 var loader = component as BlockBlast.UI.PlaySceneLoader;
+                 if (loader != null)
+                 {
+-                    foreach (var field in new[]
++                    RequiredFields(loader, node, issues, new[]
+                     {
+                         "playButton",
+                         "loadingPanel",
+                         "progressBar",
+                         "percentage"
+-                    }
+-
+-                    )
+-                    {
+-                        Required(loader, field, node, issues);
+-                    }
++                    });
+                 }
+             }
+         }
+ 
+         return issues.ToArray();
++    }
++
++    private static void InspectSerializedProperties(Component component, string node, List<string> issues)
++    {
++        var so = new SerializedObject(component);
++        var it = so.GetIterator();
++        while (it.Next(true))
++        {
++            if (it.propertyType == SerializedPropertyType.ObjectReference && it.objectReferenceValue == null &&
++                it.objectReferenceInstanceIDValue != 0)
++            {
++                issues.Add(node + ": broken reference " + component.GetType().Name + "." + it.propertyPath);
++            }
++
++            if (it.propertyType == SerializedPropertyType.String && it.propertyPath.EndsWith(".m_MethodName", StringComparison.Ordinal) &&
++                !string.IsNullOrEmpty(it.stringValue))
++            {
++                string call = it.propertyPath.Substring(0, it.propertyPath.Length - ".m_MethodName".Length);
++                var target = so.FindProperty(call + ".m_Target")?.objectReferenceValue;
++                if (target == null)
++                {
++                    issues.Add(node + ": UnityEvent target missing at " + call);
++                }
++                else if (!target.GetType()
++                    .GetMethods(
++                        System.Reflection.BindingFlags.Public |
++                        System.Reflection.BindingFlags.NonPublic |
++                        System.Reflection.BindingFlags.Instance)
++                    .Any(m => m.Name == it.stringValue))
++                {
++                    issues.Add(node + ": UnityEvent method not found " + it.stringValue);
++                }
++            }
++        }
+     }
+ 
+     [MenuItem("Block Blast/Prefabs/Validate open scene contracts")]

@@ -1,0 +1,27 @@
+{
+  "group": "04-Audio-Animation-Environment-1",
+  "compilation": {
+    "is_compiling": false,
+    "is_domain_reload_pending": false,
+    "last_compile_started_unix_ms": 1795162366785,
+    "last_compile_finished_unix_ms": 1795162368731,
+    "last_domain_reload_before_unix_ms": null,
+    "last_domain_reload_after_unix_ms": 1795162379755
+  },
+  "console": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"message\":\"Retrieved 1 log entries.\",\"data\":[\"Error reason is 'NoSubscription' and no additional error information was provided (https://generators.ai.unity.com).\"]}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "message": "Retrieved 1 log entries.",
+      "data": [
+        "Error reason is 'NoSubscription' and no additional error information was provided (https://generators.ai.unity.com)."
+      ]
+    },
+    "isError": false
+  }
+}

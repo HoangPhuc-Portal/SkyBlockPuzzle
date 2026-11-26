@@ -1,0 +1,15 @@
+{
+  "scene": "Assets/Scenes/GamePlay.unity",
+  "dirty": false,
+  "playing": false,
+  "compiling": false,
+  "background": false,
+  "viewIndex": 18,
+  "best": 474,
+  "referenceIssues": [],
+  "themePath": "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset",
+  "dragOffset": 100.0,
+  "dragFollowSpeed": 0.0,
+  "dragStartThreshold": 12.0,
+  "dragLiftTime": 0.1
+}

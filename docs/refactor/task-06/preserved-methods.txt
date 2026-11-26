@@ -1,0 +1,3 @@
+PASS: all GameManager methods except ScorePlacement are byte-equivalent after newline normalization.
+PASS: GridBoard lifecycle, coordinates, preview/highlight, reset, placement and reflow unchanged.
+PASS: actual clear union/snapshots/visual mutations/score/events suffix unchanged.

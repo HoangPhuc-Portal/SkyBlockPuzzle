@@ -1,0 +1,57 @@
+--- before/Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat
++++ after/Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat
+@@ -28,7 +28,12 @@
+         m_Scale: {x: 1, y: 1}
+         m_Offset: {x: 0, y: 0}
+     m_Ints: []
+-    m_Floats: []
+-    m_Colors: []
++    m_Floats:
++    - _MistBlendEnd: 0.02
++    - _SkyBlendStart: 0.955
++    m_Colors:
++    - _MistPatch: {r: 0, g: 0, b: 0.3, a: 0.05}
++    - _SkySampleUVs: {r: 0.5, g: 0.995, b: 0.5, a: 0.955}
++    - _SkyTint: {r: 1, g: 1, b: 1, a: 1}
+   m_BuildTextureStacks: []
+   m_AllowLocking: 1
+--- before/Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader
++++ after/Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader
+@@ -6,7 +6,7 @@
+         _SkyBlendStart("Top sky feather start", Range(.90,.99)) = .955
+         _MistBlendEnd("Bottom mist feather end", Range(.005,.04)) = .02
+         _SkySampleUVs("Clean sky samples (top XY, lower ZW)", Vector) = (.5,.995,.5,.955)
+-        _MistSampleUVs("Cloud color samples (XY, ZW)", Vector) = (.2,.015,.8,.015)
++        _MistPatch("Bottom cloud patch (XY origin, ZW size)", Vector) = (0,0,.30,.05)
+         _SkyTint("Sky and mist tint", Color) = (1,1,1,1)
+     }
+     SubShader
+@@ -23,7 +23,7 @@
+             sampler2D _MainTex;
+             float4 _ArtworkRect;
+             float _SkyBlendStart, _MistBlendEnd;
+-            float4 _SkySampleUVs, _MistSampleUVs;
++            float4 _SkySampleUVs, _MistPatch;
+             half4 _SkyTint;
+             struct Input { float4 vertex:POSITION; };
+             struct Output { float4 position:SV_POSITION; float4 screen:TEXCOORD0; };
+@@ -51,11 +51,15 @@
+ 
+                 if (uv.y <= _MistBlendEnd)
+                 {
+-                    half3 mist=(tex2D(_MainTex,_MistSampleUVs.xy).rgb+tex2D(_MainTex,_MistSampleUVs.zw).rgb)*.5;
+-                    float screenBottom=-_ArtworkRect.y/_ArtworkRect.w;
+-                    float profile=saturate(-uv.y/max(-screenBottom,.001));
++                    // Reuse a cloud-only patch of the artwork at a uniform UV scale.
++                    // Keep its shape and detail instead of averaging it into a flat band.
++                    float patchHeight=max(_MistPatch.w,.001);
++                    float depth=(_MistBlendEnd-uv.y)*_MistPatch.z/patchHeight;
++                    float sourceY=abs(frac(depth*.5)*2-1);
++                    float2 cloudUV=_MistPatch.xy+float2(saturate(uv.x)*_MistPatch.z,sourceY*patchHeight);
++                    half3 mist=tex2D(_MainTex,cloudUV).rgb;
+                     half alpha=1-smoothstep(0,_MistBlendEnd,uv.y);
+-                    return half4(lerp(mist,half3(1,1,1),profile*.25)*_SkyTint.rgb,alpha*_SkyTint.a);
++                    return half4(mist*_SkyTint.rgb,alpha*_SkyTint.a);
+                 }
+ 
+                 // Preserve the previous side fill on wider layouts. Inside the authored

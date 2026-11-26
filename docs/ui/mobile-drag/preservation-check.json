@@ -1,0 +1,17 @@
+{
+  "baselineFiles": 1544,
+  "changed": [
+    "Assets/_Project/Editor/BlockInteractionChecks.cs",
+    "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+    "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+    "Assets/_Project/Scripts/UI/UITheme.cs",
+    "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs"
+  ],
+  "added": [
+    "Assets/_Project/Editor/MobileDragPlayChecks.cs",
+    "Assets/_Project/Editor/MobileDragPlayChecks.cs.meta"
+  ],
+  "missing": [],
+  "scenePrefabArtConfigsPackagesUnchanged": true,
+  "priorQAOutputsUnchanged": true
+}

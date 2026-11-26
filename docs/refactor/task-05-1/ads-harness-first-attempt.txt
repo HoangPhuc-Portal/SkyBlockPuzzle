@@ -1,0 +1,2 @@
+FAIL: System.Exception: Closed-then-reward callback did not revive
+  at LevelPlayMigrationChecks.Tick () [0x0010b] in C:\unity\BlockBlast\Assets\_Project\Editor\LevelPlayMigrationChecks.cs:85 

@@ -1,0 +1,22 @@
+{
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:Awake": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:Start": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:OnEnable": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:OnDisable": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:UpdateRecord": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:HandleGameOver": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:ConfirmGameOver": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:PrepareRevive": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:ResetRound": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:UnlockNewRound": true,
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs:OnDestroy": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:Awake": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:GenerateBoard": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:ResetBoard": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:UpdateDragPreview": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:SimulateAndHighlightLines": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:ClearPreviewAndHighlights": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:TryPlaceShape": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:GetGridCoordinatesFromWorld": true,
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs:Reflow": true
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "scene": "Assets/_Project/Environment/Backups/MainMenu_BeforeTask01.unity",
+    "node": "Canvas/Play_btn",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "BlockBlast.UI.PlaySceneLoader, Assembly-CSharp",
+      "m_MethodName": "Play",
+      "m_Mode": 0,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  },
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "node": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/Play_btn",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "BlockBlast.UI.PlaySceneLoader, Assembly-CSharp",
+      "m_MethodName": "Play",
+      "m_Mode": 0,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  },
+  {
+    "scene": "Assets/Scenes/TestQC.unity",
+    "node": "Canvas/ads panel /LoadBanner",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "AdsManager, Assembly-CSharp",
+      "m_MethodName": "LoadBanner",
+      "m_Mode": 1,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  },
+  {
+    "scene": "Assets/Scenes/TestQC.unity",
+    "node": "Canvas/ads panel /ShowBanner",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "AdsManager, Assembly-CSharp",
+      "m_MethodName": "ShowBanner",
+      "m_Mode": 1,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  },
+  {
+    "scene": "Assets/Scenes/TestQC.unity",
+    "node": "Canvas/ads panel /LoadInstrectitial",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "AdsManager, Assembly-CSharp",
+      "m_MethodName": "LoadInterstitial",
+      "m_Mode": 1,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  },
+  {
+    "scene": "Assets/Scenes/TestQC.unity",
+    "node": "Canvas/ads panel /ShowInstrectitial",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "AdsManager, Assembly-CSharp",
+      "m_MethodName": "ShowInterstitial",
+      "m_Mode": 1,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  },
+  {
+    "scene": "Assets/Scenes/TestQC.unity",
+    "node": "Canvas/ads panel /Loadrewarded",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "AdsManager, Assembly-CSharp",
+      "m_MethodName": "LoadRewarded",
+      "m_Mode": 1,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  },
+  {
+    "scene": "Assets/Scenes/TestQC.unity",
+    "node": "Canvas/ads panel /Showrewarded",
+    "component": "UnityEngine.UI.Button",
+    "event": ".MonoBehaviour.m_OnClick",
+    "call": {
+      "m_Target": {
+        "instanceID": 0
+      },
+      "m_TargetAssemblyTypeName": "",
+      "m_MethodName": "",
+      "m_Mode": 1,
+      "m_Arguments": {
+        "m_ObjectArgument": {
+          "instanceID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": false
+      },
+      "m_CallState": 2
+    }
+  }
+]

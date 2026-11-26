@@ -1,0 +1,47 @@
+--- 
++++ 
+@@ -27,7 +27,7 @@
+ 
+         public void Play()
+         {
+-            if (loading || (playButton != null && !playButton.interactable)) return;
++            if (!isActiveAndEnabled || loading || (playButton != null && !playButton.interactable)) return;
+             if (!Application.CanStreamedLevelBeLoaded(destination))
+             {
+                 Debug.LogError("Scene is missing or disabled in Build Settings: " + destination, this);
+@@ -50,11 +50,7 @@
+             catch (Exception error) { Debug.LogException(error, this); }
+             if (operation == null)
+             {
+-                AdsManager.Instance?.ResumeMainMenu();
+-                loading = false;
+-                if (playButton != null) playButton.interactable = true;
+-                if (loadingPanel != null) loadingPanel.SetActive(false);
+-                if (menuPresentation != null) menuPresentation.Restore();
++                RestoreMenu();
+                 yield break;
+             }
+             operation.allowSceneActivation = false;
+@@ -81,6 +77,22 @@
+         {
+             if (operation != null && !operation.isDone) operation.allowSceneActivation = true;
+         }
++        void RestoreMenu()
++        {
++            loading = false;
++            if (playButton != null) playButton.interactable = true;
++            if (loadingPanel != null) loadingPanel.SetActive(false);
++            if (menuPresentation != null) menuPresentation.Restore();
++            AdsManager.Instance?.ResumeMainMenu();
++        }
++        void OnDisable()
++        {
++            if (!loading) return;
++            StopAllCoroutines();
++            // Native scene loads cannot be cancelled. Never strand one at the 90% activation gate.
++            if (operation != null && !operation.isDone) operation.allowSceneActivation = true;
++            else if (operation == null) RestoreMenu();
++        }
+     }
+ }
+ 

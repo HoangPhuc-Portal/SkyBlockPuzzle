@@ -1,0 +1,2 @@
+High score not persisted
+Core GameManager and GameOverTests not yet formatted. Existing stored record=474

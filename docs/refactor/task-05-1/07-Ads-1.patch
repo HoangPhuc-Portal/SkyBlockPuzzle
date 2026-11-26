@@ -1,0 +1,1251 @@
+--- Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs (task baseline)
++++ Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs
+@@ -4,23 +4,35 @@
+ public sealed class AdMobRewardedProvider : RewardedProvider
+ {
+     private RewardedRequest ownedRequest;
++
+     public override bool IsReady => AdsManager.Instance != null && AdsManager.Instance.IsRewardedReady;
++
+     public override bool HasNetwork => AdsManager.NetworkAvailable;
+-    public override string UnavailableMessage => AdsManager.Instance != null
+-        ? AdsManager.Instance.RewardedStatus : "Đang khởi tạo quảng cáo. Vui lòng thử lại sau.";
++
++    public override string UnavailableMessage => AdsManager.Instance != null ? AdsManager.Instance.RewardedStatus : "Đang khởi tạo quảng cáo. Vui lòng thử lại sau.";
++
+     public override void Prepare() => AdsManager.Instance?.PrepareRewarded();
++
+     private void Awake() => AdsManager.EnsureInstance();
+-    public override void Show(Action<RewardResult> completed)
+-        => Show(completed, null);
++
++    public override void Show(Action<RewardResult> completed) => Show(completed, null);
++
+     public override void Show(Action<RewardResult> completed, Action displayClosed)
+     {
+-        if (AdsManager.Instance == null) { completed(RewardResult.Unavailable); return; }
++        if (AdsManager.Instance == null)
++        {
++            completed(RewardResult.Unavailable);
++            return;
++        }
++
+         ownedRequest = AdsManager.Instance.ShowRewarded(completed, displayClosed);
+     }
++
+     public override void Cancel()
+     {
+         ownedRequest?.CancelRecipient();
+         ownedRequest = null;
+     }
++
+     private void OnDisable() => Cancel();
+ }
+--- Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs (task baseline)
++++ Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs
+@@ -4,15 +4,21 @@
+ // Keep the privacy entry accessible wherever UMP requires it, without moving existing controls.
+ public sealed class AdPrivacyButton : MonoBehaviour
+ {
+-    [SerializeField] private Button button;
+-    [SerializeField] private CanvasGroup visibility;
++    [SerializeField]
++    private Button button;
++    [SerializeField]
++    private CanvasGroup visibility;
++
+     private void OnEnable() => button.onClick.AddListener(Open);
++
+     private void OnDisable() => button.onClick.RemoveListener(Open);
++
+     private void Update()
+     {
+         bool visible = AdsManager.Instance != null && AdsManager.Instance.PrivacyOptionsRequired;
+         visibility.alpha = visible ? 1 : 0;
+         visibility.blocksRaycasts = visibility.interactable = visible;
+     }
++
+     private void Open() => AdsManager.Instance?.ShowPrivacyOptions();
+ }
+--- Assets/_Project/Scripts/AdManager/AdsConfiguration.cs (task baseline)
++++ Assets/_Project/Scripts/AdManager/AdsConfiguration.cs
+@@ -15,7 +15,6 @@
+     public string levelPlayRewardedPlacement = "";
+     [Tooltip("Integration gate only. Does not represent user consent or replace a CMP.")]
+     public bool levelPlayPrivacyIntegrationReady;
+-
+     public string mainMenuScene = "MainMenu";
+     [Tooltip("Keep enabled until production IDs and audience/privacy setup are confirmed.")]
+     public bool useTestAds = true;
+@@ -24,16 +23,24 @@
+     public string androidRewarded = "ca-app-pub-8282327217241136/4050396302";
+     public string iosBanner = "";
+     public string iosRewarded = "";
++
+     public bool TestMode => Application.isEditor || Debug.isDebugBuild || useTestAds || !productionApproved;
++
+     public string BannerId => GetId(false);
++
+     public string RewardedId => GetId(true);
++
+     private string GetId(bool rewarded)
+     {
+ #if UNITY_IOS && !UNITY_EDITOR
+         if (TestMode) return rewarded ? "ca-app-pub-3940256099942544/1712485313" : "ca-app-pub-3940256099942544/2435281174";
+         return rewarded ? iosRewarded : iosBanner;
+ #else
+-        if (TestMode) return rewarded ? "ca-app-pub-3940256099942544/5224354917" : "ca-app-pub-3940256099942544/9214589741";
++        if (TestMode)
++        {
++            return rewarded ? "ca-app-pub-3940256099942544/5224354917" : "ca-app-pub-3940256099942544/9214589741";
++        }
++
+         return rewarded ? androidRewarded : androidBanner;
+ #endif
+     }
+--- Assets/_Project/Scripts/AdManager/AdsManager.cs (task baseline)
++++ Assets/_Project/Scripts/AdManager/AdsManager.cs
+@@ -9,11 +9,18 @@
+ // The existing manager remains the only owner of SDK initialization and native ads.
+ public class AdsManager : MonoBehaviour
+ {
+-    public static AdsManager Instance { get; private set; }
+-    [SerializeField] private AdsConfiguration configuration;
++    public static AdsManager Instance
++    {
++        get; private set;
++    }
++
++    [SerializeField]
++    private AdsConfiguration configuration;
+     // Retained only to preserve serialized values in the old TestQC scene; never used for requests.
+-    [SerializeField, HideInInspector] private string bannerAdUnitId, rewardedAdUnitId, interstitialAdUnitId;
+-    [SerializeField, HideInInspector] private bool loadBannerOnStart, bannerAtTop;
++    [SerializeField, HideInInspector]
++    private string bannerAdUnitId, rewardedAdUnitId, interstitialAdUnitId;
++    [SerializeField, HideInInspector]
++    private bool loadBannerOnStart, bannerAtTop;
+     private readonly ConcurrentQueue<Action> mainThread = new ConcurrentQueue<Action>();
+     private LevelPlayBannerAd bannerView;
+     private LevelPlayRewardedAd rewardedAd;
+@@ -31,123 +38,289 @@
+     private bool networkWasAvailable;
+     private float consentDeadline, initializationDeadline, initializationRetryAt, displayDeadline;
+     private int initializationGeneration;
++
+ #if UNITY_EDITOR
+     // Used only by deterministic Editor regression checks; never included in a player build.
+     internal static bool? NetworkOverrideForTests;
++
+ #endif
+     public static bool NetworkAvailable
+     {
+         get
+         {
+ #if UNITY_EDITOR
+-            if (NetworkOverrideForTests.HasValue) return NetworkOverrideForTests.Value;
++            if (NetworkOverrideForTests.HasValue)
++            {
++                return NetworkOverrideForTests.Value;
++            }
++
+ #endif
+             return Application.internetReachability != NetworkReachability.NotReachable;
+         }
+     }
+-    public string RewardedStatus => !NetworkAvailable ? "Bạn cần kết nối Internet để xem quảng cáo."
+-        : !isInitialized ? Status
+-        : rewardLoading ? "Quảng cáo đang được tải, vui lòng thử lại sau."
+-        : "Quảng cáo chưa sẵn sàng. Vui lòng thử lại sau.";
++
++    public string RewardedStatus =>
++        !NetworkAvailable ?
++        "Bạn cần kết nối Internet để xem quảng cáo." :
++        !isInitialized ?
++        Status :
++        rewardLoading ? "Quảng cáo đang được tải, vui lòng thử lại sau." : "Quảng cáo chưa sẵn sàng. Vui lòng thử lại sau.";
++
+     public bool IsInitialized => isInitialized;
++
+     public bool IsShowing => showing;
+-    public bool IsRewardedReady => NetworkAvailable && isInitialized && consentReady && !privacyShowing && !showing && rewardedAd != null && rewardedAd.IsAdReady();
+-    public bool BannerVisible { get; private set; }
++
++    public bool IsRewardedReady =>
++        NetworkAvailable && isInitialized && consentReady && !privacyShowing && !showing && rewardedAd != null &&
++        rewardedAd.IsAdReady();
++
++    public bool BannerVisible
++    {
++        get; private set;
++    }
++
+     public bool PrivacyOptionsRequired => ConsentInformation.PrivacyOptionsRequirementStatus == PrivacyOptionsRequirementStatus.Required;
+-    public int InitializationCalls { get; private set; }
+-    public int BannerCreations { get; private set; }
++
++    public int InitializationCalls
++    {
++        get; private set;
++    }
++
++    public int BannerCreations
++    {
++        get; private set;
++    }
++
+     public string Status { get; private set; } = "Chưa khởi tạo";
+-    private bool MenuAllowed => configuration != null && !menuLeaving && !privacyShowing && !showing && SceneManager.GetActiveScene().name == configuration.mainMenuScene;
++
++    private bool MenuAllowed =>
++        configuration != null && !menuLeaving && !privacyShowing && !showing &&
++        SceneManager.GetActiveScene().name == configuration.mainMenuScene;
+ 
+     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+     private static void Bootstrap() => EnsureInstance();
++
+     public static AdsManager EnsureInstance()
+     {
+-        if (Instance != null) return Instance;
++        if (Instance != null)
++        {
++            return Instance;
++        }
++
+         var existing = FindFirstObjectByType<AdsManager>();
+         return existing != null ? existing : new GameObject("AdsManager").AddComponent<AdsManager>();
+     }
++
+     private void Awake()
+     {
+-        if (Instance != null && Instance != this) { Destroy(gameObject); return; }
++        if (Instance != null && Instance != this)
++        {
++            Destroy(gameObject);
++            return;
++        }
++
+         Instance = this;
+         alive = true;
+         networkWasAvailable = NetworkAvailable;
+         DontDestroyOnLoad(gameObject);
+-        if (configuration == null) configuration = Resources.Load<AdsConfiguration>("AdsConfiguration");
++        if (configuration == null)
++        {
++            configuration = Resources.Load<AdsConfiguration>("AdsConfiguration");
++        }
++
+         SceneManager.activeSceneChanged += SceneChanged;
+     }
+-    private void Start() { if (Instance == this) InitializeAds(); }
+-    private void Post(Action action) { mainThread.Enqueue(action); }
++
++    private void Start()
++    {
++        if (Instance == this)
++        {
++            InitializeAds();
++        }
++    }
++
++    private void Post(Action action)
++    {
++        mainThread.Enqueue(action);
++    }
++
+     private void Update()
+     {
+-        if (!alive) return;
++        if (!alive)
++        {
++            return;
++        }
++
+         // Drain a snapshot so synchronous SDK clients cannot cause a recursive load loop.
+         int count = mainThread.Count;
+         for (int i = 0; i < count && mainThread.TryDequeue(out var action); i++)
+-            try { action(); } catch (Exception e) { Debug.LogException(e, this); }
+-        if (configuration == null) return;
++        {
++            try
++            {
++                action();
++            }
++            catch (Exception e)
++            {
++                Debug.LogException(e, this);
++            }
++        }
++
++        if (configuration == null)
++        {
++            return;
++        }
++
+         if (showing && Time.unscaledTime > displayDeadline && Application.isFocused)
+         {
+-            if (activeRequest != null) FinishDisplay(rewardedAd, activeRequest, true);
+-            else FinishInterstitial();
+-        }
++            if (activeRequest != null)
++            {
++                FinishDisplay(rewardedAd, activeRequest, true);
++            }
++            else
++            {
++                FinishInterstitial();
++            }
++        }
++
+         bool online = NetworkAvailable;
+         if (!online)
+         {
+             if (networkWasAvailable)
+             {
+                 DestroyBanner();
+-                if (!showing) DestroyRewarded();
+-                if (consentPending) { consentGeneration++; consentPending = false; }
+-            }
++                if (!showing)
++                {
++                    DestroyRewarded();
++                }
++
++                if (consentPending)
++                {
++                    consentGeneration++;
++                    consentPending = false;
++                }
++            }
++
+             networkWasAvailable = false;
+             return;
+         }
++
+         if (!networkWasAvailable)
+         {
+             networkWasAvailable = true;
+             consentRetryAt = bannerRetryAt = rewardRetryAt = initializationRetryAt = 0;
+         }
++
+         if (consentPending && Time.unscaledTime > consentDeadline)
+-        { consentGeneration++; consentPending = false; consentRetryAt = Time.unscaledTime + 30; }
++        {
++            consentGeneration++;
++            consentPending = false;
++            consentRetryAt = Time.unscaledTime + 30;
++        }
++
+         if (initializeStarted && !isInitialized && Time.unscaledTime > initializationDeadline)
++        {
+             Status = "LevelPlay initialization pending or failed; restart required.";
+-        if (!consentReady && !consentPending && !privacyShowing && Time.unscaledTime >= consentRetryAt) InitializeAds();
+-        if (consentReady && !isInitialized && !initializeStarted && !privacyShowing && Time.unscaledTime >= initializationRetryAt) InitializeSdk();
+-        if (!isInitialized || !consentReady || privacyShowing) return;
+-        if (!MenuAllowed) { if (bannerView != null && (bannerLoading || Application.isEditor)) DestroyBanner(); else if (BannerVisible) HideBanner(); }
++        }
++
++        if (!consentReady && !consentPending && !privacyShowing && Time.unscaledTime >= consentRetryAt)
++        {
++            InitializeAds();
++        }
++
++        if (consentReady && !isInitialized && !initializeStarted && !privacyShowing && Time.unscaledTime >= initializationRetryAt)
++        {
++            InitializeSdk();
++        }
++
++        if (!isInitialized || !consentReady || privacyShowing)
++        {
++            return;
++        }
++
++        if (!MenuAllowed)
++        {
++            if (bannerView != null && (bannerLoading || Application.isEditor))
++            {
++                DestroyBanner();
++            }
++            else if (BannerVisible)
++            {
++                HideBanner();
++            }
++        }
+         else
+         {
+-            if (bannerView != null && (bannerWidth != Screen.width || bannerScreenHeight != Screen.height)) DestroyBanner();
+-            if (bannerLoading && Time.unscaledTime > bannerDeadline) { DestroyBanner(); bannerRetryAt = Time.unscaledTime + RetryDelay(++bannerFailures); }
+-            if (bannerView == null && Time.unscaledTime >= bannerRetryAt) LoadBanner();
+-            else if (bannerLoaded && !BannerVisible) ShowBanner();
+-        }
++            if (bannerView != null && (bannerWidth != Screen.width || bannerScreenHeight != Screen.height))
++            {
++                DestroyBanner();
++            }
++
++            if (bannerLoading && Time.unscaledTime > bannerDeadline)
++            {
++                DestroyBanner();
++                bannerRetryAt = Time.unscaledTime + RetryDelay(++bannerFailures);
++            }
++
++            if (bannerView == null && Time.unscaledTime >= bannerRetryAt)
++            {
++                LoadBanner();
++            }
++            else if (bannerLoaded && !BannerVisible)
++            {
++                ShowBanner();
++            }
++        }
++
+         if (rewardLoading && Time.unscaledTime > rewardDeadline)
+         {
+             DestroyRewarded();
+             rewardRetryAt = Time.unscaledTime + RetryDelay(++rewardFailures);
+         }
+-        if (!showing && rewardedAd != null && Time.unscaledTime - rewardLoadedAt > 3300) DestroyRewarded();
+-        if (!showing && !rewardLoading && rewardedAd == null && Time.unscaledTime >= rewardRetryAt) LoadRewarded();
+-    }
++
++        if (!showing && rewardedAd != null && Time.unscaledTime - rewardLoadedAt > 3300)
++        {
++            DestroyRewarded();
++        }
++
++        if (!showing && !rewardLoading && rewardedAd == null && Time.unscaledTime >= rewardRetryAt)
++        {
++            LoadRewarded();
++        }
++    }
++
+     private static float RetryDelay(int attempts) => Mathf.Min(60, 2 * Mathf.Pow(2, Mathf.Min(attempts, 5)));
++
+     public void InitializeAds()
+     {
+-        if (!NetworkAvailable || configuration == null || consentPending || consentReady || privacyShowing || Time.unscaledTime < consentRetryAt) return;
++        if (!NetworkAvailable || configuration == null || consentPending || consentReady || privacyShowing ||
++            Time.unscaledTime < consentRetryAt)
++        {
++            return;
++        }
++
+ #if UNITY_EDITOR
+         if (configuration.simulateLevelPlayInEditor)
+         {
+             if (string.IsNullOrWhiteSpace(configuration.androidLevelPlayAppKey))
+-            { Status = "Chưa cấu hình LevelPlay Android App Key."; consentRetryAt = Time.unscaledTime + 30; return; }
++            {
++                Status = "Chưa cấu hình LevelPlay Android App Key.";
++                consentRetryAt = Time.unscaledTime + 30;
++                return;
++            }
++
+             consentReady = true;
+             InitializeSdk();
+             return;
+         }
++
+ #endif
+         if (!configuration.levelPlayPrivacyIntegrationReady || string.IsNullOrWhiteSpace(configuration.androidLevelPlayAppKey))
+-        { Status = "Quảng cáo chưa được bật: cần kiểm tra App Key và cấu hình quyền riêng tư LevelPlay."; consentRetryAt = Time.unscaledTime + 30; return; }
++        {
++            Status = "Quảng cáo chưa được bật: cần kiểm tra App Key và cấu hình quyền riêng tư LevelPlay.";
++            consentRetryAt = Time.unscaledTime + 30;
++            return;
++        }
++
+         consentPending = true;
+         consentDeadline = Time.unscaledTime + 60;
+         int generation = ++consentGeneration;
+@@ -163,27 +336,61 @@
+             LevelPlay.SetMetaData("AdMob_MaxContentRating", "MAX_AD_CONTENT_RATING_G");
+             ConsentInformation.Update(new ConsentRequestParameters { TagForUnderAgeOfConsent = true }, error => Post(() =>
+             {
+-                if (!alive || generation != consentGeneration) return;
+-                if (error != null) { FinishConsent(error); return; }
++                if (!alive || generation != consentGeneration)
++                {
++                    return;
++                }
++
++                if (error != null)
++                {
++                    FinishConsent(error);
++                    return;
++                }
++
+                 ConsentForm.LoadAndShowConsentFormIfRequired(formError => Post(() =>
+                 {
+-                    if (alive && generation == consentGeneration) FinishConsent(formError);
++                    if (alive && generation == consentGeneration)
++                    {
++                        FinishConsent(formError);
++                    }
+                 }));
+             }));
+         }
+-        catch (Exception e) { consentPending = false; consentRetryAt = Time.unscaledTime + 30; Status = "Không thể kiểm tra quyền riêng tư"; Debug.LogWarning(e.Message, this); }
+-    }
++        catch (Exception e)
++        {
++            consentPending = false;
++            consentRetryAt = Time.unscaledTime + 30;
++            Status = "Không thể kiểm tra quyền riêng tư";
++            Debug.LogWarning(e.Message, this);
++        }
++    }
++
+     private void FinishConsent(FormError error)
+     {
+         consentPending = false;
+         consentReady = ConsentInformation.CanRequestAds();
+-        if (error != null) Debug.LogWarning("[AdsManager] Consent: " + error.Message, this);
+-        if (!consentReady) { consentRetryAt = Time.unscaledTime + 30; Status = "Chưa đủ điều kiện yêu cầu quảng cáo"; return; }
++        if (error != null)
++        {
++            Debug.LogWarning("[AdsManager] Consent: " + error.Message, this);
++        }
++
++        if (!consentReady)
++        {
++            consentRetryAt = Time.unscaledTime + 30;
++            Status = "Chưa đủ điều kiện yêu cầu quảng cáo";
++            return;
++        }
++
+         InitializeSdk();
+     }
++
+     private void InitializeSdk()
+     {
+-        if (!NetworkAvailable || !consentReady || initializeStarted || isInitialized || Time.unscaledTime < initializationRetryAt) return;
++        if (!NetworkAvailable || !consentReady || initializeStarted || isInitialized || Time.unscaledTime < initializationRetryAt)
++        {
++            return;
++        }
++
+         initializeStarted = true;
+         initializationDeadline = Time.unscaledTime + 60;
+         int generation = ++initializationGeneration;
+@@ -191,34 +398,65 @@
+         Status = "Đang khởi tạo quảng cáo";
+         LevelPlay.OnInitSuccess += OnLevelPlayInitialized;
+         LevelPlay.OnInitFailed += OnLevelPlayInitFailed;
+-        try { LevelPlay.Init(configuration.androidLevelPlayAppKey); }
+-        catch (Exception e) { Status = "LevelPlay init failed: " + e.Message; }
+-    }
++        try
++        {
++            LevelPlay.Init(configuration.androidLevelPlayAppKey);
++        }
++        catch (Exception e)
++        {
++            Status = "LevelPlay init failed: " + e.Message;
++        }
++    }
++
+     private void OnLevelPlayInitialized(LevelPlayConfiguration result) => Post(() =>
+     {
+-        if (!alive) return;
++        if (!alive)
++        {
++            return;
++        }
++
+         isInitialized = true;
+         Status = "LevelPlay initialized";
+         LoadRewarded();
+         LoadInterstitial();
+-        if (MenuAllowed) LoadBanner();
++        if (MenuAllowed)
++        {
++            LoadBanner();
++        }
+     });
++
+     private void OnLevelPlayInitFailed(LevelPlayInitError error) => Post(() =>
+     {
+-        if (alive) Status = "LevelPlay init failed: " + error;
++        if (alive)
++        {
++            Status = "LevelPlay init failed: " + error;
++        }
+     });
++
+     public void ShowPrivacyOptions()
+     {
+-        if (!PrivacyOptionsRequired || showing || privacyShowing || consentPending) return;
++        if (!PrivacyOptionsRequired || showing || privacyShowing || consentPending)
++        {
++            return;
++        }
++
+         privacyShowing = true;
+         consentReady = false;
+-        DestroyBanner(); DestroyRewarded();
+-        try { ConsentForm.ShowPrivacyOptionsForm(error => Post(() =>
+-        {
+-            if (!alive) return;
+-            privacyShowing = false;
+-            FinishConsent(error);
+-        })); }
++        DestroyBanner();
++        DestroyRewarded();
++        try
++        {
++            ConsentForm.ShowPrivacyOptionsForm(error => Post(() =>
++            {
++                if (!alive)
++                {
++                    return;
++                }
++
++                privacyShowing = false;
++                FinishConsent(error);
++            }));
++        }
+         catch (Exception e)
+         {
+             privacyShowing = false;
+@@ -226,63 +464,172 @@
+             Debug.LogWarning(e.Message, this);
+         }
+     }
++
+     private void SceneChanged(Scene previous, Scene next)
+     {
+         menuLeaving = false;
+         activeRequest?.CancelRecipient();
+         ClearClosedReward();
+         interstitialCompletion = null;
+-        if (!MenuAllowed) { if (bannerView != null && (bannerLoading || Application.isEditor)) DestroyBanner(); else if (BannerVisible) HideBanner(); }
+-        else if (isInitialized && consentReady) ShowBanner();
+-    }
+-    public void LeaveMainMenu() { menuLeaving = true; if (bannerView != null && (bannerLoading || Application.isEditor)) DestroyBanner(); else HideBanner(); }
+-    public void ResumeMainMenu() { menuLeaving = false; ShowBanner(); }
++        if (!MenuAllowed)
++        {
++            if (bannerView != null && (bannerLoading || Application.isEditor))
++            {
++                DestroyBanner();
++            }
++            else if (BannerVisible)
++            {
++                HideBanner();
++            }
++        }
++        else if (isInitialized && consentReady)
++        {
++            ShowBanner();
++        }
++    }
++
++    public void LeaveMainMenu()
++    {
++        menuLeaving = true;
++        if (bannerView != null && (bannerLoading || Application.isEditor))
++        {
++            DestroyBanner();
++        }
++        else
++        {
++            HideBanner();
++        }
++    }
++
++    public void ResumeMainMenu()
++    {
++        menuLeaving = false;
++        ShowBanner();
++    }
++
+     public void LoadBanner()
+     {
+-        if (!NetworkAvailable || !isInitialized || !consentReady || !MenuAllowed || bannerView != null || bannerLoading || Time.unscaledTime < bannerRetryAt) return;
+-        if (string.IsNullOrWhiteSpace(configuration.levelPlayBannerAdUnitId)) return;
++        if (!NetworkAvailable || !isInitialized || !consentReady || !MenuAllowed || bannerView != null || bannerLoading ||
++            Time.unscaledTime < bannerRetryAt)
++        {
++            return;
++        }
++
++        if (string.IsNullOrWhiteSpace(configuration.levelPlayBannerAdUnitId))
++        {
++            return;
++        }
++
+         bannerWidth = Screen.width;
+         bannerScreenHeight = Screen.height;
+         var config = new LevelPlayBannerAd.Config.Builder().SetSize(LevelPlayAdSize.CreateAdaptiveAdSize()).SetPosition(LevelPlayBannerPosition.BottomCenter).SetDisplayOnLoad(false).SetRespectSafeArea(true).Build();
+         var banner = new LevelPlayBannerAd(configuration.levelPlayBannerAdUnitId, config);
+-        bannerView = banner; bannerLoading = true; bannerLoaded = false;
++        bannerView = banner;
++        bannerLoading = true;
++        bannerLoaded = false;
+         bannerDeadline = Time.unscaledTime + 60;
+         int generation = ++bannerGeneration;
+         BannerCreations++;
+         banner.HideAd();
+         banner.OnAdLoaded += info => Post(() =>
+         {
+-            if (!alive || generation != bannerGeneration) return;
+-            bannerLoading = false; bannerLoaded = true; bannerFailures = 0;
+-            if (MenuAllowed) ShowBanner(); else HideBanner();
++            if (!alive || generation != bannerGeneration)
++            {
++                return;
++            }
++
++            bannerLoading = false;
++            bannerLoaded = true;
++            bannerFailures = 0;
++            if (MenuAllowed)
++            {
++                ShowBanner();
++            }
++            else
++            {
++                HideBanner();
++            }
+         });
+         banner.OnAdLoadFailed += error => Post(() =>
+         {
+-            if (!alive || generation != bannerGeneration) return;
+-            DestroyBanner(); bannerRetryAt = Time.unscaledTime + RetryDelay(++bannerFailures);
++            if (!alive || generation != bannerGeneration)
++            {
++                return;
++            }
++
++            DestroyBanner();
++            bannerRetryAt = Time.unscaledTime + RetryDelay(++bannerFailures);
+             Debug.LogWarning("[AdsManager] Banner unavailable: " + error, this);
+         });
+-        try { banner.LoadAd(); }
+-        catch (Exception e) { DestroyBanner(); bannerRetryAt = Time.unscaledTime + RetryDelay(++bannerFailures); Debug.LogWarning(e.Message, this); }
+-    }
++        try
++        {
++            banner.LoadAd();
++        }
++        catch (Exception e)
++        {
++            DestroyBanner();
++            bannerRetryAt = Time.unscaledTime + RetryDelay(++bannerFailures);
++            Debug.LogWarning(e.Message, this);
++        }
++    }
++
+     public void ShowBanner()
+     {
+-        if (!NetworkAvailable || !MenuAllowed || !consentReady) { HideBanner(); return; }
+-        if (bannerView == null) { LoadBanner(); return; }
+-        if (!bannerLoaded || BannerVisible) return;
+-        bannerView.ShowAd(); BannerVisible = true;
+-    }
+-    public void HideBanner() { if (bannerView != null) bannerView.HideAd(); BannerVisible = false; }
++        if (!NetworkAvailable || !MenuAllowed || !consentReady)
++        {
++            HideBanner();
++            return;
++        }
++
++        if (bannerView == null)
++        {
++            LoadBanner();
++            return;
++        }
++
++        if (!bannerLoaded || BannerVisible)
++        {
++            return;
++        }
++
++        bannerView.ShowAd();
++        BannerVisible = true;
++    }
++
++    public void HideBanner()
++    {
++        if (bannerView != null)
++        {
++            bannerView.HideAd();
++        }
++
++        BannerVisible = false;
++    }
++
+     public void DestroyBanner()
+     {
+-        bannerGeneration++; bannerLoaded = bannerLoading = BannerVisible = false;
+-        var old = bannerView; bannerView = null; old?.DestroyAd();
+-    }
++        bannerGeneration++;
++        bannerLoaded = bannerLoading = BannerVisible = false;
++        var old = bannerView;
++        bannerView = null;
++        old?.DestroyAd();
++    }
++
+     public void LoadRewarded()
+     {
+-        if (!NetworkAvailable || !isInitialized || !consentReady || privacyShowing || showing || rewardLoading || rewardedAd != null || Time.unscaledTime < rewardRetryAt) return;
+-        if (string.IsNullOrWhiteSpace(configuration.levelPlayRewardedAdUnitId)) return;
+-        rewardLoading = true; rewardDeadline = Time.unscaledTime + 60;
++        if (!NetworkAvailable || !isInitialized || !consentReady || privacyShowing || showing || rewardLoading || rewardedAd != null ||
++            Time.unscaledTime < rewardRetryAt)
++        {
++            return;
++        }
++
++        if (string.IsNullOrWhiteSpace(configuration.levelPlayRewardedAdUnitId))
++        {
++            return;
++        }
++
++        rewardLoading = true;
++        rewardDeadline = Time.unscaledTime + 60;
+         int generation = ++rewardGeneration;
+         try
+         {
+@@ -290,24 +637,47 @@
+             rewardedAd = ad;
+             ad.OnAdLoaded += info => Post(() =>
+             {
+-                if (!alive || generation != rewardGeneration) return;
+-                rewardLoading = false; rewardFailures = 0; rewardLoadedAt = Time.unscaledTime;
++                if (!alive || generation != rewardGeneration)
++                {
++                    return;
++                }
++
++                rewardLoading = false;
++                rewardFailures = 0;
++                rewardLoadedAt = Time.unscaledTime;
+                 Status = "Rewarded ready";
+             });
+             ad.OnAdLoadFailed += error => Post(() =>
+             {
+-                if (!alive || generation != rewardGeneration) return;
+-                DestroyRewarded(); rewardRetryAt = Time.unscaledTime + RetryDelay(++rewardFailures);
++                if (!alive || generation != rewardGeneration)
++                {
++                    return;
++                }
++
++                DestroyRewarded();
++                rewardRetryAt = Time.unscaledTime + RetryDelay(++rewardFailures);
+             });
+             ad.LoadAd();
+         }
+-        catch (Exception e) { DestroyRewarded(); rewardRetryAt = Time.unscaledTime + RetryDelay(++rewardFailures); Debug.LogWarning(e.Message, this); }
+-    }
+-    public RewardedRequest ShowRewarded(Action<RewardResult> completed)
+-        => ShowRewarded(completed, null);
++        catch (Exception e)
++        {
++            DestroyRewarded();
++            rewardRetryAt = Time.unscaledTime + RetryDelay(++rewardFailures);
++            Debug.LogWarning(e.Message, this);
++        }
++    }
++
++    public RewardedRequest ShowRewarded(Action<RewardResult> completed) => ShowRewarded(completed, null);
++
+     public RewardedRequest ShowRewarded(Action<RewardResult> completed, Action displayClosed)
+     {
+-        if (!IsRewardedReady) { completed?.Invoke(RewardResult.Unavailable); PrepareRewarded(); return null; }
++        if (!IsRewardedReady)
++        {
++            completed?.Invoke(RewardResult.Unavailable);
++            PrepareRewarded();
++            return null;
++        }
++
+         ClearClosedReward();
+         showing = true;
+         HideBanner();
+@@ -317,107 +687,260 @@
+         activeRequest = ticket;
+         ad.OnAdClosed += info => Post(() =>
+         {
+-            if (!alive || activeRequest != ticket) return;
+-            if (ticket.HasEarned) { FinishDisplay(ad, ticket, false); return; }
++            if (!alive || activeRequest != ticket)
++            {
++                return;
++            }
++
++            if (ticket.HasEarned)
++            {
++                FinishDisplay(ad, ticket, false);
++                return;
++            }
++
+             // Keep one closed SDK object so a late reward remains attributable to this request.
+             // Release navigation immediately; a new request/scene/reset invalidates the recipient.
+-            activeRequest = null; showing = false; rewardedAd = null;
+-            closedRequest = ticket; closedRewardedAd = ad;
++            activeRequest = null;
++            showing = false;
++            rewardedAd = null;
++            closedRequest = ticket;
++            closedRewardedAd = ad;
+             ticket.NotifyDisplayClosed();
+             LoadRewarded();
+         });
+         ad.OnAdDisplayFailed += (info, error) => Post(() => FinishDisplay(ad, ticket, true));
+         ad.OnAdRewarded += (info, reward) => Post(() =>
+         {
+-            if (!alive) return;
++            if (!alive)
++            {
++                return;
++            }
++
+             if (closedRequest == ticket)
+             {
+                 ticket.Earn();
+-                try { ticket.Close(); } finally { ClearClosedReward(); }
++                try
++                {
++                    ticket.Close();
++                }
++                finally
++                {
++                    ClearClosedReward();
++                }
++
+                 return;
+             }
+-            if (activeRequest != ticket) return;
++
++            if (activeRequest != ticket)
++            {
++                return;
++            }
++
+             ticket.Earn();
+         });
+-        try { ad.ShowAd(configuration.levelPlayRewardedPlacement); }
+-        catch (Exception e) { FinishDisplay(ad, ticket, true); Debug.LogWarning(e.Message, this); }
++        try
++        {
++            ad.ShowAd(configuration.levelPlayRewardedPlacement);
++        }
++        catch (Exception e)
++        {
++            FinishDisplay(ad, ticket, true);
++            Debug.LogWarning(e.Message, this);
++        }
++
+         return ticket;
+     }
++
+     public void PrepareRewarded()
+     {
+-        if (!NetworkAvailable) return;
+-        if (!consentReady) InitializeAds();
+-        else if (!isInitialized) InitializeSdk();
+-        else LoadRewarded();
+-    }
++        if (!NetworkAvailable)
++        {
++            return;
++        }
++
++        if (!consentReady)
++        {
++            InitializeAds();
++        }
++        else if (!isInitialized)
++        {
++            InitializeSdk();
++        }
++        else
++        {
++            LoadRewarded();
++        }
++    }
++
+     // Preserve the old API for external callers, with the same once-only reward protection.
+-    public void ShowRewarded(Action onRewardEarned) => ShowRewarded(result => { if (result == RewardResult.Earned) onRewardEarned?.Invoke(); });
++    public void ShowRewarded(Action onRewardEarned) => ShowRewarded(result =>
++    {
++        if (result == RewardResult.Earned)
++        {
++            onRewardEarned?.Invoke();
++        }
++    });
++
+     private void FinishDisplay(LevelPlayRewardedAd ad, RewardedRequest ticket, bool failed)
+     {
+-        if (!alive || activeRequest != ticket) return;
+-        activeRequest = null; showing = false; rewardedAd = null;
++        if (!alive || activeRequest != ticket)
++        {
++            return;
++        }
++
++        activeRequest = null;
++        showing = false;
++        rewardedAd = null;
+         ad?.DestroyAd();
+-        try { if (failed) ticket.Fail(); else ticket.Close(); }
+-        finally { LoadRewarded(); }
+-    }
++        try
++        {
++            if (failed)
++            {
++                ticket.Fail();
++            }
++            else
++            {
++                ticket.Close();
++            }
++        }
++        finally
++        {
++            LoadRewarded();
++        }
++    }
++
+     private void DestroyRewarded()
+     {
+-        rewardGeneration++; rewardLoading = false;
+-        var old = rewardedAd; rewardedAd = null; old?.DestroyAd();
+-    }
++        rewardGeneration++;
++        rewardLoading = false;
++        var old = rewardedAd;
++        rewardedAd = null;
++        old?.DestroyAd();
++    }
++
+     private void ClearClosedReward()
+     {
+-        closedRequest?.CancelRecipient(); closedRequest = null;
+-        var old = closedRewardedAd; closedRewardedAd = null; old?.DestroyAd();
+-    }
+-    public bool IsInterstitialReady => NetworkAvailable && isInitialized && consentReady && !privacyShowing && !showing && interstitialAd != null && interstitialAd.IsAdReady();
++        closedRequest?.CancelRecipient();
++        closedRequest = null;
++        var old = closedRewardedAd;
++        closedRewardedAd = null;
++        old?.DestroyAd();
++    }
++
++    public bool IsInterstitialReady =>
++        NetworkAvailable && isInitialized && consentReady && !privacyShowing && !showing && interstitialAd != null &&
++        interstitialAd.IsAdReady();
++
+     public void LoadInterstitial()
+     {
+-        if (!NetworkAvailable || !isInitialized || !consentReady || privacyShowing || showing || interstitialAd != null || Time.unscaledTime < interstitialRetryAt || string.IsNullOrWhiteSpace(configuration.levelPlayInterstitialAdUnitId)) return;
++        if (!NetworkAvailable || !isInitialized || !consentReady || privacyShowing || showing || interstitialAd != null ||
++            Time.unscaledTime < interstitialRetryAt ||
++            string.IsNullOrWhiteSpace(configuration.levelPlayInterstitialAdUnitId))
++        {
++            return;
++        }
++
+         var ad = new LevelPlayInterstitialAd(configuration.levelPlayInterstitialAdUnitId);
+         interstitialAd = ad;
+         ad.OnAdLoadFailed += error => Post(() =>
+         {
+-            if (interstitialAd != ad) return;
+-            interstitialAd = null; ad.DestroyAd(); interstitialRetryAt = Time.unscaledTime + 30;
++            if (interstitialAd != ad)
++            {
++                return;
++            }
++
++            interstitialAd = null;
++            ad.DestroyAd();
++            interstitialRetryAt = Time.unscaledTime + 30;
+         });
+-        ad.OnAdClosed += info => Post(() => { if (interstitialAd == ad) FinishInterstitial(); });
+-        ad.OnAdDisplayFailed += (info, error) => Post(() => { if (interstitialAd == ad) FinishInterstitial(); });
+-        try { ad.LoadAd(); }
+-        catch (Exception e) { interstitialAd = null; ad.DestroyAd(); interstitialRetryAt = Time.unscaledTime + 30; Debug.LogWarning(e.Message, this); }
+-    }
++        ad.OnAdClosed += info => Post(() =>
++        {
++            if (interstitialAd == ad)
++            {
++                FinishInterstitial();
++            }
++        });
++        ad.OnAdDisplayFailed += (info, error) => Post(() =>
++        {
++            if (interstitialAd == ad)
++            {
++                FinishInterstitial();
++            }
++        });
++        try
++        {
++            ad.LoadAd();
++        }
++        catch (Exception e)
++        {
++            interstitialAd = null;
++            ad.DestroyAd();
++            interstitialRetryAt = Time.unscaledTime + 30;
++            Debug.LogWarning(e.Message, this);
++        }
++    }
++
+     public void ShowInterstitial() => ShowInterstitial(null);
++
+     public void ShowInterstitial(Action completed)
+     {
+-        if (!IsInterstitialReady) { completed?.Invoke(); LoadInterstitial(); return; }
+-        showing = true; displayDeadline = Time.unscaledTime + 180; interstitialCompletion = completed;
++        if (!IsInterstitialReady)
++        {
++            completed?.Invoke();
++            LoadInterstitial();
++            return;
++        }
++
++        showing = true;
++        displayDeadline = Time.unscaledTime + 180;
++        interstitialCompletion = completed;
+         HideBanner();
+-        try { interstitialAd.ShowAd(); }
+-        catch (Exception e) { FinishInterstitial(); Debug.LogWarning(e.Message, this); }
+-    }
++        try
++        {
++            interstitialAd.ShowAd();
++        }
++        catch (Exception e)
++        {
++            FinishInterstitial();
++            Debug.LogWarning(e.Message, this);
++        }
++    }
++
+     private void FinishInterstitial()
+     {
+-        var ad = interstitialAd; interstitialAd = null; showing = false; ad?.DestroyAd();
+-        var completed = interstitialCompletion; interstitialCompletion = null; completed?.Invoke();
++        var ad = interstitialAd;
++        interstitialAd = null;
++        showing = false;
++        ad?.DestroyAd();
++        var completed = interstitialCompletion;
++        interstitialCompletion = null;
++        completed?.Invoke();
+         LoadInterstitial();
+     }
++
+     private void OnDestroy()
+     {
+-        if (Instance != this) return;
+-        alive = false; consentGeneration++;
++        if (Instance != this)
++        {
++            return;
++        }
++
++        alive = false;
++        consentGeneration++;
+         LevelPlay.OnInitSuccess -= OnLevelPlayInitialized;
+         LevelPlay.OnInitFailed -= OnLevelPlayInitFailed;
+         SceneManager.activeSceneChanged -= SceneChanged;
+-        activeRequest?.CancelRecipient(); activeRequest = null;
++        activeRequest?.CancelRecipient();
++        activeRequest = null;
+         ClearClosedReward();
+-        DestroyBanner(); DestroyRewarded();
++        DestroyBanner();
++        DestroyRewarded();
+         Instance = null;
+-        interstitialAd?.DestroyAd(); interstitialAd = null; interstitialCompletion = null;
+-        while (mainThread.TryDequeue(out _)) { }
++        interstitialAd?.DestroyAd();
++        interstitialAd = null;
++        interstitialCompletion = null;
++        while (mainThread.TryDequeue(out _))
++        {
++        }
+     }
+ }
+-
+-
+-
+-
+-
+--- Assets/_Project/Scripts/AdManager/RewardedRequest.cs (task baseline)
++++ Assets/_Project/Scripts/AdManager/RewardedRequest.cs
+@@ -8,23 +8,59 @@
+     private bool earned, finished;
+     private Action displayClosed;
+     private bool closed;
++
+     public bool HasEarned => earned;
+-    public RewardedRequest(Action<RewardResult> completed) { callback = completed; }
+-    public RewardedRequest(Action<RewardResult> completed, Action onDisplayClosed) { callback = completed; displayClosed = onDisplayClosed; }
+-    public void Earn() { if (!finished) earned = true; }
+-    public void CancelRecipient() { callback = null; displayClosed = null; finished = true; }
++
++    public RewardedRequest(Action<RewardResult> completed)
++    {
++        callback = completed;
++    }
++
++    public RewardedRequest(Action<RewardResult> completed, Action onDisplayClosed)
++    {
++        callback = completed;
++        displayClosed = onDisplayClosed;
++    }
++
++    public void Earn()
++    {
++        if (!finished)
++        {
++            earned = true;
++        }
++    }
++
++    public void CancelRecipient()
++    {
++        callback = null;
++        displayClosed = null;
++        finished = true;
++    }
++
+     public void NotifyDisplayClosed()
+     {
+-        if (closed || finished) return;
++        if (closed || finished)
++        {
++            return;
++        }
++
+         closed = true;
+-        var recipient = displayClosed; displayClosed = null;
++        var recipient = displayClosed;
++        displayClosed = null;
+         recipient?.Invoke();
+     }
++
+     public void Close() => Finish(earned ? RewardResult.Earned : RewardResult.Cancelled);
++
+     public void Fail() => Finish(RewardResult.Failed);
++
+     private void Finish(RewardResult result)
+     {
+-        if (finished) return;
++        if (finished)
++        {
++            return;
++        }
++
+         finished = true;
+         var recipient = callback;
+         callback = null;
