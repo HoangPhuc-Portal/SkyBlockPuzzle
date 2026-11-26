@@ -1,0 +1,101 @@
+--- before/Assets/_Project/Scripts/UI/BackgroundView.cs
++++ after/Assets/_Project/Scripts/UI/BackgroundView.cs
+@@ -70,6 +70,14 @@
+             Vector2 extent = new Vector2(maxX - minX, corners[2].y - corners[0].y) * 1.02f;
+             if (extendedSky != null && extendedSky.sprite != null)
+             {
++                if (background != null)
++                {
++                    // The sky material feathers onto the artwork; its transparent center
++                    // leaves the island and water visible below this background-only layer.
++                    extendedSky.sortingLayerID = background.sortingLayerID;
++                    extendedSky.sortingOrder = background.sortingOrder + 1;
++                }
++
+                 extendedSky.transform.position = new Vector3(center.x, center.y, extendedSky.transform.position.z);
+                 var skySize = extendedSky.sprite.bounds.size;
+                 float skyCover = Mathf.Max(extent.x / skySize.x, extent.y / skySize.y);
+--- before/Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs
++++ after/Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs
+@@ -57,7 +57,7 @@
+         skyObject.transform.SetParent(background.transform.parent, false);
+         skyObject.transform.position = background.transform.position;
+         var sky = skyObject.GetComponent<SpriteRenderer>(); sky.sprite = background.sprite;
+-        sky.sortingLayerID = background.sortingLayerID; sky.sortingOrder = background.sortingOrder - 1;
++        sky.sortingLayerID = background.sortingLayerID; sky.sortingOrder = background.sortingOrder + 1;
+         string skyPath = Root + "Configs/SkyExtension.mat";
+         var skyMaterial = AssetDatabase.LoadAssetAtPath<Material>(skyPath);
+         if (skyMaterial == null)
+--- before/Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader
++++ after/Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader
+@@ -1,6 +1,14 @@
+ Shader "SkyBlock/GameplaySkyExtension"
+ {
+-    Properties { [PerRendererData] _MainTex("Existing island artwork",2D)="white"{} }
++    Properties
++    {
++        [PerRendererData] _MainTex("Existing island artwork",2D)="white"{}
++        _SkyBlendStart("Top sky feather start", Range(.90,.99)) = .955
++        _MistBlendEnd("Bottom mist feather end", Range(.005,.04)) = .02
++        _SkySampleUVs("Clean sky samples (top XY, lower ZW)", Vector) = (.5,.995,.5,.955)
++        _MistSampleUVs("Cloud color samples (XY, ZW)", Vector) = (.2,.015,.8,.015)
++        _SkyTint("Sky and mist tint", Color) = (1,1,1,1)
++    }
+     SubShader
+     {
+         Tags { "Queue"="Transparent" "RenderType"="Transparent" "RenderPipeline"="UniversalPipeline" }
+@@ -14,6 +22,9 @@
+             #include "UnityCG.cginc"
+             sampler2D _MainTex;
+             float4 _ArtworkRect;
++            float _SkyBlendStart, _MistBlendEnd;
++            float4 _SkySampleUVs, _MistSampleUVs;
++            half4 _SkyTint;
+             struct Input { float4 vertex:POSITION; };
+             struct Output { float4 position:SV_POSITION; float4 screen:TEXCOORD0; };
+             Output vert(Input input)
+@@ -24,18 +35,33 @@
+             half4 frag(Output input):SV_Target
+             {
+                 float2 screen=input.screen.xy/input.screen.w;
++                if (_ArtworkRect.z <= .001 || _ArtworkRect.w <= .001) return half4(0,0,0,0);
+                 float2 uv=(screen-_ArtworkRect.xy)/max(_ArtworkRect.zw,float2(.001,.001));
+-                if (uv.y>=0 && uv.y<=1) return tex2D(_MainTex,saturate(uv));
+-                // Sample only the sky at the edge, then fade out before any island geometry
+-                // can repeat on very tall displays. The authored center remains unchanged.
+-                float distance=max(-uv.y,uv.y-1);
+-                bool top=uv.y>1;
+-                uv.x=saturate(uv.x);
+-                uv.y=top ? .999 : .001;
+-                half4 edge=tex2D(_MainTex,uv);
+-                half3 sky=top ? half3(.015,.32,.70) : half3(.65,.80,.94);
+-                edge.rgb=lerp(edge.rgb,sky,smoothstep(0,.075,distance));
+-                return edge;
++                // Feather over the artwork margin as well as the outer fill. A single
++                // continuous color profile avoids repeating or stretching border pixels.
++                if (uv.y >= _SkyBlendStart)
++                {
++                    half3 upper=tex2D(_MainTex,_SkySampleUVs.xy).rgb;
++                    half3 lower=tex2D(_MainTex,_SkySampleUVs.zw).rgb;
++                    float screenTop=(1-_ArtworkRect.y)/_ArtworkRect.w;
++                    float profile=smoothstep(_SkyBlendStart,max(screenTop,_SkyBlendStart+.001),uv.y);
++                    half alpha=smoothstep(_SkyBlendStart,1,uv.y);
++                    return half4(lerp(lower,upper,profile)*_SkyTint.rgb,alpha*_SkyTint.a);
++                }
++
++                if (uv.y <= _MistBlendEnd)
++                {
++                    half3 mist=(tex2D(_MainTex,_MistSampleUVs.xy).rgb+tex2D(_MainTex,_MistSampleUVs.zw).rgb)*.5;
++                    float screenBottom=-_ArtworkRect.y/_ArtworkRect.w;
++                    float profile=saturate(-uv.y/max(-screenBottom,.001));
++                    half alpha=1-smoothstep(0,_MistBlendEnd,uv.y);
++                    return half4(lerp(mist,half3(1,1,1),profile*.25)*_SkyTint.rgb,alpha*_SkyTint.a);
++                }
++
++                // Preserve the previous side fill on wider layouts. Inside the authored
++                // rectangle, the original background and animated water render unchanged.
++                if (uv.x < 0 || uv.x > 1) return tex2D(_MainTex,saturate(uv));
++                return half4(0,0,0,0);
+             }
+             ENDHLSL
+         }

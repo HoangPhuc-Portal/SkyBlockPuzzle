@@ -1,0 +1,40 @@
+{
+  "configurations": [
+    {
+      "defines": [
+        "UNITY_EDITOR",
+        "UNITY_ANDROID",
+        "DEVELOPMENT_BUILD"
+      ],
+      "fullGridBoardEquivalentAfterInlining": true,
+      "rendererAndEventOrderUnchanged": true,
+      "readOnlyResults": true
+    },
+    {
+      "defines": [
+        "UNITY_ANDROID"
+      ],
+      "fullGridBoardEquivalentAfterInlining": true,
+      "rendererAndEventOrderUnchanged": true,
+      "readOnlyResults": true
+    },
+    {
+      "defines": [
+        "UNITY_IOS"
+      ],
+      "fullGridBoardEquivalentAfterInlining": true,
+      "rendererAndEventOrderUnchanged": true,
+      "readOnlyResults": true
+    },
+    {
+      "defines": [],
+      "fullGridBoardEquivalentAfterInlining": true,
+      "rendererAndEventOrderUnchanged": true,
+      "readOnlyResults": true
+    }
+  ],
+  "existingTypeContractsPreserved": 119,
+  "cyclicGroupsBefore": 5,
+  "cyclicGroupsAfter": 5,
+  "helperHasNoProjectSystemDependencies": true
+}

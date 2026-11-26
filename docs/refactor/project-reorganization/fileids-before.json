@@ -1,0 +1,2848 @@
+{
+  "Assets/_Project/Prefabs/Flower/DaisyBorder.prefab": [
+    "0011d03561a30e24bbb01216d17e353a:2874678984445693526",
+    "0011d03561a30e24bbb01216d17e353a:6504112336406233418",
+    "0011d03561a30e24bbb01216d17e353a:819050659156037855"
+  ],
+  "Assets/_Project/_Assets/Button_Settings_Blue.png": [
+    "00359b484c34ff28176ca96c48c6c9e9:21300000",
+    "00359b484c34ff28176ca96c48c6c9e9:2800000"
+  ],
+  "Assets/_Project/_Assets/Green_Disabled.png": [
+    "00ef4ee0ac52e2a92ab7ec340935283b:21300000",
+    "00ef4ee0ac52e2a92ab7ec340935283b:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png": [
+    "109229f26b340074392e2185a79e1797:2800000",
+    "109229f26b340074392e2185a79e1797:5942659516046825127"
+  ],
+  "Assets/_Project/Scripts/Shape/ShapeController.cs": [
+    "20d15135fff726b4ab8f53e4aea34562:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/SettingsButton.png": [
+    "20a2921ceb834558a94faa0fbff8da6b:21300000",
+    "20a2921ceb834558a94faa0fbff8da6b:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset": [
+    "30fdeed4b628a3d4ab56741e466da32c:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Normal.png": [
+    "30ced4e8f6484f998ce3d793162a361d:21300000",
+    "30ced4e8f6484f998ce3d793162a361d:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/SquareParticle.png": [
+    "40a1c646542ddda449e3cd9d892fde11:21300000",
+    "40a1c646542ddda449e3cd9d892fde11:2800000"
+  ],
+  "Assets/_Project/_Assets/Background.png": [
+    "4015b740920fa9e4299a4c165aeb15eb:21300000",
+    "4015b740920fa9e4299a4c165aeb15eb:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/buttons_sheet_transparent.png": [
+    "40e5d7380351b544bb094d7a56100792:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png": [
+    "5004ff21564647dfb98095bde3d55422:21300000",
+    "5004ff21564647dfb98095bde3d55422:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/TrayWood.png": [
+    "50094e1896d54cc41ae76cb45e821747:21300000",
+    "50094e1896d54cc41ae76cb45e821747:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/spriteBlocks/gpt-image-2-e3a3c8b32d75b6b5be1ba0bbce36c025 1.png": [
+    "507cdfabf57d8384195eee7cebeedebe:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Disabled.png": [
+    "500d116eae3c49a7b80bcb96d3f7a425:21300000",
+    "500d116eae3c49a7b80bcb96d3f7a425:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIsland/sprite/blockblast_assets/board_frame.png": [
+    "60f1723b10386124eb7495d48ea3316b:263172089585269558",
+    "60f1723b10386124eb7495d48ea3316b:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/BackgroundView.cs": [
+    "60d2f42877af52b409d757704dfe5ea1:11500000"
+  ],
+  "Assets/_Project/Scripts/UI/TrayController.cs": [
+    "60d37c96d89ac2a47848f72ade01b9de:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/menu_fix.png": [
+    "60f9ed1215a1e884b98d845538ff14fb:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/UITheme.asset": [
+    "700fd3d1be001734d81f0f23ef6ee3cf:11400000"
+  ],
+  "Assets/_Project/Materials/Textures/BrickBlock1.png": [
+    "80f33d3037d0cbb4bbee34bfd267bd20:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_2.asset": [
+    "808ae6bf3b9ab4d4098415615be9e9e7:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/TraySlot.png": [
+    "80bdc6a22c89d6629099506cdaceb4fe:21300000",
+    "80bdc6a22c89d6629099506cdaceb4fe:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/CrownIcon.png": [
+    "900ba07f4ebf27c63ceb777051fcae15:21300000",
+    "900ba07f4ebf27c63ceb777051fcae15:2800000"
+  ],
+  "Assets/_Project/Scripts/Core/Managers/GameEvents.cs": [
+    "a054b7fa70696f346ace5e4f284ac730:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs": [
+    "a0ea1de8d2e813c4190a7af8110ef39f:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/BlockBlast_Art_SpriteSheet.png": [
+    "b0e052c013af4c4f9ff8ef2fd5c2fd7b:21300000",
+    "b0e052c013af4c4f9ff8ef2fd5c2fd7b:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/OctagonBrick2.png": [
+    "b0aabe71e13c110469be0a440c2d07b5:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block4Normal.png": [
+    "c000cd65df794506a7f4fdecd18a0128:21300000",
+    "c000cd65df794506a7f4fdecd18a0128:2800000"
+  ],
+  "Assets/_Project/_Assets/Cyan_Highlighted.png": [
+    "c0daeb190d458c38e4f3aa6b1055e813:21300000",
+    "c0daeb190d458c38e4f3aa6b1055e813:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Prefabs/MenuSettingsPopup.prefab": [
+    "d08ba4932d1da98469303df2554915ec:1116432231923914113",
+    "d08ba4932d1da98469303df2554915ec:1151226573875039732",
+    "d08ba4932d1da98469303df2554915ec:1200139549228419270",
+    "d08ba4932d1da98469303df2554915ec:1213010298919304947",
+    "d08ba4932d1da98469303df2554915ec:1382885352664207561",
+    "d08ba4932d1da98469303df2554915ec:1394827836936030642",
+    "d08ba4932d1da98469303df2554915ec:1606344170740533121",
+    "d08ba4932d1da98469303df2554915ec:2039328691792791489",
+    "d08ba4932d1da98469303df2554915ec:2166896966280599603",
+    "d08ba4932d1da98469303df2554915ec:2268058613064910957",
+    "d08ba4932d1da98469303df2554915ec:2269020063441595061",
+    "d08ba4932d1da98469303df2554915ec:2356335817261009018",
+    "d08ba4932d1da98469303df2554915ec:240327284735276330",
+    "d08ba4932d1da98469303df2554915ec:2410719335101662789",
+    "d08ba4932d1da98469303df2554915ec:2549542628047027652",
+    "d08ba4932d1da98469303df2554915ec:2561042448606537824",
+    "d08ba4932d1da98469303df2554915ec:269085653493316691",
+    "d08ba4932d1da98469303df2554915ec:2900393441502192767",
+    "d08ba4932d1da98469303df2554915ec:2997058307139227802",
+    "d08ba4932d1da98469303df2554915ec:3196925167356394976",
+    "d08ba4932d1da98469303df2554915ec:3201588405604372363",
+    "d08ba4932d1da98469303df2554915ec:320243486416561117",
+    "d08ba4932d1da98469303df2554915ec:3252673847571092519",
+    "d08ba4932d1da98469303df2554915ec:3302590056950274735",
+    "d08ba4932d1da98469303df2554915ec:3399360686566237583",
+    "d08ba4932d1da98469303df2554915ec:3545084322946502146",
+    "d08ba4932d1da98469303df2554915ec:362614371168220147",
+    "d08ba4932d1da98469303df2554915ec:3672331995952002196",
+    "d08ba4932d1da98469303df2554915ec:3682118568718711725",
+    "d08ba4932d1da98469303df2554915ec:3753724738214966233",
+    "d08ba4932d1da98469303df2554915ec:3817313098452665168",
+    "d08ba4932d1da98469303df2554915ec:3975992759849192049",
+    "d08ba4932d1da98469303df2554915ec:4206095821735415255",
+    "d08ba4932d1da98469303df2554915ec:4329821762961531",
+    "d08ba4932d1da98469303df2554915ec:4566674884508938630",
+    "d08ba4932d1da98469303df2554915ec:4966906545454761041",
+    "d08ba4932d1da98469303df2554915ec:5172701325486131847",
+    "d08ba4932d1da98469303df2554915ec:5242823880391160135",
+    "d08ba4932d1da98469303df2554915ec:5370088568119809050",
+    "d08ba4932d1da98469303df2554915ec:5394270422753871610",
+    "d08ba4932d1da98469303df2554915ec:5530508576843375414",
+    "d08ba4932d1da98469303df2554915ec:5746233979993893059",
+    "d08ba4932d1da98469303df2554915ec:5799051410387641673",
+    "d08ba4932d1da98469303df2554915ec:581823196674334612",
+    "d08ba4932d1da98469303df2554915ec:5825368059102892940",
+    "d08ba4932d1da98469303df2554915ec:5840186356447604064",
+    "d08ba4932d1da98469303df2554915ec:6060619671631742487",
+    "d08ba4932d1da98469303df2554915ec:606306377770833544",
+    "d08ba4932d1da98469303df2554915ec:6065597272150532413",
+    "d08ba4932d1da98469303df2554915ec:6083749989613407755",
+    "d08ba4932d1da98469303df2554915ec:6169336710332145634",
+    "d08ba4932d1da98469303df2554915ec:6290668831477320003",
+    "d08ba4932d1da98469303df2554915ec:6365043452662754532",
+    "d08ba4932d1da98469303df2554915ec:6439986296542392626",
+    "d08ba4932d1da98469303df2554915ec:6442867921807290979",
+    "d08ba4932d1da98469303df2554915ec:6678949823926765667",
+    "d08ba4932d1da98469303df2554915ec:7077324224129380975",
+    "d08ba4932d1da98469303df2554915ec:7162075786382775192",
+    "d08ba4932d1da98469303df2554915ec:7234421715557878565",
+    "d08ba4932d1da98469303df2554915ec:7470564921542883696",
+    "d08ba4932d1da98469303df2554915ec:7652190258910679573",
+    "d08ba4932d1da98469303df2554915ec:7659466701062713389",
+    "d08ba4932d1da98469303df2554915ec:7708542619214656519",
+    "d08ba4932d1da98469303df2554915ec:8075278500904422031",
+    "d08ba4932d1da98469303df2554915ec:8090828053729537956",
+    "d08ba4932d1da98469303df2554915ec:8388427068609994838",
+    "d08ba4932d1da98469303df2554915ec:8399927071495123620",
+    "d08ba4932d1da98469303df2554915ec:8503145657070431538",
+    "d08ba4932d1da98469303df2554915ec:8872929309232158947",
+    "d08ba4932d1da98469303df2554915ec:8881807037677909840",
+    "d08ba4932d1da98469303df2554915ec:9019607346361067013",
+    "d08ba4932d1da98469303df2554915ec:9072872353914648653",
+    "d08ba4932d1da98469303df2554915ec:9140898899063534764",
+    "d08ba4932d1da98469303df2554915ec:9206545074418700505",
+    "d08ba4932d1da98469303df2554915ec:9209819065495709199",
+    "d08ba4932d1da98469303df2554915ec:926476435080069579",
+    "d08ba4932d1da98469303df2554915ec:96591002662093192",
+    "d08ba4932d1da98469303df2554915ec:9983454249988124"
+  ],
+  "Assets/_Project/Scripts/Difficulty/HandSelector.cs": [
+    "d06c3bf9af1e4614c94c957d3c596e44:11500000"
+  ],
+  "Assets/_Project/Materials/Textures/Flipboard.png": [
+    "e08067b0ba12fc74db9504e0248d2282:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/grass03.png": [
+    "f05f69ebb14018e4ab8a4fd95d488647:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/PinkPurpleFlowers.png": [
+    "01ddcb4a3e7a4e85a49755f83b7905d1:21300000",
+    "01ddcb4a3e7a4e85a49755f83b7905d1:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block1Highlighted.png": [
+    "015f0f8af82a59c14b41664a388c5e51:21300000",
+    "015f0f8af82a59c14b41664a388c5e51:2800000"
+  ],
+  "Assets/_Project/Animations/waterfall_spritesheet.png": [
+    "11662b4143621aa4ca4beb5e894ae172:-1043552270",
+    "11662b4143621aa4ca4beb5e894ae172:-1115471784",
+    "11662b4143621aa4ca4beb5e894ae172:1567630753",
+    "11662b4143621aa4ca4beb5e894ae172:1757580581",
+    "11662b4143621aa4ca4beb5e894ae172:2126039787",
+    "11662b4143621aa4ca4beb5e894ae172:2800000",
+    "11662b4143621aa4ca4beb5e894ae172:-6487130751631252196",
+    "11662b4143621aa4ca4beb5e894ae172:777609998",
+    "11662b4143621aa4ca4beb5e894ae172:822305867",
+    "11662b4143621aa4ca4beb5e894ae172:91555242",
+    "11662b4143621aa4ca4beb5e894ae172:-940861869",
+    "11662b4143621aa4ca4beb5e894ae172:955413015",
+    "11662b4143621aa4ca4beb5e894ae172:-987854895"
+  ],
+  "Assets/_Project/Materials/Textures/WorkBlock3.png": [
+    "213489893b31c6d4fb4912afddf3193d:2800000"
+  ],
+  "Assets/_Project/Tests/Editor/GameplayUITests.cs": [
+    "217cd9342e368534ab36cd0b84c17b3e:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/CrownIcon.png": [
+    "313362a9b850b1943990b79a77dbcced:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIsland/sprite/sky_block_sheet_transparent.png": [
+    "314d88485957a8b4a80a714d0aadc6fe:-1100751786",
+    "314d88485957a8b4a80a714d0aadc6fe:1110042492",
+    "314d88485957a8b4a80a714d0aadc6fe:-1126748063",
+    "314d88485957a8b4a80a714d0aadc6fe:-1173172065",
+    "314d88485957a8b4a80a714d0aadc6fe:-1223096435",
+    "314d88485957a8b4a80a714d0aadc6fe:-1243930101",
+    "314d88485957a8b4a80a714d0aadc6fe:135741481",
+    "314d88485957a8b4a80a714d0aadc6fe:1371093606",
+    "314d88485957a8b4a80a714d0aadc6fe:-1375303342",
+    "314d88485957a8b4a80a714d0aadc6fe:1387737086",
+    "314d88485957a8b4a80a714d0aadc6fe:1389975751",
+    "314d88485957a8b4a80a714d0aadc6fe:-1410127685",
+    "314d88485957a8b4a80a714d0aadc6fe:-14270438",
+    "314d88485957a8b4a80a714d0aadc6fe:-1501287553",
+    "314d88485957a8b4a80a714d0aadc6fe:1606028646",
+    "314d88485957a8b4a80a714d0aadc6fe:-1609204060",
+    "314d88485957a8b4a80a714d0aadc6fe:163026138",
+    "314d88485957a8b4a80a714d0aadc6fe:-1635136048",
+    "314d88485957a8b4a80a714d0aadc6fe:-1639705777",
+    "314d88485957a8b4a80a714d0aadc6fe:-1639733910",
+    "314d88485957a8b4a80a714d0aadc6fe:-1665533468",
+    "314d88485957a8b4a80a714d0aadc6fe:-1676056784",
+    "314d88485957a8b4a80a714d0aadc6fe:-1676402355",
+    "314d88485957a8b4a80a714d0aadc6fe:-1678139045",
+    "314d88485957a8b4a80a714d0aadc6fe:1696983822",
+    "314d88485957a8b4a80a714d0aadc6fe:-1742130483",
+    "314d88485957a8b4a80a714d0aadc6fe:1769489285",
+    "314d88485957a8b4a80a714d0aadc6fe:-1815618408",
+    "314d88485957a8b4a80a714d0aadc6fe:-182967183",
+    "314d88485957a8b4a80a714d0aadc6fe:-1851779035",
+    "314d88485957a8b4a80a714d0aadc6fe:1909571247",
+    "314d88485957a8b4a80a714d0aadc6fe:1934832259",
+    "314d88485957a8b4a80a714d0aadc6fe:-1936233587",
+    "314d88485957a8b4a80a714d0aadc6fe:-1937319139",
+    "314d88485957a8b4a80a714d0aadc6fe:-1940286736",
+    "314d88485957a8b4a80a714d0aadc6fe:1953436467",
+    "314d88485957a8b4a80a714d0aadc6fe:1968323380",
+    "314d88485957a8b4a80a714d0aadc6fe:-1988746898",
+    "314d88485957a8b4a80a714d0aadc6fe:2049829491",
+    "314d88485957a8b4a80a714d0aadc6fe:-2082038532",
+    "314d88485957a8b4a80a714d0aadc6fe:-2128684186",
+    "314d88485957a8b4a80a714d0aadc6fe:-2139757554",
+    "314d88485957a8b4a80a714d0aadc6fe:2140452517",
+    "314d88485957a8b4a80a714d0aadc6fe:234547330",
+    "314d88485957a8b4a80a714d0aadc6fe:238920193",
+    "314d88485957a8b4a80a714d0aadc6fe:241042430",
+    "314d88485957a8b4a80a714d0aadc6fe:2800000",
+    "314d88485957a8b4a80a714d0aadc6fe:-305187685",
+    "314d88485957a8b4a80a714d0aadc6fe:337741417",
+    "314d88485957a8b4a80a714d0aadc6fe:358180719",
+    "314d88485957a8b4a80a714d0aadc6fe:-366977355",
+    "314d88485957a8b4a80a714d0aadc6fe:-37065596",
+    "314d88485957a8b4a80a714d0aadc6fe:372044531",
+    "314d88485957a8b4a80a714d0aadc6fe:376098631",
+    "314d88485957a8b4a80a714d0aadc6fe:384151217",
+    "314d88485957a8b4a80a714d0aadc6fe:421749998",
+    "314d88485957a8b4a80a714d0aadc6fe:-421806573",
+    "314d88485957a8b4a80a714d0aadc6fe:427207927",
+    "314d88485957a8b4a80a714d0aadc6fe:447287208",
+    "314d88485957a8b4a80a714d0aadc6fe:-503876433",
+    "314d88485957a8b4a80a714d0aadc6fe:507818571",
+    "314d88485957a8b4a80a714d0aadc6fe:-523780491",
+    "314d88485957a8b4a80a714d0aadc6fe:-537604022",
+    "314d88485957a8b4a80a714d0aadc6fe:564782883",
+    "314d88485957a8b4a80a714d0aadc6fe:-581270657",
+    "314d88485957a8b4a80a714d0aadc6fe:623242498",
+    "314d88485957a8b4a80a714d0aadc6fe:630235341",
+    "314d88485957a8b4a80a714d0aadc6fe:672687967",
+    "314d88485957a8b4a80a714d0aadc6fe:-673636947",
+    "314d88485957a8b4a80a714d0aadc6fe:-691376138",
+    "314d88485957a8b4a80a714d0aadc6fe:-752154111",
+    "314d88485957a8b4a80a714d0aadc6fe:800650588",
+    "314d88485957a8b4a80a714d0aadc6fe:8109477017451902376",
+    "314d88485957a8b4a80a714d0aadc6fe:813948030",
+    "314d88485957a8b4a80a714d0aadc6fe:-854949343",
+    "314d88485957a8b4a80a714d0aadc6fe:858632986",
+    "314d88485957a8b4a80a714d0aadc6fe:-878297289",
+    "314d88485957a8b4a80a714d0aadc6fe:882635559",
+    "314d88485957a8b4a80a714d0aadc6fe:-935422106",
+    "314d88485957a8b4a80a714d0aadc6fe:945745299",
+    "314d88485957a8b4a80a714d0aadc6fe:948292270",
+    "314d88485957a8b4a80a714d0aadc6fe:-955296342",
+    "314d88485957a8b4a80a714d0aadc6fe:-959319807",
+    "314d88485957a8b4a80a714d0aadc6fe:-988595538",
+    "314d88485957a8b4a80a714d0aadc6fe:-989911125"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png": [
+    "41b9ba68ecbaeee46abe168b27437097:2800000",
+    "41b9ba68ecbaeee46abe168b27437097:7064704858591190236"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanHighlighted.png": [
+    "41ddb92a808c80d439993b8deb235b1c:21300000",
+    "41ddb92a808c80d439993b8deb235b1c:2800000"
+  ],
+  "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs": [
+    "41eda43666e18f543bee07e258780d16:11500000"
+  ],
+  "Assets/_Project/Scripts/UI/Haptics.cs": [
+    "517138c404609314db0f4b3a39377588:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Normal.png": [
+    "512a8ff167ca481889e584207263d26d:21300000",
+    "512a8ff167ca481889e584207263d26d:2800000"
+  ],
+  "Assets/_Project/_Assets/Pink_Disabled.png": [
+    "512f0af42e22bf8f7982b3cbfd15049f:21300000",
+    "512f0af42e22bf8f7982b3cbfd15049f:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/TrophyIcon.png": [
+    "515f41b2f99fadc3e415bb1ba476c209:21300000",
+    "515f41b2f99fadc3e415bb1ba476c209:2800000"
+  ],
+  "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs": [
+    "617439b981d2d32469a5094381e2e894:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block0Normal.png": [
+    "71578ba30ff448328bff94be09991cde:21300000",
+    "71578ba30ff448328bff94be09991cde:2800000"
+  ],
+  "Assets/_Project/_Assets/Red_Disabled.png": [
+    "716f2f75047dddac6b7790d7f434f8cb:21300000",
+    "716f2f75047dddac6b7790d7f434f8cb:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/UITheme.cs": [
+    "81001421a73ca6c499ef256fe21156c1:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueDisabled.png": [
+    "8193d5cfaa54a354fb2329f09d378782:21300000",
+    "8193d5cfaa54a354fb2329f09d378782:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/ExtendedSky.mat": [
+    "81767b8e936365046bbd10c723565e7e:2100000"
+  ],
+  "Assets/_Project/_Assets/Orange.png": [
+    "812a8aa6864b6504a8c157c120127540:21300000",
+    "812a8aa6864b6504a8c157c120127540:2800000"
+  ],
+  "Assets/_Project/_Assets/Blue_Disabled.png": [
+    "810d2237cd1bd76c0fd76af1ca75673d:21300000",
+    "810d2237cd1bd76c0fd76af1ca75673d:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/background_sky_fantasy.png": [
+    "818fd33b9dc396c48872cbd9682c8bb5:2800000",
+    "818fd33b9dc396c48872cbd9682c8bb5:5942431498370404569"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Highlighted.png": [
+    "91c9c72f35df4e5f87a6db81a5c4f0b7:21300000",
+    "91c9c72f35df4e5f87a6db81a5c4f0b7:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block6Normal.png": [
+    "a1d802040d824b9abbd861037dbeb2a3:21300000",
+    "a1d802040d824b9abbd861037dbeb2a3:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/block_yellow_1x1.png": [
+    "a18c38190d3542f4384b7b162907f529:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block5Normal.png": [
+    "a1ecfc1831e9c49823f8cb97398e9b4d:21300000",
+    "a1ecfc1831e9c49823f8cb97398e9b4d:2800000"
+  ],
+  "Assets/_Project/_Assets/Green.png": [
+    "a17df85c2c195344481e5ff9b9daa938:21300000",
+    "a17df85c2c195344481e5ff9b9daa938:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/CloudBank.png": [
+    "b1a0e18cfae04b91b76a993896d214f8:21300000",
+    "b1a0e18cfae04b91b76a993896d214f8:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_6.asset": [
+    "b1f907767eacd0844a514ac8ff6316cb:21300000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_0.asset": [
+    "c1e2daf5434f0684abd8193804efb6d6:21300000"
+  ],
+  "Assets/_Project/_Assets/CrownIcon.png": [
+    "c173613bce44bce951c337758a3bb70b:21300000",
+    "c173613bce44bce951c337758a3bb70b:2800000"
+  ],
+  "Assets/_Project/_Assets/BlockBlast_Art_SpriteSheet.png": [
+    "c17c0c8a65393692391bc0245647cdad:21300000",
+    "c17c0c8a65393692391bc0245647cdad:2800000"
+  ],
+  "Assets/_Project/Editor/DifficultyChecks.cs": [
+    "e1ee119d113768a4e84a03233130c6b3:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block4Highlighted.png": [
+    "f11b45828b348984ab5e0b3928ad4874:21300000",
+    "f11b45828b348984ab5e0b3928ad4874:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block0Normal.png": [
+    "f16d6ab6a9365357924b2ec3cf1f57ab:21300000",
+    "f16d6ab6a9365357924b2ec3cf1f57ab:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/WorkBlock2.png": [
+    "f1fd0f366a76a204284e15b015c38694:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/BlueBlock2.png": [
+    "02a12f61e715a234fbb5588780b7e17d:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/CellBeveled.png": [
+    "1282e8bad9a8b588d7cb8118ebd45178:21300000",
+    "1282e8bad9a8b588d7cb8118ebd45178:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/sliders_toggles_sheet_transparent.png": [
+    "12b2954087719164a9f222ee18c2c886:2800000"
+  ],
+  "Assets/_Project/_Assets/Orange_Disabled.png": [
+    "1227f260f05dd05a6e01582a6c9658fe:21300000",
+    "1227f260f05dd05a6e01582a6c9658fe:2800000"
+  ],
+  "Assets/_Project/_Assets/cell_invalid.png": [
+    "127c8ea8c5bcafe48bc77e33b289392b:21300000",
+    "127c8ea8c5bcafe48bc77e33b289392b:2800000"
+  ],
+  "Assets/_Project/Editor/ShapeDataEditor.cs": [
+    "422fe3c887cf5094c9ba96a9ba46bba5:11500000"
+  ],
+  "Assets/_Project/Editor/RewardedReplayChecks.cs": [
+    "5248eb3dc75d3a24a8091119b947d139:11500000"
+  ],
+  "Assets/_Project/Materials/Textures/OctagonWork4.png": [
+    "5279db4fb17f36048bafd130845c31dc:2800000"
+  ],
+  "Assets/_Project/_Assets/Pink_Highlighted.png": [
+    "525b08ae5c841915236832e6d99fae08:21300000",
+    "525b08ae5c841915236832e6d99fae08:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_0.asset": [
+    "52ac566db70046942800aae531e27ebb:21300000"
+  ],
+  "Assets/_Project/Audio/drag_block.mp3": [
+    "62232fbc6ed31884783b762c13b5afd9:8300000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandLoading/progress_track_empty.png": [
+    "6287d991b63e2ea4595b5e6703f3431d:2402613193211741223",
+    "6287d991b63e2ea4595b5e6703f3431d:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Blink.png": [
+    "62f89bc5808d4834684f81b10267d831:-1041404544",
+    "62f89bc5808d4834684f81b10267d831:129425062",
+    "62f89bc5808d4834684f81b10267d831:1413881091",
+    "62f89bc5808d4834684f81b10267d831:-1431038352",
+    "62f89bc5808d4834684f81b10267d831:1444801788",
+    "62f89bc5808d4834684f81b10267d831:2326664460026951475",
+    "62f89bc5808d4834684f81b10267d831:2800000",
+    "62f89bc5808d4834684f81b10267d831:800176819",
+    "62f89bc5808d4834684f81b10267d831:-908998132"
+  ],
+  "Assets/_Project/Animations/waterfall_sheet_transparent_0.controller": [
+    "82526465e1216e24e86f8c3dbcf73729:9100000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameover/icon.png": [
+    "8298e4a184353fc4c8be43d68409e20b:1138561406",
+    "8298e4a184353fc4c8be43d68409e20b:1304537108",
+    "8298e4a184353fc4c8be43d68409e20b:-1328096173",
+    "8298e4a184353fc4c8be43d68409e20b:1345156076",
+    "8298e4a184353fc4c8be43d68409e20b:-1841299785",
+    "8298e4a184353fc4c8be43d68409e20b:-1868598243",
+    "8298e4a184353fc4c8be43d68409e20b:1933693441",
+    "8298e4a184353fc4c8be43d68409e20b:2003569014",
+    "8298e4a184353fc4c8be43d68409e20b:2800000",
+    "8298e4a184353fc4c8be43d68409e20b:6934086728263231946"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/MenuDragon.png": [
+    "92e7d15245424ed7a6ac4db1498990cd:21300000",
+    "92e7d15245424ed7a6ac4db1498990cd:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_2.asset": [
+    "a2e9709583db6e44ea117f23d2006eb1:21300000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockPink.png": [
+    "b2e2bd85f7672fb4483ed0ebc5aaac2c:21300000",
+    "b2e2bd85f7672fb4483ed0ebc5aaac2c:2800000"
+  ],
+  "Assets/_Project/Scripts/Difficulty/DifficultyState.cs": [
+    "b20308b6b269e574bb10701e692c4e01:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_round_blue.png": [
+    "b234f08252171fb4d8ed73b7b19409f5:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BoardCrest.png": [
+    "b2f8cba33ce208943aa8361f526e4bc3:21300000",
+    "b2f8cba33ce208943aa8361f526e4bc3:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/LargeCorner_5.asset": [
+    "b2de33ddb7b6a39469a3e119d241030b:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/SettingsIcon.png": [
+    "c2dace9dc24067c47a1d980e1411c857:2800000",
+    "c2dace9dc24067c47a1d980e1411c857:5904627132653970092"
+  ],
+  "Assets/_Project/_Assets/HUD_Banner.png": [
+    "c2cc3c7eb6c5d713bcfb4c020a7baa53:21300000",
+    "c2cc3c7eb6c5d713bcfb4c020a7baa53:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png": [
+    "e2536ffae330e7941b08b00f97dd27be:21300000",
+    "e2536ffae330e7941b08b00f97dd27be:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameover/button.png": [
+    "e21d4efc3174a6f4bb0e16724baa6929:-1187579414",
+    "e21d4efc3174a6f4bb0e16724baa6929:2530564911472380330",
+    "e21d4efc3174a6f4bb0e16724baa6929:263407725",
+    "e21d4efc3174a6f4bb0e16724baa6929:2800000",
+    "e21d4efc3174a6f4bb0e16724baa6929:306372712"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/PieceTray.png": [
+    "e24f4d3d0aa9455a9e13b618c1e8fd9a:21300000",
+    "e24f4d3d0aa9455a9e13b618c1e8fd9a:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameover/giao dien gmaeover .png": [
+    "f251032c5f7b5d44c8fe00487caf29c4:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png": [
+    "f2038d2f3aa2e1347ad55cdecf6fc421:21300000",
+    "f2038d2f3aa2e1347ad55cdecf6fc421:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/Star.png": [
+    "f2c97d11af2179543855e4bf8239c959:2800000"
+  ],
+  "Assets/_Project/Environment/Art/CloudLeafAtlas.png": [
+    "031964b2aaf4d29458f1d38c69d411e9:1932321895275581534",
+    "031964b2aaf4d29458f1d38c69d411e9:-2516684815595071745",
+    "031964b2aaf4d29458f1d38c69d411e9:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuShine.shader": [
+    "23cad606cc8b340469006e4fde3e6296:4800000"
+  ],
+  "Assets/_Project/Prefabs/Shapes/Block_1x1.prefab": [
+    "23db7ace8592fce4a8c56ab53fd9bbac:12162488464764357",
+    "23db7ace8592fce4a8c56ab53fd9bbac:1957880324694821904",
+    "23db7ace8592fce4a8c56ab53fd9bbac:4381789689854146778",
+    "23db7ace8592fce4a8c56ab53fd9bbac:819907008897922943",
+    "23db7ace8592fce4a8c56ab53fd9bbac:930657882814009492"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/StoneFrame.png": [
+    "33f3fbc37a979cf4db67791eb6f07857:21300000",
+    "33f3fbc37a979cf4db67791eb6f07857:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat": [
+    "33798e355be0df84daed8502d9932001:2100000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_restart.png": [
+    "331a574c8fc88ab4a96b5774c0fa77b8:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/block_red_1x1.png": [
+    "335cc088e3e72204f903c79dce5bae9a:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/LogoShine.mat": [
+    "4388d5027aad87e488da924e0240f281:2100000"
+  ],
+  "Assets/_Project/Editor/AdMobChecks.cs": [
+    "5306f574bb6e9b74084379a69dedf94a:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Panel.png": [
+    "534a4efc7cbcc54ce2c05413bf8fcb65:21300000",
+    "534a4efc7cbcc54ce2c05413bf8fcb65:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block7Disabled.png": [
+    "53ae5b435a154b645bd99269b824b529:21300000",
+    "53ae5b435a154b645bd99269b824b529:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block6Highlighted.png": [
+    "6316af1de5ae50a4c9f2f12a3db721b3:21300000",
+    "6316af1de5ae50a4c9f2f12a3db721b3:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/piece_slot_empty.png": [
+    "7350cd4480aa9bb4eb8b72d01123fdb9:-1018300931629530764",
+    "7350cd4480aa9bb4eb8b72d01123fdb9:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block1Normal.png": [
+    "73b341fafa314676af9b747bb1269df5:21300000",
+    "73b341fafa314676af9b747bb1269df5:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/Wood.png": [
+    "737d53cbc683e854faafe2c54552297d:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block4Disabled.png": [
+    "839957fbf07513477d2114a4cd679338:21300000",
+    "839957fbf07513477d2114a4cd679338:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close.png": [
+    "9307de7e4abe7a041b454140e9051b01:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_6.asset": [
+    "93a9ac1ee2211c74a94d216ffa1b8ed5:21300000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlue.png": [
+    "93ff932a58820c94596eb2954b24fa0e:21300000",
+    "93ff932a58820c94596eb2954b24fa0e:2800000"
+  ],
+  "Assets/_Project/Scripts/Difficulty/BoardOpportunity.cs": [
+    "a3995294ef982c643b9eb138e002464b:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkDisabled.png": [
+    "b37160f58519e0648877646047912545:21300000",
+    "b37160f58519e0648877646047912545:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Highlighted.png": [
+    "b37453dbb0074c7dbae7636ee685bd5e:21300000",
+    "b37453dbb0074c7dbae7636ee685bd5e:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block4Normal.png": [
+    "c3c34511cd7b0f395116f5d30ed8a080:21300000",
+    "c3c34511cd7b0f395116f5d30ed8a080:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueHighlighted.png": [
+    "d341576f84a8794468572f591ecb30e5:21300000",
+    "d341576f84a8794468572f591ecb30e5:2800000"
+  ],
+  "Assets/_Project/Editor/GameOverChecks.cs": [
+    "d3bf444c0a3aa2c4a81c995e0fc79c98:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/gameplay.png": [
+    "e3f440d27548bc246acaf00e72ee1beb:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/BoardView.cs": [
+    "f3e391c165e59b54aa743eab7e6daa82:11500000"
+  ],
+  "Assets/_Project/Environment/Materials/ComboEnergy.mat": [
+    "04d6bed41ae655d41851faf452bee696:2100000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png": [
+    "046e3808edfabb64995a14b694634a74:2800000",
+    "046e3808edfabb64995a14b694634a74:7287056034414077285"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_crystal.png": [
+    "048f3b99c7ed6b542b5c00f6e56bafce:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs": [
+    "148c14215ec0e87438bd9b346d34d0f9:11500000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Line_5.asset": [
+    "24c8683f248256f45a565737323db1f1:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockRed.png": [
+    "245dc0b856f39014da74646af7a73bb2:21300000",
+    "245dc0b856f39014da74646af7a73bb2:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/DragonPerch.png": [
+    "34b164b2abfb4115b601d073659d404e:21300000",
+    "34b164b2abfb4115b601d073659d404e:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block0Disabled.png": [
+    "34f13837f5724189466b94ca2732d5cc:21300000",
+    "34f13837f5724189466b94ca2732d5cc:2800000"
+  ],
+  "Assets/_Project/Editor/RewardedGameplayInstaller.cs": [
+    "3453d35334a89074181a33c7f2a8e117:11500000"
+  ],
+  "Assets/_Project/_Assets/Green_Highlighted.png": [
+    "34747a28e33f72f14aa3f9b42d7347ea:21300000",
+    "34747a28e33f72f14aa3f9b42d7347ea:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs": [
+    "44b3741c491e3d942965ae60aaea91aa:11500000"
+  ],
+  "Assets/_Project/Animations/Warter_2.anim": [
+    "44f9a3ec5e947c948b277ee4fccfb7a8:7400000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/block_green_1x1.png": [
+    "64d55ce642d7ae741b2871d3a0834c19:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/MenuIsland.png": [
+    "64e5242806b84454b9a85ef6139dab4c:21300000",
+    "64e5242806b84454b9a85ef6139dab4c:2800000"
+  ],
+  "Assets/_Project/Scripts/Effects/BubblePopConfig.cs": [
+    "64d98e9e299ec9742b31c8c008c71465:11500000"
+  ],
+  "Assets/_Project/Environment/Prefabs/ComboEnvironment.prefab": [
+    "640c7fc35d2b50846b7e32aa1ce12735:2275246322674671247",
+    "640c7fc35d2b50846b7e32aa1ce12735:5757499708869880599",
+    "640c7fc35d2b50846b7e32aa1ce12735:7126293499685911259"
+  ],
+  "Assets/_Project/Materials/Textures/BlueBlock1.png": [
+    "74826093612d72d4a99ec21043053a8e:2800000",
+    "74826093612d72d4a99ec21043053a8e:-6024109629124664345"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Square_2x2.asset": [
+    "741f0cd18dc637646aada0d4f7a4afb7:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/BlockBlast_Art_SpriteSheet.png": [
+    "84e959c6c643688f127e333c4bfa0083:21300000",
+    "84e959c6c643688f127e333c4bfa0083:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_5.asset": [
+    "94065b8aea47b414288d978e7bd1eec6:21300000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Highlighted.png": [
+    "94b72216367e41e5b7ff621344d1bef9:21300000",
+    "94b72216367e41e5b7ff621344d1bef9:2800000"
+  ],
+  "Assets/_Project/Audio/xoa_hang_cot.mp3": [
+    "943bd99750ea516439f48ae197e22916:8300000"
+  ],
+  "Assets/_Project/Editor/DifficultyPlayChecks.cs": [
+    "946ce2d5ec5d30b48a2d54bf235add43:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/icon.png": [
+    "a4730db717491864990946acc4761c7e:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block2Disabled.png": [
+    "a4f710fff85db92dc0568843450c9a9e:21300000",
+    "a4f710fff85db92dc0568843450c9a9e:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block1Highlighted.png": [
+    "a47b5d35082c61b42bc8fe4a0cdf7436:21300000",
+    "a47b5d35082c61b42bc8fe4a0cdf7436:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Highlighted.png": [
+    "a47dd4f116dcf92fcb3baccdb44c40ca:21300000",
+    "a47dd4f116dcf92fcb3baccdb44c40ca:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_6.asset": [
+    "f447532658fb89147af7871a89ba99b4:21300000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_0.asset": [
+    "f44e4cfb89f9fa744a04c0eea5b5803a:21300000"
+  ],
+  "Assets/_Project/ScriptableObjects/BlockSpriteSet.asset": [
+    "055b5fba64663eb4ab672e3e653bcb42:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Highlighted.png": [
+    "251b115a273f61a9fa10ff37d88e8acf:21300000",
+    "251b115a273f61a9fa10ff37d88e8acf:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset": [
+    "3563e81aa2d254445967c1a5d299b7c6:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Settings.png": [
+    "35d9d604bc8a443e945437e693584467:21300000",
+    "35d9d604bc8a443e945437e693584467:2800000"
+  ],
+  "Assets/_Project/Environment/Configs/MainMenuEnvironment.asset": [
+    "35bc6d4b932452740b29d2c539eb88fa:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png": [
+    "45b4fa8711c172d47a3519d025bf5103:2800000",
+    "45b4fa8711c172d47a3519d025bf5103:5600973481312737296"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block3Disabled.png": [
+    "45fb2f145d1858c42b9448893e136aea:21300000",
+    "45fb2f145d1858c42b9448893e136aea:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/block_blue_1x1.png": [
+    "555633b4aa5b7914aab2aa002386ad38:2800000"
+  ],
+  "Assets/_Project/Materials/White.mat": [
+    "55882a78828a3c44981efd3ad7b988a9:2100000",
+    "55882a78828a3c44981efd3ad7b988a9:2160434930938893719"
+  ],
+  "Assets/_Project/Materials/Textures/GreenCube2.png": [
+    "6575d98f033fcab4497180288e896dc3:2800000"
+  ],
+  "Assets/_Project/Prefabs/UI/BlockTileUI.prefab": [
+    "656792aae131db949bca4ab52dc8d799:4442997845191562004",
+    "656792aae131db949bca4ab52dc8d799:5216103049162998456",
+    "656792aae131db949bca4ab52dc8d799:6307189576060649084",
+    "656792aae131db949bca4ab52dc8d799:6856142808702676599"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Disabled.png": [
+    "65785541b537432db9ee2964ba0f276a:21300000",
+    "65785541b537432db9ee2964ba0f276a:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BackgroundCliffs.png": [
+    "656bf277a642fe94ba068cde4c33755f:21300000",
+    "656bf277a642fe94ba068cde4c33755f:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/SettingsIcon.png": [
+    "7504f27f2aa1d94d6b723cc94ed34ef8:21300000",
+    "7504f27f2aa1d94d6b723cc94ed34ef8:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/CloudCumulus.png": [
+    "7587225bc50e4bbfbc84b202ebf5b12a:21300000",
+    "7587225bc50e4bbfbc84b202ebf5b12a:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home.png": [
+    "85008ae9c7bfe29438ce41e6c1b4fe90:2800000"
+  ],
+  "Assets/_Project/Editor/ShapeLibraryRebuild.cs": [
+    "8579d57b673767646be9a1b6ac89dd82:11500000"
+  ],
+  "Assets/_Project/Editor/ScoringChecks.cs": [
+    "85ca586b4f4b10942b19e4269ddf723b:11500000"
+  ],
+  "Assets/_Project/_Assets/TrayFrame.png": [
+    "854c467f9870b66f80264d5e7826f320:21300000",
+    "854c467f9870b66f80264d5e7826f320:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/HUDWood.png": [
+    "95f45c3d4dd7a5b48a3c7da177f45c97:21300000",
+    "95f45c3d4dd7a5b48a3c7da177f45c97:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block1Normal.png": [
+    "a50b5b94b900a378b71680355dda54f3:21300000",
+    "a50b5b94b900a378b71680355dda54f3:2800000"
+  ],
+  "Assets/_Project/Editor/IslandEnvironmentInstaller.cs": [
+    "b535502e43d2e0047af413837eba2ebe:11500000"
+  ],
+  "Assets/_Project/Scripts/Data/ShapeData.cs": [
+    "b50f08e72e494ce4882366ca3c6145e9:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block2Normal.png": [
+    "c522e43bd0462062961b49ecd6ef0441:21300000",
+    "c522e43bd0462062961b49ecd6ef0441:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/WorkBlock6.png": [
+    "c562ef05cc6c33a4597a89e4a4dfac64:2800000"
+  ],
+  "Assets/_Project/Editor/AudioIntegrationInstaller.cs": [
+    "c58423cd8fa1e3d4a8054de3e88f0ad1:11500000"
+  ],
+  "Assets/_Project/Scripts/Grid/GridBoard.cs": [
+    "c5e98bc1758ad7d469f4f8b7670c32b5:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Disabled.png": [
+    "d5b257f8a262488b9f6f88d52fa306f3:21300000",
+    "d5b257f8a262488b9f6f88d52fa306f3:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Highlighted.png": [
+    "d55f92e07f0591e4eb09c6e731ee6087:21300000",
+    "d55f92e07f0591e4eb09c6e731ee6087:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BestPlate.png": [
+    "f524380a9b2a48919b4d9d06f2873e45:21300000",
+    "f524380a9b2a48919b4d9d06f2873e45:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block7Highlighted.png": [
+    "f53ce5c84fe1a464fb43e20e027c8cad:21300000",
+    "f53ce5c84fe1a464fb43e20e027c8cad:2800000"
+  ],
+  "Assets/_Project/_Assets/cell_empty.png": [
+    "065550f6cf6aab848a8de6c86bb61ca4:21300000",
+    "065550f6cf6aab848a8de6c86bb61ca4:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block7Normal.png": [
+    "1650412e6550142b63162e745acc88d4:21300000",
+    "1650412e6550142b63162e745acc88d4:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenDisabled.png": [
+    "16cda7a9c59f6974c8db304d86c43d34:21300000",
+    "16cda7a9c59f6974c8db304d86c43d34:2800000"
+  ],
+  "Assets/_Project/Art/AppIcon/SkyBlockPuzzle-Dragon-Icon-v1.png": [
+    "26505928d7ad39e41adbc7e923a41cee:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/RewardedGameplay.cs": [
+    "2604f93905bd07e4cb5431f4319bef7e:11500000"
+  ],
+  "Assets/_Project/Editor/BubblePopRegressionChecks.cs": [
+    "268cfd42f0afcfb458ee3057803f0106:11500000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Line_4.asset": [
+    "262dc7e03dd218e49aeab0d6dca40bc8:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonIdle.anim": [
+    "26adf0182b1770044b3da8209df44266:7400000"
+  ],
+  "Assets/_Project/Scripts/Grid/BoardModel.cs": [
+    "36f092cc033c828449234ed6457b594a:11500000"
+  ],
+  "Assets/_Project/Editor/UIArtVariants.cs": [
+    "36b7791648300714a9b6809054c8499c:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Highlighted.png": [
+    "360cfd30e4caf41be0998d0326160171:21300000",
+    "360cfd30e4caf41be0998d0326160171:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/Lever.png": [
+    "36ddec0aef1c44941ad3a238d7b7b647:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab": [
+    "36bf6f535c42a834fa23bf565e3ec3b0:1559699932468750102",
+    "36bf6f535c42a834fa23bf565e3ec3b0:3807687376519992072",
+    "36bf6f535c42a834fa23bf565e3ec3b0:5102699308493080689",
+    "36bf6f535c42a834fa23bf565e3ec3b0:5106428951463853241",
+    "36bf6f535c42a834fa23bf565e3ec3b0:5465669699154332443",
+    "36bf6f535c42a834fa23bf565e3ec3b0:5533671955375610502",
+    "36bf6f535c42a834fa23bf565e3ec3b0:6540185281229111204",
+    "36bf6f535c42a834fa23bf565e3ec3b0:7038817913945941615",
+    "36bf6f535c42a834fa23bf565e3ec3b0:7611271313328425473",
+    "36bf6f535c42a834fa23bf565e3ec3b0:8329400657410333118",
+    "36bf6f535c42a834fa23bf565e3ec3b0:8397805884545492447",
+    "36bf6f535c42a834fa23bf565e3ec3b0:8492127122035245737"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home_with_icon.png": [
+    "56d175546cba6224091d43e9f826391a:2800000",
+    "56d175546cba6224091d43e9f826391a:5307449885526249295"
+  ],
+  "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs": [
+    "565287a040b3cac46a2d5cfcdd979146:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/GrassTuft.png": [
+    "56e32f0beded4ce5b5a2588a43e8db8e:21300000",
+    "56e32f0beded4ce5b5a2588a43e8db8e:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/SpeedBlock.png": [
+    "560683d7f8c18564ca6082e9ec3f3eca:2800000"
+  ],
+  "Assets/_Project/_Assets/TraySlot.png": [
+    "565c3b8436270b0b92bbcc3619f7da96:21300000",
+    "565c3b8436270b0b92bbcc3619f7da96:2800000"
+  ],
+  "Assets/_Project/Tests/Editor/GameOverTests.cs": [
+    "66baf87f5ac79ae48b2f8039cb2cc346:11500000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/block_purple_1x1.png": [
+    "662d5bcef5597624e91709553ddc41aa:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_2.asset": [
+    "86d89b3be8a797142a19624eb11d236c:21300000"
+  ],
+  "Assets/_Project/Resources/AdsConfiguration.asset": [
+    "86ef7b19ccaa9c64a96ce18b5d5862c7:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay.png": [
+    "963e02f56bb74a947abe0a2e1be0ae64:2800000"
+  ],
+  "Assets/_Project/_Assets/Cyan_Disabled.png": [
+    "a62568b73e0dd41802e2a7a0a6202b4b:21300000",
+    "a62568b73e0dd41802e2a7a0a6202b4b:2800000"
+  ],
+  "Assets/_Project/Editor/AudioIntegrationChecks.cs": [
+    "a6f590927d19b184cbba34904a74eac7:11500000"
+  ],
+  "Assets/_Project/_Assets/White_Disabled.png": [
+    "b6088ab22efead09862ccdec92cfb338:21300000",
+    "b6088ab22efead09862ccdec92cfb338:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/TitleLogo.png": [
+    "b6aa2be4647c460cb0c08ef51cae1c72:21300000",
+    "b6aa2be4647c460cb0c08ef51cae1c72:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameover/frame.png": [
+    "c64a786ec99bfb849800b5b911440de2:2800000",
+    "c64a786ec99bfb849800b5b911440de2:7501387830980884940"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button.png": [
+    "c6cb37ab2aab91348abd5259f2a43031:2530564911472380330",
+    "c6cb37ab2aab91348abd5259f2a43031:2800000",
+    "c6cb37ab2aab91348abd5259f2a43031:291628634",
+    "c6cb37ab2aab91348abd5259f2a43031:554860485",
+    "c6cb37ab2aab91348abd5259f2a43031:-633711312"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_3.asset": [
+    "d6125c63a499d81458f12a192b5899aa:21300000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png": [
+    "e67259eee322a1a41905418d2e49f69b:2800000",
+    "e67259eee322a1a41905418d2e49f69b:6458808808910329689"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_1.asset": [
+    "e6e5cc194d5b1c945990e25ac4cfdb62:21300000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block5Highlighted.png": [
+    "e67eff8a2dd6b474e943ee32745977c1:21300000",
+    "e67eff8a2dd6b474e943ee32745977c1:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_settings_gear.png": [
+    "f6069b797d200ab489ca4731323005a6:2800000"
+  ],
+  "Assets/_Project/Tests/Editor/BlockBlast.Editor.Tests.asmdef": [
+    "f61785639fe7b2f4ea9596e9628d3e93:5897886265953266890"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png": [
+    "07fb1a8428ce19745b8cb0d18359ecb9:2800000",
+    "07fb1a8428ce19745b8cb0d18359ecb9:4502769313607820382"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs": [
+    "070f1b0bb7265b34ea4855191a4f4db0:11500000"
+  ],
+  "Assets/_Project/Animations/waterfall_sheet_transparent_1.controller": [
+    "17845e7c8f0cbef4b976114891df5b03:9100000"
+  ],
+  "Assets/_Project/Environment/Prefabs/MainMenuEnvironment.prefab": [
+    "1725cee391f85df4b8501857497c73b7:1486065908104538373",
+    "1725cee391f85df4b8501857497c73b7:4884367440676653556",
+    "1725cee391f85df4b8501857497c73b7:6970680917846731542"
+  ],
+  "Assets/_Project/_Assets/sprite/spriteBlocks/Bộ tài sản giao diện game puzzle 1.png": [
+    "17ba2c300c4f5864fa34ae43282040a6:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedHighlighted.png": [
+    "174b871729b74f84dac4cd2189d681d7:21300000",
+    "174b871729b74f84dac4cd2189d681d7:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block5Highlighted.png": [
+    "27141407182abed585837d621f35393f:21300000",
+    "27141407182abed585837d621f35393f:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/BlockWhite.png": [
+    "2779ebacb2f6073fc6303869c1697faf:21300000",
+    "2779ebacb2f6073fc6303869c1697faf:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block3Normal.png": [
+    "3784a0b5a5ca07cf3d9b5f8194c28ab4:21300000",
+    "3784a0b5a5ca07cf3d9b5f8194c28ab4:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/CellView.cs": [
+    "37c76a153b042cb4f9b67c22ca77a739:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_home.png": [
+    "37a83d002a634b849a56dc1651d0f87e:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/GameHUD.cs": [
+    "4730a28245f0d0643baa018471bf215a:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png": [
+    "47d01a48de8d5ab46aa532618515fa1f:1117202942",
+    "47d01a48de8d5ab46aa532618515fa1f:-1136792054",
+    "47d01a48de8d5ab46aa532618515fa1f:1141033822",
+    "47d01a48de8d5ab46aa532618515fa1f:-1141714026",
+    "47d01a48de8d5ab46aa532618515fa1f:1572796212",
+    "47d01a48de8d5ab46aa532618515fa1f:1588965202",
+    "47d01a48de8d5ab46aa532618515fa1f:-1668344661",
+    "47d01a48de8d5ab46aa532618515fa1f:-1726118701",
+    "47d01a48de8d5ab46aa532618515fa1f:177361730",
+    "47d01a48de8d5ab46aa532618515fa1f:1820458599",
+    "47d01a48de8d5ab46aa532618515fa1f:-2045567293",
+    "47d01a48de8d5ab46aa532618515fa1f:2050552617",
+    "47d01a48de8d5ab46aa532618515fa1f:2066976582",
+    "47d01a48de8d5ab46aa532618515fa1f:-2101696836",
+    "47d01a48de8d5ab46aa532618515fa1f:-213360274",
+    "47d01a48de8d5ab46aa532618515fa1f:243879074",
+    "47d01a48de8d5ab46aa532618515fa1f:2800000",
+    "47d01a48de8d5ab46aa532618515fa1f:-355127050",
+    "47d01a48de8d5ab46aa532618515fa1f:356436231",
+    "47d01a48de8d5ab46aa532618515fa1f:-391398102",
+    "47d01a48de8d5ab46aa532618515fa1f:-443571439",
+    "47d01a48de8d5ab46aa532618515fa1f:4609173563387012312",
+    "47d01a48de8d5ab46aa532618515fa1f:-503812346",
+    "47d01a48de8d5ab46aa532618515fa1f:52513866",
+    "47d01a48de8d5ab46aa532618515fa1f:-529234311",
+    "47d01a48de8d5ab46aa532618515fa1f:-552961186",
+    "47d01a48de8d5ab46aa532618515fa1f:-630029233",
+    "47d01a48de8d5ab46aa532618515fa1f:-723506763",
+    "47d01a48de8d5ab46aa532618515fa1f:734043391",
+    "47d01a48de8d5ab46aa532618515fa1f:-752233971",
+    "47d01a48de8d5ab46aa532618515fa1f:-773683508",
+    "47d01a48de8d5ab46aa532618515fa1f:-921587470",
+    "47d01a48de8d5ab46aa532618515fa1f:93634826"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block0Highlighted.png": [
+    "47e9c6337b6e96a4db3b1eb420543f99:21300000",
+    "47e9c6337b6e96a4db3b1eb420543f99:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/BlockWhite.png": [
+    "474bc36323be0924a91a4056d90b2718:21300000",
+    "474bc36323be0924a91a4056d90b2718:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIsland/cell.png": [
+    "57aabd969a32f4c4c88ee31ffc3d5c6b:21300000",
+    "57aabd969a32f4c4c88ee31ffc3d5c6b:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerMenu.controller": [
+    "67e28714affc53d48b3f68c5bac97376:-1514417515242521166",
+    "67e28714affc53d48b3f68c5bac97376:4963055142174696254",
+    "67e28714affc53d48b3f68c5bac97376:-7981813457642699526",
+    "67e28714affc53d48b3f68c5bac97376:9100000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonPlayReaction.anim": [
+    "673ba81e53822dd4f88032d6c2b9dde9:7400000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Disabled.png": [
+    "674d5671c1b64631a6c1558c00a8cc65:21300000",
+    "674d5671c1b64631a6c1558c00a8cc65:2800000"
+  ],
+  "Assets/_Project/_Assets/Black.png": [
+    "777c0ffeca267e84696b796314fd1385:21300000",
+    "777c0ffeca267e84696b796314fd1385:2800000"
+  ],
+  "Assets/_Project/Scripts/Difficulty/HandViability.cs": [
+    "8751dcae3bc9637408590b6c7d618673:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/DaisyBorder.png": [
+    "87341b9072ef4d0e87d133349528d84b:21300000",
+    "87341b9072ef4d0e87d133349528d84b:2800000"
+  ],
+  "Assets/_Project/Animations/waterfall_sheet_transparent_1 1.controller": [
+    "87db09ffbb1a71a4faea4f1ae68751fa:7737572497079232936",
+    "87db09ffbb1a71a4faea4f1ae68751fa:-808973472807424838",
+    "87db09ffbb1a71a4faea4f1ae68751fa:9100000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/fantasy_lamp_left.png": [
+    "877d0de6cf82f8e46aa58acbe0b91ac2:2800000",
+    "877d0de6cf82f8e46aa58acbe0b91ac2:-4727951843711687826"
+  ],
+  "Assets/_Project/_Assets/UI_game_nen_trong_suot.png": [
+    "97b41ebb4203cff49947a7a74f04718b:1013274685",
+    "97b41ebb4203cff49947a7a74f04718b:1026209000",
+    "97b41ebb4203cff49947a7a74f04718b:-1061504147",
+    "97b41ebb4203cff49947a7a74f04718b:-1071082624",
+    "97b41ebb4203cff49947a7a74f04718b:1075435975",
+    "97b41ebb4203cff49947a7a74f04718b:109132050",
+    "97b41ebb4203cff49947a7a74f04718b:1132553181",
+    "97b41ebb4203cff49947a7a74f04718b:-1137345757",
+    "97b41ebb4203cff49947a7a74f04718b:1145828098",
+    "97b41ebb4203cff49947a7a74f04718b:-1154540100",
+    "97b41ebb4203cff49947a7a74f04718b:-117460364",
+    "97b41ebb4203cff49947a7a74f04718b:-1177987914",
+    "97b41ebb4203cff49947a7a74f04718b:1221045509",
+    "97b41ebb4203cff49947a7a74f04718b:-1261212714",
+    "97b41ebb4203cff49947a7a74f04718b:1282975795",
+    "97b41ebb4203cff49947a7a74f04718b:-1311267651",
+    "97b41ebb4203cff49947a7a74f04718b:1313826052",
+    "97b41ebb4203cff49947a7a74f04718b:1398365254",
+    "97b41ebb4203cff49947a7a74f04718b:-1445307881",
+    "97b41ebb4203cff49947a7a74f04718b:-1485102904",
+    "97b41ebb4203cff49947a7a74f04718b:1556409108",
+    "97b41ebb4203cff49947a7a74f04718b:-1568885233",
+    "97b41ebb4203cff49947a7a74f04718b:1589474471",
+    "97b41ebb4203cff49947a7a74f04718b:-163357735",
+    "97b41ebb4203cff49947a7a74f04718b:-1674330599",
+    "97b41ebb4203cff49947a7a74f04718b:1703729423",
+    "97b41ebb4203cff49947a7a74f04718b:1767463933",
+    "97b41ebb4203cff49947a7a74f04718b:1868447129",
+    "97b41ebb4203cff49947a7a74f04718b:1871836095",
+    "97b41ebb4203cff49947a7a74f04718b:-1873251401",
+    "97b41ebb4203cff49947a7a74f04718b:1882130584",
+    "97b41ebb4203cff49947a7a74f04718b:-1885538955",
+    "97b41ebb4203cff49947a7a74f04718b:1887249523",
+    "97b41ebb4203cff49947a7a74f04718b:-1934997368",
+    "97b41ebb4203cff49947a7a74f04718b:2036559400",
+    "97b41ebb4203cff49947a7a74f04718b:2073259095",
+    "97b41ebb4203cff49947a7a74f04718b:2086981205",
+    "97b41ebb4203cff49947a7a74f04718b:209023404",
+    "97b41ebb4203cff49947a7a74f04718b:-212249816",
+    "97b41ebb4203cff49947a7a74f04718b:2135771038",
+    "97b41ebb4203cff49947a7a74f04718b:-247209638",
+    "97b41ebb4203cff49947a7a74f04718b:2800000",
+    "97b41ebb4203cff49947a7a74f04718b:-373484836",
+    "97b41ebb4203cff49947a7a74f04718b:378565993",
+    "97b41ebb4203cff49947a7a74f04718b:-400342240",
+    "97b41ebb4203cff49947a7a74f04718b:-410307568",
+    "97b41ebb4203cff49947a7a74f04718b:-422324737",
+    "97b41ebb4203cff49947a7a74f04718b:-511073385",
+    "97b41ebb4203cff49947a7a74f04718b:536285914",
+    "97b41ebb4203cff49947a7a74f04718b:-546230661",
+    "97b41ebb4203cff49947a7a74f04718b:556158438",
+    "97b41ebb4203cff49947a7a74f04718b:-561266521",
+    "97b41ebb4203cff49947a7a74f04718b:-563556172",
+    "97b41ebb4203cff49947a7a74f04718b:-586681577",
+    "97b41ebb4203cff49947a7a74f04718b:-593910626",
+    "97b41ebb4203cff49947a7a74f04718b:-617563351",
+    "97b41ebb4203cff49947a7a74f04718b:-635852736",
+    "97b41ebb4203cff49947a7a74f04718b:674187894",
+    "97b41ebb4203cff49947a7a74f04718b:696409887",
+    "97b41ebb4203cff49947a7a74f04718b:-753808245",
+    "97b41ebb4203cff49947a7a74f04718b:-7588745312150869981",
+    "97b41ebb4203cff49947a7a74f04718b:788183124",
+    "97b41ebb4203cff49947a7a74f04718b:796141557",
+    "97b41ebb4203cff49947a7a74f04718b:-798915564",
+    "97b41ebb4203cff49947a7a74f04718b:-801540712",
+    "97b41ebb4203cff49947a7a74f04718b:-814311794",
+    "97b41ebb4203cff49947a7a74f04718b:-861767217",
+    "97b41ebb4203cff49947a7a74f04718b:-894675032",
+    "97b41ebb4203cff49947a7a74f04718b:-918753262",
+    "97b41ebb4203cff49947a7a74f04718b:-929507005",
+    "97b41ebb4203cff49947a7a74f04718b:-960760407",
+    "97b41ebb4203cff49947a7a74f04718b:970046972"
+  ],
+  "Assets/_Project/_Assets/SkyIsland/sprite/setting.png": [
+    "97669bdc6305a3e439b1c1200ee6d3a4:2800000",
+    "97669bdc6305a3e439b1c1200ee6d3a4:-6416704506416456542"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_empty.png": [
+    "9767fe3195276da4288db0e75e0b38cc:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/SettingsPanel.cs": [
+    "973f5612cb1282e44b7b708f01106c3a:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowHighlighted.png": [
+    "974f22f93f843884c9a005474782e00b:21300000",
+    "974f22f93f843884c9a005474782e00b:2800000"
+  ],
+  "Assets/_Project/_Assets/Prop_Lantern.png": [
+    "a7387ec34973f83b7bb1e0dea1ba0c02:21300000",
+    "a7387ec34973f83b7bb1e0dea1ba0c02:2800000"
+  ],
+  "Assets/_Project/_Assets/Yellow.png": [
+    "a7cfb7a112aa6154284b87d5bf4d372a:21300000",
+    "a7cfb7a112aa6154284b87d5bf4d372a:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreen.png": [
+    "b70b20a8d7b4cf9479040fc4e4ea699e:21300000",
+    "b70b20a8d7b4cf9479040fc4e4ea699e:2800000"
+  ],
+  "Assets/_Project/Animations/WarterFall.anim": [
+    "c7d59d85369318142b14e3cb99a8e039:7400000"
+  ],
+  "Assets/_Project/Scripts/UI/PieceView.cs": [
+    "c717390678a0a9044a357abae5394837:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonBlink.anim": [
+    "c70a3571963d7be4ea5cb2f0bcc65f00:7400000"
+  ],
+  "Assets/_Project/_Assets/sprite/spriteBlocks/Block_1x1.fbx": [
+    "e7e170e5ab4181241aeb041ff82bb84e:-5495902117074765545",
+    "e7e170e5ab4181241aeb041ff82bb84e:-5754084199372789682",
+    "e7e170e5ab4181241aeb041ff82bb84e:-7511558181221131132",
+    "e7e170e5ab4181241aeb041ff82bb84e:-8679921383154817045",
+    "e7e170e5ab4181241aeb041ff82bb84e:-876546973899608171",
+    "e7e170e5ab4181241aeb041ff82bb84e:919132149155446097"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrange.png": [
+    "e754c8cdda8adca4db826a184cc348aa:21300000",
+    "e754c8cdda8adca4db826a184cc348aa:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/BubblePopConfig.asset": [
+    "e7c52bee7b7a53446bb82d8c0eba4242:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Normal.png": [
+    "e726652dd4334022abd2a76cbf3c3b8d:21300000",
+    "e726652dd4334022abd2a76cbf3c3b8d:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/fantasy_lamp_right.png": [
+    "e76ae9842033e2e4e80d4b7ca3196ac2:2800000",
+    "e76ae9842033e2e4e80d4b7ca3196ac2:7275768555070315403"
+  ],
+  "Assets/_Project/_Assets/White.png": [
+    "e71c37570425c854aa16fabed0e276cc:21300000",
+    "e71c37570425c854aa16fabed0e276cc:2800000"
+  ],
+  "Assets/_Project/Scripts/Shape/BlockTileUI.cs": [
+    "f7333a081c57b524bb8018ea1a4d28b9:11500000"
+  ],
+  "Assets/_Project/Materials/Textures/OctagonBrick1.png": [
+    "f79326062bd47504d8cc9089bf63c0a5:2800000"
+  ],
+  "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_28.prefab": [
+    "f776c2baea3156947b09a132cf1f833f:233831087740681470",
+    "f776c2baea3156947b09a132cf1f833f:3418779786268331",
+    "f776c2baea3156947b09a132cf1f833f:5475825330412214626"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/Bộ giao diện Sky Block Puzzle 3D.png": [
+    "f7f6c46d4d3d3db47a408a54c8c66bf5:-2291380761225334291",
+    "f7f6c46d4d3d3db47a408a54c8c66bf5:2800000"
+  ],
+  "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs": [
+    "f7b9df426b8069f4d89499d7f43861a5:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Normal.png": [
+    "f74fddfd2ed96c8f3ebfd44afbbd9e4e:21300000",
+    "f74fddfd2ed96c8f3ebfd44afbbd9e4e:2800000"
+  ],
+  "Assets/_Project/_Assets/Black_Disabled.png": [
+    "081719ef20a0afc362da47c9ad3ec857:21300000",
+    "081719ef20a0afc362da47c9ad3ec857:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/Checkpoint.png": [
+    "080cbdb628ff69e4b8e004aecb770a2e:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkHighlighted.png": [
+    "1893c814d7498e64b8d950717f4f007a:21300000",
+    "1893c814d7498e64b8d950717f4f007a:2800000"
+  ],
+  "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs": [
+    "18af49070e5a5e942b10f91d784e4762:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader": [
+    "28108cf251f80b24481573fa9271199a:4800000"
+  ],
+  "Assets/_Project/_Assets/Red_Highlighted.png": [
+    "28c43d54e7d8e87dbe216aed43739fcd:21300000",
+    "28c43d54e7d8e87dbe216aed43739fcd:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/BackgroundSoft.png": [
+    "28e6a62f95993a74a9e2dbd8a4ca5cf1:21300000",
+    "28e6a62f95993a74a9e2dbd8a4ca5cf1:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeDisabled.png": [
+    "38c4188596234264e83dce9a949f6c87:21300000",
+    "38c4188596234264e83dce9a949f6c87:2800000"
+  ],
+  "Assets/_Project/Audio/drop_block.mp3": [
+    "4820b27f5c12d7b4a9814e28a21a9c54:8300000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Disabled.png": [
+    "4836c01c3711650bfbf24974188a9839:21300000",
+    "4836c01c3711650bfbf24974188a9839:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Square_3x3.asset": [
+    "48f6650fcf3d25147928b16cda5316b3:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Normal.png": [
+    "58112988d28c4dae92a646601066dc23:21300000",
+    "58112988d28c4dae92a646601066dc23:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Disabled.png": [
+    "5838a2c6c98c8e6a382c4a2c1bfbd93a:21300000",
+    "5838a2c6c98c8e6a382c4a2c1bfbd93a:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs": [
+    "58fdc8def0c3b0c4a8278fba76ff543e:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Normal.png": [
+    "585fbb1a166b0859cc7fbd826f817525:21300000",
+    "585fbb1a166b0859cc7fbd826f817525:2800000"
+  ],
+  "Assets/_Project/Editor/SettingsNavigationChecks.cs": [
+    "689128edeb90fe84ea73dc637505752d:11500000"
+  ],
+  "Assets/_Project/Scripts/UI/ButtonAudio.cs": [
+    "68a1f2e8f821bc346a207062286464a5:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellow.png": [
+    "68541bec3ddf9ed4b9e211e4a98b8d96:21300000",
+    "68541bec3ddf9ed4b9e211e4a98b8d96:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/OctagonWork6.png": [
+    "6816dc91712c38046a3f9ca84a1cac48:2800000"
+  ],
+  "Assets/_Project/Scripts/Environment/IslandEnvironment.cs": [
+    "7814bf90b64214540aaf7a99539e952d:11500000"
+  ],
+  "Assets/_Project/Scripts/Environment/ComboEnvironment.cs": [
+    "789498e173fd1e840a62fd8f8bb86aaa:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockWhiteHighlighted.png": [
+    "886490a02b654954aab508c3d90f4517:21300000",
+    "886490a02b654954aab508c3d90f4517:2800000"
+  ],
+  "Assets/_Project/_Assets/Yellow_Disabled.png": [
+    "884b01f5112666c3da03893d7e4b5d6c:21300000",
+    "884b01f5112666c3da03893d7e4b5d6c:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block3Highlighted.png": [
+    "986c1446b0af78fbe8794c4000faf3ad:21300000",
+    "986c1446b0af78fbe8794c4000faf3ad:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Highlighted.png": [
+    "98cc8b42d26a44f5b7d57e9d34ca7424:21300000",
+    "98cc8b42d26a44f5b7d57e9d34ca7424:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/spriteBlocks/Bảng ý tưởng giao diện game xếp khối 3D.png": [
+    "a8f822ff5b58b8b4c86d106527dc7c74:2800000"
+  ],
+  "Assets/_Project/Editor/BlockBlastRegressionChecks.cs": [
+    "a8acd6f93a6135645a85782002c311cc:11500000"
+  ],
+  "Assets/_Project/Audio/select_button.mp3": [
+    "b881223af607c954987c79730ee98cc2:8300000"
+  ],
+  "Assets/_Project/Editor/GameplayUIInstaller.cs": [
+    "b8915797093af864bb079ae09a298880:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_4.asset": [
+    "b8c52b939dcc87e4ca829ef7383d524b:21300000"
+  ],
+  "Assets/_Project/Materials/BrickBlock1.mat": [
+    "b818a0ab05fa0c74a956590117404356:2100000",
+    "b818a0ab05fa0c74a956590117404356:-5976274557983946747"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Highlighted.png": [
+    "c8a1e1e80cef4236b4f3be6000729047:21300000",
+    "c8a1e1e80cef4236b4f3be6000729047:2800000"
+  ],
+  "Assets/_Project/Environment/Materials/ComboEnergy.shader": [
+    "d832c9980c75c5249b623e3d7137b91f:4800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BlockGreen.png": [
+    "d85c868309b64852acbbdc891a309343:21300000",
+    "d85c868309b64852acbbdc891a309343:2800000"
+  ],
+  "Assets/_Project/Environment/Configs/ComboEnvironment.asset": [
+    "e891a83d535448d4582d99380dfa8fd1:11400000"
+  ],
+  "Assets/_Project/Animations/Warter_1.anim": [
+    "f84ab68f70e20234fbf87629ed5f2ec7:7400000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Highlighted.png": [
+    "390199340d5426b8448e5c18eb646721:21300000",
+    "390199340d5426b8448e5c18eb646721:2800000"
+  ],
+  "Assets/_Project/Editor/UIRegressionChecks.cs": [
+    "393b7e59394742d41a7a1038af333c5b:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BlockCoral.png": [
+    "397d729572444a93b27976a54a4f6319:21300000",
+    "397d729572444a93b27976a54a4f6319:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/IslandBackground.png": [
+    "49e3336fd88645a69d817ad3a3712eed:21300000",
+    "49e3336fd88645a69d817ad3a3712eed:2800000"
+  ],
+  "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs": [
+    "49a7b93d0bc128345b03ededbd9c908b:11500000"
+  ],
+  "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_32.prefab": [
+    "49fb92efd4e50fd4ea63aa2f4ab43bd4:1337490956043171880",
+    "49fb92efd4e50fd4ea63aa2f4ab43bd4:3268375500601849544",
+    "49fb92efd4e50fd4ea63aa2f4ab43bd4:9018935584713663140"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block6Disabled.png": [
+    "49ed065d50fd9494c91802b8db7086af:21300000",
+    "49ed065d50fd9494c91802b8db7086af:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/spriteBlocks/board-removebg-preview.png": [
+    "49ae5a78d384aa346961b1f6e1d14617:-1884719247",
+    "49ae5a78d384aa346961b1f6e1d14617:2800000",
+    "49ae5a78d384aa346961b1f6e1d14617:-5759638410525292447"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Disabled.png": [
+    "59800cac3a2afaa9200f74e5f740b116:21300000",
+    "59800cac3a2afaa9200f74e5f740b116:2800000"
+  ],
+  "Assets/_Project/_Assets/Orange_Highlighted.png": [
+    "59c088c03524bcc9946c82d5ccb79f5f:21300000",
+    "59c088c03524bcc9946c82d5ccb79f5f:2800000"
+  ],
+  "Assets/_Project/_Assets/Prop_Daisy.png": [
+    "59995c2a03ee98818312a71780369b33:21300000",
+    "59995c2a03ee98818312a71780369b33:2800000"
+  ],
+  "Assets/_Project/_Assets/TrophyIcon.png": [
+    "591e2d356e91715a286fc542afe8c5b4:21300000",
+    "591e2d356e91715a286fc542afe8c5b4:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_4.asset": [
+    "695764e9c8ff83a4da036bf7ae6111c6:21300000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Line_3.asset": [
+    "69aca1e7ff645c74b9af736f16251ee6:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs": [
+    "79b06ac8a9e1a404fb95dd667ef9d2b9:11500000"
+  ],
+  "Assets/_Project/_Assets/sprite/Bộ giao diện game xếp khối .png": [
+    "89a76962477551047aff600ae8e15064:-1034303687",
+    "89a76962477551047aff600ae8e15064:1049038464",
+    "89a76962477551047aff600ae8e15064:1053535935",
+    "89a76962477551047aff600ae8e15064:1091677059",
+    "89a76962477551047aff600ae8e15064:-1107584487",
+    "89a76962477551047aff600ae8e15064:-1141919438",
+    "89a76962477551047aff600ae8e15064:-1147415791",
+    "89a76962477551047aff600ae8e15064:1148773421",
+    "89a76962477551047aff600ae8e15064:115281290",
+    "89a76962477551047aff600ae8e15064:1155362551",
+    "89a76962477551047aff600ae8e15064:-1165190008",
+    "89a76962477551047aff600ae8e15064:1194752192",
+    "89a76962477551047aff600ae8e15064:-1205422120",
+    "89a76962477551047aff600ae8e15064:1226331036",
+    "89a76962477551047aff600ae8e15064:1245496928",
+    "89a76962477551047aff600ae8e15064:1262480359",
+    "89a76962477551047aff600ae8e15064:-1262490006",
+    "89a76962477551047aff600ae8e15064:-1269935577",
+    "89a76962477551047aff600ae8e15064:1280524204",
+    "89a76962477551047aff600ae8e15064:1311247647",
+    "89a76962477551047aff600ae8e15064:-1325145044",
+    "89a76962477551047aff600ae8e15064:1330315118",
+    "89a76962477551047aff600ae8e15064:-135199325",
+    "89a76962477551047aff600ae8e15064:-1372024766",
+    "89a76962477551047aff600ae8e15064:-1373875604",
+    "89a76962477551047aff600ae8e15064:1383232205",
+    "89a76962477551047aff600ae8e15064:-139020387",
+    "89a76962477551047aff600ae8e15064:-1395330272",
+    "89a76962477551047aff600ae8e15064:1407813267",
+    "89a76962477551047aff600ae8e15064:1415835396",
+    "89a76962477551047aff600ae8e15064:-1442208298",
+    "89a76962477551047aff600ae8e15064:-1460743013",
+    "89a76962477551047aff600ae8e15064:1468226039",
+    "89a76962477551047aff600ae8e15064:1507514718",
+    "89a76962477551047aff600ae8e15064:1555535551",
+    "89a76962477551047aff600ae8e15064:1560264527552892675",
+    "89a76962477551047aff600ae8e15064:1580923979",
+    "89a76962477551047aff600ae8e15064:-1582494649",
+    "89a76962477551047aff600ae8e15064:1604505511",
+    "89a76962477551047aff600ae8e15064:1621472516",
+    "89a76962477551047aff600ae8e15064:1635155785",
+    "89a76962477551047aff600ae8e15064:-1674367226",
+    "89a76962477551047aff600ae8e15064:1688287582",
+    "89a76962477551047aff600ae8e15064:1707565418",
+    "89a76962477551047aff600ae8e15064:-1713481509",
+    "89a76962477551047aff600ae8e15064:-1738755528",
+    "89a76962477551047aff600ae8e15064:-1741220654",
+    "89a76962477551047aff600ae8e15064:-1746648767",
+    "89a76962477551047aff600ae8e15064:-1754354133",
+    "89a76962477551047aff600ae8e15064:1769262730",
+    "89a76962477551047aff600ae8e15064:1780424989",
+    "89a76962477551047aff600ae8e15064:1800685909",
+    "89a76962477551047aff600ae8e15064:-1807421979",
+    "89a76962477551047aff600ae8e15064:1818306330",
+    "89a76962477551047aff600ae8e15064:-1820883991",
+    "89a76962477551047aff600ae8e15064:-1829594825",
+    "89a76962477551047aff600ae8e15064:1830441835",
+    "89a76962477551047aff600ae8e15064:-1833175527",
+    "89a76962477551047aff600ae8e15064:1837966052",
+    "89a76962477551047aff600ae8e15064:1868478010",
+    "89a76962477551047aff600ae8e15064:-1912329754",
+    "89a76962477551047aff600ae8e15064:1923468819",
+    "89a76962477551047aff600ae8e15064:-1949428499",
+    "89a76962477551047aff600ae8e15064:198733911",
+    "89a76962477551047aff600ae8e15064:-2009117824",
+    "89a76962477551047aff600ae8e15064:-2012256811",
+    "89a76962477551047aff600ae8e15064:-2016584897",
+    "89a76962477551047aff600ae8e15064:-2022341121",
+    "89a76962477551047aff600ae8e15064:-2039619628",
+    "89a76962477551047aff600ae8e15064:-204287028",
+    "89a76962477551047aff600ae8e15064:2071921451",
+    "89a76962477551047aff600ae8e15064:-2076821445",
+    "89a76962477551047aff600ae8e15064:2076971702",
+    "89a76962477551047aff600ae8e15064:-2079209438",
+    "89a76962477551047aff600ae8e15064:207953890",
+    "89a76962477551047aff600ae8e15064:-2080610035",
+    "89a76962477551047aff600ae8e15064:-2119225261",
+    "89a76962477551047aff600ae8e15064:-2119871874",
+    "89a76962477551047aff600ae8e15064:-2126580965",
+    "89a76962477551047aff600ae8e15064:-2128465729",
+    "89a76962477551047aff600ae8e15064:217877171",
+    "89a76962477551047aff600ae8e15064:-218069837",
+    "89a76962477551047aff600ae8e15064:-229389224",
+    "89a76962477551047aff600ae8e15064:245852575",
+    "89a76962477551047aff600ae8e15064:25143931",
+    "89a76962477551047aff600ae8e15064:-269734629",
+    "89a76962477551047aff600ae8e15064:279129906",
+    "89a76962477551047aff600ae8e15064:2800000",
+    "89a76962477551047aff600ae8e15064:-303568758",
+    "89a76962477551047aff600ae8e15064:-305393563",
+    "89a76962477551047aff600ae8e15064:-346427422",
+    "89a76962477551047aff600ae8e15064:361471841",
+    "89a76962477551047aff600ae8e15064:-376568513",
+    "89a76962477551047aff600ae8e15064:-382332298",
+    "89a76962477551047aff600ae8e15064:-386998810",
+    "89a76962477551047aff600ae8e15064:421733703",
+    "89a76962477551047aff600ae8e15064:438347601",
+    "89a76962477551047aff600ae8e15064:-478903258",
+    "89a76962477551047aff600ae8e15064:-507247007",
+    "89a76962477551047aff600ae8e15064:-517340279",
+    "89a76962477551047aff600ae8e15064:540569960",
+    "89a76962477551047aff600ae8e15064:556016974",
+    "89a76962477551047aff600ae8e15064:-560899911",
+    "89a76962477551047aff600ae8e15064:-583200866",
+    "89a76962477551047aff600ae8e15064:589700332",
+    "89a76962477551047aff600ae8e15064:-593721993",
+    "89a76962477551047aff600ae8e15064:597302083",
+    "89a76962477551047aff600ae8e15064:-60554008",
+    "89a76962477551047aff600ae8e15064:-681084021",
+    "89a76962477551047aff600ae8e15064:681605393",
+    "89a76962477551047aff600ae8e15064:686332374",
+    "89a76962477551047aff600ae8e15064:-696449262",
+    "89a76962477551047aff600ae8e15064:-704326894",
+    "89a76962477551047aff600ae8e15064:746888292",
+    "89a76962477551047aff600ae8e15064:-762148975",
+    "89a76962477551047aff600ae8e15064:764339751",
+    "89a76962477551047aff600ae8e15064:-767324406",
+    "89a76962477551047aff600ae8e15064:788851870",
+    "89a76962477551047aff600ae8e15064:800744240",
+    "89a76962477551047aff600ae8e15064:-811780192",
+    "89a76962477551047aff600ae8e15064:-816663934",
+    "89a76962477551047aff600ae8e15064:-823764096",
+    "89a76962477551047aff600ae8e15064:-82543363",
+    "89a76962477551047aff600ae8e15064:-842642632",
+    "89a76962477551047aff600ae8e15064:862166617",
+    "89a76962477551047aff600ae8e15064:-917598469",
+    "89a76962477551047aff600ae8e15064:-941007713"
+  ],
+  "Assets/_Project/_Assets/Pink.png": [
+    "9980fcb503c89424a8c021b5873219fb:21300000",
+    "9980fcb503c89424a8c021b5873219fb:2800000"
+  ],
+  "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs": [
+    "993fa8e5edeb4ee49933ed26a178411a:11500000"
+  ],
+  "Assets/_Project/Scripts/Effects/BubblePopEffect.cs": [
+    "a974843b93dba1e4195626664879a302:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/PlayShine.mat": [
+    "a9daaf202658db044b705ec0fd6baa69:2100000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block6Normal.png": [
+    "a90c0de9d2a7b1b2e9f659f5701e92bd:21300000",
+    "a90c0de9d2a7b1b2e9f659f5701e92bd:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay_with_icon.png": [
+    "b909dcad4786d784bb72fe26de4d4321:-1546553725977554943",
+    "b909dcad4786d784bb72fe26de4d4321:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Gameplay.spriteatlas": [
+    "b98ef5e9bc3d2c545bb1816758a93cd9:4343727234628468602"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block4Disabled.png": [
+    "c9da168c19eb9ae4ba330fe89bfc1d94:21300000",
+    "c9da168c19eb9ae4ba330fe89bfc1d94:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Z_4.asset": [
+    "d9928f6e24c258c45b5bbbb96da17c41:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Disabled.png": [
+    "e9b777e28dd627c3f8a44d27a9b71fea:21300000",
+    "e9b777e28dd627c3f8a44d27a9b71fea:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close_labeled.png": [
+    "0a6527460d85cdb44804ef8ebbbd9768:2800000",
+    "0a6527460d85cdb44804ef8ebbbd9768:5253870020984622663"
+  ],
+  "Assets/_Project/_Assets/White_Highlighted.png": [
+    "0a47fd7f001259b4af80921791893d64:21300000",
+    "0a47fd7f001259b4af80921791893d64:2800000"
+  ],
+  "Assets/_Project/Resources/DifficultyConfig.asset": [
+    "0a5d31e7f5a77df42ab3721dedf021a0:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs": [
+    "0a6d80fba41465c4d9b8498686d926af:11500000"
+  ],
+  "Assets/_Project/_Assets/SquareParticle.png": [
+    "1a12701880cae55131134e5695a21b2f:21300000",
+    "1a12701880cae55131134e5695a21b2f:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BlockGold.png": [
+    "1ac73e5e3791430db3dcc5e2e824c82c:21300000",
+    "1ac73e5e3791430db3dcc5e2e824c82c:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/RewardedProvider.cs": [
+    "1a7ee95c6c6574f47bf92c60f20d7fc7:11500000"
+  ],
+  "Assets/_Project/Materials/Textures/WorkBlock4.png": [
+    "2a342aeedf77108489bae3a2f51ce4ae:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block0Highlighted.png": [
+    "2a58438b67d1d38a0338125845305070:21300000",
+    "2a58438b67d1d38a0338125845305070:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/ScorePlate.png": [
+    "3aa3be512223409bbdb3462a2b136f24:21300000",
+    "3aa3be512223409bbdb3462a2b136f24:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Rectangle_2x3.asset": [
+    "3aa83c0ffd457a84480de8052551cdb3:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block5Normal.png": [
+    "3ae8c3fbf2844dd1b0b3d845bbed8667:21300000",
+    "3ae8c3fbf2844dd1b0b3d845bbed8667:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Play_Reaction.png": [
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:1181368280",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1372277367",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:1458316224",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:1473044041",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:1481458454",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1490606008",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1491292503",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:1523910358",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1604075099",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:1605239295",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1633090887",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:1635764743",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1886630301",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1952558105",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-1958724078",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-2022278193",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:2029400269",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-2047872257",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-240389476",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-249801792",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:276637185",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:2800000",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:304985820",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-323618943",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:395095097",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-404768501",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-505090017",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-6884971427691096721",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:737100221",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-831057538",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:890996613",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-911712310",
+    "3ae8bb92d8570654fa6d0b31aedc8e9b:-950363944"
+  ],
+  "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_30.prefab": [
+    "3a1b591a65115ba4abbeeb22f29202ac:1523468202084491835",
+    "3a1b591a65115ba4abbeeb22f29202ac:4082511519015273937",
+    "3a1b591a65115ba4abbeeb22f29202ac:7298597303055268292"
+  ],
+  "Assets/_Project/Materials/Textures/WorkBlock1.png": [
+    "3aab550a3cc11ee48977dafb9824ea3c:2800000"
+  ],
+  "Assets/_Project/Animations/thac_nuoc_transparent.png": [
+    "4a56a5f11f1dfae48835ecaac988d0a2:1050254089",
+    "4a56a5f11f1dfae48835ecaac988d0a2:10548402",
+    "4a56a5f11f1dfae48835ecaac988d0a2:-1087363348",
+    "4a56a5f11f1dfae48835ecaac988d0a2:1145040175",
+    "4a56a5f11f1dfae48835ecaac988d0a2:1271330728",
+    "4a56a5f11f1dfae48835ecaac988d0a2:1359203061",
+    "4a56a5f11f1dfae48835ecaac988d0a2:1436134125",
+    "4a56a5f11f1dfae48835ecaac988d0a2:144121424",
+    "4a56a5f11f1dfae48835ecaac988d0a2:-1517026368",
+    "4a56a5f11f1dfae48835ecaac988d0a2:-1553730208",
+    "4a56a5f11f1dfae48835ecaac988d0a2:-1703863386",
+    "4a56a5f11f1dfae48835ecaac988d0a2:1703968605",
+    "4a56a5f11f1dfae48835ecaac988d0a2:176974791",
+    "4a56a5f11f1dfae48835ecaac988d0a2:-1912710927",
+    "4a56a5f11f1dfae48835ecaac988d0a2:2800000",
+    "4a56a5f11f1dfae48835ecaac988d0a2:318130074",
+    "4a56a5f11f1dfae48835ecaac988d0a2:5526641554447052263",
+    "4a56a5f11f1dfae48835ecaac988d0a2:-633983087",
+    "4a56a5f11f1dfae48835ecaac988d0a2:719548095",
+    "4a56a5f11f1dfae48835ecaac988d0a2:-924048243",
+    "4a56a5f11f1dfae48835ecaac988d0a2:992786427"
+  ],
+  "Assets/_Project/Scripts/Core/Managers/GameManager.cs": [
+    "4a56d8e8248d9024db9a6c4599facb25:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Disabled.png": [
+    "4a777674a5e0e830e681d105620eceaf:21300000",
+    "4a777674a5e0e830e681d105620eceaf:2800000"
+  ],
+  "Assets/_Project/Editor/DragonMascotChecks.cs": [
+    "4aab61736e8867140b64b00f23b3689e:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Normal.png": [
+    "4aec9a6d97334d3baba232b0714d253f:21300000",
+    "4aec9a6d97334d3baba232b0714d253f:2800000"
+  ],
+  "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_29.prefab": [
+    "5ad5537040c22ef4bad97c319d97e389:1522428834459672151",
+    "5ad5537040c22ef4bad97c319d97e389:8495344924053457599",
+    "5ad5537040c22ef4bad97c319d97e389:9201440434475357301"
+  ],
+  "Assets/_Project/Prefabs/Flower/ButtercupPatch.prefab": [
+    "6a943a9935dde724eb7b70703d9741da:1771261591214590672",
+    "6a943a9935dde724eb7b70703d9741da:3180116554112271541",
+    "6a943a9935dde724eb7b70703d9741da:6945871307663644594"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/CellBeveled.png": [
+    "6abb93a4c43537e48af8b32860b35ce0:21300000",
+    "6abb93a4c43537e48af8b32860b35ce0:2800000"
+  ],
+  "Assets/_Project/Scripts/Grid/GridCell.cs": [
+    "6afbd25f963568a46b8a72cd70ab02f9:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowDisabled.png": [
+    "6a1ded1acdaf53b4f90b0b1166b5fd9f:21300000",
+    "6a1ded1acdaf53b4f90b0b1166b5fd9f:2800000"
+  ],
+  "Assets/_Project/Audio/gameOver.mp3": [
+    "6aee5888524393a4f8d9bf289bb22538:8300000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/Crown.png": [
+    "7a28466812cdee14298c638fb237d71e:21300000",
+    "7a28466812cdee14298c638fb237d71e:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/TrophyIcon.png": [
+    "7aca23cc87e5f7f48b6971a71a175b61:2800000",
+    "7aca23cc87e5f7f48b6971a71a175b61:-8116845798535481512"
+  ],
+  "Assets/_Project/Scripts/AdManager/RewardedRequest.cs": [
+    "8a6a14e481601d7419fdeb81be2569a2:11500000"
+  ],
+  "Assets/_Project/_Assets/_Menu/background.jpeg": [
+    "8abe757aed99a274f9990f85e154519b:2800000",
+    "8abe757aed99a274f9990f85e154519b:-7443756053782179069"
+  ],
+  "Assets/_Project/_Assets/SkyIslandLoading/loading_title_gold.png": [
+    "aa0a604609cf9834aac22f8bdab3fd9f:2800000",
+    "aa0a604609cf9834aac22f8bdab3fd9f:5257289788633876091"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BlockPurple.png": [
+    "aa1ca215a70f496c9963e8e8eddd43e6:21300000",
+    "aa1ca215a70f496c9963e8e8eddd43e6:2800000"
+  ],
+  "Assets/_Project/Prefabs/Audio/AudioManager.prefab": [
+    "ca335ff3b103b4a468626976646de2b4:1343380424798602474",
+    "ca335ff3b103b4a468626976646de2b4:4060074046148759008",
+    "ca335ff3b103b4a468626976646de2b4:4144561517707437856",
+    "ca335ff3b103b4a468626976646de2b4:5664387849943793846",
+    "ca335ff3b103b4a468626976646de2b4:5675117922913361200",
+    "ca335ff3b103b4a468626976646de2b4:5767136871814873728",
+    "ca335ff3b103b4a468626976646de2b4:7798577585115277127",
+    "ca335ff3b103b4a468626976646de2b4:8929733931257634530",
+    "ca335ff3b103b4a468626976646de2b4:9178234210589224267"
+  ],
+  "Assets/_Project/_Assets/BackgroundSoft.png": [
+    "da10bcfb5dec0b8204dc9302060e8d2e:21300000",
+    "da10bcfb5dec0b8204dc9302060e8d2e:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png": [
+    "da2fd51b395a4750a219e3ef0ff6f598:21300000",
+    "da2fd51b395a4750a219e3ef0ff6f598:2800000"
+  ],
+  "Assets/_Project/Editor/IslandEnvironmentChecks.cs": [
+    "ea62898b453d3994caf90527ef708028:11500000"
+  ],
+  "Assets/_Project/Editor/ComboEnvironmentChecks.cs": [
+    "fa3c64773a8e8e64babef4e075df8c95:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png": [
+    "fa5c26c5e3d04184be7e55a9edf3fa90:21300000",
+    "fa5c26c5e3d04184be7e55a9edf3fa90:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/T_4.asset": [
+    "fa6d1a5e476a7ef42bba29505c6f479d:11400000"
+  ],
+  "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs": [
+    "fa4e12351e10c3840b206187c6a2abca:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block2Disabled.png": [
+    "0b75abfaef8411f429f2a90c47f66dc0:21300000",
+    "0b75abfaef8411f429f2a90c47f66dc0:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/Fan.png": [
+    "0bfc91482ebe4f64fa07e2c9bed3cff2:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block5Disabled.png": [
+    "0bde669c2c53a5d4cae9ad0a7122a829:21300000",
+    "0bde669c2c53a5d4cae9ad0a7122a829:2800000"
+  ],
+  "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_31.prefab": [
+    "1b816a403bc66914dae1c8a5091e8ea7:4001318161885328760",
+    "1b816a403bc66914dae1c8a5091e8ea7:4616586864611241098",
+    "1b816a403bc66914dae1c8a5091e8ea7:7239404548202785815"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs": [
+    "1b9b3f59dbebeda4f8c561f700946a20:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Normal.png": [
+    "1b8ef5ea99c6447899a1b5e71b3c65db:21300000",
+    "1b8ef5ea99c6447899a1b5e71b3c65db:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_settings.png": [
+    "2b60ea2f88fb31342af468ca195310df:2800000",
+    "2b60ea2f88fb31342af468ca195310df:-557927419750706629"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block7Highlighted.png": [
+    "2b73b91e1eb336ae485d2235fd7c5fcf:21300000",
+    "2b73b91e1eb336ae485d2235fd7c5fcf:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandLoading/progress_fill_gold.png": [
+    "2b741c335f3d888408c5826c151d847c:2800000",
+    "2b741c335f3d888408c5826c151d847c:6757402031518685000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block3Disabled.png": [
+    "2bd7252932e8adfa4fec2a7cedcf474f:21300000",
+    "2bd7252932e8adfa4fec2a7cedcf474f:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block6Highlighted.png": [
+    "2b0ce62f73b87100a0f69b351f12026b:21300000",
+    "2b0ce62f73b87100a0f69b351f12026b:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerIdle.anim": [
+    "4ba7af1f3e9aec744aadb9015f3881c1:7400000"
+  ],
+  "Assets/_Project/Scripts/UI/SafeArea.cs": [
+    "4b69911cc260c4c43a84aff872d5d8d0:11500000"
+  ],
+  "Assets/_Project/Editor/DifficultyInstaller.cs": [
+    "5b8ce9aa45a0f7e4588c7ba856b20e2d:11500000"
+  ],
+  "Assets/_Project/Editor/ReferenceGameplayInstaller.cs": [
+    "6bbac244a3521d84ba4536c7bdda656a:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuIsland.shader": [
+    "7b0e2164df184a24391145337816a7f4:4800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Dragon.png": [
+    "9bb3657cf46846aab16f9d31269f8aff:21300000",
+    "9bb3657cf46846aab16f9d31269f8aff:2800000"
+  ],
+  "Assets/_Project/Editor/GameOverInstaller.cs": [
+    "ab54da38cf5712a4f974a5d3c76a8506:11500000"
+  ],
+  "Assets/_Project/Scripts/UI/ButtonFeedback.cs": [
+    "ab5b24d765c1f06428f891c074507b64:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab": [
+    "abcb53edfbcd3774ea424b2103a24c31:2204116224290337876",
+    "abcb53edfbcd3774ea424b2103a24c31:2498256983912101352",
+    "abcb53edfbcd3774ea424b2103a24c31:2937006625822667743",
+    "abcb53edfbcd3774ea424b2103a24c31:7245158586342924496",
+    "abcb53edfbcd3774ea424b2103a24c31:7335976463030280605",
+    "abcb53edfbcd3774ea424b2103a24c31:773454244724985149",
+    "abcb53edfbcd3774ea424b2103a24c31:958252369914548489"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeHighlighted.png": [
+    "cb52831e768c60843b089157e688980d:21300000",
+    "cb52831e768c60843b089157e688980d:2800000"
+  ],
+  "Assets/_Project/_Assets/Blue_Highlighted.png": [
+    "cb24853d2c3245ae652b298daca8085b:21300000",
+    "cb24853d2c3245ae652b298daca8085b:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_3.asset": [
+    "cbf9ae1dd9b5d1d44b68ae0c523926e4:11400000"
+  ],
+  "Assets/_Project/_Assets/Red.png": [
+    "cb4a82ab7e7a9c74ca42f3254a1b99ea:21300000",
+    "cb4a82ab7e7a9c74ca42f3254a1b99ea:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png": [
+    "cb4f653326f219140921bd302feb21e1:21300000",
+    "cb4f653326f219140921bd302feb21e1:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedDisabled.png": [
+    "db47d6fd170967a47a8d0d2fc9bfefc0:21300000",
+    "db47d6fd170967a47a8d0d2fc9bfefc0:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/SettingsButton.png": [
+    "dbc8a518c15dbcd4a9c82d9b08a649bc:21300000",
+    "dbc8a518c15dbcd4a9c82d9b08a649bc:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block7Disabled.png": [
+    "db19b781aae0de25acacfa7a1d8e420a:21300000",
+    "db19b781aae0de25acacfa7a1d8e420a:2800000"
+  ],
+  "Assets/_Project/Animations/waterfall_spritesheet_0.controller": [
+    "ebbe6a91296509047b57da9f478a1bf4:9100000"
+  ],
+  "Assets/_Project/Scripts/AdManager/AdsManager.cs": [
+    "fb006416a7617334a8d880122823d228:11500000"
+  ],
+  "Assets/_Project/Editor/AdMobLifecycleChecks.cs": [
+    "fb3bf1cd027831d49b316133f2787b59:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Disabled.png": [
+    "fb3ebea5bdc201b70992d6bc475fe02f:21300000",
+    "fb3ebea5bdc201b70992d6bc475fe02f:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/GreenCube1.png": [
+    "1cb12cbbf0ad8184ab723f80aaa33672:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/GameOverController.cs": [
+    "1c945fed04ac1ce4693e748b59067957:11500000"
+  ],
+  "Assets/_Project/Materials/Mat_Fill.mat": [
+    "1c49c28afe772b0419109ad58c0a6465:2100000",
+    "1c49c28afe772b0419109ad58c0a6465:-8954907755373086741"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerDepart.anim": [
+    "1cbd84efc4130cc47b50bc0d8365d5d4:7400000"
+  ],
+  "Assets/_Project/_Assets/Cyan.png": [
+    "2ca598dccbacb5741943858d964e2d14:21300000",
+    "2ca598dccbacb5741943858d964e2d14:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block0Disabled.png": [
+    "3c89bdacb5dd2ed48803135518a58a31:21300000",
+    "3c89bdacb5dd2ed48803135518a58a31:2800000"
+  ],
+  "Assets/_Project/_Assets/GemCrest.png": [
+    "3cabb2eebaa9f090e75671bff9f7b5ae:21300000",
+    "3cabb2eebaa9f090e75671bff9f7b5ae:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/spriteBlocks/gpt-image-2-724bd9f2a28d0819f15fdd865a7a05c7 1.png": [
+    "4c04cc0516f13904fb8d893ad32fe85e:2800000",
+    "4c04cc0516f13904fb8d893ad32fe85e:5815241543676517819"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block5Disabled.png": [
+    "4cd4af8aac76850b6dfc38800d024fcc:21300000",
+    "4cd4af8aac76850b6dfc38800d024fcc:2800000"
+  ],
+  "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_27.prefab": [
+    "4cd6d5efd7aac6d469230637c9b6f971:2290176524806559928",
+    "4cd6d5efd7aac6d469230637c9b6f971:2519641915144425539",
+    "4cd6d5efd7aac6d469230637c9b6f971:4355042436521900651"
+  ],
+  "Assets/_Project/Materials/Textures/BrickBlock2.png": [
+    "4c3d065b5a1ed5141a41bcf86bce4d5e:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIsland/Animations/waterfall_sheet_transparent.png": [
+    "5cfa6049c9957a54185cddaab6055111:-1256685279",
+    "5cfa6049c9957a54185cddaab6055111:-1635811161",
+    "5cfa6049c9957a54185cddaab6055111:-1646301987",
+    "5cfa6049c9957a54185cddaab6055111:200914846",
+    "5cfa6049c9957a54185cddaab6055111:-2093460893",
+    "5cfa6049c9957a54185cddaab6055111:224258617",
+    "5cfa6049c9957a54185cddaab6055111:277934076",
+    "5cfa6049c9957a54185cddaab6055111:2800000",
+    "5cfa6049c9957a54185cddaab6055111:-3449423529669082991",
+    "5cfa6049c9957a54185cddaab6055111:-458039223",
+    "5cfa6049c9957a54185cddaab6055111:606490692",
+    "5cfa6049c9957a54185cddaab6055111:670692166",
+    "5cfa6049c9957a54185cddaab6055111:-684545658",
+    "5cfa6049c9957a54185cddaab6055111:-865504932",
+    "5cfa6049c9957a54185cddaab6055111:-909947050"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Normal.png": [
+    "5cff23efcc143a223149b9dae8a84d65:21300000",
+    "5cff23efcc143a223149b9dae8a84d65:2800000"
+  ],
+  "Assets/_Project/Prefabs/Shapes/Square.prefab": [
+    "6cb1173d525f36f438b0a4c6715d15f8:6270285360901256246",
+    "6cb1173d525f36f438b0a4c6715d15f8:-6759429273903101166",
+    "6cb1173d525f36f438b0a4c6715d15f8:6927193545198364069",
+    "6cb1173d525f36f438b0a4c6715d15f8:7895457978498641641"
+  ],
+  "Assets/_Project/Scripts/UI/PlaySceneLoader.cs": [
+    "6ce42ed7742cf8e4881e965008dc847a:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png": [
+    "6ca6aa97f1bb2184e86067917c08b5ee:2800000",
+    "6ca6aa97f1bb2184e86067917c08b5ee:3744754425710352626"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png": [
+    "6ca6edb624fc96747b198ba92bb1841a:2800000",
+    "6ca6edb624fc96747b198ba92bb1841a:7501387830980884940"
+  ],
+  "Assets/_Project/Environment/Materials/IslandWater.mat": [
+    "6c68e6cffdf44e24481943e7742a4372:2100000"
+  ],
+  "Assets/_Project/Scripts/Shape/DraggableShape.cs": [
+    "6cf8c2dc38000754bafd73ee46453628:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block6Disabled.png": [
+    "8ca751ae91326771e20767fff9533eed:21300000",
+    "8ca751ae91326771e20767fff9533eed:2800000"
+  ],
+  "Assets/_Project/Editor/LineClearChecks.cs": [
+    "8c9ef51ea59698744bcef47ce4748ab1:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Highlighted.png": [
+    "9ca5d45adf434cc4b7df318e50ebaca6:21300000",
+    "9ca5d45adf434cc4b7df318e50ebaca6:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png": [
+    "9ccd4d2a29afedd469881b8bd975ac45:2800000",
+    "9ccd4d2a29afedd469881b8bd975ac45:6308264801367439915"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanDisabled.png": [
+    "ac512774c84ba0b47a0dda542eae37e8:21300000",
+    "ac512774c84ba0b47a0dda542eae37e8:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/ButtercupPatch.png": [
+    "ac73037ec5ad4d19aa50147d81641a9c:21300000",
+    "ac73037ec5ad4d19aa50147d81641a9c:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/CellBlue.png": [
+    "bc71c11f211f050458fc4ed0ba047edd:21300000",
+    "bc71c11f211f050458fc4ed0ba047edd:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block7Normal.png": [
+    "bc81fc3e151741acbbf442d92a32c7b6:21300000",
+    "bc81fc3e151741acbbf442d92a32c7b6:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png": [
+    "bcaf8cf4d71dae44c95b5a39c1d3f973:2800000",
+    "bcaf8cf4d71dae44c95b5a39c1d3f973:6315862204487574133"
+  ],
+  "Assets/_Project/_Assets/Purple.png": [
+    "bcbf9e0cdeb1bb74bb74e554ca37c378:21300000",
+    "bcbf9e0cdeb1bb74bb74e554ca37c378:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Normal.png": [
+    "cca9f0741c806bb31a12957bd7398acf:21300000",
+    "cca9f0741c806bb31a12957bd7398acf:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/Cylinder.png": [
+    "dcf3f88b89e68ab46ab80214509bd130:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/SmallCorner_3.asset": [
+    "dca417bf89b6c8246a5e1ba1e6d20950:11400000"
+  ],
+  "Assets/_Project/Tests/Editor/BlockBlastRegressionTests.cs": [
+    "dcf934eb5d65b744f9830ff0c2f4f69a:11500000"
+  ],
+  "Assets/_Project/_Assets/Black_Highlighted.png": [
+    "dc5c233974617d43e4d73c5bfe16f38d:21300000",
+    "dc5c233974617d43e4d73c5bfe16f38d:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Highlighted.png": [
+    "ecb9c5aac730a634eb2d877e6e588969:21300000",
+    "ecb9c5aac730a634eb2d877e6e588969:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/panel_transparent.png": [
+    "fc79b26648f9dcd4aaaa74e4a4f9a429:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Disabled.png": [
+    "fc9daee1ca53454a86ea6fd4926af76d:21300000",
+    "fc9daee1ca53454a86ea6fd4926af76d:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block2Highlighted.png": [
+    "fc3eb67d88dbf4b173ef9b26393ecf68:21300000",
+    "fc3eb67d88dbf4b173ef9b26393ecf68:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs": [
+    "0d854720220e50b4e948d030836a2520:11500000"
+  ],
+  "Assets/_Project/Scripts/UI/UIManager.cs": [
+    "0d1a555fccf04d34d8f8d908ff119fb1:11500000"
+  ],
+  "Assets/_Project/_Assets/ScorePlate.png": [
+    "1d309d5032e08ed17ba05fbcd1bfd29c:21300000",
+    "1d309d5032e08ed17ba05fbcd1bfd29c:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/WorkBlock5.png": [
+    "1d90044069388b840ac2d001e5fa8de9:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Explorer.png": [
+    "1d7c5db2909044cbade0b8fac6ffea27:21300000",
+    "1d7c5db2909044cbade0b8fac6ffea27:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuSky.shader": [
+    "2df870af895c4254f9e0c773b054cb0f:4800000"
+  ],
+  "Assets/_Project/_Assets/SkyIsland/_Menu/Menu.png": [
+    "2deab30dbb2aebd48abb301633a47ffd:1102584571",
+    "2deab30dbb2aebd48abb301633a47ffd:1232188497",
+    "2deab30dbb2aebd48abb301633a47ffd:1522773883",
+    "2deab30dbb2aebd48abb301633a47ffd:-1601235127",
+    "2deab30dbb2aebd48abb301633a47ffd:1609805113",
+    "2deab30dbb2aebd48abb301633a47ffd:-1671756406",
+    "2deab30dbb2aebd48abb301633a47ffd:-1701874283",
+    "2deab30dbb2aebd48abb301633a47ffd:1705853438",
+    "2deab30dbb2aebd48abb301633a47ffd:-1763455421",
+    "2deab30dbb2aebd48abb301633a47ffd:1786339151",
+    "2deab30dbb2aebd48abb301633a47ffd:-1841112339",
+    "2deab30dbb2aebd48abb301633a47ffd:-1894021237",
+    "2deab30dbb2aebd48abb301633a47ffd:-1929210856",
+    "2deab30dbb2aebd48abb301633a47ffd:-1948941312",
+    "2deab30dbb2aebd48abb301633a47ffd:1959564185",
+    "2deab30dbb2aebd48abb301633a47ffd:-198938125430884413",
+    "2deab30dbb2aebd48abb301633a47ffd:216539173",
+    "2deab30dbb2aebd48abb301633a47ffd:-263393704",
+    "2deab30dbb2aebd48abb301633a47ffd:2800000",
+    "2deab30dbb2aebd48abb301633a47ffd:-282505922",
+    "2deab30dbb2aebd48abb301633a47ffd:-290440718",
+    "2deab30dbb2aebd48abb301633a47ffd:-330853525",
+    "2deab30dbb2aebd48abb301633a47ffd:-344178364",
+    "2deab30dbb2aebd48abb301633a47ffd:-440887054",
+    "2deab30dbb2aebd48abb301633a47ffd:491139523",
+    "2deab30dbb2aebd48abb301633a47ffd:664078257",
+    "2deab30dbb2aebd48abb301633a47ffd:972167472"
+  ],
+  "Assets/_Project/Prefabs/UI/GameplayScreen.prefab": [
+    "2d5e8fb9b676cef408111b54aa298da9:1022742546212471556",
+    "2d5e8fb9b676cef408111b54aa298da9:1037490468862371350",
+    "2d5e8fb9b676cef408111b54aa298da9:1040189346368610838",
+    "2d5e8fb9b676cef408111b54aa298da9:112519804051766450",
+    "2d5e8fb9b676cef408111b54aa298da9:1217416087702596729",
+    "2d5e8fb9b676cef408111b54aa298da9:1222377851374209313",
+    "2d5e8fb9b676cef408111b54aa298da9:1271666923985838173",
+    "2d5e8fb9b676cef408111b54aa298da9:1302877816296580114",
+    "2d5e8fb9b676cef408111b54aa298da9:135269485557483502",
+    "2d5e8fb9b676cef408111b54aa298da9:1354764958382356954",
+    "2d5e8fb9b676cef408111b54aa298da9:1439797023411055445",
+    "2d5e8fb9b676cef408111b54aa298da9:1451014083455829581",
+    "2d5e8fb9b676cef408111b54aa298da9:1458728083976870773",
+    "2d5e8fb9b676cef408111b54aa298da9:1516526813031009677",
+    "2d5e8fb9b676cef408111b54aa298da9:1516971140620669988",
+    "2d5e8fb9b676cef408111b54aa298da9:1529918227623538687",
+    "2d5e8fb9b676cef408111b54aa298da9:1532953532234535410",
+    "2d5e8fb9b676cef408111b54aa298da9:1571113036910235314",
+    "2d5e8fb9b676cef408111b54aa298da9:1577120731340468759",
+    "2d5e8fb9b676cef408111b54aa298da9:1577757076414871352",
+    "2d5e8fb9b676cef408111b54aa298da9:1582876583590987643",
+    "2d5e8fb9b676cef408111b54aa298da9:163688131780291344",
+    "2d5e8fb9b676cef408111b54aa298da9:1662786183817992426",
+    "2d5e8fb9b676cef408111b54aa298da9:1670355902839238243",
+    "2d5e8fb9b676cef408111b54aa298da9:1723224369826836096",
+    "2d5e8fb9b676cef408111b54aa298da9:1756115963192792959",
+    "2d5e8fb9b676cef408111b54aa298da9:1767523084798101773",
+    "2d5e8fb9b676cef408111b54aa298da9:1814178497267681261",
+    "2d5e8fb9b676cef408111b54aa298da9:1820574965053257944",
+    "2d5e8fb9b676cef408111b54aa298da9:1879630009050867643",
+    "2d5e8fb9b676cef408111b54aa298da9:1977262763797336486",
+    "2d5e8fb9b676cef408111b54aa298da9:1983886324089956819",
+    "2d5e8fb9b676cef408111b54aa298da9:2024903145756793999",
+    "2d5e8fb9b676cef408111b54aa298da9:2028048283033936560",
+    "2d5e8fb9b676cef408111b54aa298da9:2061165917667468708",
+    "2d5e8fb9b676cef408111b54aa298da9:2065512128472633569",
+    "2d5e8fb9b676cef408111b54aa298da9:2084743820247794166",
+    "2d5e8fb9b676cef408111b54aa298da9:2103812509298728374",
+    "2d5e8fb9b676cef408111b54aa298da9:2105599687783775643",
+    "2d5e8fb9b676cef408111b54aa298da9:2167471130195330692",
+    "2d5e8fb9b676cef408111b54aa298da9:2185624971516248171",
+    "2d5e8fb9b676cef408111b54aa298da9:2198556229143976873",
+    "2d5e8fb9b676cef408111b54aa298da9:2212920695770525255",
+    "2d5e8fb9b676cef408111b54aa298da9:223551373531116670",
+    "2d5e8fb9b676cef408111b54aa298da9:2304457838472064279",
+    "2d5e8fb9b676cef408111b54aa298da9:2329636951131327457",
+    "2d5e8fb9b676cef408111b54aa298da9:2380258421501467740",
+    "2d5e8fb9b676cef408111b54aa298da9:2412926713345330557",
+    "2d5e8fb9b676cef408111b54aa298da9:2424479378325860673",
+    "2d5e8fb9b676cef408111b54aa298da9:242548475769460070",
+    "2d5e8fb9b676cef408111b54aa298da9:2447505375740298890",
+    "2d5e8fb9b676cef408111b54aa298da9:245002722009091378",
+    "2d5e8fb9b676cef408111b54aa298da9:2479006298665053299",
+    "2d5e8fb9b676cef408111b54aa298da9:2479881922606383288",
+    "2d5e8fb9b676cef408111b54aa298da9:2513271206758894987",
+    "2d5e8fb9b676cef408111b54aa298da9:2518456583620063774",
+    "2d5e8fb9b676cef408111b54aa298da9:2524602500244113446",
+    "2d5e8fb9b676cef408111b54aa298da9:2582882973495773965",
+    "2d5e8fb9b676cef408111b54aa298da9:2639592868164020439",
+    "2d5e8fb9b676cef408111b54aa298da9:2673860439957721984",
+    "2d5e8fb9b676cef408111b54aa298da9:2688954926620435628",
+    "2d5e8fb9b676cef408111b54aa298da9:2708063435840325242",
+    "2d5e8fb9b676cef408111b54aa298da9:2719016415286565883",
+    "2d5e8fb9b676cef408111b54aa298da9:2727872041113561172",
+    "2d5e8fb9b676cef408111b54aa298da9:2822191855982822349",
+    "2d5e8fb9b676cef408111b54aa298da9:285446827507323216",
+    "2d5e8fb9b676cef408111b54aa298da9:2988428987421974025",
+    "2d5e8fb9b676cef408111b54aa298da9:3035274284420929334",
+    "2d5e8fb9b676cef408111b54aa298da9:3089721191919413970",
+    "2d5e8fb9b676cef408111b54aa298da9:3095372060324264129",
+    "2d5e8fb9b676cef408111b54aa298da9:3124670630163606246",
+    "2d5e8fb9b676cef408111b54aa298da9:3138655101689141692",
+    "2d5e8fb9b676cef408111b54aa298da9:3174130653665126863",
+    "2d5e8fb9b676cef408111b54aa298da9:3176390706774019850",
+    "2d5e8fb9b676cef408111b54aa298da9:3204238079495604000",
+    "2d5e8fb9b676cef408111b54aa298da9:3254108789427793759",
+    "2d5e8fb9b676cef408111b54aa298da9:3330983125951810484",
+    "2d5e8fb9b676cef408111b54aa298da9:3338868261723029789",
+    "2d5e8fb9b676cef408111b54aa298da9:336904087113306646",
+    "2d5e8fb9b676cef408111b54aa298da9:3373912179896817107",
+    "2d5e8fb9b676cef408111b54aa298da9:3397869200069318353",
+    "2d5e8fb9b676cef408111b54aa298da9:3399959029873308640",
+    "2d5e8fb9b676cef408111b54aa298da9:3400592713443424030",
+    "2d5e8fb9b676cef408111b54aa298da9:3488910611519915447",
+    "2d5e8fb9b676cef408111b54aa298da9:3528262068520140592",
+    "2d5e8fb9b676cef408111b54aa298da9:3599569742902621942",
+    "2d5e8fb9b676cef408111b54aa298da9:3678846398954892427",
+    "2d5e8fb9b676cef408111b54aa298da9:3749989359870410679",
+    "2d5e8fb9b676cef408111b54aa298da9:3794297749287646714",
+    "2d5e8fb9b676cef408111b54aa298da9:3795096378250109528",
+    "2d5e8fb9b676cef408111b54aa298da9:3835455541431808931",
+    "2d5e8fb9b676cef408111b54aa298da9:3863933228471109705",
+    "2d5e8fb9b676cef408111b54aa298da9:3891850290529950064",
+    "2d5e8fb9b676cef408111b54aa298da9:3956476247098602550",
+    "2d5e8fb9b676cef408111b54aa298da9:395731756173958683",
+    "2d5e8fb9b676cef408111b54aa298da9:3982908570130740813",
+    "2d5e8fb9b676cef408111b54aa298da9:3986387125172972547",
+    "2d5e8fb9b676cef408111b54aa298da9:4081881052426643365",
+    "2d5e8fb9b676cef408111b54aa298da9:4108928919239943747",
+    "2d5e8fb9b676cef408111b54aa298da9:4122688643782413264",
+    "2d5e8fb9b676cef408111b54aa298da9:4133891587333518418",
+    "2d5e8fb9b676cef408111b54aa298da9:4139377993398060100",
+    "2d5e8fb9b676cef408111b54aa298da9:4163084633990563788",
+    "2d5e8fb9b676cef408111b54aa298da9:4166007292721052041",
+    "2d5e8fb9b676cef408111b54aa298da9:4190831145183196523",
+    "2d5e8fb9b676cef408111b54aa298da9:4241738585827986769",
+    "2d5e8fb9b676cef408111b54aa298da9:4247238861935967586",
+    "2d5e8fb9b676cef408111b54aa298da9:4251571973738239250",
+    "2d5e8fb9b676cef408111b54aa298da9:4257255040111437626",
+    "2d5e8fb9b676cef408111b54aa298da9:4275331322411314596",
+    "2d5e8fb9b676cef408111b54aa298da9:4280081804260908172",
+    "2d5e8fb9b676cef408111b54aa298da9:4298077445974162051",
+    "2d5e8fb9b676cef408111b54aa298da9:430549226415954423",
+    "2d5e8fb9b676cef408111b54aa298da9:4352447761629612293",
+    "2d5e8fb9b676cef408111b54aa298da9:4360418350175722310",
+    "2d5e8fb9b676cef408111b54aa298da9:4379944270313180998",
+    "2d5e8fb9b676cef408111b54aa298da9:4403683344613109504",
+    "2d5e8fb9b676cef408111b54aa298da9:4408868944879611444",
+    "2d5e8fb9b676cef408111b54aa298da9:4436693970766386574",
+    "2d5e8fb9b676cef408111b54aa298da9:4442018914714283229",
+    "2d5e8fb9b676cef408111b54aa298da9:4511116136893826075",
+    "2d5e8fb9b676cef408111b54aa298da9:453144420990789406",
+    "2d5e8fb9b676cef408111b54aa298da9:4621077543788951134",
+    "2d5e8fb9b676cef408111b54aa298da9:4638166098405974319",
+    "2d5e8fb9b676cef408111b54aa298da9:4672579171281814277",
+    "2d5e8fb9b676cef408111b54aa298da9:471834642390149654",
+    "2d5e8fb9b676cef408111b54aa298da9:4755754629726544155",
+    "2d5e8fb9b676cef408111b54aa298da9:4758572317808088949",
+    "2d5e8fb9b676cef408111b54aa298da9:4771034759863690227",
+    "2d5e8fb9b676cef408111b54aa298da9:4803219288448774563",
+    "2d5e8fb9b676cef408111b54aa298da9:4805374174192862317",
+    "2d5e8fb9b676cef408111b54aa298da9:487098547359313326",
+    "2d5e8fb9b676cef408111b54aa298da9:4914639648006986350",
+    "2d5e8fb9b676cef408111b54aa298da9:4922812317560698587",
+    "2d5e8fb9b676cef408111b54aa298da9:4988394938917135541",
+    "2d5e8fb9b676cef408111b54aa298da9:4994749366289074608",
+    "2d5e8fb9b676cef408111b54aa298da9:499514944797473143",
+    "2d5e8fb9b676cef408111b54aa298da9:5009976832896262274",
+    "2d5e8fb9b676cef408111b54aa298da9:5021873206389327646",
+    "2d5e8fb9b676cef408111b54aa298da9:5117783250937994023",
+    "2d5e8fb9b676cef408111b54aa298da9:5156422132524414607",
+    "2d5e8fb9b676cef408111b54aa298da9:5184114543035981238",
+    "2d5e8fb9b676cef408111b54aa298da9:5188623583421945634",
+    "2d5e8fb9b676cef408111b54aa298da9:5208670437191637742",
+    "2d5e8fb9b676cef408111b54aa298da9:520871417980032831",
+    "2d5e8fb9b676cef408111b54aa298da9:5255079698612095562",
+    "2d5e8fb9b676cef408111b54aa298da9:5258819565239279986",
+    "2d5e8fb9b676cef408111b54aa298da9:5272013312658564655",
+    "2d5e8fb9b676cef408111b54aa298da9:5303181075405472843",
+    "2d5e8fb9b676cef408111b54aa298da9:5304998552644916278",
+    "2d5e8fb9b676cef408111b54aa298da9:5322367975954141953",
+    "2d5e8fb9b676cef408111b54aa298da9:5355118731917547465",
+    "2d5e8fb9b676cef408111b54aa298da9:5454046184719827974",
+    "2d5e8fb9b676cef408111b54aa298da9:5461906746885222174",
+    "2d5e8fb9b676cef408111b54aa298da9:5476748167874972030",
+    "2d5e8fb9b676cef408111b54aa298da9:5485543562133460013",
+    "2d5e8fb9b676cef408111b54aa298da9:5504223019176621849",
+    "2d5e8fb9b676cef408111b54aa298da9:5566225408127239074",
+    "2d5e8fb9b676cef408111b54aa298da9:5592080180142323519",
+    "2d5e8fb9b676cef408111b54aa298da9:5630438722708191945",
+    "2d5e8fb9b676cef408111b54aa298da9:5692474503568419914",
+    "2d5e8fb9b676cef408111b54aa298da9:5694532866293945444",
+    "2d5e8fb9b676cef408111b54aa298da9:5817689841414927472",
+    "2d5e8fb9b676cef408111b54aa298da9:5853437386040909886",
+    "2d5e8fb9b676cef408111b54aa298da9:5877956158426002921",
+    "2d5e8fb9b676cef408111b54aa298da9:5914169019037751506",
+    "2d5e8fb9b676cef408111b54aa298da9:5916903693231468140",
+    "2d5e8fb9b676cef408111b54aa298da9:5920828006407704079",
+    "2d5e8fb9b676cef408111b54aa298da9:5921039001738789680",
+    "2d5e8fb9b676cef408111b54aa298da9:5928756995717620819",
+    "2d5e8fb9b676cef408111b54aa298da9:5961970301646405414",
+    "2d5e8fb9b676cef408111b54aa298da9:5973658519326810751",
+    "2d5e8fb9b676cef408111b54aa298da9:6012479067393092582",
+    "2d5e8fb9b676cef408111b54aa298da9:6079038773296105001",
+    "2d5e8fb9b676cef408111b54aa298da9:6093927705787215245",
+    "2d5e8fb9b676cef408111b54aa298da9:612704315562968628",
+    "2d5e8fb9b676cef408111b54aa298da9:6172338581613896900",
+    "2d5e8fb9b676cef408111b54aa298da9:619309625589255103",
+    "2d5e8fb9b676cef408111b54aa298da9:6205817847945072341",
+    "2d5e8fb9b676cef408111b54aa298da9:6274421413065658713",
+    "2d5e8fb9b676cef408111b54aa298da9:6316573221402217613",
+    "2d5e8fb9b676cef408111b54aa298da9:6330144101309152689",
+    "2d5e8fb9b676cef408111b54aa298da9:6335407107406943629",
+    "2d5e8fb9b676cef408111b54aa298da9:6350922045673743993",
+    "2d5e8fb9b676cef408111b54aa298da9:6393971384767136806",
+    "2d5e8fb9b676cef408111b54aa298da9:6419103107436060001",
+    "2d5e8fb9b676cef408111b54aa298da9:6442735914279916288",
+    "2d5e8fb9b676cef408111b54aa298da9:6453615492129846436",
+    "2d5e8fb9b676cef408111b54aa298da9:6454281082843566416",
+    "2d5e8fb9b676cef408111b54aa298da9:6471044945175473497",
+    "2d5e8fb9b676cef408111b54aa298da9:6523585511383661764",
+    "2d5e8fb9b676cef408111b54aa298da9:655429538666535774",
+    "2d5e8fb9b676cef408111b54aa298da9:662995123875317351",
+    "2d5e8fb9b676cef408111b54aa298da9:6646393367721415597",
+    "2d5e8fb9b676cef408111b54aa298da9:6672202642378234954",
+    "2d5e8fb9b676cef408111b54aa298da9:6678163529500085260",
+    "2d5e8fb9b676cef408111b54aa298da9:6679564561396265847",
+    "2d5e8fb9b676cef408111b54aa298da9:6686210782086132992",
+    "2d5e8fb9b676cef408111b54aa298da9:6783197471892297323",
+    "2d5e8fb9b676cef408111b54aa298da9:6783845601390872549",
+    "2d5e8fb9b676cef408111b54aa298da9:6800903659389357342",
+    "2d5e8fb9b676cef408111b54aa298da9:6834479985162647607",
+    "2d5e8fb9b676cef408111b54aa298da9:6874225098849802624",
+    "2d5e8fb9b676cef408111b54aa298da9:6901425213734439858",
+    "2d5e8fb9b676cef408111b54aa298da9:692267376974971363",
+    "2d5e8fb9b676cef408111b54aa298da9:6993024919679850868",
+    "2d5e8fb9b676cef408111b54aa298da9:7022421468995373863",
+    "2d5e8fb9b676cef408111b54aa298da9:7031739360359289533",
+    "2d5e8fb9b676cef408111b54aa298da9:7035087634056907316",
+    "2d5e8fb9b676cef408111b54aa298da9:7071512105776729945",
+    "2d5e8fb9b676cef408111b54aa298da9:7135241636817685949",
+    "2d5e8fb9b676cef408111b54aa298da9:7158528266276601908",
+    "2d5e8fb9b676cef408111b54aa298da9:717274896613483069",
+    "2d5e8fb9b676cef408111b54aa298da9:7209583428104548703",
+    "2d5e8fb9b676cef408111b54aa298da9:7370778958413547009",
+    "2d5e8fb9b676cef408111b54aa298da9:7380817790460742583",
+    "2d5e8fb9b676cef408111b54aa298da9:7423558875448265344",
+    "2d5e8fb9b676cef408111b54aa298da9:74412503600266530",
+    "2d5e8fb9b676cef408111b54aa298da9:7451992110849840326",
+    "2d5e8fb9b676cef408111b54aa298da9:7470731134875074223",
+    "2d5e8fb9b676cef408111b54aa298da9:7475853653387619723",
+    "2d5e8fb9b676cef408111b54aa298da9:7491620200474421168",
+    "2d5e8fb9b676cef408111b54aa298da9:7534933783447080429",
+    "2d5e8fb9b676cef408111b54aa298da9:7575870798094367399",
+    "2d5e8fb9b676cef408111b54aa298da9:758436879056930929",
+    "2d5e8fb9b676cef408111b54aa298da9:7634668548053442123",
+    "2d5e8fb9b676cef408111b54aa298da9:7655113541297943608",
+    "2d5e8fb9b676cef408111b54aa298da9:7675771798018788480",
+    "2d5e8fb9b676cef408111b54aa298da9:7711579273598293764",
+    "2d5e8fb9b676cef408111b54aa298da9:7718699838820277087",
+    "2d5e8fb9b676cef408111b54aa298da9:7748660226813935589",
+    "2d5e8fb9b676cef408111b54aa298da9:776132930317659363",
+    "2d5e8fb9b676cef408111b54aa298da9:7805861272725642769",
+    "2d5e8fb9b676cef408111b54aa298da9:7857451179566285822",
+    "2d5e8fb9b676cef408111b54aa298da9:7861836072194383736",
+    "2d5e8fb9b676cef408111b54aa298da9:7861881525462085566",
+    "2d5e8fb9b676cef408111b54aa298da9:7885436272370201955",
+    "2d5e8fb9b676cef408111b54aa298da9:7895602369879592354",
+    "2d5e8fb9b676cef408111b54aa298da9:7913681087915405494",
+    "2d5e8fb9b676cef408111b54aa298da9:791816151390594920",
+    "2d5e8fb9b676cef408111b54aa298da9:7921874001914539651",
+    "2d5e8fb9b676cef408111b54aa298da9:7985283487419399596",
+    "2d5e8fb9b676cef408111b54aa298da9:8003626203887763036",
+    "2d5e8fb9b676cef408111b54aa298da9:8013492639125350691",
+    "2d5e8fb9b676cef408111b54aa298da9:8019902624297124116",
+    "2d5e8fb9b676cef408111b54aa298da9:8044328795268129710",
+    "2d5e8fb9b676cef408111b54aa298da9:8061968464379026177",
+    "2d5e8fb9b676cef408111b54aa298da9:8064205928077105366",
+    "2d5e8fb9b676cef408111b54aa298da9:8070400952442036053",
+    "2d5e8fb9b676cef408111b54aa298da9:8122188227134551144",
+    "2d5e8fb9b676cef408111b54aa298da9:8125840257611467757",
+    "2d5e8fb9b676cef408111b54aa298da9:8142638279267662904",
+    "2d5e8fb9b676cef408111b54aa298da9:8155099210259556701",
+    "2d5e8fb9b676cef408111b54aa298da9:815674839970489524",
+    "2d5e8fb9b676cef408111b54aa298da9:8159606862462947846",
+    "2d5e8fb9b676cef408111b54aa298da9:8193862345711146785",
+    "2d5e8fb9b676cef408111b54aa298da9:8195254395535896425",
+    "2d5e8fb9b676cef408111b54aa298da9:822290552824427417",
+    "2d5e8fb9b676cef408111b54aa298da9:8327505940161877553",
+    "2d5e8fb9b676cef408111b54aa298da9:8327897323427271482",
+    "2d5e8fb9b676cef408111b54aa298da9:8345105118207153276",
+    "2d5e8fb9b676cef408111b54aa298da9:835936352326689093",
+    "2d5e8fb9b676cef408111b54aa298da9:8389111867442655579",
+    "2d5e8fb9b676cef408111b54aa298da9:840322422347660550",
+    "2d5e8fb9b676cef408111b54aa298da9:8421092772438291971",
+    "2d5e8fb9b676cef408111b54aa298da9:8432970944000399730",
+    "2d5e8fb9b676cef408111b54aa298da9:8461718001188723109",
+    "2d5e8fb9b676cef408111b54aa298da9:8505317889339220095",
+    "2d5e8fb9b676cef408111b54aa298da9:853623560812438923",
+    "2d5e8fb9b676cef408111b54aa298da9:8540172822600200849",
+    "2d5e8fb9b676cef408111b54aa298da9:8553837487722144435",
+    "2d5e8fb9b676cef408111b54aa298da9:8612151997190856709",
+    "2d5e8fb9b676cef408111b54aa298da9:8619476570217677068",
+    "2d5e8fb9b676cef408111b54aa298da9:8723216467734866744",
+    "2d5e8fb9b676cef408111b54aa298da9:8727652535761406906",
+    "2d5e8fb9b676cef408111b54aa298da9:8734565490083733840",
+    "2d5e8fb9b676cef408111b54aa298da9:8747213204258254607",
+    "2d5e8fb9b676cef408111b54aa298da9:87880413851400772",
+    "2d5e8fb9b676cef408111b54aa298da9:8790024925129626655",
+    "2d5e8fb9b676cef408111b54aa298da9:8803164736601975951",
+    "2d5e8fb9b676cef408111b54aa298da9:8846433708996708177",
+    "2d5e8fb9b676cef408111b54aa298da9:8855820875450290494",
+    "2d5e8fb9b676cef408111b54aa298da9:8882101463775273879",
+    "2d5e8fb9b676cef408111b54aa298da9:8896035078020015195",
+    "2d5e8fb9b676cef408111b54aa298da9:8932662962387002868",
+    "2d5e8fb9b676cef408111b54aa298da9:8949508041465470289",
+    "2d5e8fb9b676cef408111b54aa298da9:8976122769218427732",
+    "2d5e8fb9b676cef408111b54aa298da9:9020201837868422967",
+    "2d5e8fb9b676cef408111b54aa298da9:9071454979046445295",
+    "2d5e8fb9b676cef408111b54aa298da9:908365875888237263",
+    "2d5e8fb9b676cef408111b54aa298da9:9129016281381430285",
+    "2d5e8fb9b676cef408111b54aa298da9:9201550516352546863",
+    "2d5e8fb9b676cef408111b54aa298da9:96580493603581580"
+  ],
+  "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs": [
+    "3d484db95856f6c499d1dcbbf0dbaac8:11500000"
+  ],
+  "Assets/_Project/Environment/Configs/GamePlayEnvironment.asset": [
+    "3d8ce60863aab814b983c131bd49bde4:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block4Highlighted.png": [
+    "4d617aa8eb313c20ccad21103c29e579:21300000",
+    "4d617aa8eb313c20ccad21103c29e579:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/IslandFlow.mat": [
+    "4da94c5ddc430cd4eaf3c5fedc886757:2100000"
+  ],
+  "Assets/_Project/_Assets/Purple_Disabled.png": [
+    "5d904bad996eecb8b0a919daa95d1347:21300000",
+    "5d904bad996eecb8b0a919daa95d1347:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block2Normal.png": [
+    "5d58df27a3dd4610b1fe7be4153a4fbb:21300000",
+    "5d58df27a3dd4610b1fe7be4153a4fbb:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_5.asset": [
+    "6d443f73a9f3db34fba7f9500aa878a6:21300000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs": [
+    "6d6abdd2dc2a93046acb1a7c2f14a152:11500000"
+  ],
+  "Assets/_Project/_Assets/sprite/spriteBlocks/Bảng ý tưởng giao diện game xếp khối 3D 1.png": [
+    "6d5e86828e9e57e4b935c62181ca0a4e:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Normal.png": [
+    "6d5e5df2a6513ae4b607d82eae88e924:21300000",
+    "6d5e5df2a6513ae4b607d82eae88e924:2800000"
+  ],
+  "Assets/_Project/Scripts/Difficulty/DifficultyConfig.cs": [
+    "7d59cad74dde85146b37cd7ebe7a2d7c:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Normal.png": [
+    "7d4e59d1625e849a07f6c7259a21ed73:21300000",
+    "7d4e59d1625e849a07f6c7259a21ed73:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BoardStone.png": [
+    "9d374b8e01c52fa40a642b15f737031d:21300000",
+    "9d374b8e01c52fa40a642b15f737031d:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/MovingBlock.png": [
+    "9d08ad644ca9f524eb3cd72d469983bb:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block2Highlighted.png": [
+    "adce75885423d094abe5c37d3b4b39cd:21300000",
+    "adce75885423d094abe5c37d3b4b39cd:2800000"
+  ],
+  "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs": [
+    "bd9442807f2d02247ab4839fe5718e8d:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferencePostProcessing.asset": [
+    "bd5a8b4e1b09851499c2c02e326d8754:11400000",
+    "bd5a8b4e1b09851499c2c02e326d8754:-3357603926938260329",
+    "bd5a8b4e1b09851499c2c02e326d8754:7391319092446245454",
+    "bd5a8b4e1b09851499c2c02e326d8754:-7893295128165547882",
+    "bd5a8b4e1b09851499c2c02e326d8754:849379129802519247"
+  ],
+  "Assets/_Project/Editor/ReferenceGameplayArt.cs": [
+    "cd8539bb5cf19964385d57fc1f294384:11500000"
+  ],
+  "Assets/_Project/_Assets/Blue.png": [
+    "cd2e075c926835d459c3bf48b22306df:21300000",
+    "cd2e075c926835d459c3bf48b22306df:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/StoneFrame.png": [
+    "dd82464d4a4d98c5393dd775389208d7:21300000",
+    "dd82464d4a4d98c5393dd775389208d7:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block1Disabled.png": [
+    "dd19ed06eda902443b9fe71b39b26615:21300000",
+    "dd19ed06eda902443b9fe71b39b26615:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/OctagonWork1.png": [
+    "dd1b84e4892f4f346942458445f36bf1:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_1.asset": [
+    "ed52a4b078c9a9043837758e673da08b:21300000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyan.png": [
+    "ed522f53135460143b3d4e02d5aea67c:21300000",
+    "ed522f53135460143b3d4e02d5aea67c:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleDisabled.png": [
+    "edc794376b3b9a349841b0fd0ec2154d:21300000",
+    "edc794376b3b9a349841b0fd0ec2154d:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/J_4.asset": [
+    "ed2b4b50893e57c43ace852ae7d7e69a:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurple.png": [
+    "fdc5ce40b9efb9143adcb57746a8b95f:21300000",
+    "fdc5ce40b9efb9143adcb57746a8b95f:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/piece_tray_background.png": [
+    "fd36dc6506bcf2f4ab4bdf2b9a85332d:2800000",
+    "fd36dc6506bcf2f4ab4bdf2b9a85332d:7611654282280343406"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Disabled.png": [
+    "fd99688a56544d8bbe7735a1797ccfd6:21300000",
+    "fd99688a56544d8bbe7735a1797ccfd6:2800000"
+  ],
+  "Assets/_Project/Scripts/Shape/TrayManager.cs": [
+    "fd9d7dd0a9bd4bc438aa08c477aaa1ec:11500000"
+  ],
+  "Assets/_Project/Editor/BlockInteractionChecks.cs": [
+    "0e2194fa4cf5da447a430d42959a6548:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenHighlighted.png": [
+    "0e94224998c2893419ef6608410b54af:21300000",
+    "0e94224998c2893419ef6608410b54af:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block3Highlighted.png": [
+    "1ec208d32205a224591137f36b11ef27:21300000",
+    "1ec208d32205a224591137f36b11ef27:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_6.asset": [
+    "1e7b01eb77ca3434093c5be6205cde74:21300000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/decoration_crystal_gold.png": [
+    "2e15c949d809f6a42a0733ddb717691e:2800000"
+  ],
+  "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs": [
+    "2e398dc391b24dc42bf0b10cf91fd5ea:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockWhiteDisabled.png": [
+    "2e5dc47eb74cc444eaca888f2bf33444:21300000",
+    "2e5dc47eb74cc444eaca888f2bf33444:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/OctagonWork5.png": [
+    "3e819a1bf0bcb294f89b6d8269c2c299:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/S_4.asset": [
+    "3ee2bfd7f77bf784f889aeb2f49e66be:11400000"
+  ],
+  "Assets/_Project/_Assets/UI/Generated/Block3Normal.png": [
+    "3e53aba25d9742feb0ebf91abc49c823:21300000",
+    "3e53aba25d9742feb0ebf91abc49c823:2800000"
+  ],
+  "Assets/_Project/Materials/Textures/OctagonWork3.png": [
+    "3e834c2e4bb3e7e46bd2ab23f72db0f9:2800000"
+  ],
+  "Assets/_Project/Scripts/Data/BlockSpriteSet.cs": [
+    "3e7798c7729344644a23e2a24499f0f4:11500000"
+  ],
+  "Assets/_Project/_Assets/_Menu/Menu chính Sky Block Puzzle bay bổng.png": [
+    "4ea3e0e251155244986cafe5ceac10c7:2800000",
+    "4ea3e0e251155244986cafe5ceac10c7:-6699661299554106711"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/L_4.asset": [
+    "5e4724925c30a7f44bab2c9f0ac50d1f:11400000"
+  ],
+  "Assets/_Project/Animations/dragon_fly_spritesheet.png": [
+    "6eb671c1f06931a4ea82c7a316eddbd8:1646365737",
+    "6eb671c1f06931a4ea82c7a316eddbd8:1839122967",
+    "6eb671c1f06931a4ea82c7a316eddbd8:-1929660232",
+    "6eb671c1f06931a4ea82c7a316eddbd8:-239784079",
+    "6eb671c1f06931a4ea82c7a316eddbd8:2800000",
+    "6eb671c1f06931a4ea82c7a316eddbd8:4684669211038146883",
+    "6eb671c1f06931a4ea82c7a316eddbd8:-866407220",
+    "6eb671c1f06931a4ea82c7a316eddbd8:889797077",
+    "6eb671c1f06931a4ea82c7a316eddbd8:994171263"
+  ],
+  "Assets/_Project/Prefabs/UI/DraggableShape.prefab": [
+    "6e37d7eabc7ea2143815d1def83ed85f:1533724229150166381",
+    "6e37d7eabc7ea2143815d1def83ed85f:3493762117194296850",
+    "6e37d7eabc7ea2143815d1def83ed85f:4254297653531658909",
+    "6e37d7eabc7ea2143815d1def83ed85f:538805332411290381",
+    "6e37d7eabc7ea2143815d1def83ed85f:6052126309993871321",
+    "6e37d7eabc7ea2143815d1def83ed85f:6772164738170886639",
+    "6e37d7eabc7ea2143815d1def83ed85f:7021743051175260563"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/CloudWisps.png": [
+    "6e4c2ca51ba248558e0dda488b045576:21300000",
+    "6e4c2ca51ba248558e0dda488b045576:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/CloudCorner.png": [
+    "7ea36877c95d471195b4c4d1798febc9:21300000",
+    "7ea36877c95d471195b4c4d1798febc9:2800000"
+  ],
+  "Assets/_Project/Scripts/UI/UITween.cs": [
+    "7e0553a938047ef4fa71105b98c0646b:11500000"
+  ],
+  "Assets/_Project/_Assets/StoneFrame.png": [
+    "7ef51a7c5a5b2da143190e77b23c45a2:21300000",
+    "7ef51a7c5a5b2da143190e77b23c45a2:2800000"
+  ],
+  "Assets/_Project/_Assets/SettingsIcon.png": [
+    "7e67017ce094d00b30a37d51f3eb7963:21300000",
+    "7e67017ce094d00b30a37d51f3eb7963:2800000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/SquareParticle.png": [
+    "7e8f55943bc22a8fa58c40c0b38c3e28:21300000",
+    "7e8f55943bc22a8fa58c40c0b38c3e28:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/slider.png": [
+    "9e9377c9e2a490f4bb2bb71eeb6e1c2a:2800000",
+    "9e9377c9e2a490f4bb2bb71eeb6e1c2a:6259983639586318526"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_0.asset": [
+    "9e87ee035a3466749ab45f0de5cd3f59:21300000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_3.asset": [
+    "ae1480eb3e1772842b1042607af4d7fb:21300000"
+  ],
+  "Assets/_Project/Environment/Backups/GamePlay_BeforeTask01.unity": [],
+  "Assets/_Project/Scripts/UI/MockRewardedProvider.cs": [
+    "be5483aef170245429769c50bee7ff23:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs": [
+    "ce467df0a24a072469fc89b961725047:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleHighlighted.png": [
+    "ce6832b72183b4f44862b21c088c9e93:21300000",
+    "ce6832b72183b4f44862b21c088c9e93:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/icons_sheet_transparent.png": [
+    "de43afc82d37bf24ab27193c78255c2e:2800000"
+  ],
+  "Assets/_Project/Editor/LevelPlayMigrationChecks.cs": [
+    "eed26aa31b49bb34588bfd0b656db1b9:11500000"
+  ],
+  "Assets/_Project/Environment/Prefabs/GamePlayEnvironment.prefab": [
+    "eea69bb0b64401d409e17d28fff03338:2784980237966213781",
+    "eea69bb0b64401d409e17d28fff03338:5203034837759800871",
+    "eea69bb0b64401d409e17d28fff03338:6369684381319281587"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Single.asset": [
+    "feef79ae509fad146be1b3ff135b13f4:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs": [
+    "0fb9a13159b20c444b56f8ed6eeca885:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/BackgroundSoft.png": [
+    "1f8a14108d8926c17b96cbba9d9ec45e:21300000",
+    "1f8a14108d8926c17b96cbba9d9ec45e:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BoardTraySteps.png": [
+    "2f44351869f9431eabf1a03a23fca318:21300000",
+    "2f44351869f9431eabf1a03a23fca318:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_navigation.png": [
+    "2f8a94fff5a8ae1409cf7bce2ba9598e:2800000"
+  ],
+  "Assets/_Project/ScriptableObjects/Shapes/Core/Line_2.asset": [
+    "2f1c2263959dee84baf9880b50e307a0:11400000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_6.asset": [
+    "3fa7d80ea23d36443aa1a6e60f225cb5:21300000"
+  ],
+  "Assets/_Project/Editor/OfflineAdsChecks.cs": [
+    "4f4b103b03c6d314b9d3b0aee2527f25:11500000"
+  ],
+  "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs": [
+    "5f4b8e47c76239b45b9e268c7e947345:11500000"
+  ],
+  "Assets/_Project/Environment/Backups/MainMenu_BeforeTask01.unity": [],
+  "Assets/_Project/Materials/Textures/OctagonWork2.png": [
+    "6f6189becda3c6e489f00418b0fc7f6c:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/PlayButton.png": [
+    "6fc7fd25e81945d3b80ccdc65f159e2e:21300000",
+    "6fc7fd25e81945d3b80ccdc65f159e2e:2800000"
+  ],
+  "Assets/_Project/Prefabs/Effects/BubblePopEffect.prefab": [
+    "6f4fbd4b2ff045242b77429ae5c546d1:1075834723303569806",
+    "6f4fbd4b2ff045242b77429ae5c546d1:1089813625262622041",
+    "6f4fbd4b2ff045242b77429ae5c546d1:1350162484689591250",
+    "6f4fbd4b2ff045242b77429ae5c546d1:1437937304623332898",
+    "6f4fbd4b2ff045242b77429ae5c546d1:2215037838558331386",
+    "6f4fbd4b2ff045242b77429ae5c546d1:2763558698317200030",
+    "6f4fbd4b2ff045242b77429ae5c546d1:2956582697827071850",
+    "6f4fbd4b2ff045242b77429ae5c546d1:2968573770533418140",
+    "6f4fbd4b2ff045242b77429ae5c546d1:3057471364111382869",
+    "6f4fbd4b2ff045242b77429ae5c546d1:3461748186883352524",
+    "6f4fbd4b2ff045242b77429ae5c546d1:349107836867323296",
+    "6f4fbd4b2ff045242b77429ae5c546d1:3553370416956845499",
+    "6f4fbd4b2ff045242b77429ae5c546d1:3720174397081614659",
+    "6f4fbd4b2ff045242b77429ae5c546d1:4423156437501063865",
+    "6f4fbd4b2ff045242b77429ae5c546d1:4448487647035378925",
+    "6f4fbd4b2ff045242b77429ae5c546d1:4668327997718499175",
+    "6f4fbd4b2ff045242b77429ae5c546d1:4787613706363571532",
+    "6f4fbd4b2ff045242b77429ae5c546d1:4971660316148721761",
+    "6f4fbd4b2ff045242b77429ae5c546d1:5137349567603760919",
+    "6f4fbd4b2ff045242b77429ae5c546d1:5252501938909233087",
+    "6f4fbd4b2ff045242b77429ae5c546d1:5262761789947118631",
+    "6f4fbd4b2ff045242b77429ae5c546d1:5728082504875180892",
+    "6f4fbd4b2ff045242b77429ae5c546d1:5778281244048416560",
+    "6f4fbd4b2ff045242b77429ae5c546d1:6203313117883258388",
+    "6f4fbd4b2ff045242b77429ae5c546d1:6234975561093651183",
+    "6f4fbd4b2ff045242b77429ae5c546d1:6565196709882503968",
+    "6f4fbd4b2ff045242b77429ae5c546d1:675515071493826794",
+    "6f4fbd4b2ff045242b77429ae5c546d1:682033887365546779",
+    "6f4fbd4b2ff045242b77429ae5c546d1:684254065842372927",
+    "6f4fbd4b2ff045242b77429ae5c546d1:6929450230864048226",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7130525259855336158",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7365930465790269736",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7376464912056890805",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7603839119271072860",
+    "6f4fbd4b2ff045242b77429ae5c546d1:771821565149319438",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7763999800856910172",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7782637211988366211",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7868027298946901925",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7876995045777405831",
+    "6f4fbd4b2ff045242b77429ae5c546d1:7881731788488959401",
+    "6f4fbd4b2ff045242b77429ae5c546d1:8316471638014633179",
+    "6f4fbd4b2ff045242b77429ae5c546d1:8353079754964618942",
+    "6f4fbd4b2ff045242b77429ae5c546d1:890138222593492799",
+    "6f4fbd4b2ff045242b77429ae5c546d1:9072338853016203750",
+    "6f4fbd4b2ff045242b77429ae5c546d1:977666117156456941"
+  ],
+  "Assets/_Project/Scripts/UI/ClearPresentation.cs": [
+    "7ff5d5242d8cab74da3818e6e42ec37c:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png": [
+    "7f5a3fa4f136bfd448479a38bf271865:2800000",
+    "7f5a3fa4f136bfd448479a38bf271865:2942687380624916351"
+  ],
+  "Assets/_Project/Materials/Mat_Glow.mat": [
+    "7fec03a37d51b314ab0712d691a1a555:2100000",
+    "7fec03a37d51b314ab0712d691a1a555:-2659660470700877460"
+  ],
+  "Assets/_Project/_Assets/Yellow_Highlighted.png": [
+    "7f6e1508dabeeaf9fe6ff81340fa8b7e:21300000",
+    "7f6e1508dabeeaf9fe6ff81340fa8b7e:2800000"
+  ],
+  "Assets/_Project/Tests/Editor/BubblePopTests.cs": [
+    "8f3481bb45cd1e14c9ee9e19af8e9d86:11500000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png": [
+    "8f663cffe381366449aadb213f07649b:21300000",
+    "8f663cffe381366449aadb213f07649b:2800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/MenuDragon.controller": [
+    "9f05cd90a35302f49859b667335c1002:-2620891115928956736",
+    "9f05cd90a35302f49859b667335c1002:2997632155967135002",
+    "9f05cd90a35302f49859b667335c1002:-5947359748177579417",
+    "9f05cd90a35302f49859b667335c1002:6291530163823802063",
+    "9f05cd90a35302f49859b667335c1002:9071620261910983563",
+    "9f05cd90a35302f49859b667335c1002:9100000"
+  ],
+  "Assets/_Project/Prefabs/Shapes/BlockCell2D.prefab": [
+    "afd107eb2c6631c4d805dc0bc3576c3d:-2599517197029414280",
+    "afd107eb2c6631c4d805dc0bc3576c3d:2859060392501687728",
+    "afd107eb2c6631c4d805dc0bc3576c3d:3075211808550755032",
+    "afd107eb2c6631c4d805dc0bc3576c3d:4262295210924872679"
+  ],
+  "Assets/_Project/_Assets/Purple_Highlighted.png": [
+    "afeb228f43a12e44923522354a0d95d8:21300000",
+    "afeb228f43a12e44923522354a0d95d8:2800000"
+  ],
+  "Assets/_Project/Scripts/Mascot/DragonMascot.cs": [
+    "bf2bed008ab973b448e3c73aca81942d:11500000"
+  ],
+  "Assets/_Project/Scripts/Core/Managers/AudioManager.cs": [
+    "bfae999b10409734fbbecc06327bcf4d:11500000"
+  ],
+  "Assets/_Project/_Assets/UI/AntigravityGen/Block1Disabled.png": [
+    "cfdc4e7df29e7864902dbb38915ca969:21300000",
+    "cfdc4e7df29e7864902dbb38915ca969:2800000"
+  ],
+  "Assets/_Project/_Assets/sprite/blockblast_assets/board_base.png": [
+    "cfbff5cfec10f1642942872372588b46:2800000",
+    "cfbff5cfec10f1642942872372588b46:4615799949758634320"
+  ],
+  "Assets/_Project/Prefabs/Flower/PinkPurpleFlowers.prefab": [
+    "df267727f6bcce84db694fbd0eee0d65:493884572871856230",
+    "df267727f6bcce84db694fbd0eee0d65:6723413965838575374",
+    "df267727f6bcce84db694fbd0eee0d65:8580960777774308431"
+  ],
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs": [
+    "dfcb0623b0ca5f84da6b35cdca5a733c:11500000"
+  ],
+  "Assets/_Project/Environment/Materials/IslandWater.shader": [
+    "ef8d6ffbe257b8e4788c82314796269c:4800000"
+  ],
+  "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_0.asset": [
+    "ff56b7cf30d4929458a949640e7b8475:21300000"
+  ],
+  "Assets/_Project/Prefabs/Shapes/GridCell.prefab": [
+    "ff280f56819d8374b9714285c375b6f3:1118048220979839158",
+    "ff280f56819d8374b9714285c375b6f3:2700852984378773361",
+    "ff280f56819d8374b9714285c375b6f3:2829528771799669185",
+    "ff280f56819d8374b9714285c375b6f3:388399699954528014",
+    "ff280f56819d8374b9714285c375b6f3:3954814211658954962",
+    "ff280f56819d8374b9714285c375b6f3:396027402727672056",
+    "ff280f56819d8374b9714285c375b6f3:4571653098605798930",
+    "ff280f56819d8374b9714285c375b6f3:5420702151923582787",
+    "ff280f56819d8374b9714285c375b6f3:6534787983324159752",
+    "ff280f56819d8374b9714285c375b6f3:8665865609606277575",
+    "ff280f56819d8374b9714285c375b6f3:8832700927668260266",
+    "ff280f56819d8374b9714285c375b6f3:8956545999162482589"
+  ]
+}

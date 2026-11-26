@@ -1,0 +1,10 @@
+[
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "issues": []
+  },
+  {
+    "scene": "Assets/Scenes/GamePlay.unity",
+    "issues": []
+  }
+]

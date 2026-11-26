@@ -1,0 +1,446 @@
+[
+  {
+    "path": "Assets/_Project/Editor/AdMobChecks.cs",
+    "lines": 88
+  },
+  {
+    "path": "Assets/_Project/Editor/AdMobLifecycleChecks.cs",
+    "lines": 126
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+    "lines": 289
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationInstaller.cs",
+    "lines": 197
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockBlastRegressionChecks.cs",
+    "lines": 225
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockInteractionChecks.cs",
+    "lines": 260
+  },
+  {
+    "path": "Assets/_Project/Editor/BubblePopRegressionChecks.cs",
+    "lines": 176
+  },
+  {
+    "path": "Assets/_Project/Editor/ComboEnvironmentChecks.cs",
+    "lines": 198
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyChecks.cs",
+    "lines": 328
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyInstaller.cs",
+    "lines": 119
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+    "lines": 232
+  },
+  {
+    "path": "Assets/_Project/Editor/DragonMascotChecks.cs",
+    "lines": 231
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "lines": 472
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverInstaller.cs",
+    "lines": 173
+  },
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "lines": 421
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+    "lines": 289
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+    "lines": 140
+  },
+  {
+    "path": "Assets/_Project/Editor/LevelPlayMigrationChecks.cs",
+    "lines": 280
+  },
+  {
+    "path": "Assets/_Project/Editor/LineClearChecks.cs",
+    "lines": 378
+  },
+  {
+    "path": "Assets/_Project/Editor/MobileDragPlayChecks.cs",
+    "lines": 342
+  },
+  {
+    "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+    "lines": 396
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "lines": 370
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayArt.cs",
+    "lines": 227
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayInstaller.cs",
+    "lines": 274
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedGameplayInstaller.cs",
+    "lines": 95
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedReplayChecks.cs",
+    "lines": 8
+  },
+  {
+    "path": "Assets/_Project/Editor/SceneHierarchyOrganizer.cs",
+    "lines": 232
+  },
+  {
+    "path": "Assets/_Project/Editor/ScoringChecks.cs",
+    "lines": 125
+  },
+  {
+    "path": "Assets/_Project/Editor/SettingsNavigationChecks.cs",
+    "lines": 7
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeDataEditor.cs",
+    "lines": 69
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+    "lines": 298
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryRebuild.cs",
+    "lines": 353
+  },
+  {
+    "path": "Assets/_Project/Editor/TraySizingChecks.cs",
+    "lines": 148
+  },
+  {
+    "path": "Assets/_Project/Editor/UIArtVariants.cs",
+    "lines": 142
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRefactorChecks.cs",
+    "lines": 503
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRegressionChecks.cs",
+    "lines": 117
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs",
+    "lines": 55
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs",
+    "lines": 125
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs",
+    "lines": 175
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs",
+    "lines": 13
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs",
+    "lines": 25
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs",
+    "lines": 108
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+    "lines": 63
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs",
+    "lines": 44
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs",
+    "lines": 88
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs",
+    "lines": 110
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs",
+    "lines": 101
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs",
+    "lines": 151
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs",
+    "lines": 51
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BlockBlastRegressionTests.cs",
+    "lines": 24
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BubblePopTests.cs",
+    "lines": 24
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/CompletedLinePreviewTests.cs",
+    "lines": 89
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "lines": 76
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+    "lines": 38
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/LinePreviewTests.cs",
+    "lines": 229
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+    "lines": 38
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+    "lines": 24
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs",
+    "lines": 51
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+    "lines": 959
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/RewardedRequest.cs",
+    "lines": 69
+  },
+  {
+    "path": "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs",
+    "lines": 177
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+    "lines": 82
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeData.cs",
+    "lines": 166
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs",
+    "lines": 166
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+    "lines": 83
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+    "lines": 223
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+    "lines": 204
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+    "lines": 297
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs",
+    "lines": 71
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+    "lines": 267
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+    "lines": 33
+  },
+  {
+    "path": "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+    "lines": 291
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BackgroundView.cs",
+    "lines": 142
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BoardView.cs",
+    "lines": 153
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+    "lines": 22
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+    "lines": 104
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "lines": 122
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "lines": 236
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+    "lines": 109
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameOverController.cs",
+    "lines": 302
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/Haptics.cs",
+    "lines": 18
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+    "lines": 80
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "lines": 114
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+    "lines": 174
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+    "lines": 156
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedProvider.cs",
+    "lines": 38
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SafeArea.cs",
+    "lines": 54
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+    "lines": 309
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/TrayController.cs",
+    "lines": 61
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+    "lines": 112
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITheme.cs",
+    "lines": 98
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITween.cs",
+    "lines": 46
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+    "lines": 267
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs",
+    "lines": 129
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs",
+    "lines": 212
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs",
+    "lines": 418
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+    "lines": 125
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs",
+    "lines": 177
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/CompletedLinePreview.cs",
+    "lines": 57
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "lines": 516
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs",
+    "lines": 294
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "lines": 58
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs",
+    "lines": 650
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "lines": 61
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs",
+    "lines": 352
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "lines": 265
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs",
+    "lines": 40
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+    "lines": 58
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+    "lines": 263
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs",
+    "lines": 85
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+    "lines": 62
+  }
+]

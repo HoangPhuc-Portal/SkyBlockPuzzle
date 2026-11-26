@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49a7b93d0bc128345b03ededbd9c908b, type: 3}
   m_Name: AdsConfiguration
   m_EditorClassIdentifier: Assembly-CSharp::AdsConfiguration
+  simulateLevelPlayInEditor: 1
+  allowAndroidDevelopmentAdRequests: 0
+  enableDiagnostics: 0
+  androidLevelPlayAppKey: 29932072d
+  levelPlayBannerAdUnitId: t7kc09pyk87vityb
+  levelPlayRewardedAdUnitId: gziqe37yy2ov41k0
+  levelPlayInterstitialAdUnitId: 2uf4v386vrkghzbj
+  levelPlayRewardedPlacement: 
+  levelPlayPrivacyIntegrationReady: 1
   mainMenuScene: MainMenu
-  useTestAds: 1
-  productionApproved: 0
-  androidBanner: ca-app-pub-8282327217241136/5746621358
-  androidRewarded: ca-app-pub-8282327217241136/4050396302
-  iosBanner: 
-  iosRewarded: 

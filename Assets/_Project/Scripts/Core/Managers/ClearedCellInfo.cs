@@ -15,11 +15,26 @@ namespace BlockBlast.Core
         public readonly int SortingLayerID;
         public readonly int SortingOrder;
 
-        public ClearedCellInfo(int row, int col, Vector3 position, Sprite sprite, Color color,
-            Vector3 scale, Quaternion rotation, int sortingLayerID, int sortingOrder)
+        public ClearedCellInfo(
+            int row,
+            int col,
+            Vector3 position,
+            Sprite sprite,
+            Color color,
+            Vector3 scale,
+            Quaternion rotation,
+            int sortingLayerID,
+            int sortingOrder)
         {
-            Row = row; Col = col; Position = position; Sprite = sprite; Color = color;
-            Scale = scale; Rotation = rotation; SortingLayerID = sortingLayerID; SortingOrder = sortingOrder;
+            Row = row;
+            Col = col;
+            Position = position;
+            Sprite = sprite;
+            Color = color;
+            Scale = scale;
+            Rotation = rotation;
+            SortingLayerID = sortingLayerID;
+            SortingOrder = sortingOrder;
         }
     }
 }

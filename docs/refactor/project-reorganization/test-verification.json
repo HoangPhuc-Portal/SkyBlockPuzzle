@@ -1,0 +1,5 @@
+{
+  "result": "PASS: strict record, persistence, one event, score lock, reset baseline",
+  "restoredHighScore": 474,
+  "explanation": "Original suite 6/7: GameOver harness assumes low saved record; real saved record 474 exceeds expected 200. Isolated rerun passes and player value restored."
+}

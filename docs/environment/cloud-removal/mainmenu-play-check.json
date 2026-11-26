@@ -1,0 +1,11 @@
+{
+  "scene": "MainMenu",
+  "cloudObjects": 0,
+  "worldEnvironmentActive": false,
+  "menuMotes": 18,
+  "menuSmoke": 3,
+  "menuMist": 4,
+  "menuLeaves": 3,
+  "validation": "MainMenu reference validation PASS",
+  "highScore": 474
+}

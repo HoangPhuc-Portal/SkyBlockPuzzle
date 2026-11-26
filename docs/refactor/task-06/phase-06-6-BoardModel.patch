@@ -1,0 +1,119 @@
+--- a/Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs
++++ b/Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs
+@@ -1,5 +1,4 @@
+ using System.Collections.Generic;
+-using UnityEngine;
+ 
+ namespace BlockBlast.Grid
+ {
+@@ -61,40 +60,7 @@
+                 }
+             }
+ 
+-            // Mark both axes before clearing intersections, matching GridBoard.ProcessCompletedLines.
+-            int count = 0;
+-            System.Array.Clear(clearRows, 0, Size);
+-            System.Array.Clear(clearCols, 0, Size);
+-            for (int r = 0; r < Size; r++)
+-            {
+-                bool full = true;
+-                for (int c = 0; c < Size; c++)
+-                {
+-                    full &= occupied[r, c];
+-                }
+-
+-                if (full)
+-                {
+-                    clearRows[r] = true;
+-                    count++;
+-                }
+-            }
+-
+-            for (int c = 0; c < Size; c++)
+-            {
+-                bool full = true;
+-                for (int r = 0; r < Size; r++)
+-                {
+-                    full &= occupied[r, c];
+-                }
+-
+-                if (full)
+-                {
+-                    clearCols[c] = true;
+-                    count++;
+-                }
+-            }
+-
++            int count = MarkCompletedLines();
+             for (int r = 0; r < Size; r++)
+             {
+                 for (int c = 0; c < Size; c++)
+@@ -103,6 +69,68 @@
+                     {
+                         occupied[r, c] = false;
+                     }
++                }
++            }
++
++            return count;
++        }
++
++        // Actual placement and simulation use the same detection; views own their clear snapshots.
++        internal void FindCompletedLines(List<int> rows, List<int> columns)
++        {
++            rows.Clear();
++            columns.Clear();
++            MarkCompletedLines();
++            for (int r = 0; r < Size; r++)
++            {
++                if (clearRows[r])
++                {
++                    rows.Add(r);
++                }
++            }
++
++            for (int c = 0; c < Size; c++)
++            {
++                if (clearCols[c])
++                {
++                    columns.Add(c);
++                }
++            }
++        }
++
++        private int MarkCompletedLines()
++        {
++            // Mark both axes before clearing intersections.
++            int count = 0;
++            System.Array.Clear(clearRows, 0, Size);
++            System.Array.Clear(clearCols, 0, Size);
++            for (int r = 0; r < Size; r++)
++            {
++                bool full = true;
++                for (int c = 0; c < Size; c++)
++                {
++                    full &= occupied[r, c];
++                }
++
++                if (full)
++                {
++                    clearRows[r] = true;
++                    count++;
++                }
++            }
++
++            for (int c = 0; c < Size; c++)
++            {
++                bool full = true;
++                for (int r = 0; r < Size; r++)
++                {
++                    full &= occupied[r, c];
++                }
++
++                if (full)
++                {
++                    clearCols[c] = true;
++                    count++;
+                 }
+             }
+ 

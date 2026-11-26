@@ -1,0 +1,14 @@
+{
+  "baseline_files": 1339,
+  "changed_existing": [
+    "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+    "Assets/_Project/Scripts/UI/GameOverController.cs",
+    "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+    "Assets/_Project/Scripts/UI/SettingsPanel.cs"
+  ],
+  "missing": [],
+  "protected_file_count": 302,
+  "protected_changed": [],
+  "scene_prefab_changed": [],
+  "meta_changed": []
+}

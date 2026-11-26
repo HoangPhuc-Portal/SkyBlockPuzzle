@@ -1,0 +1,5805 @@
+[
+  {
+    "path": "Assets/_Project/Editor/AdMobChecks.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "AdMobChecks",
+        "name": "RunMenu",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Rewarded callback safety\u0022 ) ] public static void RunMenu ( )"
+      },
+      {
+        "owner": "AdMobChecks",
+        "name": "Run",
+        "signature": "public static string Run ( )"
+      },
+      {
+        "owner": "AdMobChecks",
+        "name": "Check",
+        "signature": "private static void Check ( string name , Action \u003C RewardedRequest \u003E sequence , RewardResult expected , List \u003C string \u003E passed )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/AdMobLifecycleChecks.cs",
+    "fields": [
+      "private static int stage , managerId ;",
+      "private static double deadline , nextCheck ;"
+    ],
+    "methods": [
+      {
+        "owner": "AdMobLifecycleChecks",
+        "name": "Start",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/AdMob scene lifecycle (Play Mode)\u0022 ) ] private static void Start ( )"
+      },
+      {
+        "owner": "AdMobLifecycleChecks",
+        "name": "VisibleBanners",
+        "signature": "private static int VisibleBanners ( )"
+      },
+      {
+        "owner": "AdMobLifecycleChecks",
+        "name": "Tick",
+        "signature": "private static void Tick ( )"
+      },
+      {
+        "owner": "AdMobLifecycleChecks",
+        "name": "Finish",
+        "signature": "private static void Finish ( string result )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if UNITY_EDITOR",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+    "fields": [
+      "static int stage , identity , record ;",
+      "static double deadline ;",
+      "static bool hadRecord ;",
+      "static readonly string [  ] keys = { \u0022UI.Music\u0022 , \u0022UI.SFX\u0022 , \u0022UI.Music.Enabled\u0022 , \u0022UI.SFX.Enabled\u0022 } ;",
+      "static bool [  ] exists ;",
+      "static float [  ] values ;",
+      "static AudioManager audio ;",
+      "static ShapeData shape ;",
+      "static readonly BindingFlags F = BindingFlags . NonPublic | BindingFlags . Instance ;"
+    ],
+    "methods": [
+      {
+        "owner": "AudioIntegrationChecks",
+        "name": "Get",
+        "signature": "static T Get \u003C T \u003E ( object o , string n )"
+      },
+      {
+        "owner": "AudioIntegrationChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool ok , string reason )"
+      },
+      {
+        "owner": "AudioIntegrationChecks",
+        "name": "Count",
+        "signature": "static void Count ( int before , int delta , string why )"
+      },
+      {
+        "owner": "AudioIntegrationChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Audio/Run Play checks\u0022 ) ] static void Run ( )"
+      },
+      {
+        "owner": "AudioIntegrationChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "AudioIntegrationChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string result )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationInstaller.cs",
+    "fields": [
+      "const string Prefab = \u0022Assets/_Project/Prefabs/Audio/AudioManager.prefab\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "AudioIntegrationInstaller",
+        "name": "Set",
+        "signature": "static void Set ( UnityEngine . Object target , string name , UnityEngine . Object value )"
+      },
+      {
+        "owner": "AudioIntegrationInstaller",
+        "name": "Source",
+        "signature": "static AudioSource Source ( Transform parent , string name , bool loop )"
+      },
+      {
+        "owner": "AudioIntegrationInstaller",
+        "name": "Buttons",
+        "signature": "static void Buttons ( GameObject root )"
+      },
+      {
+        "owner": "AudioIntegrationInstaller",
+        "name": "Install",
+        "signature": "[ MenuItem ( \u0022Block Blast/Audio/Install and validate\u0022 ) ] public static void Install ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockBlastRegressionChecks.cs",
+    "fields": [
+      "private const BindingFlags Private = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      {
+        "owner": "BlockBlastRegressionChecks",
+        "name": "Check",
+        "signature": "private static void Check ( bool condition , string message )"
+      },
+      {
+        "owner": "BlockBlastRegressionChecks",
+        "name": "Set",
+        "signature": "private static void Set ( object target , string name , object value )"
+      },
+      {
+        "owner": "BlockBlastRegressionChecks",
+        "name": "Get",
+        "signature": "private static object Get ( object target , string name )"
+      },
+      {
+        "owner": "BlockBlastRegressionChecks",
+        "name": "Shape",
+        "signature": "private static ShapeData Shape ( int rows , int cols , params int [  ] indices )"
+      },
+      {
+        "owner": "BlockBlastRegressionChecks",
+        "name": "RunMenu",
+        "signature": "[ MenuItem ( \u0022Block Blast/Run Regression Checks\u0022 ) ] public static void RunMenu ( )"
+      },
+      {
+        "owner": "BlockBlastRegressionChecks",
+        "name": "Run",
+        "signature": "public static string Run ( )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "GameEvents . OnShapePlaced \u002B= placed",
+      "GameEvents . OnLinesCleared \u002B= cleared",
+      "GameEvents . OnScoreChanged \u002B= scored",
+      "GameEvents . OnShapePlaced -= placed",
+      "GameEvents . OnLinesCleared -= cleared",
+      "GameEvents . OnScoreChanged -= scored"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockInteractionChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static bool hadRecord ;",
+      "static int record ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "const BindingFlags Flags = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Field",
+        "signature": "static T Field \u003C T \u003E ( object o , string name )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool ok , string reason )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Pointer",
+        "signature": "static PointerEventData Pointer ( Vector2 point )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "DropPoint",
+        "signature": "static Vector2 DropPoint ( DraggableShape p )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Begin",
+        "signature": "static void Begin ( DraggableShape p )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Settled",
+        "signature": "static void Settled ( DraggableShape p , Transform parent , Vector2 pos , Vector3 scale )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Run Block Interaction Play Checks\u0022 ) ] static void Run ( )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string result )"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Exercise",
+        "signature": "static IEnumerator Exercise ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Cells",
+        "declaration": "static GridCell [  ] Cells =\u003E UnityEngine . Object . FindObjectsByType \u003C GridCell \u003E ( FindObjectsSortMode . None ) ;"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Occupied",
+        "declaration": "static int Occupied =\u003E Cells . Count ( c =\u003E c . IsOccupied ) ;"
+      },
+      {
+        "owner": "BlockInteractionChecks",
+        "name": "Piece",
+        "declaration": "static DraggableShape Piece =\u003E TrayManager . Instance . Pieces . First ( p =\u003E p != null ) ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/BubblePopRegressionChecks.cs",
+    "fields": [
+      "private const BindingFlags Private = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      {
+        "owner": "BubblePopRegressionChecks",
+        "name": "Check",
+        "signature": "private static void Check ( bool condition , string message )"
+      },
+      {
+        "owner": "BubblePopRegressionChecks",
+        "name": "SpriteSelection",
+        "signature": "public static string SpriteSelection ( )"
+      },
+      {
+        "owner": "BubblePopRegressionChecks",
+        "name": "EffectPool",
+        "signature": "public static string EffectPool ( )"
+      },
+      {
+        "owner": "BubblePopRegressionChecks",
+        "name": "ClearSnapshots",
+        "signature": "public static string ClearSnapshots ( )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "GameEvents . OnLinesCleared \u002B= lines",
+      "GameEvents . OnCellsCleared \u002B= snapshots",
+      "GameEvents . OnLinesCleared -= lines",
+      "GameEvents . OnCellsCleared -= snapshots"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/ComboEnvironmentChecks.cs",
+    "fields": [
+      "static IEnumerator run ;",
+      "static double next , deadline ;",
+      "static bool had , backgroundSimulation ;",
+      "static int record ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "ComboEnvironmentChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool value , string message )"
+      },
+      {
+        "owner": "ComboEnvironmentChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Environment/Run Combo Play checks\u0022 ) ] public static void Run ( )"
+      },
+      {
+        "owner": "ComboEnvironmentChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "ComboEnvironmentChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string result )"
+      },
+      {
+        "owner": "ComboEnvironmentChecks",
+        "name": "Score",
+        "signature": "static void Score ( GameManager gm , int lines )"
+      },
+      {
+        "owner": "ComboEnvironmentChecks",
+        "name": "Exercise",
+        "signature": "static IEnumerator Exercise ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyChecks.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "DifficultyChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool value , string why )"
+      },
+      {
+        "owner": "DifficultyChecks",
+        "name": "Key",
+        "signature": "static string Key ( BoardModel b )"
+      },
+      {
+        "owner": "DifficultyChecks",
+        "name": "Fixture",
+        "signature": "public static BoardModel Fixture ( int index )"
+      },
+      {
+        "owner": "DifficultyChecks",
+        "name": "State",
+        "signature": "static DifficultyState State ( int best , bool skilled , DifficultyConfig config )"
+      },
+      {
+        "owner": "DifficultyChecks",
+        "name": "VerifyProof",
+        "signature": "public static void VerifyProof ( BoardModel board , HandSelection result )"
+      },
+      {
+        "owner": "DifficultyChecks",
+        "name": "Matrix",
+        "signature": "static bool [  ,  ] Matrix ( ShapeRuntimeData shape )"
+      },
+      {
+        "owner": "DifficultyChecks",
+        "name": "RunMenu",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/DDA Simulation Checks\u0022 ) ] public static void RunMenu ( )"
+      },
+      {
+        "owner": "DifficultyChecks",
+        "name": "Run",
+        "signature": "public static string Run ( )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "GameEvents . OnShapePlaced \u002B= placed",
+      "GameEvents . OnScoreChanged \u002B= score",
+      "GameEvents . OnLinesCleared \u002B= score",
+      "GameEvents . OnShapePlaced -= placed",
+      "GameEvents . OnScoreChanged -= score",
+      "GameEvents . OnLinesCleared -= score"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyInstaller.cs",
+    "fields": [
+      "public const string ConfigPath = \u0022Assets/_Project/Resources/DifficultyConfig.asset\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "DifficultyInstaller",
+        "name": "Install",
+        "signature": "public static string Install ( )"
+      },
+      {
+        "owner": "DifficultyInstaller",
+        "name": "Assign",
+        "signature": "static void Assign ( TrayManager tray , DifficultyConfig config )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static float next ;",
+      "static double deadline ;",
+      "static bool hadRecord , background ;",
+      "static int record , placed ;",
+      "static UnityEngine . Random . State random ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "const BindingFlags Flags = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      {
+        "owner": "DifficultyPlayChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool value , string why )"
+      },
+      {
+        "owner": "DifficultyPlayChecks",
+        "name": "Offset",
+        "signature": "static float Offset ( DraggableShape p )"
+      },
+      {
+        "owner": "DifficultyPlayChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/DDA Play Checks\u0022 ) ] public static void Run ( )"
+      },
+      {
+        "owner": "DifficultyPlayChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "DifficultyPlayChecks",
+        "name": "Exercise",
+        "signature": "static IEnumerator Exercise ( )"
+      },
+      {
+        "owner": "DifficultyPlayChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string error )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/DragonMascotChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static double deadline ;",
+      "static float next ;",
+      "static bool had , background ;",
+      "static int record ;",
+      "static ShapeData shape ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "DragonMascotChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool b , string s )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Run Dragon Mascot Play Checks\u0022 ) ] public static void Run ( )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string s )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "Find",
+        "signature": "static DragonMascot Find ( )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "ScreenRect",
+        "signature": "static Rect ScreenRect ( RectTransform r )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "Score",
+        "signature": "static void Score ( GameManager gm , int lines )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "PlaceClear",
+        "signature": "static void PlaceClear ( int rows )"
+      },
+      {
+        "owner": "DragonMascotChecks",
+        "name": "Exercise",
+        "signature": "static IEnumerator Exercise ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "fields": [
+      "private const BindingFlags Private = BindingFlags . Instance | BindingFlags . NonPublic ;",
+      "private const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "private static IEnumerator runner ;",
+      "private static bool hadPref ;",
+      "private static int savedPref ;",
+      "private static float savedScale ;",
+      "private static ShapeData small , large ;",
+      "private static int events ;",
+      "private static Action ended ;",
+      "private static bool waitingForPlay ;",
+      "private static float stamp ;"
+    ],
+    "methods": [
+      {
+        "owner": "GameOverChecks",
+        "name": "Get",
+        "signature": "private static object Get ( object target , string name )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Set",
+        "signature": "private static void Set ( object target , string name , object value )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Check",
+        "signature": "private static void Check ( bool condition , string message )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "ResumeAfterReload",
+        "signature": "[ InitializeOnLoadMethod ] private static void ResumeAfterReload ( )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "RunScoreAndLock",
+        "signature": "public static string RunScoreAndLock ( )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "StartPlayChecks",
+        "signature": "[ MenuItem ( \u0022Block Blast/Run Game Over Play Checks\u0022 ) ] public static void StartPlayChecks ( )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Begin",
+        "signature": "private static void Begin ( )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "RuntimeRunner",
+        "signature": "private static IEnumerator RuntimeRunner ( )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Tick",
+        "signature": "private static void Tick ( )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Shape",
+        "signature": "private static ShapeData Shape ( int n )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Wait",
+        "signature": "private static IEnumerator Wait ( float seconds )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Play",
+        "signature": "private static IEnumerator Play ( )"
+      },
+      {
+        "owner": "GameOverChecks",
+        "name": "Finish",
+        "signature": "private static void Finish ( Exception error )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "GameOverChecks",
+        "name": "LastResult",
+        "declaration": "public static string LastResult { get ; private set ; }"
+      }
+    ],
+    "events": [
+      "GameEvents . OnGameOver \u002B= listener",
+      "GameEvents . OnGameOver -= listener",
+      "GameEvents . OnGameOver \u002B= ended",
+      "GameEvents . OnGameOver -= ended"
+    ],
+    "asyncOperations": [
+      "GameManager . Instance . StartCoroutine ( RuntimeRunner ( ) )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverInstaller.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "GameOverInstaller",
+        "name": "Set",
+        "signature": "private static void Set ( UnityEngine . Object target , string field , UnityEngine . Object value )"
+      },
+      {
+        "owner": "GameOverInstaller",
+        "name": "Node",
+        "signature": "private static RectTransform Node ( string name , Transform parent , Vector2 min , Vector2 max )"
+      },
+      {
+        "owner": "GameOverInstaller",
+        "name": "Surface",
+        "signature": "private static Image Surface ( string name , Transform parent , Vector2 min , Vector2 max , Sprite sprite , Color color )"
+      },
+      {
+        "owner": "GameOverInstaller",
+        "name": "Label",
+        "signature": "private static TextMeshProUGUI Label ( string name , Transform parent , Vector2 min , Vector2 max , string value , float size , TMP_FontAsset font , Color color )"
+      },
+      {
+        "owner": "GameOverInstaller",
+        "name": "Button",
+        "signature": "private static Button Button ( string name , Transform parent , Vector2 min , Vector2 max , string title , UITheme theme , TMP_FontAsset font , Color color )"
+      },
+      {
+        "owner": "GameOverInstaller",
+        "name": "Install",
+        "signature": "public static void Install ( GameObject root )"
+      },
+      {
+        "owner": "GameOverInstaller",
+        "name": "InstallScene",
+        "signature": "[ MenuItem ( \u0022Block Blast/UI/Install Game Over\u0022 ) ] public static void InstallScene ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/UI/Generated\u0022 ;",
+      "static UITheme theme ;"
+    ],
+    "methods": [
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Set",
+        "signature": "static void Set ( UnityEngine . Object target , string field , UnityEngine . Object value )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Asset",
+        "signature": "static Sprite Asset ( string name )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "SpriteAt",
+        "signature": "static Sprite SpriteAt ( string path , string name = null )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Texture",
+        "signature": "static Sprite Texture ( string name , Color top , Color bottom , int radius , int border = 0 , bool stone = false )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "GenerateArt",
+        "signature": "[ MenuItem ( \u0022Block Blast/UI/Generate Placeholder Art\u0022 ) ] public static void GenerateArt ( )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Node",
+        "signature": "static RectTransform Node ( string name , Transform parent , Vector2 min , Vector2 max )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Image",
+        "signature": "static Image Image ( string name , Transform parent , Color color , Sprite sprite = null )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Text",
+        "signature": "static TextMeshProUGUI Text ( string name , Transform parent , string value , float size , Color color )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Button",
+        "signature": "static Button Button ( string name , Transform parent , string label , Vector2 min , Vector2 max )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Slider",
+        "signature": "static Slider Slider ( string name , Transform parent , Vector2 min , Vector2 max )"
+      },
+      {
+        "owner": "GameplayUIInstaller",
+        "name": "Install",
+        "signature": "[ MenuItem ( \u0022Block Blast/UI/Install Gameplay UI\u0022 ) ] public static string Install ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+    "fields": [
+      "static int stage ;",
+      "static double stamp , deadline ;",
+      "static float oldScale , frozen ;",
+      "static Vector3 cloudPosition , boardPosition , cameraPosition ;",
+      "static Quaternion cameraRotation ;",
+      "static Matrix4x4 projection ;",
+      "static IslandEnvironment env ;",
+      "static Camera camera ;",
+      "static int children ;",
+      "static int previousEnvironmentId ;",
+      "static readonly BindingFlags F = BindingFlags . NonPublic | BindingFlags . Instance ;"
+    ],
+    "methods": [
+      {
+        "owner": "IslandEnvironmentChecks",
+        "name": "Get",
+        "signature": "static T Get \u003C T \u003E ( object o , string field )"
+      },
+      {
+        "owner": "IslandEnvironmentChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool ok , string message )"
+      },
+      {
+        "owner": "IslandEnvironmentChecks",
+        "name": "CheckEntry",
+        "signature": "static void CheckEntry ( )"
+      },
+      {
+        "owner": "IslandEnvironmentChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Environment/Run Play checks\u0022 ) ] static void Run ( )"
+      },
+      {
+        "owner": "IslandEnvironmentChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "IslandEnvironmentChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string result )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/Environment\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "IslandEnvironmentInstaller",
+        "name": "Set",
+        "signature": "static void Set ( UnityEngine . Object o , string field , UnityEngine . Object value )"
+      },
+      {
+        "owner": "IslandEnvironmentInstaller",
+        "name": "Install",
+        "signature": "[ MenuItem ( \u0022Block Blast/Environment/Install Task 01\u0022 ) ] public static void Install ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#pragma warning disable 618",
+      "#pragma warning restore 618"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Editor/LevelPlayMigrationChecks.cs",
+    "fields": [
+      "private static int stage ;",
+      "private static double next , deadline ;",
+      "private static bool background ;",
+      "private static BlockBlast . UI . GameOverController flow ;"
+    ],
+    "methods": [
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "CloseSimulatedInterstitial",
+        "signature": "[ MenuItem ( \u0022Block Blast/Ads/Close simulated interstitial\u0022 ) ] public static void CloseSimulatedInterstitial ( )"
+      },
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "OpenControls",
+        "signature": "[ MenuItem ( \u0022Block Blast/Ads/Simulator controls\u0022 ) ] public static void OpenControls ( )"
+      },
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "GameplayFlow",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/LevelPlay Editor gameplay flow\u0022 ) ] public static void GameplayFlow ( )"
+      },
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "Tick",
+        "signature": "private static void Tick ( )"
+      },
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "CloseMock",
+        "signature": "private static void CloseMock ( string typeName )"
+      },
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "Finish",
+        "signature": "private static void Finish ( string result )"
+      },
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "Readiness",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/LevelPlay Editor readiness\u0022 ) ] public static void Readiness ( )"
+      },
+      {
+        "owner": "LevelPlayMigrationChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/LevelPlay reward lifecycle\u0022 ) ] public static void Run ( )"
+      },
+      {
+        "owner": "LevelPlaySimulatorControls",
+        "name": "OnGUI",
+        "signature": "private void OnGUI ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/LineClearChecks.cs",
+    "fields": [
+      "const BindingFlags F = BindingFlags . NonPublic | BindingFlags . Instance ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static bool hadRecord ;",
+      "static int record ;",
+      "static readonly List \u003C ShapeData \u003E temporary = new List \u003C ShapeData \u003E ( ) ;",
+      "static IReadOnlyList \u003C ClearedCellInfo \u003E captured ;",
+      "static GridCell [  ] cells ;"
+    ],
+    "methods": [
+      {
+        "owner": "LineClearChecks",
+        "name": "Get",
+        "signature": "static T Get \u003C T \u003E ( object o , string name )"
+      },
+      {
+        "owner": "LineClearChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool ok , string reason )"
+      },
+      {
+        "owner": "LineClearChecks",
+        "name": "Shape",
+        "signature": "static ShapeRuntimeData Shape ( int rows , int cols )"
+      },
+      {
+        "owner": "LineClearChecks",
+        "name": "Capture",
+        "signature": "static void Capture ( GridBoard source , IReadOnlyList \u003C ClearedCellInfo \u003E batch )"
+      },
+      {
+        "owner": "LineClearChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Run Line Clear Play Checks\u0022 ) ] static void Run ( )"
+      },
+      {
+        "owner": "LineClearChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "LineClearChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string message )"
+      },
+      {
+        "owner": "LineClearChecks",
+        "name": "Exercise",
+        "signature": "static IEnumerator Exercise ( )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "GameEvents . OnCellsCleared -= Capture",
+      "GameEvents . OnCellsCleared \u002B= Capture",
+      "GameEvents . OnCellsCleared -= Capture"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+    "fields": [
+      "public bool Ready = true ;",
+      "public int Shows , Prepares ;",
+      "public Action \u003C RewardResult \u003E Pending ;",
+      "static readonly BindingFlags Fields = BindingFlags . Instance | BindingFlags . NonPublic ;",
+      "static readonly FieldInfo Network = typeof ( AdsManager ) . GetField ( \u0022NetworkOverrideForTests\u0022 , BindingFlags . Static | BindingFlags . NonPublic ) ;",
+      "static IEnumerator routine ;",
+      "static double deadline ;",
+      "static float next ;",
+      "static bool background ;",
+      "static object previousNetwork ;",
+      "static readonly Dictionary \u003C string , string \u003E saved = new Dictionary \u003C string , string \u003E ( ) ;",
+      "static readonly List \u003C string \u003E passed = new List \u003C string \u003E ( ) ;",
+      "static RewardedGameplay rewards ;",
+      "static RewardedProvider original ;",
+      "static OfflineAdsCheckProvider provider ;",
+      "static GameOverController flow ;",
+      "static SettingsPanel settings ;",
+      "static GameManager gm ;"
+    ],
+    "methods": [
+      {
+        "owner": "OfflineAdsCheckProvider",
+        "name": "Prepare",
+        "signature": "public override void Prepare ( )"
+      },
+      {
+        "owner": "OfflineAdsCheckProvider",
+        "name": "Show",
+        "signature": "public override void Show ( Action \u003C RewardResult \u003E callback )"
+      },
+      {
+        "owner": "OfflineAdsCheckProvider",
+        "name": "Cancel",
+        "signature": "public override void Cancel ( )"
+      },
+      {
+        "owner": "OfflineAdsCheckProvider",
+        "name": "Complete",
+        "signature": "public void Complete ( RewardResult result )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Get",
+        "signature": "static T Get \u003C T \u003E ( object target , string name )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Set",
+        "signature": "static void Set ( object target , string name , object value )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool value , string reason )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Pass",
+        "signature": "static void Pass ( string message )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Click",
+        "signature": "static void Click ( object target , string name )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Score",
+        "signature": "static void Score ( )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Seed",
+        "signature": "static void Seed ( )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "AssertNewRound",
+        "signature": "static void AssertNewRound ( int high , int coins , int [  ] old )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Offline Online Gameplay and Ads (Play Mode)\u0022 ) ] public static void Run ( )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Exercise",
+        "signature": "static IEnumerator Exercise ( )"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string error )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "OfflineAdsCheckProvider",
+        "name": "HasNetwork",
+        "declaration": "public override bool HasNetwork =\u003E AdsManager . NetworkAvailable ;"
+      },
+      {
+        "owner": "OfflineAdsCheckProvider",
+        "name": "IsReady",
+        "declaration": "public override bool IsReady =\u003E Ready \u0026\u0026 Pending == null ;"
+      },
+      {
+        "owner": "OfflineAdsChecks",
+        "name": "Cells",
+        "declaration": "static GridCell [  ] Cells =\u003E GridBoard . Instance . GetComponentsInChildren \u003C GridCell \u003E ( ) ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "fields": [
+      "public const string ReportFolder = \u0022docs/refactor/prefab-system/\u0022 ;",
+      "static readonly string [  ] ProtectedNames = { \u0022SkyIslandSetting\u0022 , \u0022SkyIslandMainMenu\u0022 , \u0022SkyIslandLoading\u0022 , \u0022SkyIslandGameplay\u0022 , \u0022SkyIslandGameover\u0022 , \u0022SkyIsland\u0022 } ;"
+    ],
+    "methods": [
+      {
+        "owner": "PrefabContractValidator",
+        "name": "IsProtected",
+        "signature": "public static bool IsProtected ( string path )"
+      },
+      {
+        "owner": "PrefabContractValidator",
+        "name": "Reference",
+        "signature": "static UnityEngine . Object Reference ( Component owner , string field )"
+      },
+      {
+        "owner": "PrefabContractValidator",
+        "name": "Required",
+        "signature": "static void Required ( Component owner , string field , string node , List \u003C string \u003E issues )"
+      },
+      {
+        "owner": "PrefabContractValidator",
+        "name": "Inspect",
+        "signature": "public static string [  ] Inspect ( GameObject root )"
+      },
+      {
+        "owner": "PrefabContractValidator",
+        "name": "RunScene",
+        "signature": "[ MenuItem ( \u0022Block Blast/Prefabs/Validate open scene contracts\u0022 ) ] public static void RunScene ( )"
+      },
+      {
+        "owner": "PrefabContractValidator",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Prefabs/Validate project prefab contracts\u0022 ) ] public static void Run ( )"
+      },
+      {
+        "owner": "PrefabContractValidator",
+        "name": "NormalizeAuditedReferences",
+        "signature": "[ MenuItem ( \u0022Block Blast/Prefabs/Normalize audited references\u0022 ) ] public static void NormalizeAuditedReferences ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayArt.cs",
+    "fields": [
+      "public const string Folder = \u0022Assets/_Project/UI/ReferenceArt\u0022 ;",
+      "private static Texture2D source ;"
+    ],
+    "methods": [
+      {
+        "owner": "ReferenceGameplayArt",
+        "name": "Crop",
+        "signature": "private static Texture2D Crop ( int x , int top , int w , int h )"
+      },
+      {
+        "owner": "ReferenceGameplayArt",
+        "name": "Clear",
+        "signature": "private static void Clear ( Texture2D tex , int x , int top , int w , int h )"
+      },
+      {
+        "owner": "ReferenceGameplayArt",
+        "name": "Wood",
+        "signature": "private static void Wood ( Texture2D tex , int x , int top , int w , int h )"
+      },
+      {
+        "owner": "ReferenceGameplayArt",
+        "name": "Save",
+        "signature": "private static void Save ( Texture2D tex , string name , Vector4 border )"
+      },
+      {
+        "owner": "ReferenceGameplayArt",
+        "name": "Generate",
+        "signature": "[ MenuItem ( \u0022Block Blast/UI/Extract Reference Gameplay Art\u0022 ) ] public static void Generate ( )"
+      },
+      {
+        "owner": "ReferenceGameplayArt",
+        "name": "Variants",
+        "signature": "private static void Variants ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayInstaller.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "Art",
+        "signature": "private static Sprite Art ( string name )"
+      },
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "Set",
+        "signature": "private static void Set ( UnityEngine . Object obj , string field , UnityEngine . Object value )"
+      },
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "Rect",
+        "signature": "private static void Rect ( Transform transform , Vector2 min , Vector2 max )"
+      },
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "Node",
+        "signature": "private static RectTransform Node ( string name , Transform parent )"
+      },
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "Text",
+        "signature": "private static void Text ( TextMeshProUGUI text , float size )"
+      },
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "SkinButton",
+        "signature": "private static void SkinButton ( Transform button , string art , Vector2 min , Vector2 max )"
+      },
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "Apply",
+        "signature": "public static void Apply ( GameObject root )"
+      },
+      {
+        "owner": "ReferenceGameplayInstaller",
+        "name": "Scene",
+        "signature": "[ MenuItem ( \u0022Block Blast/UI/Apply Reference Gameplay\u0022 ) ] public static void Scene ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedGameplayInstaller.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "RewardedGameplayInstaller",
+        "name": "Set",
+        "signature": "static void Set ( Object o , string k , Object v )"
+      },
+      {
+        "owner": "RewardedGameplayInstaller",
+        "name": "Get",
+        "signature": "static T Get \u003C T \u003E ( Object o , string k ) where T : Object"
+      },
+      {
+        "owner": "RewardedGameplayInstaller",
+        "name": "Node",
+        "signature": "static RectTransform Node ( string n , Transform p , Vector2 a , Vector2 b )"
+      },
+      {
+        "owner": "RewardedGameplayInstaller",
+        "name": "Text",
+        "signature": "static TMP_Text Text ( string n , Transform p , Vector2 a , Vector2 b , string value , TMP_FontAsset font , float size )"
+      },
+      {
+        "owner": "RewardedGameplayInstaller",
+        "name": "Button",
+        "signature": "static Button Button ( string n , Transform p , Vector2 a , Vector2 b , string label , UITheme theme , TMP_FontAsset font )"
+      },
+      {
+        "owner": "RewardedGameplayInstaller",
+        "name": "Install",
+        "signature": "public static void Install ( GameObject root )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedReplayChecks.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "RewardedReplayChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Replay without Ads (Play Mode)\u0022 ) ] public static void Run ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/SceneHierarchyOrganizer.cs",
+    "fields": [
+      "const string Folder = \u0022docs/refactor/scene-hierarchy/\u0022 ;",
+      "static readonly string [  ] Paths = { \u0022Assets/Scenes/MainMenu.unity\u0022 , \u0022Assets/Scenes/GamePlay.unity\u0022 } ;"
+    ],
+    "methods": [
+      {
+        "owner": "SceneHierarchyOrganizer",
+        "name": "Id",
+        "signature": "static string Id ( UnityEngine . Object o )"
+      },
+      {
+        "owner": "SceneHierarchyOrganizer",
+        "name": "All",
+        "signature": "static IEnumerable \u003C Transform \u003E All ( Scene scene )"
+      },
+      {
+        "owner": "SceneHierarchyOrganizer",
+        "name": "HierarchyPath",
+        "signature": "static string HierarchyPath ( Transform t )"
+      },
+      {
+        "owner": "SceneHierarchyOrganizer",
+        "name": "Serialized",
+        "signature": "static string Serialized ( Component c )"
+      },
+      {
+        "owner": "SceneHierarchyOrganizer",
+        "name": "Snapshot",
+        "signature": "static JObject Snapshot ( Scene scene )"
+      },
+      {
+        "owner": "SceneHierarchyOrganizer",
+        "name": "Group",
+        "signature": "static void Group ( Scene scene , string label , string [  ] names )"
+      },
+      {
+        "owner": "SceneHierarchyOrganizer",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Hierarchy/Organize audited scene roots\u0022 ) ] public static void Run ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/ScoringChecks.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "ScoringChecks",
+        "name": "RunMenu",
+        "signature": "[ MenuItem ( \u0022Block Blast/Run Scoring Checks\u0022 ) ] public static void RunMenu ( )"
+      },
+      {
+        "owner": "ScoringChecks",
+        "name": "Run",
+        "signature": "public static string Run ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/SettingsNavigationChecks.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "SettingsNavigationChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Settings Navigation (Play Mode)\u0022 ) ] public static void Run ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeDataEditor.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "ShapeDataEditor",
+        "name": "OnInspectorGUI",
+        "signature": "public override void OnInspectorGUI ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+    "fields": [
+      "const BindingFlags Flags = BindingFlags . Instance | BindingFlags . NonPublic ;",
+      "static IEnumerator routine ;",
+      "static double deadline ;",
+      "static float next ;",
+      "static bool hadRecord , background ;",
+      "static int record ;",
+      "static UnityEngine . Random . State random ;",
+      "static int tested ;"
+    ],
+    "methods": [
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Field",
+        "signature": "static T Field \u003C T \u003E ( object o , string n )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Check",
+        "signature": "static void Check ( bool value , string reason )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "ForceVariant",
+        "signature": "static void ForceVariant ( DraggableShape piece , ShapeRuntimeData variant )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Fresh",
+        "signature": "static void Fresh ( )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "DropPoint",
+        "signature": "static Vector2 DropPoint ( DraggableShape p )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Run",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Shape Library Play Checks\u0022 ) ] public static void Run ( )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Exercise",
+        "signature": "static IEnumerator Exercise ( )"
+      },
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string error )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "ShapeLibraryPlayChecks",
+        "name": "Cells",
+        "declaration": "static GridCell [  ] Cells =\u003E GridBoard . Instance . GetComponentsInChildren \u003C GridCell \u003E ( ) ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryRebuild.cs",
+    "fields": [
+      "public const string Folder = \u0022Assets/_Project/ScriptableObjects/Shapes\u0022 ;",
+      "public static readonly string [  ] Names = { \u0022Single\u0022 , \u0022Line_2\u0022 , \u0022Line_3\u0022 , \u0022Line_4\u0022 , \u0022Line_5\u0022 , \u0022Square_2x2\u0022 , \u0022Square_3x3\u0022 , \u0022Rectangle_2x3\u0022 , \u0022SmallCorner_3\u0022 , \u0022L_4\u0022 , \u0022J_4\u0022 , \u0022LargeCorner_5\u0022 , \u0022T_4\u0022 , \u0022S_4\u0022 , \u0022Z_4\u0022 , \u0022Diagonal_2\u0022 , \u0022Diagonal_3\u0022 } ;",
+      "public static readonly string [  ] Designs = { \u00221\u0022 , \u002211\u0022 , \u0022111\u0022 , \u00221111\u0022 , \u002211111\u0022 , \u002211/11\u0022 , \u0022111/111/111\u0022 , \u0022111/111\u0022 , \u002210/11\u0022 , \u002210/10/11\u0022 , \u002201/01/11\u0022 , \u0022100/100/111\u0022 , \u0022111/010\u0022 , \u0022011/110\u0022 , \u0022110/011\u0022 , \u002210/01\u0022 , \u0022100/010/001\u0022 } ;",
+      "public static readonly int [  ] RotationCounts = { 1 , 2 , 2 , 2 , 2 , 1 , 1 , 2 , 4 , 4 , 4 , 4 , 4 , 2 , 2 , 2 , 2 } ;"
+    ],
+    "methods": [
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "Load",
+        "signature": "public static ShapeData [  ] Load ( )"
+      },
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "PathFor",
+        "signature": "public static string PathFor ( int i )"
+      },
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "Matrix",
+        "signature": "public static bool [  ,  ] Matrix ( string design )"
+      },
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "Configure",
+        "signature": "public static void Configure ( ShapeData shape , string design , bool diagonal )"
+      },
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "Assign",
+        "signature": "static void Assign ( TrayManager tray , ShapeData [  ] shapes )"
+      },
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "Rebuild",
+        "signature": "public static string Rebuild ( )"
+      },
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "ValidateMenu",
+        "signature": "[ MenuItem ( \u0022Block Blast/Tests/Validate Shape Catalog\u0022 ) ] public static void ValidateMenu ( )"
+      },
+      {
+        "owner": "ShapeLibraryRebuild",
+        "name": "Validate",
+        "signature": "public static string Validate ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/UIArtVariants.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/UI/Generated/\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "UIArtVariants",
+        "name": "Read",
+        "signature": "static Texture2D Read ( Texture source , int width , int height )"
+      },
+      {
+        "owner": "UIArtVariants",
+        "name": "Save",
+        "signature": "static Sprite Save ( string name , Texture2D texture )"
+      },
+      {
+        "owner": "UIArtVariants",
+        "name": "Generate",
+        "signature": "public static string Generate ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRefactorChecks.cs",
+    "fields": [
+      "const string Folder = \u0022docs/refactor/ui-system/\u0022 ;",
+      "const BindingFlags Fields = BindingFlags . Instance | BindingFlags . NonPublic | BindingFlags . Public ;",
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static int minimumFrame ;",
+      "static bool background ;",
+      "static string resultFile ;",
+      "static readonly List \u003C string \u003E log = new List \u003C string \u003E ( ) ;",
+      "readonly Assembly assembly = typeof ( Editor ) . Assembly ;",
+      "readonly object group ;",
+      "readonly EditorWindow view ;",
+      "readonly int initialCustomCount , originalIndex ;"
+    ],
+    "methods": [
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Get",
+        "signature": "static T Get \u003C T \u003E ( object o , string name )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Require",
+        "signature": "static void Require ( bool ok , string message )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Pass",
+        "signature": "static void Pass ( string message )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Listeners",
+        "signature": "static int Listeners ( UnityEventBase e , object owner , string method )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Start",
+        "signature": "static void Start ( IEnumerator exercise , string file , double seconds )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Tick",
+        "signature": "static void Tick ( )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Finish",
+        "signature": "static void Finish ( string error )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "RunLifecycle",
+        "signature": "[ MenuItem ( \u0022Block Blast/UI/Run lifecycle checks (Play Mode)\u0022 ) ] static void RunLifecycle ( )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "RunResponsive",
+        "signature": "[ MenuItem ( \u0022Block Blast/UI/Run responsive checks (Play Mode)\u0022 ) ] static void RunResponsive ( )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Lifecycle",
+        "signature": "static IEnumerator Lifecycle ( )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Capture",
+        "signature": "static void Capture ( string path )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "PopupRaycast",
+        "signature": "static void PopupRaycast ( Button button , GameObject popup )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "InScreen",
+        "signature": "static void InScreen ( RectTransform rect , string label , float transparentPadding = 1 )"
+      },
+      {
+        "owner": "UIRefactorChecks",
+        "name": "Responsive",
+        "signature": "static IEnumerator Responsive ( )"
+      },
+      {
+        "owner": "ViewScope",
+        "name": "Set",
+        "signature": "public void Set ( int width , int height )"
+      },
+      {
+        "owner": "ViewScope",
+        "name": "Dispose",
+        "signature": "public void Dispose ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRegressionChecks.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "UIRegressionChecks",
+        "name": "GhostFallback",
+        "signature": "public static string GhostFallback ( )"
+      },
+      {
+        "owner": "UIRegressionChecks",
+        "name": "Require",
+        "signature": "private static void Require ( bool condition , string message )"
+      },
+      {
+        "owner": "UIRegressionChecks",
+        "name": "Model",
+        "signature": "public static string Model ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+    "fields": [
+      "private RewardedRequest ownedRequest ;"
+    ],
+    "methods": [
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "Prepare",
+        "signature": "public override void Prepare ( )"
+      },
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "Show",
+        "signature": "public override void Show ( Action \u003C RewardResult \u003E completed )"
+      },
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "Show",
+        "signature": "public override void Show ( Action \u003C RewardResult \u003E completed , Action displayClosed )"
+      },
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "Cancel",
+        "signature": "public override void Cancel ( )"
+      },
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "IsReady",
+        "declaration": "public override bool IsReady =\u003E AdsManager . Instance != null \u0026\u0026 AdsManager . Instance . IsRewardedReady ;"
+      },
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "HasNetwork",
+        "declaration": "public override bool HasNetwork =\u003E AdsManager . NetworkAvailable ;"
+      },
+      {
+        "owner": "AdMobRewardedProvider",
+        "name": "UnavailableMessage",
+        "declaration": "public override string UnavailableMessage =\u003E AdsManager . Instance != null ? AdsManager . Instance . RewardedStatus : \u0022\u0110ang kh\u1EDFi t\u1EA1o qu\u1EA3ng c\u00E1o. Vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+    "fields": [
+      "[ SerializeField ] private Button button ;",
+      "[ SerializeField ] private CanvasGroup visibility ;"
+    ],
+    "methods": [
+      {
+        "owner": "AdPrivacyButton",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "AdPrivacyButton",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "AdPrivacyButton",
+        "name": "Update",
+        "signature": "private void Update ( )"
+      },
+      {
+        "owner": "AdPrivacyButton",
+        "name": "Open",
+        "signature": "private void Open ( )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "button . onClick . AddListener ( Open )",
+      "button . onClick . RemoveListener ( Open )"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs",
+    "fields": [
+      "[ Header ( \u0022LevelPlay Android mediation\u0022 ) ] [ Tooltip ( \u0022Use the LevelPlay SDK\u0027s simulated ads in Unity Editor only. Does not enable test ads on Android.\u0022 ) ] public bool simulateLevelPlayInEditor = true ;",
+      "[ Tooltip ( \u0022Android app key from the LevelPlay dashboard. Not an AdMob App ID.\u0022 ) ] public string androidLevelPlayAppKey = \u0022\u0022 ;",
+      "public string levelPlayBannerAdUnitId = \u0022\u0022 ;",
+      "public string levelPlayRewardedAdUnitId = \u0022\u0022 ;",
+      "[ Tooltip ( \u0022Reserved only; no interstitial placement is currently implemented.\u0022 ) ] public string levelPlayInterstitialAdUnitId = \u0022\u0022 ;",
+      "public string levelPlayRewardedPlacement = \u0022\u0022 ;",
+      "[ Tooltip ( \u0022Integration gate only. Does not represent user consent or replace a CMP.\u0022 ) ] public bool levelPlayPrivacyIntegrationReady ;",
+      "public string mainMenuScene = \u0022MainMenu\u0022 ;",
+      "[ Tooltip ( \u0022Keep enabled until production IDs and audience/privacy setup are confirmed.\u0022 ) ] public bool useTestAds = true ;",
+      "public bool productionApproved ;",
+      "public string androidBanner = \u0022ca-app-pub-8282327217241136/5746621358\u0022 ;",
+      "public string androidRewarded = \u0022ca-app-pub-8282327217241136/4050396302\u0022 ;",
+      "public string iosBanner = \u0022\u0022 ;",
+      "public string iosRewarded = \u0022\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "AdsConfiguration",
+        "name": "GetId",
+        "signature": "private string GetId ( bool rewarded )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "AdsConfiguration",
+        "name": "TestMode",
+        "declaration": "public bool TestMode =\u003E Application . isEditor || Debug . isDebugBuild || useTestAds || ! productionApproved ;"
+      },
+      {
+        "owner": "AdsConfiguration",
+        "name": "BannerId",
+        "declaration": "public string BannerId =\u003E GetId ( false ) ;"
+      },
+      {
+        "owner": "AdsConfiguration",
+        "name": "RewardedId",
+        "declaration": "public string RewardedId =\u003E GetId ( true ) ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if UNITY_IOS \u0026\u0026 !UNITY_EDITOR",
+      "#else",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+    "fields": [
+      "[ SerializeField ] private AdsConfiguration configuration ;",
+      "[ SerializeField , HideInInspector ] private string bannerAdUnitId , rewardedAdUnitId , interstitialAdUnitId ;",
+      "[ SerializeField , HideInInspector ] private bool loadBannerOnStart , bannerAtTop ;",
+      "private readonly ConcurrentQueue \u003C Action \u003E mainThread = new ConcurrentQueue \u003C Action \u003E ( ) ;",
+      "private LevelPlayBannerAd bannerView ;",
+      "private LevelPlayRewardedAd rewardedAd ;",
+      "private LevelPlayInterstitialAd interstitialAd ;",
+      "private Action interstitialCompletion ;",
+      "private float interstitialRetryAt ;",
+      "private RewardedRequest activeRequest ;",
+      "private RewardedRequest closedRequest ;",
+      "private LevelPlayRewardedAd closedRewardedAd ;",
+      "private bool alive , consentPending , consentReady , initializeStarted , isInitialized ;",
+      "private bool bannerLoaded , bannerLoading , rewardLoading , showing , menuLeaving , privacyShowing ;",
+      "private int bannerGeneration , rewardGeneration , bannerFailures , rewardFailures , consentGeneration ;",
+      "private float bannerRetryAt , rewardRetryAt , consentRetryAt , bannerDeadline , rewardDeadline , rewardLoadedAt ;",
+      "private int bannerWidth , bannerScreenHeight ;",
+      "private bool networkWasAvailable ;",
+      "private float consentDeadline , initializationDeadline , initializationRetryAt , displayDeadline ;",
+      "private int initializationGeneration ;",
+      "internal static bool ? NetworkOverrideForTests ;"
+    ],
+    "methods": [
+      {
+        "owner": "AdsManager",
+        "name": "Bootstrap",
+        "signature": "[ RuntimeInitializeOnLoadMethod ( RuntimeInitializeLoadType . AfterSceneLoad ) ] private static void Bootstrap ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "EnsureInstance",
+        "signature": "public static AdsManager EnsureInstance ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "Post",
+        "signature": "private void Post ( Action action )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "Update",
+        "signature": "private void Update ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "RetryDelay",
+        "signature": "private static float RetryDelay ( int attempts )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "InitializeAds",
+        "signature": "public void InitializeAds ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "FinishConsent",
+        "signature": "private void FinishConsent ( FormError error )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "InitializeSdk",
+        "signature": "private void InitializeSdk ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "OnLevelPlayInitialized",
+        "signature": "private void OnLevelPlayInitialized ( LevelPlayConfiguration result )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "OnLevelPlayInitFailed",
+        "signature": "private void OnLevelPlayInitFailed ( LevelPlayInitError error )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ShowPrivacyOptions",
+        "signature": "public void ShowPrivacyOptions ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "SceneChanged",
+        "signature": "private void SceneChanged ( Scene previous , Scene next )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "LeaveMainMenu",
+        "signature": "public void LeaveMainMenu ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ResumeMainMenu",
+        "signature": "public void ResumeMainMenu ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "LoadBanner",
+        "signature": "public void LoadBanner ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ShowBanner",
+        "signature": "public void ShowBanner ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "HideBanner",
+        "signature": "public void HideBanner ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "DestroyBanner",
+        "signature": "public void DestroyBanner ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "LoadRewarded",
+        "signature": "public void LoadRewarded ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ShowRewarded",
+        "signature": "public RewardedRequest ShowRewarded ( Action \u003C RewardResult \u003E completed )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ShowRewarded",
+        "signature": "public RewardedRequest ShowRewarded ( Action \u003C RewardResult \u003E completed , Action displayClosed )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "PrepareRewarded",
+        "signature": "public void PrepareRewarded ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ShowRewarded",
+        "signature": "public void ShowRewarded ( Action onRewardEarned )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "FinishDisplay",
+        "signature": "private void FinishDisplay ( LevelPlayRewardedAd ad , RewardedRequest ticket , bool failed )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "DestroyRewarded",
+        "signature": "private void DestroyRewarded ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ClearClosedReward",
+        "signature": "private void ClearClosedReward ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "LoadInterstitial",
+        "signature": "public void LoadInterstitial ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ShowInterstitial",
+        "signature": "public void ShowInterstitial ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "ShowInterstitial",
+        "signature": "public void ShowInterstitial ( Action completed )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "FinishInterstitial",
+        "signature": "private void FinishInterstitial ( )"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "OnDestroy",
+        "signature": "private void OnDestroy ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "AdsManager",
+        "name": "Instance",
+        "declaration": "public static AdsManager Instance { get ; private set ; }"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "NetworkAvailable",
+        "declaration": "public static bool NetworkAvailable { get { if ( NetworkOverrideForTests . HasValue ) { return NetworkOverrideForTests . Value ; } return Application . internetReachability != NetworkReachability . NotReachable ; } }"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "RewardedStatus",
+        "declaration": "public string RewardedStatus =\u003E ! NetworkAvailable ? \u0022B\u1EA1n c\u1EA7n k\u1EBFt n\u1ED1i Internet \u0111\u1EC3 xem qu\u1EA3ng c\u00E1o.\u0022 : ! isInitialized ? Status : rewardLoading ? \u0022Qu\u1EA3ng c\u00E1o \u0111ang \u0111\u01B0\u1EE3c t\u1EA3i, vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 : \u0022Qu\u1EA3ng c\u00E1o ch\u01B0a s\u1EB5n s\u00E0ng. Vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 ;"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "IsInitialized",
+        "declaration": "public bool IsInitialized =\u003E isInitialized ;"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "IsShowing",
+        "declaration": "public bool IsShowing =\u003E showing ;"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "IsRewardedReady",
+        "declaration": "public bool IsRewardedReady =\u003E NetworkAvailable \u0026\u0026 isInitialized \u0026\u0026 consentReady \u0026\u0026 ! privacyShowing \u0026\u0026 ! showing \u0026\u0026 rewardedAd != null \u0026\u0026 rewardedAd . IsAdReady ( ) ;"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "BannerVisible",
+        "declaration": "public bool BannerVisible { get ; private set ; }"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "PrivacyOptionsRequired",
+        "declaration": "public bool PrivacyOptionsRequired =\u003E ConsentInformation . PrivacyOptionsRequirementStatus == PrivacyOptionsRequirementStatus . Required ;"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "InitializationCalls",
+        "declaration": "public int InitializationCalls { get ; private set ; }"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "BannerCreations",
+        "declaration": "public int BannerCreations { get ; private set ; }"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "Status",
+        "declaration": "public string Status { get ; private set ; } = \u0022Ch\u01B0a kh\u1EDFi t\u1EA1o\u0022 ;"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "MenuAllowed",
+        "declaration": "private bool MenuAllowed =\u003E configuration != null \u0026\u0026 ! menuLeaving \u0026\u0026 ! privacyShowing \u0026\u0026 ! showing \u0026\u0026 SceneManager . GetActiveScene ( ) . name == configuration . mainMenuScene ;"
+      },
+      {
+        "owner": "AdsManager",
+        "name": "IsInterstitialReady",
+        "declaration": "public bool IsInterstitialReady =\u003E NetworkAvailable \u0026\u0026 isInitialized \u0026\u0026 consentReady \u0026\u0026 ! privacyShowing \u0026\u0026 ! showing \u0026\u0026 interstitialAd != null \u0026\u0026 interstitialAd . IsAdReady ( ) ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if UNITY_EDITOR",
+      "#endif",
+      "#if UNITY_EDITOR",
+      "#endif",
+      "#if UNITY_EDITOR",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/RewardedRequest.cs",
+    "fields": [
+      "private Action \u003C RewardResult \u003E callback ;",
+      "private bool earned , finished ;",
+      "private Action displayClosed ;",
+      "private bool closed ;"
+    ],
+    "methods": [
+      {
+        "owner": "RewardedRequest",
+        "name": "Earn",
+        "signature": "public void Earn ( )"
+      },
+      {
+        "owner": "RewardedRequest",
+        "name": "CancelRecipient",
+        "signature": "public void CancelRecipient ( )"
+      },
+      {
+        "owner": "RewardedRequest",
+        "name": "NotifyDisplayClosed",
+        "signature": "public void NotifyDisplayClosed ( )"
+      },
+      {
+        "owner": "RewardedRequest",
+        "name": "Close",
+        "signature": "public void Close ( )"
+      },
+      {
+        "owner": "RewardedRequest",
+        "name": "Fail",
+        "signature": "public void Fail ( )"
+      },
+      {
+        "owner": "RewardedRequest",
+        "name": "Finish",
+        "signature": "private void Finish ( RewardResult result )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "RewardedRequest",
+        "name": "HasEarned",
+        "declaration": "public bool HasEarned =\u003E earned ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs",
+    "fields": [
+      "[ Header ( \u0022Frames\u0022 ) ] [ SerializeField ] private Sprite [  ] frames ;",
+      "[ Header ( \u0022Playback\u0022 ) ] [ SerializeField , Min ( 1f ) ] private float framesPerSecond = 12f ;",
+      "[ Tooltip ( \u0022Frame t\u1EEB ch\u1EC9 s\u1ED1 n\u00E0y tr\u1EDF \u0111i s\u1EBD l\u1EB7p. Frame tr\u01B0\u1EDBc \u0111\u00F3 ch\u1EC9 ph\u00E1t 1 l\u1EA7n.\u0022 ) ] [ SerializeField , Min ( 0 ) ] private int loopStartIndex = 15 ;",
+      "[ SerializeField ] private bool playOnAwake = true ;",
+      "[ SerializeField ] private bool useUnscaledTime = false ;",
+      "[ Header ( \u0022Target (g\u00E1n 1 trong 2)\u0022 ) ] [ SerializeField ] private SpriteRenderer spriteRenderer ;",
+      "[ SerializeField ] private Image uiImage ;",
+      "private float elapsed ;",
+      "private bool isPlaying ;",
+      "private int lastShownIndex = - 1 ;"
+    ],
+    "methods": [
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "Update",
+        "signature": "private void Update ( )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "Play",
+        "signature": "public void Play ( bool restart = true )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "Stop",
+        "signature": "public void Stop ( )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "ShowFrame",
+        "signature": "private void ShowFrame ( int index )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "Validate",
+        "signature": "private bool Validate ( )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "SortFrames",
+        "signature": "[ ContextMenu ( \u0022Sort Frames By Trailing Number\u0022 ) ] private void SortFrames ( )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "ExtractIndex",
+        "signature": "private static int ExtractIndex ( Sprite s )"
+      },
+      {
+        "owner": "SpriteFrameAnimator",
+        "name": "OnValidate",
+        "signature": "private void OnValidate ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if UNITY_EDITOR",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "fields": [
+      "[ SerializeField ] private AudioSource sfxSource , bgmSource ;",
+      "[ SerializeField ] private AudioClip blockPlaceClip , lineClearClip , gameOverClip ;",
+      "[ SerializeField ] private AudioClip buttonClip , dragClip ;",
+      "private bool subscribed ;"
+    ],
+    "methods": [
+      {
+        "owner": "AudioManager",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "ReloadPreferences",
+        "signature": "public void ReloadPreferences ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "ApplyVolumes",
+        "signature": "public void ApplyVolumes ( float music , float sfx )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "SetSfxEnabled",
+        "signature": "public void SetSfxEnabled ( bool value )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "SetMusicVolume",
+        "signature": "public void SetMusicVolume ( float value )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "SetSfxVolume",
+        "signature": "public void SetSfxVolume ( float value )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "SetMusicEnabled",
+        "signature": "public void SetMusicEnabled ( bool value )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlayMusic",
+        "signature": "public void PlayMusic ( AudioClip clip )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "StopMusic",
+        "signature": "public void StopMusic ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PauseMusic",
+        "signature": "public void PauseMusic ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "ResumeMusic",
+        "signature": "public void ResumeMusic ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "OnDestroy",
+        "signature": "private void OnDestroy ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlaySfx",
+        "signature": "private void PlaySfx ( AudioClip clip )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlayButtonSound",
+        "signature": "public void PlayButtonSound ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlayDragSound",
+        "signature": "public void PlayDragSound ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlayBlockPlaceSound",
+        "signature": "private void PlayBlockPlaceSound ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlayLineClearSound",
+        "signature": "private void PlayLineClearSound ( int count )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlayGameOverSound",
+        "signature": "private void PlayGameOverSound ( )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "OnApplicationPause",
+        "signature": "private void OnApplicationPause ( bool paused )"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "OnApplicationQuit",
+        "signature": "private void OnApplicationQuit ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "AudioManager",
+        "name": "Instance",
+        "declaration": "public static AudioManager Instance { get ; private set ; }"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "SfxEnabled",
+        "declaration": "public bool SfxEnabled { get ; private set ; }"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "MusicEnabled",
+        "declaration": "public bool MusicEnabled { get ; private set ; }"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "MusicVolume",
+        "declaration": "public float MusicVolume { get ; private set ; }"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "SfxVolume",
+        "declaration": "public float SfxVolume { get ; private set ; }"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "PlayedSfxCount",
+        "declaration": "public int PlayedSfxCount { get ; private set ; }"
+      },
+      {
+        "owner": "AudioManager",
+        "name": "LastPlayedClip",
+        "declaration": "public AudioClip LastPlayedClip { get ; private set ; }"
+      }
+    ],
+    "events": [
+      "GameEvents . OnShapePlaced \u002B= PlayBlockPlaceSound",
+      "GameEvents . OnLinesCleared \u002B= PlayLineClearSound",
+      "GameEvents . OnGameOver \u002B= PlayGameOverSound",
+      "GameEvents . OnShapePlaced -= PlayBlockPlaceSound",
+      "GameEvents . OnLinesCleared -= PlayLineClearSound",
+      "GameEvents . OnGameOver -= PlayGameOverSound"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if UNITY_EDITOR",
+      "#endif",
+      "#if UNITY_EDITOR",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs",
+    "fields": [
+      "public readonly int Row ;",
+      "public readonly int Col ;",
+      "public readonly Vector3 Position ;",
+      "public readonly Sprite Sprite ;",
+      "public readonly Color Color ;",
+      "public readonly Vector3 Scale ;",
+      "public readonly Quaternion Rotation ;",
+      "public readonly int SortingLayerID ;",
+      "public readonly int SortingOrder ;"
+    ],
+    "methods": [],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+    "fields": [
+      "public static Action \u003C int \u003E OnScoreChanged ;",
+      "public static Action \u003C int \u003E OnHighScoreChanged ;",
+      "public static Action \u003C int \u003E OnCoinsChanged ;",
+      "public static Action \u003C int \u003E OnComboChanged ;",
+      "public static Action \u003C GameState \u003E OnGameStateChanged ;",
+      "public static Action \u003C GridBoard , IReadOnlyList \u003C ClearedCellInfo \u003E \u003E OnCellsCleared ;",
+      "public static Action \u003C GridBoard \u003E OnBoardReset ;",
+      "public static Action \u003C int \u003E OnLinesCleared ;",
+      "public static Action OnShapePlaced ;",
+      "public static Action OnGameOver ;",
+      "public static Action OnPlayBlockPlaceSound ;",
+      "public static Action OnPlayLineClearSound ;"
+    ],
+    "methods": [
+      {
+        "owner": "GameEvents",
+        "name": "TriggerScoreChanged",
+        "signature": "public static void TriggerScoreChanged ( int newScore )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerHighScoreChanged",
+        "signature": "public static void TriggerHighScoreChanged ( int highScore )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerCoinsChanged",
+        "signature": "public static void TriggerCoinsChanged ( int newCoins )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerGameStateChanged",
+        "signature": "public static void TriggerGameStateChanged ( GameState state )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerLinesCleared",
+        "signature": "public static void TriggerLinesCleared ( int lineCount )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerCellsCleared",
+        "signature": "public static void TriggerCellsCleared ( GridBoard board , IReadOnlyList \u003C ClearedCellInfo \u003E cells )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerShapePlaced",
+        "signature": "public static void TriggerShapePlaced ( )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerGameOver",
+        "signature": "public static void TriggerGameOver ( )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerPlayBlockPlaceSound",
+        "signature": "public static void TriggerPlayBlockPlaceSound ( )"
+      },
+      {
+        "owner": "GameEvents",
+        "name": "TriggerPlayLineClearSound",
+        "signature": "public static void TriggerPlayLineClearSound ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+    "fields": [
+      "private bool inputLocked ;",
+      "private const string HIGH_SCORE_KEY = \u0022BlockBlast_HighScore\u0022 ;"
+    ],
+    "methods": [
+      {
+        "owner": "GameManager",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "ScorePlacement",
+        "signature": "internal void ScorePlacement ( int cellCount , int lineCount , bool boardEmpty )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "UpdateRecord",
+        "signature": "private void UpdateRecord ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "HandleGameOver",
+        "signature": "private void HandleGameOver ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "ConfirmGameOver",
+        "signature": "public bool ConfirmGameOver ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "PrepareRevive",
+        "signature": "public void PrepareRevive ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "ResetRound",
+        "signature": "public void ResetRound ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "UnlockNewRound",
+        "signature": "public void UnlockNewRound ( )"
+      },
+      {
+        "owner": "GameManager",
+        "name": "OnDestroy",
+        "signature": "private void OnDestroy ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "GameManager",
+        "name": "Instance",
+        "declaration": "public static GameManager Instance { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "CurrentScore",
+        "declaration": "public int CurrentScore { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "HighScore",
+        "declaration": "public int HighScore { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "CurrentCombo",
+        "declaration": "public int CurrentCombo { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "ConsecutiveNoClearTurns",
+        "declaration": "public int ConsecutiveNoClearTurns { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "LastScoreGain",
+        "declaration": "public int LastScoreGain { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "LastPerfectClear",
+        "declaration": "public bool LastPerfectClear { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "Coins",
+        "declaration": "public int Coins { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "RoundStartHighScore",
+        "declaration": "public int RoundStartHighScore { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "RunSequence",
+        "declaration": "public int RunSequence { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "LastClearedLines",
+        "declaration": "public int LastClearedLines { get ; private set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "RewardModalOpen",
+        "declaration": "public bool RewardModalOpen { get ; set ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "IsInputLocked",
+        "declaration": "public bool IsInputLocked { get =\u003E inputLocked || RewardModalOpen ; private set =\u003E inputLocked = value ; }"
+      },
+      {
+        "owner": "GameManager",
+        "name": "IsGameOver",
+        "declaration": "public bool IsGameOver { get ; private set ; }"
+      }
+    ],
+    "events": [
+      "GameEvents . OnGameOver \u002B= HandleGameOver",
+      "GameEvents . OnGameOver -= HandleGameOver"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs",
+    "fields": [
+      "private readonly BubblePopConfig config ;",
+      "private readonly Transform parent ;",
+      "private readonly Stack \u003C BubblePopEffect \u003E available ;",
+      "private readonly HashSet \u003C BubblePopEffect \u003E leased ;",
+      "private readonly List \u003C BubblePopEffect \u003E instances ;"
+    ],
+    "methods": [
+      {
+        "owner": "BubblePopEffectPool",
+        "name": "Create",
+        "signature": "private BubblePopEffect Create ( )"
+      },
+      {
+        "owner": "BubblePopEffectPool",
+        "name": "Rent",
+        "signature": "public BubblePopEffect Rent ( )"
+      },
+      {
+        "owner": "BubblePopEffectPool",
+        "name": "Return",
+        "signature": "public void Return ( BubblePopEffect effect )"
+      },
+      {
+        "owner": "BubblePopEffectPool",
+        "name": "ReleaseAll",
+        "signature": "public void ReleaseAll ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BubblePopEffectPool",
+        "name": "CreatedCount",
+        "declaration": "public int CreatedCount =\u003E instances . Count ;"
+      },
+      {
+        "owner": "BubblePopEffectPool",
+        "name": "ActiveCount",
+        "declaration": "public int ActiveCount =\u003E leased . Count ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "GameStateManager",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "GameStateManager",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "GameStateManager",
+        "name": "ChangeState",
+        "signature": "public void ChangeState ( GameState newState )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "GameStateManager",
+        "name": "Instance",
+        "declaration": "public static GameStateManager Instance { get ; private set ; }"
+      },
+      {
+        "owner": "GameStateManager",
+        "name": "CurrentState",
+        "declaration": "public GameState CurrentState { get ; private set ; }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+    "fields": [
+      "[ SerializeField ] private Sprite [  ] sprites = new Sprite [ 0 ] ;"
+    ],
+    "methods": [
+      {
+        "owner": "BlockSpriteSet",
+        "name": "SelectByIndex",
+        "signature": "public Sprite SelectByIndex ( int index )"
+      },
+      {
+        "owner": "BlockSpriteSet",
+        "name": "OnValidate",
+        "signature": "private void OnValidate ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BlockSpriteSet",
+        "name": "Sprites",
+        "declaration": "public IReadOnlyList \u003C Sprite \u003E Sprites =\u003E sprites ;"
+      },
+      {
+        "owner": "BlockSpriteSet",
+        "name": "ValidCount",
+        "declaration": "public int ValidCount { get { int count = 0 ; if ( sprites != null ) { foreach ( var sprite in sprites ) { if ( sprite != null ) { count \u002B\u002B ; } } } return count ; } }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeData.cs",
+    "fields": [
+      "[ HideInInspector ] public int rows = 3 , columns = 3 ;",
+      "[ SerializeField , HideInInspector ] bool [  ] matrixData ;",
+      "[ SerializeField ] bool [  ] cells = new bool [ 9 ] ;",
+      "[ SerializeField , HideInInspector ] bool migrated ;",
+      "[ SerializeField , Range ( 3 , 5 ) ] int designSize = 3 ;",
+      "[ Tooltip ( \u0022Enable only for shapes whose cells intentionally touch at corners, such as diagonals.\u0022 ) ] public bool allowCornerConnections ;",
+      "public Color blockColor = Color . cyan ;",
+      "public RotationPolicy rotationPolicy = RotationPolicy . UniqueRotations ;",
+      "public ShapeDifficulty difficulty = ShapeDifficulty . Medium ;"
+    ],
+    "methods": [
+      {
+        "owner": "ShapeData",
+        "name": "DesignMatrix",
+        "signature": "public bool [  ,  ] DesignMatrix ( )"
+      },
+      {
+        "owner": "ShapeData",
+        "name": "Migrate",
+        "signature": "public bool Migrate ( )"
+      },
+      {
+        "owner": "ShapeData",
+        "name": "ResizeDesign",
+        "signature": "public void ResizeDesign ( int size )"
+      },
+      {
+        "owner": "ShapeData",
+        "name": "Variants",
+        "signature": "public List \u003C ShapeRuntimeData \u003E Variants ( )"
+      },
+      {
+        "owner": "ShapeData",
+        "name": "CreateRuntime",
+        "signature": "public ShapeRuntimeData CreateRuntime ( )"
+      },
+      {
+        "owner": "ShapeData",
+        "name": "GetMatrix",
+        "signature": "public bool [  ,  ] GetMatrix ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "ShapeData",
+        "name": "DesignSize",
+        "declaration": "public int DesignSize =\u003E ! migrated \u0026\u0026 matrixData != null ? Mathf . Clamp ( Mathf . Max ( designSize , rows , columns ) , 3 , 5 ) : Mathf . Clamp ( designSize , 3 , 5 ) ;"
+      },
+      {
+        "owner": "ShapeData",
+        "name": "IsValid",
+        "declaration": "public bool IsValid =\u003E ShapeRuntimeData . Connected ( DesignMatrix ( ) , allowCornerConnections ) ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs",
+    "fields": [
+      "readonly bool [  ,  ] matrix ;"
+    ],
+    "methods": [
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "GetMatrix",
+        "signature": "internal bool [  ,  ] GetMatrix ( )"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "Rotate",
+        "signature": "public static bool [  ,  ] Rotate ( bool [  ,  ] source )"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "Connected",
+        "signature": "public static bool Connected ( bool [  ,  ] m , bool allowCorners = false )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "Source",
+        "declaration": "public ShapeData Source { get ; }"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "Rotation",
+        "declaration": "public int Rotation { get ; }"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "rows",
+        "declaration": "public int rows =\u003E matrix . GetLength ( 0 ) ;"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "columns",
+        "declaration": "public int columns =\u003E matrix . GetLength ( 1 ) ;"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "blockColor",
+        "declaration": "public Color blockColor { get ; }"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "Cells",
+        "declaration": "public IReadOnlyList \u003C Vector2Int \u003E Cells { get ; }"
+      },
+      {
+        "owner": "ShapeRuntimeData",
+        "name": "Key",
+        "declaration": "public string Key { get ; }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+    "fields": [
+      "[ Header ( \u0022Assets\u0022 ) ] public BubblePopEffect effectPrefab ;",
+      "public Sprite bubbleSprite ;",
+      "public Sprite ringSprite ;",
+      "public BlockBlast . UI . UITheme theme ;",
+      "public bool useBlockColor = true ;",
+      "public float gravity = .3f ;",
+      "public Color bubbleColor = new Color ( .65f , .95f , 1f , 1f ) ;",
+      "[ Header ( \u0022Golden line clear\u0022 ) ] public Color energyColor = new Color ( 1f , .76f , .16f , 1f ) ;",
+      "[ Range ( .01f , .1f ) ] public float outlineWidth = .035f ;",
+      "[ Min ( .05f ) ] public float sweepDuration = .2f ;",
+      "[ Header ( \u0022Timing\u0022 ) ] [ Min ( 0f ) ] public float clearPreviewDuration = .08f ;",
+      "[ Range ( 0f , 1f ) ] public float clearHighlightIntensity = .35f ;",
+      "[ Range ( 0f , .5f ) ] public float multiClearIntensity = .18f ;",
+      "[ Range ( .5f , 1.5f ) ] public float clearEffectScale = 1f ;",
+      "[ Tooltip ( \u0022Pop duration after preview and wave delay.\u0022 ) ] [ Min ( .05f ) ] public float duration = .48f ;",
+      "[ Range ( .05f , .9f ) ] public float inflateFraction = .3f ;",
+      "[ Min ( 1f ) ] public float inflateScale = 1.15f ;",
+      "[ Min ( 0f ) ] public float staggerDelay = .02f ;",
+      "[ Min ( 0f ) ] public float maximumStagger = .16f ;",
+      "[ Min ( .01f ) ] public float ringDuration = .16f ;",
+      "public AnimationCurve inflateCurve = AnimationCurve . EaseInOut ( 0 , 0 , 1 , 1 ) ;",
+      "public AnimationCurve burstCurve = AnimationCurve . EaseInOut ( 0 , 0 , 1 , 1 ) ;",
+      "public AnimationCurve fadeCurve = AnimationCurve . Linear ( 0 , 1 , 1 , 0 ) ;",
+      "[ Header ( \u0022Burst\u0022 ) ] [ Range ( 1 , 12 ) ] public int bubbleCount = 6 ;",
+      "[ Min ( .01f ) ] public float bubbleSize = .18f ;",
+      "[ Min ( 0f ) ] public float travelDistance = .65f ;",
+      "[ Min ( .01f ) ] public float ringStartSize = .4f ;",
+      "[ Min ( .01f ) ] public float ringEndSize = 1.3f ;",
+      "[ Min ( 1 ) ] public int sortingOrderOffset = 3 ;",
+      "[ Header ( \u0022Pool\u0022 ) ] [ Min ( 1 ) ] public int prewarmCount = 64 ;",
+      "[ Min ( 1 ) ] public int maximumCount = 256 ;"
+    ],
+    "methods": [
+      {
+        "owner": "BubblePopConfig",
+        "name": "OnValidate",
+        "signature": "private void OnValidate ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BubblePopConfig",
+        "name": "HasValidReferences",
+        "declaration": "public bool HasValidReferences =\u003E effectPrefab != null \u0026\u0026 bubbleSprite != null ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+    "fields": [
+      "[ SerializeField ] private SpriteRenderer blockVisual ;",
+      "[ SerializeField ] private SpriteRenderer [  ] bubbleVisuals ;",
+      "[ SerializeField ] private SpriteRenderer ringVisual ;",
+      "private BubblePopConfig config ;",
+      "private ClearedCellInfo snapshot ;",
+      "private float elapsed ;",
+      "private float delay ;",
+      "private float extent ;",
+      "private Color burstColor ;",
+      "private float intensity = 1f ;",
+      "private LineRenderer outline ;"
+    ],
+    "methods": [
+      {
+        "owner": "BubblePopEffect",
+        "name": "Initialize",
+        "signature": "public void Initialize ( BubblePopConfig settings )"
+      },
+      {
+        "owner": "BubblePopEffect",
+        "name": "Begin",
+        "signature": "public void Begin ( ClearedCellInfo cell , float startDelay , float strength = 1f )"
+      },
+      {
+        "owner": "BubblePopEffect",
+        "name": "SetSorting",
+        "signature": "private void SetSorting ( SpriteRenderer renderer , ClearedCellInfo cell )"
+      },
+      {
+        "owner": "BubblePopEffect",
+        "name": "SetSize",
+        "signature": "private static void SetSize ( SpriteRenderer renderer , float size )"
+      },
+      {
+        "owner": "BubblePopEffect",
+        "name": "Tick",
+        "signature": "public bool Tick ( float deltaTime )"
+      },
+      {
+        "owner": "BubblePopEffect",
+        "name": "ResetVisuals",
+        "signature": "public void ResetVisuals ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BubblePopEffect",
+        "name": "IsConfigured",
+        "declaration": "public bool IsConfigured =\u003E blockVisual != null \u0026\u0026 ringVisual != null \u0026\u0026 bubbleVisuals != null \u0026\u0026 bubbleVisuals . Length \u003E 0 ;"
+      },
+      {
+        "owner": "BubblePopEffect",
+        "name": "BubbleCapacity",
+        "declaration": "public int BubbleCapacity =\u003E bubbleVisuals != null ? bubbleVisuals . Length : 0 ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+    "fields": [
+      "[ SerializeField ] private GridBoard board ;",
+      "[ SerializeField ] private BubblePopConfig config ;",
+      "[ SerializeField ] private BlockBlast . UI . UITheme theme ;",
+      "private BubblePopConfig runtimeConfig ;",
+      "private BubblePopEffectPool pool ;",
+      "private List \u003C BubblePopEffect \u003E active ;",
+      "private Coroutine runner ;"
+    ],
+    "methods": [
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "OnDestroy",
+        "signature": "private void OnDestroy ( )"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "OnGameStateChanged",
+        "signature": "private void OnGameStateChanged ( GameState state )"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "PlayCells",
+        "signature": "private void PlayCells ( GridBoard source , IReadOnlyList \u003C ClearedCellInfo \u003E cells )"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "BoardReset",
+        "signature": "private void BoardReset ( GridBoard source )"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "Animate",
+        "signature": "private IEnumerator Animate ( )"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "StopEffects",
+        "signature": "public void StopEffects ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "ActiveCount",
+        "declaration": "public int ActiveCount =\u003E pool != null ? pool . ActiveCount : 0 ;"
+      },
+      {
+        "owner": "BubblePopEffectPlayer",
+        "name": "CreatedCount",
+        "declaration": "public int CreatedCount =\u003E pool != null ? pool . CreatedCount : 0 ;"
+      }
+    ],
+    "events": [
+      "GameEvents . OnCellsCleared \u002B= PlayCells",
+      "GameEvents . OnShapePlaced \u002B= StopEffects",
+      "GameEvents . OnBoardReset \u002B= BoardReset",
+      "GameEvents . OnGameOver \u002B= StopEffects",
+      "GameEvents . OnGameStateChanged \u002B= OnGameStateChanged",
+      "GameEvents . OnCellsCleared -= PlayCells",
+      "GameEvents . OnShapePlaced -= StopEffects",
+      "GameEvents . OnBoardReset -= BoardReset",
+      "GameEvents . OnGameOver -= StopEffects",
+      "GameEvents . OnGameStateChanged -= OnGameStateChanged"
+    ],
+    "asyncOperations": [
+      "StartCoroutine ( Animate ( ) )",
+      "StopCoroutine ( runner )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+    "fields": [
+      "public ComboEnvironmentSettings settings ;",
+      "public Renderer boardFrame ;",
+      "public Camera viewCamera ;",
+      "public Sprite glowSprite ;",
+      "public Material energyMaterial ;",
+      "SpriteRenderer [  ] crystals , halos ;",
+      "ParticleSystem particles ;",
+      "float emission , ambient , rate , startEmission , startAmbient , startRate , targetEmission , targetAmbient , targetRate , progress = 1 , spawn ;",
+      "int emitted ;",
+      "bool initialized ;",
+      "MaterialPropertyBlock tint ;",
+      "static readonly int TintId = Shader . PropertyToID ( \u0022_EnergyTint\u0022 ) ;",
+      "readonly Dictionary \u003C SpriteRenderer , Color \u003E appliedTint = new Dictionary \u003C SpriteRenderer , Color \u003E ( ) ;"
+    ],
+    "methods": [
+      {
+        "owner": "ComboEnvironment",
+        "name": "Awake",
+        "signature": "void Awake ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "Make",
+        "signature": "SpriteRenderer Make ( string label )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "OnEnable",
+        "signature": "void OnEnable ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "Start",
+        "signature": "void Start ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "Sync",
+        "signature": "void Sync ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "ResetBoard",
+        "signature": "void ResetBoard ( GridBoard board )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "GameOver",
+        "signature": "void GameOver ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "Clear",
+        "signature": "void Clear ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "Combo",
+        "signature": "void Combo ( int combo )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "LateUpdate",
+        "signature": "void LateUpdate ( )"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "Draw",
+        "signature": "void Draw ( SpriteRenderer r , Vector3 position , float width , float alpha )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "ComboEnvironment",
+        "name": "Level",
+        "declaration": "public int Level { get ; private set ; }"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "Intensity",
+        "declaration": "public float Intensity =\u003E emission ;"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "ParticleCount",
+        "declaration": "public int ParticleCount =\u003E particles == null ? 0 : particles . particleCount ;"
+      },
+      {
+        "owner": "ComboEnvironment",
+        "name": "CurrentRate",
+        "declaration": "public float CurrentRate =\u003E rate ;"
+      }
+    ],
+    "events": [
+      "GameEvents . OnComboChanged \u002B= Combo",
+      "GameEvents . OnGameOver \u002B= GameOver",
+      "GameEvents . OnBoardReset \u002B= ResetBoard",
+      "GameEvents . OnComboChanged -= Combo",
+      "GameEvents . OnGameOver -= GameOver",
+      "GameEvents . OnBoardReset -= ResetBoard"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs",
+    "fields": [
+      "public int [  ] comboThresholds = { 1 , 3 , 6 } ;",
+      "public float [  ] crystalEmissionIntensity = { 0 , .25f , .5f , .85f } ;",
+      "public float [  ] particleEmissionRate = { 0 , 3 , 7 , 12 } ;",
+      "public float [  ] ambientEffectIntensity = { 0 , .08f , .16f , .25f } ;",
+      "[ Min ( .05f ) ] public float transitionDuration = .65f ;",
+      "[ Range ( 0 , 64 ) ] public int maximumParticleCount = 24 ;",
+      "[ Range ( 0 , 1 ) ] public float lowQualityMultiplier = .5f ;",
+      "public bool effectsEnabled = true ;",
+      "public Color energyColor = new Color ( .25f , .8f , 1 , 1 ) ;",
+      "public Vector2 [  ] crystalAnchors = { new Vector2 ( .08f , .9f ) , new Vector2 ( .5f , .94f ) , new Vector2 ( .92f , .9f ) , new Vector2 ( .08f , .08f ) , new Vector2 ( .92f , .08f ) } ;"
+    ],
+    "methods": [
+      {
+        "owner": "ComboEnvironmentSettings",
+        "name": "Level",
+        "signature": "public int Level ( int combo )"
+      },
+      {
+        "owner": "ComboEnvironmentSettings",
+        "name": "At",
+        "signature": "public float At ( float [  ] values , int level )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+    "fields": [
+      "[ SerializeField ] private IslandEnvironmentSettings settings ;",
+      "[ SerializeField ] private SpriteRenderer background ;",
+      "[ SerializeField ] private Camera viewCamera ;",
+      "[ SerializeField ] private bool gameplay ;",
+      "private SpriteRenderer [  ] clouds , leaves ;",
+      "private float [  ] ages , lifetimes , phases ;",
+      "private bool [  ] live ;",
+      "private Material originalMaterial ;",
+      "private MaterialPropertyBlock block , originalBlock ;",
+      "private System . Random random ;",
+      "private float elapsed , spawnClock , density ;",
+      "private Vector3 lower , upper ;",
+      "private bool initialized ;",
+      "private static readonly int TimeId = Shader . PropertyToID ( \u0022_EnvironmentTime\u0022 ) , StrengthId = Shader . PropertyToID ( \u0022_WaterStrength\u0022 ) ;",
+      "private static readonly int [  ] AreaIds = { Shader . PropertyToID ( \u0022_WaterArea0\u0022 ) , Shader . PropertyToID ( \u0022_WaterArea1\u0022 ) , Shader . PropertyToID ( \u0022_WaterArea2\u0022 ) , Shader . PropertyToID ( \u0022_WaterArea3\u0022 ) } ;"
+    ],
+    "methods": [
+      {
+        "owner": "IslandEnvironment",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "Make",
+        "signature": "private SpriteRenderer Make ( string name , Sprite sprite )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "ApplyWater",
+        "signature": "private void ApplyWater ( )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "Point",
+        "signature": "private Vector3 Point ( float x , float y )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "Layout",
+        "signature": "private void Layout ( )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "LateUpdate",
+        "signature": "private void LateUpdate ( )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "Spawn",
+        "signature": "private void Spawn ( )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "Place",
+        "signature": "private void Place ( SpriteRenderer r , float x , float y , float width , bool foreground = false )"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "Draw",
+        "signature": "private void Draw ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "IslandEnvironment",
+        "name": "AnimationTime",
+        "declaration": "public float AnimationTime =\u003E elapsed ;"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "PoolSize",
+        "declaration": "public int PoolSize =\u003E leaves == null ? 0 : leaves . Length ;"
+      },
+      {
+        "owner": "IslandEnvironment",
+        "name": "ActiveLeaves",
+        "declaration": "public int ActiveLeaves { get { int n = 0 ; if ( live != null ) { foreach ( bool b in live ) { if ( b ) { n \u002B\u002B ; } } } return n ; } }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+    "fields": [
+      "public Sprite cloudSprite , leafSprite ;",
+      "public Material waterMaterial ;",
+      "[ Header ( \u0022Clouds (viewport units per second)\u0022 ) ] [ Range ( 0 , .03f ) ] public float cloudSpeed = .006f ;",
+      "public Vector2 cloudMovementRange = new Vector2 ( .38f , .012f ) ;",
+      "[ Range ( 0 , .5f ) ] public float cloudOpacity = .22f ;",
+      "[ Range ( .2f , .9f ) ] public float cloudWidth = .65f ;",
+      "[ Header ( \u0022Water\u0022 ) ] [ Range ( 0 , 3 ) ] public float waterAnimationSpeed = 1 ;",
+      "[ Range ( 0 , .5f ) ] public float waterStrength = .13f ;",
+      "public Vector4 [  ] waterAreas = new Vector4 [ 4 ] ;",
+      "[ Header ( \u0022Leaves (fixed pool)\u0022 ) ] [ Range ( 0 , 2 ) ] public float leafSpawnRate = .25f ;",
+      "[ Range ( .01f , .15f ) ] public float leafMovementSpeed = .045f ;",
+      "[ Range ( 0 , 12 ) ] public int maximumActiveLeaves = 5 ;",
+      "[ Range ( 0 , 12 ) ] public int initialLeaves = 4 ;",
+      "[ Range ( .02f , .09f ) ] public float leafWidth = .065f ;",
+      "[ Range ( 0 , 1 ) ] public float particleDensity = 1 ;",
+      "[ Header ( \u0022Lifecycle\u0022 ) ] public bool pauseWithGameplayModal = true ;",
+      "public bool reduceOnLowQuality = true ;"
+    ],
+    "methods": [],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+    "fields": [
+      "public ShapeRuntimeData shape ;",
+      "public int legal , possible , sourceVariants ;",
+      "public float occupancy , legalRatio , largestEmptyRatio , largeShapeAvailability , danger ;",
+      "public int totalLegal , largestEmptyRegion , dangerLevel ;",
+      "public float progress , index , performance ;",
+      "public Vector3 weights ;",
+      "public string tier ;",
+      "public ViabilityPolicy policy ;",
+      "public bool relief ;"
+    ],
+    "methods": [
+      {
+        "owner": "BoardOpportunity",
+        "name": "Occupancy",
+        "signature": "public static float Occupancy ( BoardModel board )"
+      },
+      {
+        "owner": "BoardOpportunity",
+        "name": "CountLegal",
+        "signature": "public static int CountLegal ( BoardModel board , ShapeRuntimeData shape )"
+      },
+      {
+        "owner": "BoardOpportunity",
+        "name": "Evaluate",
+        "signature": "public static BoardOpportunity Evaluate ( BoardModel board , List \u003C ShapeCandidate \u003E candidates , DifficultyConfig config )"
+      },
+      {
+        "owner": "DifficultyDecision",
+        "name": "Evaluate",
+        "signature": "public static DifficultyDecision Evaluate ( int score , DifficultyState state , BoardOpportunity board , DifficultyConfig config )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "ShapeCandidate",
+        "name": "ContextDifficulty",
+        "declaration": "public float ContextDifficulty =\u003E 1 - ( float ) legal / Mathf . Max ( 1 , possible ) ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs",
+    "fields": [
+      "public string name ;",
+      "[ Range ( 0 , 1 ) ] public float index ;",
+      "public Vector3 weights ;",
+      "public ViabilityPolicy viability = ViabilityPolicy . CompleteHand ;",
+      "public bool enabledDda = true ;",
+      "[ Header ( \u0022Score progression: Developing, Skilled, Near Record, Advanced\u0022 ) ] public Vector4 scoreRatios = new Vector4 ( .45f , .75f , .93f , 1.10f ) ;",
+      "[ Tooltip ( \u0022First-run endpoints. Typical placement=1-9, one-line clear=10*combo, perfect clear adds 300.\u0022 ) ] public float firstRunScore = 600 , firstRunPlacements = 45 , firstRunLines = 12 ;",
+      "public Vector3 firstRunWeights = new Vector3 ( .4f , .35f , .25f ) ;",
+      "public Vector3 indexWeights = new Vector3 ( .45f , .35f , .20f ) ;",
+      "[ Header ( \u0022Recent successful placements (no persistent/personal telemetry)\u0022 ) ] [ Range ( 3 , 20 ) ] public int historyLength = 6 ;",
+      "public bool useSpeed = false ;",
+      "[ Min ( .1f ) ] public float fastSeconds = 4.2f ;",
+      "[ Range ( 0 , .15f ) ] public float speedInfluence = .05f ;",
+      "[ Range ( 0 , 1 ) ] public float performanceForChallenge = .55f , opportunityForChallenge = .45f ;",
+      "public float comboReference = 8 ;",
+      "[ Header ( \u0022Board pressure\u0022 ) ] public Vector2 occupancyRange = new Vector2 ( .45f , .9f ) ;",
+      "public Vector3 dangerThresholds = new Vector3 ( .35f , .6f , .8f ) ;",
+      "public Vector4 dangerWeights = new Vector4 ( .4f , .3f , .15f , .15f ) ;",
+      "[ Min ( 1 ) ] public float legalPlacementReference = 12 ;",
+      "[ Header ( \u0022Smoothing and relief (per new hand)\u0022 ) ] [ Range ( .01f , 1 ) ] public float increaseStep = .12f , decreaseStep = .25f ;",
+      "[ Range ( 0 , 1 ) ] public float pressureAdjustment = .4f , hardRelief = .85f , easyFloor = .10f ;",
+      "[ Min ( 1 ) ] public int noClearReliefTurns = 4 , reliefHands = 2 ;",
+      "[ Range ( 0 , 1 ) ] public float struggleClearRate = .2f ;",
+      "[ Min ( 1 ) ] public int tinyHandLimit = 3 ;",
+      "[ Range ( 1 , 3 ) ] public int maxHardPerHand = 2 ;",
+      "[ Range ( 0 , 1 ) ] public float contextFloor = .15f ;",
+      "[ Header ( \u0022Bounded candidate and placement search\u0022 ) ] [ Range ( 1 , 30 ) ] public int candidateAttempts = 10 ;",
+      "[ Range ( 100 , 50000 ) ] public int searchNodeBudget = 5000 ;",
+      "[ Range ( 1 , 50 ) ] public float searchMilliseconds = 8 ;",
+      "public bool logDecisions ;",
+      "public DifficultyBand [  ] bands = { new DifficultyBand ( \u0022Starter\u0022 , 0 , new Vector3 ( .75f , .25f , 0 ) ) , new DifficultyBand ( \u0022Developing\u0022 , .25f , new Vector3 ( .55f , .35f , .10f ) ) , new DifficultyBand ( \u0022Skilled\u0022 , .5f , new Vector3 ( .35f , .45f , .20f ) ) { viability = ViabilityPolicy . PreferThreeMinimumTwo } , new DifficultyBand ( \u0022Advanced\u0022 , .75f , new Vector3 ( .20f , .45f , .35f ) ) { viability = ViabilityPolicy . PreferThreeMinimumTwo } , new DifficultyBand ( \u0022Expert\u0022 , 1 , new Vector3 ( .15f , .40f , .45f ) ) { viability = ViabilityPolicy . PreferThreeInitialMove } } ;"
+    ],
+    "methods": [
+      {
+        "owner": "DifficultyConfig",
+        "name": "Normalize",
+        "signature": "public static Vector3 Normalize ( Vector3 weights )"
+      },
+      {
+        "owner": "DifficultyConfig",
+        "name": "OnValidate",
+        "signature": "void OnValidate ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs",
+    "fields": [
+      "public int lines , combo ;",
+      "public float seconds , occupancy ;",
+      "readonly Queue \u003C Turn \u003E recent = new Queue \u003C Turn \u003E ( ) ;",
+      "float lastPlacement , handStarted ;"
+    ],
+    "methods": [
+      {
+        "owner": "DifficultyState",
+        "name": "Reset",
+        "signature": "public void Reset ( int best )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Tick",
+        "signature": "public void Tick ( float seconds )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "StartHand",
+        "signature": "public void StartHand ( )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "CompleteHand",
+        "signature": "public void CompleteHand ( )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Continue",
+        "signature": "public void Continue ( )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "NoMoves",
+        "signature": "public void NoMoves ( )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Danger",
+        "signature": "public void Danger ( )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Record",
+        "signature": "public void Record ( int lines , int combo , float occupancy , DifficultyConfig config )"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Performance",
+        "signature": "public float Performance ( DifficultyConfig config )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "DifficultyState",
+        "name": "BestScoreAtRunStart",
+        "declaration": "public int BestScoreAtRunStart { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Placements",
+        "declaration": "public int Placements { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Lines",
+        "declaration": "public int Lines { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "MultiClears",
+        "declaration": "public int MultiClears { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "NoClearStreak",
+        "declaration": "public int NoClearStreak { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "NoMoveEvents",
+        "declaration": "public int NoMoveEvents { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "DangerHands",
+        "declaration": "public int DangerHands { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "ReliefRemaining",
+        "declaration": "public int ReliefRemaining { get ; set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "TinyHands",
+        "declaration": "public int TinyHands { get ; set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "HardHands",
+        "declaration": "public int HardHands { get ; set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "Index",
+        "declaration": "public float Index { get ; set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "ActiveSeconds",
+        "declaration": "public float ActiveSeconds { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "LastHandSeconds",
+        "declaration": "public float LastHandSeconds { get ; private set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "LastContextPressure",
+        "declaration": "public float LastContextPressure { get ; set ; }"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "RecentCount",
+        "declaration": "public int RecentCount =\u003E recent . Count ;"
+      },
+      {
+        "owner": "DifficultyState",
+        "name": "ClearRate",
+        "declaration": "public float ClearRate { get { if ( recent . Count == 0 ) { return 0 ; } int cleared = 0 ; foreach ( var t in recent ) { if ( t . lines \u003E 0 ) { cleared \u002B\u002B ; } } return ( float ) cleared / recent . Count ; } }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs",
+    "fields": [
+      "public ShapeRuntimeData [  ] hand ;",
+      "public PlacementStep [  ] path ;",
+      "public BoardOpportunity board ;",
+      "public DifficultyDecision decision ;",
+      "public int rejected , searchNodes ;",
+      "public bool fallback , complete , policyRelaxed , noLegalMoves ;",
+      "public double milliseconds ;",
+      "readonly List \u003C ShapeCandidate \u003E candidates = new List \u003C ShapeCandidate \u003E ( ) ;",
+      "readonly System . Random random ;",
+      "readonly HandViability viability = new HandViability ( ) ;"
+    ],
+    "methods": [
+      {
+        "owner": "HandSelection",
+        "name": "Summary",
+        "signature": "public string Summary ( )"
+      },
+      {
+        "owner": "HandSelector",
+        "name": "Pick",
+        "signature": "ShapeCandidate Pick ( Vector3 weights , DifficultyConfig config , bool onlyLegal = false )"
+      },
+      {
+        "owner": "HandSelector",
+        "name": "ContextWeight",
+        "signature": "static float ContextWeight ( ShapeCandidate c , DifficultyConfig config )"
+      },
+      {
+        "owner": "HandSelector",
+        "name": "Select",
+        "signature": "public HandSelection Select ( BoardModel realBoard , int score , DifficultyState state , DifficultyConfig config )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "HandSelector",
+        "name": "Candidates",
+        "declaration": "public IReadOnlyList \u003C ShapeCandidate \u003E Candidates =\u003E candidates ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+    "fields": [
+      "public int piece , row , column ;",
+      "public bool complete , exhausted ;",
+      "public int depth , nodes ;",
+      "public PlacementStep [  ] path ;",
+      "BoardModel [  ] boards ;",
+      "readonly PlacementStep [  ] path = new PlacementStep [ 3 ] ;",
+      "ShapeRuntimeData [  ] hand ;",
+      "ViabilityResult result ;",
+      "int limit ;",
+      "Stopwatch clock ;",
+      "double deadline ;"
+    ],
+    "methods": [
+      {
+        "owner": "HandViability",
+        "name": "Check",
+        "signature": "public ViabilityResult Check ( BoardModel board , ShapeRuntimeData [  ] selected , int nodeLimit , Stopwatch timer , double deadlineMilliseconds )"
+      },
+      {
+        "owner": "HandViability",
+        "name": "Search",
+        "signature": "bool Search ( int depth , int used )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs",
+    "fields": [
+      "readonly bool [  ,  ] occupied ;",
+      "readonly bool [  ] clearRows , clearCols ;"
+    ],
+    "methods": [
+      {
+        "owner": "BoardModel",
+        "name": "Occupied",
+        "signature": "public bool Occupied ( int r , int c )"
+      },
+      {
+        "owner": "BoardModel",
+        "name": "Set",
+        "signature": "public void Set ( int r , int c , bool value )"
+      },
+      {
+        "owner": "BoardModel",
+        "name": "Clone",
+        "signature": "public BoardModel Clone ( )"
+      },
+      {
+        "owner": "BoardModel",
+        "name": "CopyFrom",
+        "signature": "public void CopyFrom ( BoardModel source )"
+      },
+      {
+        "owner": "BoardModel",
+        "name": "PlaceAndClear",
+        "signature": "public int PlaceAndClear ( bool [  ,  ] shape , int row , int col )"
+      },
+      {
+        "owner": "BoardModel",
+        "name": "CanPlace",
+        "signature": "public bool CanPlace ( bool [  ,  ] shape , int row , int col )"
+      },
+      {
+        "owner": "BoardModel",
+        "name": "CompletedBy",
+        "signature": "public int CompletedBy ( bool [  ,  ] shape , int row , int col )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BoardModel",
+        "name": "Size",
+        "declaration": "public int Size { get ; }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "fields": [
+      "public const int GRID_SIZE = 8 ;",
+      "[ Header ( \u0022Board Settings\u0022 ) ] [ SerializeField ] private GridCell cellPrefab ;",
+      "[ SerializeField ] private Transform boardParent ;",
+      "[ SerializeField ] private float cellSize = 1.1f ;",
+      "[ SerializeField ] private GridCell [  ] authoredCells = new GridCell [ 0 ] ;",
+      "private GridCell [  ,  ] grid = new GridCell [ GRID_SIZE , GRID_SIZE ] ;",
+      "private List \u003C GridCell \u003E currentPreviewCells = new List \u003C GridCell \u003E ( ) ;",
+      "private List \u003C GridCell \u003E currentHighlightedLineCells = new List \u003C GridCell \u003E ( ) ;",
+      "private ShapeRuntimeData previewShape ;",
+      "private Sprite previewSprite ;",
+      "private int previewRow = int . MinValue ;",
+      "private int previewCol = int . MinValue ;"
+    ],
+    "methods": [
+      {
+        "owner": "GridBoard",
+        "name": "ResetBoard",
+        "signature": "public void ResetBoard ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "OnDestroy",
+        "signature": "private void OnDestroy ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "GenerateBoard",
+        "signature": "private void GenerateBoard ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "UpdateDragPreview",
+        "signature": "public void UpdateDragPreview ( ShapeRuntimeData shapeData , Vector3 worldPosition , Sprite sprite = null )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "SimulateAndHighlightLines",
+        "signature": "private void SimulateAndHighlightLines ( List \u003C Vector2Int \u003E footprint )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "ClearPreviewAndHighlights",
+        "signature": "public void ClearPreviewAndHighlights ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "TryPlaceShape",
+        "signature": "public bool TryPlaceShape ( ShapeRuntimeData shapeData , Vector3 worldPosition , Sprite sprite = null , Color ? tint = null )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "ProcessCompletedLines",
+        "signature": "private void ProcessCompletedLines ( int placedCells )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "IsValid",
+        "signature": "public bool IsValid ( ShapeRuntimeData shape , Vector3 world )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "SnapCenter",
+        "signature": "public Vector3 SnapCenter ( ShapeRuntimeData shape , Vector3 world )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "Reflow",
+        "signature": "public void Reflow ( Vector3 center , float spacing , float cellWidth )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "CellPosition",
+        "signature": "public Vector3 CellPosition ( int r , int c )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "SyncModel",
+        "signature": "public void SyncModel ( )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "CanPlaceShapeAnywhere",
+        "signature": "public bool CanPlaceShapeAnywhere ( ShapeRuntimeData shapeData )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "CanPlaceShape",
+        "signature": "private bool CanPlaceShape ( bool [  ,  ] matrix , int startRow , int startCol )"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "GetGridCoordinatesFromWorld",
+        "signature": "private bool GetGridCoordinatesFromWorld ( Vector3 worldPos , out int row , out int col )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "GridBoard",
+        "name": "Instance",
+        "declaration": "public static GridBoard Instance { get ; private set ; }"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "BoardZ",
+        "declaration": "public float BoardZ =\u003E transform . position . z ;"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "CellSize",
+        "declaration": "public float CellSize =\u003E cellSize ;"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "HasAuthoredCells",
+        "declaration": "public bool HasAuthoredCells =\u003E authoredCells != null \u0026\u0026 authoredCells . Length == GRID_SIZE * GRID_SIZE ;"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "Model",
+        "declaration": "public BoardModel Model { get ; private set ; }"
+      },
+      {
+        "owner": "GridBoard",
+        "name": "IsInputLocked",
+        "declaration": "public bool IsInputLocked =\u003E BlockBlast . Managers . GameManager . Instance != null \u0026\u0026 BlockBlast . Managers . GameManager . Instance . IsInputLocked ;"
+      }
+    ],
+    "events": [
+      "GameEvents . OnGameOver \u002B= ClearPreviewAndHighlights",
+      "GameEvents . OnGameOver -= ClearPreviewAndHighlights"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs",
+    "fields": [
+      "[ Header ( \u0022Renderers\u0022 ) ] [ SerializeField ] private Renderer cellBackgroundRenderer ;",
+      "[ SerializeField ] private GameObject fillVisual ;",
+      "[ SerializeField ] private Renderer fillRenderer ;",
+      "[ SerializeField ] private GameObject highlightGlowVisual ;",
+      "private BoardModel model ;",
+      "private bool localOccupied ;",
+      "private SpriteRenderer ghost ;",
+      "private Sprite defaultFillSprite ;",
+      "private Vector3 defaultFillScale ;",
+      "private Vector3 defaultFillSize ;",
+      "private bool initializedVisual ;"
+    ],
+    "methods": [
+      {
+        "owner": "GridCell",
+        "name": "BindModel",
+        "signature": "public void BindModel ( BoardModel value )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "InitializeVisual",
+        "signature": "private void InitializeVisual ( )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "ShowSprite",
+        "signature": "private void ShowSprite ( Sprite sprite )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "CaptureVisual",
+        "signature": "public Core . ClearedCellInfo CaptureVisual ( )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "SetColor",
+        "signature": "private static void SetColor ( Renderer renderer , Color color )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "Init",
+        "signature": "public void Init ( int row , int col )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "SetOccupied",
+        "signature": "public void SetOccupied ( bool occupied , Color color = default , Sprite sprite = null )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "SetStateNormal",
+        "signature": "public void SetStateNormal ( )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "SetStatePreview",
+        "signature": "public void SetStatePreview ( Color color , Sprite sprite = null )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "ShowGhost",
+        "signature": "private void ShowGhost ( Color color , Sprite sprite )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "SetStateInvalidPreview",
+        "signature": "public void SetStateInvalidPreview ( )"
+      },
+      {
+        "owner": "GridCell",
+        "name": "SetStateHighlightLine",
+        "signature": "public void SetStateHighlightLine ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "GridCell",
+        "name": "Row",
+        "declaration": "public int Row { get ; private set ; }"
+      },
+      {
+        "owner": "GridCell",
+        "name": "Col",
+        "declaration": "public int Col { get ; private set ; }"
+      },
+      {
+        "owner": "GridCell",
+        "name": "IsOccupied",
+        "declaration": "public bool IsOccupied =\u003E model != null ? model . Occupied ( Row , Col ) : localOccupied ;"
+      },
+      {
+        "owner": "GridCell",
+        "name": "CurrentColor",
+        "declaration": "public Color CurrentColor { get ; private set ; }"
+      },
+      {
+        "owner": "GridCell",
+        "name": "CurrentSprite",
+        "declaration": "public Sprite CurrentSprite { get ; private set ; }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "fields": [
+      "[ Header ( \u0022References\u0022 ) ] [ SerializeField ] private Image image ;"
+    ],
+    "methods": [
+      {
+        "owner": "BlockTileUI",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "BlockTileUI",
+        "name": "SetSprite",
+        "signature": "public void SetSprite ( Sprite sprite )"
+      },
+      {
+        "owner": "BlockTileUI",
+        "name": "Clear",
+        "signature": "public void Clear ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BlockTileUI",
+        "name": "Sprite",
+        "declaration": "public Sprite Sprite { get { return image != null ? image . sprite : null ; } }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs",
+    "fields": [
+      "[ Header ( \u0022Drag Settings\u0022 ) ] [ SerializeField ] private float dragOffsetYScreen = 100f ;",
+      "[ Header ( \u0022Tray Display\u0022 ) ] [ SerializeField ] private float trayTileSize = 60f ;",
+      "[ SerializeField , Range ( 0.8f , 1f ) ] private float tileFillRatio = 0.92f ;",
+      "[ SerializeField ] private float hitAreaPadding = 40f ;",
+      "[ Header ( \u0022Prefab for UI Tiles\u0022 ) ] [ SerializeField ] private GameObject blockTilePrefab ;",
+      "private RectTransform rectTransform ;",
+      "private Canvas parentCanvas ;",
+      "private CanvasGroup canvasGroup ;",
+      "private Transform originalParent ;",
+      "private int originalSiblingIndex ;",
+      "private Vector2 originalAnchoredPosition ;",
+      "private Vector3 originalScale ;",
+      "private float currentTileSize ;",
+      "private bool isDragging ;",
+      "private bool returning ;",
+      "private Coroutine motion ;",
+      "private bool restoreOnEnable ;"
+    ],
+    "methods": [
+      {
+        "owner": "DraggableShape",
+        "name": "RefreshPlacementAvailability",
+        "signature": "public void RefreshPlacementAvailability ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "Setup",
+        "signature": "public void Setup ( ShapeData data , Sprite blockSprite = null )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "SetupRuntime",
+        "signature": "public void SetupRuntime ( ShapeRuntimeData data , Sprite blockSprite = null )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "BuildVisualShape",
+        "signature": "private void BuildVisualShape ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "OnBeginDrag",
+        "signature": "public void OnBeginDrag ( PointerEventData eventData )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "OnDrag",
+        "signature": "public void OnDrag ( PointerEventData eventData )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "OnEndDrag",
+        "signature": "public void OnEndDrag ( PointerEventData eventData )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "LateUpdate",
+        "signature": "private void LateUpdate ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "OnApplicationFocus",
+        "signature": "private void OnApplicationFocus ( bool focused )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "OnCancel",
+        "signature": "public void OnCancel ( BaseEventData eventData )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "CancelDrag",
+        "signature": "private void CancelDrag ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "Discard",
+        "signature": "public void Discard ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "CanDrag",
+        "signature": "private bool CanDrag ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "UpdateDrag",
+        "signature": "private void UpdateDrag ( Vector2 pointerPosition )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "RememberTrayTransform",
+        "signature": "private void RememberTrayTransform ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "ReturnToTray",
+        "signature": "private void ReturnToTray ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "StopMotion",
+        "signature": "private void StopMotion ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "RestoreTray",
+        "signature": "private void RestoreTray ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "GetBoardScaleFactor",
+        "signature": "private float GetBoardScaleFactor ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "GetUICamera",
+        "signature": "private Camera GetUICamera ( )"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "GetShapeAnchorWorldPosition",
+        "signature": "private Vector3 GetShapeAnchorWorldPosition ( Vector2 screenPosition )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "DraggableShape",
+        "name": "ShapeData",
+        "declaration": "public ShapeRuntimeData ShapeData { get ; private set ; }"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "BlockSprite",
+        "declaration": "public Sprite BlockSprite { get ; private set ; }"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "CanPlaceOnBoard",
+        "declaration": "public bool CanPlaceOnBoard { get ; private set ; } = true ;"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "BlockTint",
+        "declaration": "public Color BlockTint { get ; private set ; } = Color . white ;"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "PaletteIndex",
+        "declaration": "public int PaletteIndex { get ; private set ; }"
+      },
+      {
+        "owner": "DraggableShape",
+        "name": "Theme",
+        "declaration": "private BlockBlast . UI . UITheme Theme =\u003E GetComponent \u003C BlockBlast . UI . PieceView \u003E ( ) ? . Theme ;"
+      }
+    ],
+    "events": [
+      "BlockBlast . Core . GameEvents . OnGameOver \u002B= CancelDrag",
+      "BlockBlast . Core . GameEvents . OnGameOver -= CancelDrag"
+    ],
+    "asyncOperations": [
+      "StartCoroutine ( BlockBlast . UI . UITween . RunRealtime ( Theme != null ? Theme . dragLiftTime : .1f , t =\u003E transform . localScale = Vector3 . Lerp ( liftFrom , liftTo , BlockBlast . UI . UITween . Quad ( t ) ) , ( ) =\u003E { transform . localScale = liftTo ; motion = null ; } ) )",
+      "StartCoroutine ( BlockBlast . UI . UITween . RunRealtime ( Theme != null ? Theme . returnTime : .25f , t =\u003E { float eased = Theme != null \u0026\u0026 Theme . returnWithOvershoot ? BlockBlast . UI . UITween . Back ( t ) : BlockBlast . UI . UITween . Quad ( t ) ; transform . position = Vector3 . LerpUnclamped ( from , target , eased ) ; transform . localScale = Vector3 . LerpUnclamped ( scale , originalScale , eased ) ; } , ( ) =\u003E { motion = null ; RestoreTray ( ) ; } ) )",
+      "StopCoroutine ( motion )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "fields": [
+      "private Vector3 originalPosition ;",
+      "private Transform boardTransform ;",
+      "private Camera mainCamera ;"
+    ],
+    "methods": [
+      {
+        "owner": "ShapeController",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "ShapeController",
+        "name": "OnBeginDrag",
+        "signature": "public void OnBeginDrag ( PointerEventData eventData )"
+      },
+      {
+        "owner": "ShapeController",
+        "name": "OnDrag",
+        "signature": "public void OnDrag ( PointerEventData eventData )"
+      },
+      {
+        "owner": "ShapeController",
+        "name": "OnEndDrag",
+        "signature": "public void OnEndDrag ( PointerEventData eventData )"
+      },
+      {
+        "owner": "ShapeController",
+        "name": "TryPlaceOnBoard",
+        "signature": "private bool TryPlaceOnBoard ( PointerEventData eventData )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs",
+    "fields": [
+      "[ Header ( \u0022References\u0022 ) ] [ SerializeField ] private Transform [  ] slots = new Transform [ 3 ] ;",
+      "[ SerializeField ] private DraggableShape shapePrefab ;",
+      "[ SerializeField ] private List \u003C ShapeData \u003E availableShapes ;",
+      "[ SerializeField ] private BlockSpriteSet spriteSet ;",
+      "[ SerializeField ] private DifficultyConfig difficultyConfig ;",
+      "private HandSelector selector ;",
+      "private readonly DifficultyState difficultyState = new DifficultyState ( ) ;",
+      "private int difficultyRun = - 1 ;",
+      "private DraggableShape [  ] currentShapes = new DraggableShape [ 3 ] ;",
+      "private readonly HashSet \u003C DraggableShape \u003E spawnedShapes = new HashSet \u003C DraggableShape \u003E ( ) ;",
+      "private bool gameOverConfirmed ;"
+    ],
+    "methods": [
+      {
+        "owner": "TrayManager",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "SpawnNewHand",
+        "signature": "public void SpawnNewHand ( )"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "OnShapePlaced",
+        "signature": "public void OnShapePlaced ( DraggableShape shape )"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "ClearHand",
+        "signature": "public void ClearHand ( )"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "OnDestroy",
+        "signature": "private void OnDestroy ( )"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "Update",
+        "signature": "private void Update ( )"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "CheckGameOverCondition",
+        "signature": "public void CheckGameOverCondition ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "TrayManager",
+        "name": "Instance",
+        "declaration": "public static TrayManager Instance { get ; private set ; }"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "DifficultyState",
+        "declaration": "public DifficultyState DifficultyState =\u003E difficultyState ;"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "LastSelection",
+        "declaration": "public HandSelection LastSelection { get ; private set ; }"
+      },
+      {
+        "owner": "TrayManager",
+        "name": "Pieces",
+        "declaration": "public System . Collections . Generic . IReadOnlyList \u003C DraggableShape \u003E Pieces =\u003E currentShapes ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if UNITY_EDITOR || DEVELOPMENT_BUILD",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+    "fields": [
+      "[ SerializeField ] bool gameplay ;",
+      "[ SerializeField ] Image artwork ;",
+      "[ SerializeField ] RectTransform safeArea , topBar ;",
+      "[ SerializeField ] float idlePixels = 3 , idleAngle = 1.2f , happyPixels = 9 , excitedPixels = 17 ;",
+      "[ SerializeField ] float happyDuration = .65f , excitedDuration = 1.1f , encourageDuration = 1.2f ;",
+      "[ SerializeField ] int [  ] excitedThresholds = { 6 , 8 } ;",
+      "[ SerializeField ] Vector2 gameplaySize = new Vector2 ( 130 , 172 ) ;",
+      "RectTransform rect ;",
+      "Vector3 originalScale ;",
+      "Quaternion originalRotation ;",
+      "Vector2 originalPosition ;",
+      "Button tap ;",
+      "float clock , reactionTime , duration , amplitude ;",
+      "int lastCombo ;",
+      "bool initialized , visible = true , over ;",
+      "readonly Vector3 [  ] corners = new Vector3 [ 4 ] ;"
+    ],
+    "methods": [
+      {
+        "owner": "DragonMascot",
+        "name": "Awake",
+        "signature": "void Awake ( )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "OnEnable",
+        "signature": "void OnEnable ( )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "Tap",
+        "signature": "void Tap ( )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "Clear",
+        "signature": "void Clear ( int lines )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "Combo",
+        "signature": "void Combo ( int combo )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "GameOver",
+        "signature": "void GameOver ( )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "BoardReset",
+        "signature": "void BoardReset ( GridBoard source )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "StateChanged",
+        "signature": "void StateChanged ( GameState state )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "Begin",
+        "signature": "void Begin ( Reaction reaction , float seconds , float pixels )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "ResetPose",
+        "signature": "void ResetPose ( )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "Update",
+        "signature": "void Update ( )"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "Layout",
+        "signature": "void Layout ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "DragonMascot",
+        "name": "State",
+        "declaration": "public Reaction State { get ; private set ; }"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "ReactionCount",
+        "declaration": "public int ReactionCount { get ; private set ; }"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "IsVisible",
+        "declaration": "public bool IsVisible =\u003E visible ;"
+      },
+      {
+        "owner": "DragonMascot",
+        "name": "IsGameplay",
+        "declaration": "public bool IsGameplay =\u003E gameplay ;"
+      }
+    ],
+    "events": [
+      "GameEvents . OnLinesCleared \u002B= Clear",
+      "GameEvents . OnComboChanged \u002B= Combo",
+      "GameEvents . OnGameOver \u002B= GameOver",
+      "GameEvents . OnBoardReset \u002B= BoardReset",
+      "GameEvents . OnGameStateChanged \u002B= StateChanged",
+      "tap . onClick . AddListener ( Tap )",
+      "GameEvents . OnLinesCleared -= Clear",
+      "GameEvents . OnComboChanged -= Combo",
+      "GameEvents . OnGameOver -= GameOver",
+      "GameEvents . OnBoardReset -= BoardReset",
+      "GameEvents . OnGameStateChanged -= StateChanged",
+      "tap . onClick . RemoveListener ( Tap )"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BackgroundView.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private SpriteRenderer dim ;",
+      "[ SerializeField ] private SpriteRenderer soft ;",
+      "[ SerializeField ] private Transform plane ;",
+      "private Vector2Int lastSize ;",
+      "[ SerializeField ] private SpriteRenderer background ;",
+      "[ SerializeField ] private RectTransform artworkViewport ;",
+      "[ SerializeField ] private SpriteRenderer extendedSky ;",
+      "private readonly Vector3 [  ] corners = new Vector3 [ 4 ] ;",
+      "private Rect lastArtworkBounds ;",
+      "private MaterialPropertyBlock skyProperties ;"
+    ],
+    "methods": [
+      {
+        "owner": "BackgroundView",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "BackgroundView",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "BackgroundView",
+        "name": "RefreshAuthoredLayout",
+        "signature": "public void RefreshAuthoredLayout ( )"
+      },
+      {
+        "owner": "BackgroundView",
+        "name": "Layout",
+        "signature": "private void Layout ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BoardView.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private GridBoard board ;",
+      "[ SerializeField ] private RectTransform viewport ;",
+      "[ SerializeField ] private SpriteRenderer panel ;",
+      "[ SerializeField ] private SpriteRenderer frame ;",
+      "[ Tooltip ( \u0022Fit the authored viewport, including any parent design-space scale.\u0022 ) ] [ SerializeField ] private bool fitAuthoredViewport ;",
+      "[ Tooltip ( \u0022Allow the Editor-only layout preview for this scene. Does not run game initialization.\u0022 ) ] [ SerializeField ] private bool previewLayoutInEditor ;",
+      "private readonly Vector3 [  ] corners = new Vector3 [ 4 ] ;",
+      "private Rect lastBounds ;",
+      "private Vector2Int lastScreen ;"
+    ],
+    "methods": [
+      {
+        "owner": "BoardView",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "BoardView",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "BoardView",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "BoardView",
+        "name": "RefreshAuthoredLayout",
+        "signature": "public void RefreshAuthoredLayout ( )"
+      },
+      {
+        "owner": "BoardView",
+        "name": "Layout",
+        "signature": "private void Layout ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "BoardView",
+        "name": "PreviewLayoutInEditor",
+        "declaration": "public bool PreviewLayoutInEditor =\u003E previewLayoutInEditor ;"
+      },
+      {
+        "owner": "BoardView",
+        "name": "Theme",
+        "declaration": "public UITheme Theme =\u003E theme ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+    "fields": [
+      "private Button button ;"
+    ],
+    "methods": [
+      {
+        "owner": "ButtonAudio",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "ButtonAudio",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "ButtonAudio",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "ButtonAudio",
+        "name": "Play",
+        "signature": "private void Play ( )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "button . onClick . AddListener ( Play )",
+      "button . onClick . RemoveListener ( Play )"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+    "fields": [
+      "Vector3 originalScale ;",
+      "bool initialized , controlled ;",
+      "Selectable selectable ;",
+      "Coroutine tween ;"
+    ],
+    "methods": [
+      {
+        "owner": "ButtonFeedback",
+        "name": "Awake",
+        "signature": "void Awake ( )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "Initialize",
+        "signature": "void Initialize ( )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "UseControlledFeedback",
+        "signature": "public void UseControlledFeedback ( )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "OnPointerDown",
+        "signature": "public void OnPointerDown ( PointerEventData e )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "OnPointerUp",
+        "signature": "public void OnPointerUp ( PointerEventData e )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "OnPointerExit",
+        "signature": "public void OnPointerExit ( PointerEventData e )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "SetExpanded",
+        "signature": "public void SetExpanded ( bool expanded )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "Animate",
+        "signature": "IEnumerator Animate ( float factor )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "Scale",
+        "signature": "void Scale ( float factor )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "CancelTween",
+        "signature": "void CancelTween ( )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "ResetScale",
+        "signature": "public void ResetScale ( )"
+      },
+      {
+        "owner": "ButtonFeedback",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [
+      "StartCoroutine ( Animate ( factor ) )",
+      "StopCoroutine ( tween )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private SpriteRenderer background ;",
+      "private Coroutine placement ;",
+      "private Transform animatedFill ;",
+      "private Vector3 restScale ;",
+      "private SpriteRenderer placementGlow ;"
+    ],
+    "methods": [
+      {
+        "owner": "CellView",
+        "name": "Configure",
+        "signature": "public void Configure ( UITheme value )"
+      },
+      {
+        "owner": "CellView",
+        "name": "AnimatePlacement",
+        "signature": "public void AnimatePlacement ( Transform fill , SpriteRenderer glowSource = null )"
+      },
+      {
+        "owner": "CellView",
+        "name": "RestoreVisual",
+        "signature": "private void RestoreVisual ( )"
+      },
+      {
+        "owner": "CellView",
+        "name": "ResetAnimation",
+        "signature": "public void ResetAnimation ( )"
+      },
+      {
+        "owner": "CellView",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "CellView",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "CellView",
+        "name": "Theme",
+        "declaration": "public UITheme Theme =\u003E theme ;"
+      },
+      {
+        "owner": "CellView",
+        "name": "IsAnimating",
+        "declaration": "public bool IsAnimating =\u003E placement != null ;"
+      }
+    ],
+    "events": [
+      "BlockBlast . Core . GameEvents . OnGameOver \u002B= ResetAnimation",
+      "BlockBlast . Core . GameEvents . OnGameOver -= ResetAnimation"
+    ],
+    "asyncOperations": [
+      "StartCoroutine ( UITween . RunRealtime ( duration , t =\u003E { float b = Mathf . Clamp01 ( t * duration / bounce ) ; fill . localScale = restScale * ( 1 \u002B theme . placeBounceStrength * Mathf . Sin ( b * Mathf . PI ) ) ; if ( placementGlow != null ) { float a = Mathf . Clamp01 ( 1 - t * duration / flash ) ; placementGlow . enabled = a \u003E 0 ; placementGlow . color = new Color ( 1 , 1 , 1 , theme . placementHighlightIntensity * a ) ; } } , ( ) =\u003E { RestoreVisual ( ) ; placement = null ; } ) )",
+      "StopCoroutine ( placement )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "fields": [
+      "[ SerializeField ] UITheme theme ;",
+      "[ SerializeField ] BlockBlast . Effects . BubblePopConfig clearConfig ;",
+      "[ SerializeField ] GridBoard board ;",
+      "[ SerializeField ] TextMeshProUGUI combo ;",
+      "SpriteRenderer [  ] lines ;",
+      "Vector3 [  ] lineStarts , lineEnds ;",
+      "int activeLines ;",
+      "Coroutine shake , pop , glow ;",
+      "Camera camera ;",
+      "Vector3 cameraRest ;"
+    ],
+    "methods": [
+      {
+        "owner": "ClearPresentation",
+        "name": "Awake",
+        "signature": "void Awake ( )"
+      },
+      {
+        "owner": "ClearPresentation",
+        "name": "OnEnable",
+        "signature": "void OnEnable ( )"
+      },
+      {
+        "owner": "ClearPresentation",
+        "name": "BoardReset",
+        "signature": "void BoardReset ( GridBoard source )"
+      },
+      {
+        "owner": "ClearPresentation",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      },
+      {
+        "owner": "ClearPresentation",
+        "name": "ResetEffects",
+        "signature": "public void ResetEffects ( )"
+      },
+      {
+        "owner": "ClearPresentation",
+        "name": "Clear",
+        "signature": "void Clear ( GridBoard source , IReadOnlyList \u003C ClearedCellInfo \u003E cells )"
+      },
+      {
+        "owner": "ClearPresentation",
+        "name": "Sweep",
+        "signature": "IEnumerator Sweep ( int count )"
+      },
+      {
+        "owner": "ClearPresentation",
+        "name": "Line",
+        "signature": "void Line ( int index , Vector3 start , Vector3 end )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "GameEvents . OnCellsCleared \u002B= Clear",
+      "GameEvents . OnShapePlaced \u002B= ResetEffects",
+      "GameEvents . OnGameOver \u002B= ResetEffects",
+      "GameEvents . OnBoardReset \u002B= BoardReset",
+      "GameEvents . OnCellsCleared -= Clear",
+      "GameEvents . OnShapePlaced -= ResetEffects",
+      "GameEvents . OnGameOver -= ResetEffects",
+      "GameEvents . OnBoardReset -= BoardReset"
+    ],
+    "asyncOperations": [
+      "StopAllCoroutines ( )",
+      "StopCoroutine ( glow )",
+      "StartCoroutine ( Sweep ( count ) )",
+      "StopCoroutine ( shake )",
+      "StartCoroutine ( UITween . Run ( theme . shakeTime , t =\u003E camera . transform . position = cameraRest \u002B new Vector3 ( Mathf . Sin ( t * 40 ) , Mathf . Cos ( t * 35 ) , 0 ) * amp * ( 1 - t ) , ( ) =\u003E { camera . transform . position = cameraRest ; shake = null ; } ) )",
+      "StopCoroutine ( pop )",
+      "StartCoroutine ( UITween . Run ( theme . comboTime , t =\u003E { float s = t \u003C .35f ? Mathf . Lerp ( .5f , 1.2f , UITween . Quad ( t / .35f ) ) : Mathf . Lerp ( 1.2f , 1 , ( t - .35f ) / .65f ) ; combo . transform . localScale = Vector3 . one * s ; combo . alpha = t \u003C .6f ? 1 : 1 - ( t - .6f ) / .4f ; } , ( ) =\u003E { combo . gameObject . SetActive ( false ) ; pop = null ; } ) )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+    "fields": [
+      "[ SerializeField ] UITheme theme ;",
+      "[ SerializeField ] TextMeshProUGUI score , highScore ;",
+      "[ SerializeField ] bool separateScorePlates ;",
+      "int displayed , displayedRecord , savedRecord ;",
+      "Coroutine tween ;",
+      "Vector3 originalScale ;"
+    ],
+    "methods": [
+      {
+        "owner": "GameHUD",
+        "name": "Awake",
+        "signature": "void Awake ( )"
+      },
+      {
+        "owner": "GameHUD",
+        "name": "OnEnable",
+        "signature": "void OnEnable ( )"
+      },
+      {
+        "owner": "GameHUD",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      },
+      {
+        "owner": "GameHUD",
+        "name": "Start",
+        "signature": "void Start ( )"
+      },
+      {
+        "owner": "GameHUD",
+        "name": "RefreshImmediately",
+        "signature": "public void RefreshImmediately ( )"
+      },
+      {
+        "owner": "GameHUD",
+        "name": "High",
+        "signature": "void High ( int value )"
+      },
+      {
+        "owner": "GameHUD",
+        "name": "Render",
+        "signature": "void Render ( )"
+      },
+      {
+        "owner": "GameHUD",
+        "name": "Score",
+        "signature": "void Score ( int value )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "GameEvents . OnScoreChanged \u002B= Score",
+      "GameEvents . OnHighScoreChanged \u002B= High",
+      "GameEvents . OnGameOver \u002B= RefreshImmediately",
+      "GameEvents . OnScoreChanged -= Score",
+      "GameEvents . OnHighScoreChanged -= High",
+      "GameEvents . OnGameOver -= RefreshImmediately"
+    ],
+    "asyncOperations": [
+      "StopAllCoroutines ( )",
+      "StopAllCoroutines ( )",
+      "StopCoroutine ( tween )",
+      "StartCoroutine ( UITween . Run ( theme . scoreTime , t =\u003E { float progress = UITween . Quad ( t ) ; displayed = Mathf . RoundToInt ( Mathf . Lerp ( from , value , progress ) ) ; displayedRecord = Mathf . RoundToInt ( Mathf . Lerp ( recordFrom , targetRecord , progress ) ) ; Render ( ) ; highScore . transform . localScale = originalScale * ( 1 \u002B .08f * Mathf . Sin ( t * Mathf . PI ) ) ; } , ( ) =\u003E { displayed = value ; displayedRecord = targetRecord ; Render ( ) ; highScore . transform . localScale = originalScale ; tween = null ; } ) )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameOverController.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private GridBoard board ;",
+      "[ SerializeField ] private TrayManager tray ;",
+      "[ SerializeField ] private GameManager scoreManager ;",
+      "[ SerializeField ] private GameObject popup ;",
+      "[ SerializeField ] private RectTransform panel ;",
+      "[ SerializeField ] private CanvasGroup group ;",
+      "[ SerializeField ] private TextMeshProUGUI finalScore , highScore ;",
+      "[ SerializeField ] private GameObject crown ;",
+      "[ SerializeField ] private Image recordGlow ;",
+      "[ SerializeField ] private Button replayButton , viewBoardButton ;",
+      "[ SerializeField ] private GameHUD hud ;",
+      "[ SerializeField ] private SettingsPanel settings ;",
+      "[ SerializeField ] private ClearPresentation clearPresentation ;",
+      "[ SerializeField ] private BlockBlast . Effects . BubblePopEffectPlayer bubbles ;",
+      "[ SerializeField ] private RewardedGameplay rewards ;",
+      "private bool requested , transitioning ;",
+      "private int presentationVersion ;"
+    ],
+    "methods": [
+      {
+        "owner": "GameOverController",
+        "name": "SetCrownVisible",
+        "signature": "private void SetCrownVisible ( bool visible )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "HidePopup",
+        "signature": "private void HidePopup ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "Show",
+        "signature": "private void Show ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "Open",
+        "signature": "private IEnumerator Open ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "FlashRecord",
+        "signature": "private IEnumerator FlashRecord ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "ViewBoard",
+        "signature": "public void ViewBoard ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "Replay",
+        "signature": "public void Replay ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "SetReplayInteractable",
+        "signature": "public void SetReplayInteractable ( bool value )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "RestartFromSettings",
+        "signature": "public void RestartFromSettings ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "Close",
+        "signature": "private IEnumerator Close ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "Revive",
+        "signature": "public void Revive ( )"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "ResetRound",
+        "signature": "private void ResetRound ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "GameOverController",
+        "name": "CanRequestRevive",
+        "declaration": "public bool CanRequestRevive =\u003E isActiveAndEnabled \u0026\u0026 requested \u0026\u0026 ! transitioning \u0026\u0026 popup . activeInHierarchy \u0026\u0026 group . interactable ;"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "IsPopupVisible",
+        "declaration": "public bool IsPopupVisible =\u003E popup . activeInHierarchy ;"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "FinalScore",
+        "declaration": "public int FinalScore { get ; private set ; }"
+      },
+      {
+        "owner": "GameOverController",
+        "name": "IsNewRecord",
+        "declaration": "public bool IsNewRecord { get ; private set ; }"
+      }
+    ],
+    "events": [
+      "GameEvents . OnGameOver \u002B= Show",
+      "replayButton . onClick . AddListener ( Replay )",
+      "GameEvents . OnGameOver -= Show",
+      "replayButton . onClick . RemoveListener ( Replay )"
+    ],
+    "asyncOperations": [
+      "StopAllCoroutines ( )",
+      "StartCoroutine ( Open ( ) )",
+      "StartCoroutine ( FlashRecord ( ) )",
+      "StartCoroutine ( Close ( ) )",
+      "StopAllCoroutines ( )",
+      "StopAllCoroutines ( )"
+    ],
+    "waits": [
+      "new WaitForSecondsRealtime ( theme . gameOverDelay )"
+    ],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/Haptics.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "Haptics",
+        "name": "Pulse",
+        "signature": "public static void Pulse ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if (UNITY_ANDROID || UNITY_IOS) \u0026\u0026 !UNITY_EDITOR",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+    "fields": [
+      "[ SerializeField ] bool ready = true ;",
+      "Action \u003C RewardResult \u003E pending ;"
+    ],
+    "methods": [
+      {
+        "owner": "MockRewardedProvider",
+        "name": "Show",
+        "signature": "public override void Show ( Action \u003C RewardResult \u003E completed )"
+      },
+      {
+        "owner": "MockRewardedProvider",
+        "name": "Complete",
+        "signature": "public void Complete ( RewardResult result )"
+      },
+      {
+        "owner": "MockRewardedProvider",
+        "name": "Cancel",
+        "signature": "public override void Cancel ( )"
+      },
+      {
+        "owner": "MockRewardedProvider",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      },
+      {
+        "owner": "MockRewardedProvider",
+        "name": "OnGUI",
+        "signature": "void OnGUI ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "MockRewardedProvider",
+        "name": "IsReady",
+        "declaration": "public override bool IsReady { get { return ready \u0026\u0026 pending == null \u0026\u0026 isActiveAndEnabled ; } }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": [
+      "#if UNITY_EDITOR || DEVELOPMENT_BUILD",
+      "#else",
+      "#endif",
+      "#if UNITY_EDITOR || DEVELOPMENT_BUILD",
+      "#endif",
+      "#if UNITY_EDITOR || DEVELOPMENT_BUILD",
+      "#endif"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "fields": [
+      "[ SerializeField ] UITheme theme ;",
+      "readonly List \u003C Outline \u003E dragOutlines = new List \u003C Outline \u003E ( ) ;",
+      "Coroutine glowTween ;"
+    ],
+    "methods": [
+      {
+        "owner": "PieceView",
+        "name": "Configure",
+        "signature": "public void Configure ( UITheme value )"
+      },
+      {
+        "owner": "PieceView",
+        "name": "Appearance",
+        "signature": "public void Appearance ( int index , bool highlighted , bool disabled )"
+      },
+      {
+        "owner": "PieceView",
+        "name": "SetDragging",
+        "signature": "public void SetDragging ( bool dragging )"
+      },
+      {
+        "owner": "PieceView",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "PieceView",
+        "name": "Theme",
+        "declaration": "public UITheme Theme =\u003E theme ;"
+      },
+      {
+        "owner": "PieceView",
+        "name": "IsDragGlowActive",
+        "declaration": "public bool IsDragGlowActive { get ; private set ; }"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [
+      "StopCoroutine ( glowTween )",
+      "StartCoroutine ( UITween . RunRealtime ( theme . dragLiftTime , t =\u003E { tint . a = theme . dragGlowIntensity * UITween . Quad ( t ) ; foreach ( var outline in dragOutlines ) { if ( outline != null ) { outline . effectColor = tint ; } } } , ( ) =\u003E glowTween = null ) )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+    "fields": [
+      "[ SerializeField ] string destination = \u0022GamePlay\u0022 ;",
+      "[ SerializeField ] Button playButton ;",
+      "[ SerializeField ] GameObject loadingPanel ;",
+      "[ SerializeField ] Slider progressBar ;",
+      "[ SerializeField ] TMP_Text percentage ;",
+      "[ SerializeField ] BlockBlast . Menu . MenuPresentation menuPresentation ;",
+      "bool loading ;",
+      "AsyncOperation operation ;"
+    ],
+    "methods": [
+      {
+        "owner": "PlaySceneLoader",
+        "name": "Awake",
+        "signature": "void Awake ( )"
+      },
+      {
+        "owner": "PlaySceneLoader",
+        "name": "Play",
+        "signature": "public void Play ( )"
+      },
+      {
+        "owner": "PlaySceneLoader",
+        "name": "Load",
+        "signature": "IEnumerator Load ( )"
+      },
+      {
+        "owner": "PlaySceneLoader",
+        "name": "ShowProgress",
+        "signature": "void ShowProgress ( float value )"
+      },
+      {
+        "owner": "PlaySceneLoader",
+        "name": "OnDestroy",
+        "signature": "void OnDestroy ( )"
+      },
+      {
+        "owner": "PlaySceneLoader",
+        "name": "RestoreMenu",
+        "signature": "void RestoreMenu ( )"
+      },
+      {
+        "owner": "PlaySceneLoader",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [
+      "StartCoroutine ( Load ( ) )",
+      "StopAllCoroutines ( )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+    "fields": [
+      "[ SerializeField ] private RewardedProvider provider ;",
+      "[ SerializeField ] private GameOverController gameOver ;",
+      "[ SerializeField ] private SettingsPanel settings ;",
+      "[ SerializeField ] private Button continueButton ;",
+      "[ SerializeField ] private TMP_Text reviveStatus ;",
+      "private bool busy ;",
+      "private bool awaitingResult ;",
+      "private int request ;"
+    ],
+    "methods": [
+      {
+        "owner": "RewardedGameplay",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "WatchRevive",
+        "signature": "private void WatchRevive ( )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "WatchReplay",
+        "signature": "public void WatchReplay ( )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "WatchSettingsReplay",
+        "signature": "public void WatchSettingsReplay ( )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "SetBusy",
+        "signature": "private void SetBusy ( bool value )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "Watch",
+        "signature": "private void Watch ( )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "Complete",
+        "signature": "private void Complete ( int token , TMP_Text status , RewardResult result )"
+      },
+      {
+        "owner": "RewardedGameplay",
+        "name": "ResetRequests",
+        "signature": "public void ResetRequests ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "RewardedGameplay",
+        "name": "IsBusy",
+        "declaration": "public bool IsBusy =\u003E busy ;"
+      }
+    ],
+    "events": [
+      "continueButton . onClick . AddListener ( WatchRevive )",
+      "continueButton . onClick . RemoveListener ( WatchRevive )"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedProvider.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "RewardedProvider",
+        "name": "Prepare",
+        "signature": "public virtual void Prepare ( )"
+      },
+      {
+        "owner": "RewardedProvider",
+        "name": "Show",
+        "signature": "public abstract void Show ( Action \u003C RewardResult \u003E completed )"
+      },
+      {
+        "owner": "RewardedProvider",
+        "name": "Show",
+        "signature": "public virtual void Show ( Action \u003C RewardResult \u003E completed , Action displayClosed )"
+      },
+      {
+        "owner": "RewardedProvider",
+        "name": "Cancel",
+        "signature": "public abstract void Cancel ( )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "RewardedProvider",
+        "name": "IsReady",
+        "declaration": "public abstract bool IsReady { get ; }"
+      },
+      {
+        "owner": "RewardedProvider",
+        "name": "HasNetwork",
+        "declaration": "public virtual bool HasNetwork =\u003E Application . internetReachability != NetworkReachability . NotReachable ;"
+      },
+      {
+        "owner": "RewardedProvider",
+        "name": "UnavailableMessage",
+        "declaration": "public virtual string UnavailableMessage =\u003E \u0022Qu\u1EA3ng c\u00E1o ch\u01B0a s\u1EB5n s\u00E0ng. Vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 ;"
+      }
+    ],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SafeArea.cs",
+    "fields": [
+      "RectTransform rect ;",
+      "Rect last ;",
+      "Vector2Int screen ;"
+    ],
+    "methods": [
+      {
+        "owner": "SafeArea",
+        "name": "Awake",
+        "signature": "void Awake ( )"
+      },
+      {
+        "owner": "SafeArea",
+        "name": "OnEnable",
+        "signature": "void OnEnable ( )"
+      },
+      {
+        "owner": "SafeArea",
+        "name": "OnDisable",
+        "signature": "void OnDisable ( )"
+      },
+      {
+        "owner": "SafeArea",
+        "name": "Refresh",
+        "signature": "void Refresh ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+    "fields": [
+      "[ SerializeField ] private GameObject popup ;",
+      "[ SerializeField ] private Slider music , sfx ;",
+      "[ SerializeField ] private Toggle haptic ;",
+      "[ SerializeField ] private Button open , close ;",
+      "private ButtonFeedback feedback ;",
+      "private bool wasOpen , leaving ;",
+      "[ SerializeField ] private Button home , replay ;",
+      "[ SerializeField ] private TMP_Text replayStatus ;",
+      "[ SerializeField ] private RewardedGameplay rewards ;",
+      "private GameOverController roundController ;"
+    ],
+    "methods": [
+      {
+        "owner": "SettingsPanel",
+        "name": "BuildNavigation",
+        "signature": "private void BuildNavigation ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "NavigationButton",
+        "signature": "private Button NavigationButton ( string name , string label , float left , float right )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "SetNavigationBusy",
+        "signature": "public void SetNavigationBusy ( bool value )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Home",
+        "signature": "public void Home ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Replay",
+        "signature": "public void Replay ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Awake",
+        "signature": "private void Awake ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Open",
+        "signature": "private void Open ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Close",
+        "signature": "public void Close ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "SynchronizeVisibility",
+        "signature": "private void SynchronizeVisibility ( bool visible )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "LateUpdate",
+        "signature": "private void LateUpdate ( )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Music",
+        "signature": "private void Music ( float value )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Sfx",
+        "signature": "private void Sfx ( float value )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Haptic",
+        "signature": "private void Haptic ( bool value )"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "OnApplicationPause",
+        "signature": "private void OnApplicationPause ( bool paused )"
+      }
+    ],
+    "properties": [
+      {
+        "owner": "SettingsPanel",
+        "name": "IsOpen",
+        "declaration": "public bool IsOpen =\u003E popup != null \u0026\u0026 popup . activeInHierarchy ;"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "ReplayStatus",
+        "declaration": "public TMP_Text ReplayStatus =\u003E replayStatus ;"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "Busy",
+        "declaration": "private bool Busy =\u003E leaving || ( rewards != null \u0026\u0026 rewards . IsBusy ) ;"
+      },
+      {
+        "owner": "SettingsPanel",
+        "name": "HapticEnabled",
+        "declaration": "public static bool HapticEnabled =\u003E PlayerPrefs . GetInt ( \u0022UI.Haptic\u0022 , 1 ) == 1 ;"
+      }
+    ],
+    "events": [
+      "home . onClick . AddListener ( Home )",
+      "replay . onClick . AddListener ( Replay )",
+      "open . onClick . AddListener ( Open )",
+      "close . onClick . AddListener ( Close )",
+      "music . onValueChanged . AddListener ( Music )",
+      "sfx . onValueChanged . AddListener ( Sfx )",
+      "haptic . onValueChanged . AddListener ( Haptic )",
+      "home . onClick . RemoveListener ( Home )",
+      "replay . onClick . RemoveListener ( Replay )",
+      "open . onClick . RemoveListener ( Open )",
+      "close . onClick . RemoveListener ( Close )",
+      "music . onValueChanged . RemoveListener ( Music )",
+      "sfx . onValueChanged . RemoveListener ( Sfx )",
+      "haptic . onValueChanged . RemoveListener ( Haptic )"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/TrayController.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private TrayManager tray ;",
+      "[ SerializeField ] private CanvasGroup [  ] slots ;",
+      "[ SerializeField ] private float slotFadeSeconds = .2f ;",
+      "[ SerializeField ] private bool anchorToSafeBottom = true ;"
+    ],
+    "methods": [
+      {
+        "owner": "TrayController",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "TrayController",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "TrayController",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "TrayController",
+        "name": "Refresh",
+        "signature": "private void Refresh ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [
+      "StopAllCoroutines ( )",
+      "StopAllCoroutines ( )",
+      "StartCoroutine ( UITween . Run ( slotFadeSeconds , t =\u003E group . alpha = Mathf . Lerp ( from , filled ? 1 : 0 , t ) ) )"
+    ],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+    "fields": [
+      "[ Header ( \u0022Top Bar UI Elements\u0022 ) ] [ SerializeField ] private TextMeshProUGUI coinText ;",
+      "[ SerializeField ] private TextMeshProUGUI scoreText ;",
+      "[ SerializeField ] private TextMeshProUGUI highScoreText ;",
+      "[ Header ( \u0022Game Over Modal\u0022 ) ] [ SerializeField ] private GameObject gameOverPanel ;",
+      "[ SerializeField ] private TextMeshProUGUI finalScoreText ;"
+    ],
+    "methods": [
+      {
+        "owner": "UIManager",
+        "name": "OnEnable",
+        "signature": "private void OnEnable ( )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "OnDisable",
+        "signature": "private void OnDisable ( )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "Start",
+        "signature": "private void Start ( )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "RefreshFromModel",
+        "signature": "private void RefreshFromModel ( )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "UpdateScore",
+        "signature": "private void UpdateScore ( int score )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "UpdateHighScore",
+        "signature": "private void UpdateHighScore ( int highScore )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "UpdateCoins",
+        "signature": "private void UpdateCoins ( int coins )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "ShowGameOverModal",
+        "signature": "private void ShowGameOverModal ( )"
+      },
+      {
+        "owner": "UIManager",
+        "name": "OnClickRestartButton",
+        "signature": "public void OnClickRestartButton ( )"
+      }
+    ],
+    "properties": [],
+    "events": [
+      "GameEvents . OnScoreChanged \u002B= UpdateScore",
+      "GameEvents . OnHighScoreChanged \u002B= UpdateHighScore",
+      "GameEvents . OnCoinsChanged \u002B= UpdateCoins",
+      "GameEvents . OnGameOver \u002B= ShowGameOverModal",
+      "GameEvents . OnScoreChanged -= UpdateScore",
+      "GameEvents . OnHighScoreChanged -= UpdateHighScore",
+      "GameEvents . OnCoinsChanged -= UpdateCoins",
+      "GameEvents . OnGameOver -= ShowGameOverModal"
+    ],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITheme.cs",
+    "fields": [
+      "[ Header ( \u0022Palette\u0022 ) ] public Color panel = new Color32 ( 22 , 35 , 58 , 255 ) ;",
+      "public Color cell = new Color32 ( 42 , 60 , 95 , 255 ) ;",
+      "public Color bevelLight = new Color32 ( 61 , 84 , 128 , 255 ) ;",
+      "public Color bevelDark = new Color32 ( 30 , 44 , 72 , 255 ) ;",
+      "public Color ghostValid = new Color ( 74 / 255f , 222 / 255f , 128 / 255f , .6f ) ;",
+      "public Color ghostInvalid = new Color ( 239 / 255f , 68 / 255f , 68 / 255f , .6f ) ;",
+      "public Color overlay = new Color ( 27 / 255f , 42 / 255f , 58 / 255f , .55f ) ;",
+      "[ Header ( \u0022Layout (reference pixels)\u0022 ) ] public float cellPixels = 96 , gap = 6 , padding = 20 , frame = 28 ;",
+      "public float boardMaxWidth = 1024 , trayCellPixels = 68 , bottomInset = 40 ;",
+      "public bool scaleFrameArtwork ;",
+      "public Vector4 frameArtworkInsets = new Vector4 ( .11f , .162f , .09f , .104f ) ;",
+      "public Sprite boardCrest ;",
+      "public float boardCrestWidthRatio = .13f ;",
+      "[ Header ( \u0022Drag\u0022 ) ] public float dragScale = 1.1f , dragAlpha = .9f , dragOffset = 100 ;",
+      "[ Header ( \u0022Block interaction\u0022 ) ] [ Min ( .01f ) ] public float dragLiftTime = .1f ;",
+      "[ Range ( 0 , 8 ) ] public float dragGlowPixels = 3 ;",
+      "[ Range ( 0 , 1 ) ] public float dragGlowIntensity = .55f ;",
+      "[ Range ( 0 , .2f ) ] public float placeBounceStrength = .06f ;",
+      "[ Min ( .01f ) ] public float placementHighlightDuration = .18f ;",
+      "[ Range ( 0 , 1 ) ] public float placementHighlightIntensity = .45f ;",
+      "public bool returnWithOvershoot = false ;",
+      "[ Header ( \u0022Animation (seconds)\u0022 ) ] public float placementTime = .15f , snapTime = .12f , returnTime = .25f ;",
+      "public float scoreTime = .35f , flashTime = .08f , clearTime = .2f ;",
+      "public float shakePixels = 4 , shakeTime = .15f , comboTime = .6f ;",
+      "[ Header ( \u0022Game Over\u0022 ) ] public float gameOverDelay = .5f , gameOverOpenTime = .25f , gameOverCloseTime = .15f , recordFlashTime = 1.2f ;",
+      "public Color recordGold = new Color32 ( 255 , 213 , 74 , 255 ) ;",
+      "[ Header ( \u0022Sliced surfaces and effects\u0022 ) ] public Sprite panelSprite , cellSprite , frameSprite , slotSprite , whiteBlock , squareParticle ;",
+      "[ Header ( \u0022Normal / hover / unavailable palette\u0022 ) ] public Sprite [  ] blockSprites = new Sprite [ 8 ] ;",
+      "public bool [  ] blockUsesTint = { false , false , false , false , false , false , true , true } ;",
+      "public Sprite [  ] highlightedSprites = new Sprite [ 8 ] , disabledSprites = new Sprite [ 8 ] ;",
+      "public Color [  ] blockColors = { new Color32 ( 59 , 130 , 246 , 255 ) , new Color32 ( 250 , 204 , 21 , 255 ) , new Color32 ( 239 , 68 , 68 , 255 ) , new Color32 ( 34 , 197 , 94 , 255 ) , new Color32 ( 6 , 182 , 212 , 255 ) , new Color32 ( 168 , 85 , 247 , 255 ) , new Color32 ( 249 , 115 , 22 , 255 ) , new Color32 ( 236 , 72 , 153 , 255 ) } ;"
+    ],
+    "methods": [
+      {
+        "owner": "UITheme",
+        "name": "TintFor",
+        "signature": "public Color TintFor ( int index )"
+      },
+      {
+        "owner": "UITheme",
+        "name": "OnValidate",
+        "signature": "private void OnValidate ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITween.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "UITween",
+        "name": "Back",
+        "signature": "public static float Back ( float t )"
+      },
+      {
+        "owner": "UITween",
+        "name": "Quad",
+        "signature": "public static float Quad ( float t )"
+      },
+      {
+        "owner": "UITween",
+        "name": "RunRealtime",
+        "signature": "public static IEnumerator RunRealtime ( float seconds , Action \u003C float \u003E frame , Action done = null )"
+      },
+      {
+        "owner": "UITween",
+        "name": "Run",
+        "signature": "public static IEnumerator Run ( float seconds , Action \u003C float \u003E frame , Action done = null )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BlockBlastRegressionTests.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "BlockBlastRegressionTests",
+        "name": "PlacementPreviewClearAndScoreRemainSynchronized",
+        "signature": "[ Test ] public void PlacementPreviewClearAndScoreRemainSynchronized ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BubblePopTests.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "BubblePopTests",
+        "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay",
+        "signature": "[ TestCase ( \u0022SpriteSelection\u0022 ) ] [ TestCase ( \u0022EffectPool\u0022 ) ] [ TestCase ( \u0022ClearSnapshots\u0022 ) ] public void RandomSpritesAndBubblePopRemainIndependentOfGameplay ( string check )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "GameOverTests",
+        "name": "RecordIsStrictAndResetPreservesHighScore",
+        "signature": "[ Test ] public void RecordIsStrictAndResetPreservesHighScore ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+    "fields": [],
+    "methods": [
+      {
+        "owner": "GameplayUITests",
+        "name": "MissingFillSpriteDoesNotBreakGhostOrPlacement",
+        "signature": "[ Test ] public void MissingFillSpriteDoesNotBreakGhostOrPlacement ( )"
+      },
+      {
+        "owner": "GameplayUITests",
+        "name": "BoardModelFindsClearPriorityWithoutMutatingState",
+        "signature": "[ Test ] public void BoardModelFindsClearPriorityWithoutMutatingState ( )"
+      }
+    ],
+    "properties": [],
+    "events": [],
+    "asyncOperations": [],
+    "waits": [],
+    "directives": []
+  }
+]

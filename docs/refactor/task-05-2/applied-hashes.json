@@ -1,0 +1,11 @@
+{
+  "Assets/_Project/Editor/GameplayUIInstaller.cs": "d7f80e0972df060fbefaf2f8ae75396fb25f46db581bc785b02358537a579268",
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs": "bf20f5bf375a228e4979b44f6ac3b43ab0f5b02417dec98ab0a5b7d118fde304",
+  "Assets/_Project/Editor/GameOverChecks.cs": "41506089db4225c20e6668925166f03bfd32ee535a30c781e1ff5d05b6d54ba7",
+  "Assets/_Project/Tests/Editor/GameOverTests.cs": "6d0fa15519dcd0d0c55cd54b3047d42e507123e3e6224584763bd282629ff163",
+  "Assets/_Project/Editor/PrefabContractValidator.cs": "66a5fd2250943382e3a89d6e58e670cf19048282f12744899bb0b23c5d131cbb",
+  "Assets/_Project/Scripts/UI/CellView.cs": "88b13dcc9317c42e472f22d6463c6896a72f9c09d38aacea9c9efc1754fde960",
+  "Assets/_Project/Scripts/UI/PieceView.cs": "509a867aead02eef1ea2ef79a5e562a48cd95e779a890213fb9e27e175100c32",
+  "Assets/_Project/Scripts/UI/ClearPresentation.cs": "be9f9cd33abb95e42fa7e9a291664b0fb9bb6550d56d8a6eceb7bef7e4b77884",
+  "Assets/_Project/Scripts/Core/Managers/AudioManager.cs": "7680875777385a8dbce054babbf6f005128e2ff378b9af3cba12c879f37f6ab1"
+}

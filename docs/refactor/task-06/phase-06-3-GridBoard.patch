@@ -1,0 +1,34 @@
+--- a/Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
++++ b/Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
+@@ -456,7 +456,12 @@
+             {
+                 for (int c = 0; c < GRID_SIZE; c++)
+                 {
+-                    Model.Set(r, c, grid[r, c].IsOccupied);
++                    var cell = grid[r, c];
++                    // Bound cells already read this model. Only legacy/unbound adapters need copying.
++                    if (!cell.IsBoundTo(Model, r, c))
++                    {
++                        Model.Set(r, c, cell.IsOccupied);
++                    }
+                 }
+             }
+         }
+@@ -471,11 +476,12 @@
+             }
+ 
+             bool[,] matrix = shapeData.GetMatrix();
+-            for (int r = 0; r < GRID_SIZE; r++)
+-            {
+-                for (int c = 0; c < GRID_SIZE; c++)
+-                {
+-                    if (CanPlaceShape(matrix, r, c))
++            SyncModel();
++            for (int r = 0; r < GRID_SIZE; r++)
++            {
++                for (int c = 0; c < GRID_SIZE; c++)
++                {
++                    if (Model.CanPlace(matrix, r, c))
+                     {
+                         return true;
+                     }

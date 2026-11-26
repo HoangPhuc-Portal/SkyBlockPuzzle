@@ -1,0 +1,1484 @@
+--- Assets/_Project/Scripts/UI/BackgroundView.cs (task baseline)
++++ Assets/_Project/Scripts/UI/BackgroundView.cs
+@@ -1,23 +1,38 @@
+ using UnityEngine;
++
+ namespace BlockBlast.UI
+ {
+     public sealed class BackgroundView : MonoBehaviour
+     {
+-        [SerializeField] private UITheme theme;
+-        [SerializeField] private SpriteRenderer dim;
+-        [SerializeField] private SpriteRenderer soft;
+-        [SerializeField] private Transform plane;
++        [SerializeField]
++        private UITheme theme;
++        [SerializeField]
++        private SpriteRenderer dim;
++        [SerializeField]
++        private SpriteRenderer soft;
++        [SerializeField]
++        private Transform plane;
+         private Vector2Int lastSize;
+-        [SerializeField] private SpriteRenderer background;
+-        [SerializeField] private RectTransform artworkViewport;
+-        [SerializeField] private SpriteRenderer extendedSky;
++        [SerializeField]
++        private SpriteRenderer background;
++        [SerializeField]
++        private RectTransform artworkViewport;
++        [SerializeField]
++        private SpriteRenderer extendedSky;
+         private readonly Vector3[] corners = new Vector3[4];
+         private Rect lastArtworkBounds;
+         private MaterialPropertyBlock skyProperties;
+ 
+         private void OnEnable() => Canvas.willRenderCanvases += Layout;
++
+         private void OnDisable() => Canvas.willRenderCanvases -= Layout;
+-        public void RefreshAuthoredLayout() { lastSize = Vector2Int.zero; Layout(); }
++
++        public void RefreshAuthoredLayout()
++        {
++            lastSize = Vector2Int.zero;
++            Layout();
++        }
++
+         private void Layout()
+         {
+             var size = new Vector2Int(Screen.width, Screen.height);
+@@ -27,7 +42,12 @@
+                 artworkViewport.GetWorldCorners(corners);
+                 artworkBounds = new Rect(corners[0], corners[2] - corners[0]);
+             }
+-            if ((size == lastSize && artworkBounds == lastArtworkBounds) || Camera.main == null) return;
++
++            if ((size == lastSize && artworkBounds == lastArtworkBounds) || Camera.main == null)
++            {
++                return;
++            }
++
+             lastArtworkBounds = artworkBounds;
+             lastSize = size;
+             var camera = Camera.main;
+@@ -36,9 +56,14 @@
+             {
+                 Vector2 pixel = new Vector2((i == 1 || i == 2) ? size.x : 0, i >= 2 ? size.y : 0);
+                 var ray = camera.ScreenPointToRay(pixel);
+-                if (!worldPlane.Raycast(ray, out float distance)) return;
++                if (!worldPlane.Raycast(ray, out float distance))
++                {
++                    return;
++                }
++
+                 corners[i] = ray.GetPoint(distance);
+             }
++
+             float minX = Mathf.Min(corners[0].x, corners[3].x);
+             float maxX = Mathf.Max(corners[1].x, corners[2].x);
+             Vector3 center = new Vector3((minX + maxX) * .5f, (corners[0].y + corners[2].y) * .5f, plane.position.z);
+@@ -50,6 +75,7 @@
+                 float skyCover = Mathf.Max(extent.x / skySize.x, extent.y / skySize.y);
+                 extendedSky.transform.localScale = new Vector3(skyCover, skyCover, 1);
+             }
++
+             if (background != null && background.sprite != null)
+             {
+                 var native = background.sprite.bounds.size;
+@@ -64,31 +90,44 @@
+                     var high = RectTransformUtility.WorldToScreenPoint(uiCamera, corners[2]);
+                     if (extendedSky != null)
+                     {
+-                        if (skyProperties == null) skyProperties = new MaterialPropertyBlock();
++                        if (skyProperties == null)
++                        {
++                            skyProperties = new MaterialPropertyBlock();
++                        }
++
+                         extendedSky.GetPropertyBlock(skyProperties);
+-                        skyProperties.SetVector("_ArtworkRect", new Vector4(low.x / size.x, low.y / size.y,
+-                            (high.x - low.x) / size.x, (high.y - low.y) / size.y));
++                        skyProperties.SetVector("_ArtworkRect", new Vector4(low.x / size.x, low.y / size.y, (high.x - low.x) / size.x, (high.y - low.y) / size.y));
+                         extendedSky.SetPropertyBlock(skyProperties);
+                     }
++
+                     var a = camera.ScreenPointToRay(low);
+                     var b = camera.ScreenPointToRay(high);
+                     if (worldPlane.Raycast(a, out float da) && worldPlane.Raycast(b, out float db))
+                     {
+-                        var first = a.GetPoint(da); var last = b.GetPoint(db);
++                        var first = a.GetPoint(da);
++                        var last = b.GetPoint(db);
+                         artCenter = (first + last) * .5f;
+                         artExtent = new Vector2(last.x - first.x, last.y - first.y);
+                     }
+                 }
++
+                 float cover = Mathf.Max(artExtent.x / native.x, artExtent.y / native.y);
+                 background.transform.position = new Vector3(artCenter.x, artCenter.y, background.transform.position.z);
+                 background.transform.localScale = new Vector3(cover, cover, 1);
+             }
+-            foreach (var renderer in new[] { dim, soft })
++
++            foreach (var renderer in new[]
++            {
++                dim,
++                soft
++            }
++
++            )
+             {
+                 renderer.transform.SetPositionAndRotation(center, Quaternion.identity);
+-                renderer.transform.localScale = new Vector3(extent.x / renderer.sprite.bounds.size.x,
+-                    extent.y / renderer.sprite.bounds.size.y, 1);
++                renderer.transform.localScale = new Vector3(extent.x / renderer.sprite.bounds.size.x, extent.y / renderer.sprite.bounds.size.y, 1);
+             }
++
+             dim.color = theme.overlay;
+         }
+     }
+--- Assets/_Project/Scripts/UI/BoardView.cs (task baseline)
++++ Assets/_Project/Scripts/UI/BoardView.cs
+@@ -6,22 +6,33 @@
+     [DefaultExecutionOrder(100)]
+     public sealed class BoardView : MonoBehaviour
+     {
+-        [SerializeField] private UITheme theme;
+-        [SerializeField] private GridBoard board;
+-        [SerializeField] private RectTransform viewport;
+-        [SerializeField] private SpriteRenderer panel;
+-        [SerializeField] private SpriteRenderer frame;
++        [SerializeField]
++        private UITheme theme;
++        [SerializeField]
++        private GridBoard board;
++        [SerializeField]
++        private RectTransform viewport;
++        [SerializeField]
++        private SpriteRenderer panel;
++        [SerializeField]
++        private SpriteRenderer frame;
+         [Tooltip("Fit the authored viewport, including any parent design-space scale.")]
+-        [SerializeField] private bool fitAuthoredViewport;
++        [SerializeField]
++        private bool fitAuthoredViewport;
+         [Tooltip("Allow the Editor-only layout preview for this scene. Does not run game initialization.")]
+-        [SerializeField] private bool previewLayoutInEditor;
++        [SerializeField]
++        private bool previewLayoutInEditor;
++
+         public bool PreviewLayoutInEditor => previewLayoutInEditor;
++
+         private readonly Vector3[] corners = new Vector3[4];
+         private Rect lastBounds;
+         private Vector2Int lastScreen;
++
+         public UITheme Theme => theme;
+ 
+         private void OnEnable() => Canvas.willRenderCanvases += Layout;
++
+         private void OnDisable() => Canvas.willRenderCanvases -= Layout;
+ 
+         private void Start()
+@@ -29,21 +40,38 @@
+             if (board != null)
+             {
+                 var existingCrest = board.transform.Find("ReferenceBoardCrest");
+-                if (existingCrest != null) Destroy(existingCrest.gameObject);
++                if (existingCrest != null)
++                {
++                    Destroy(existingCrest.gameObject);
++                }
+             }
++
+             if (!board.HasAuthoredCells)
++            {
+                 foreach (var cell in board.GetComponentsInChildren<GridCell>())
++                {
+                     cell.GetComponent<CellView>().Configure(theme);
++                }
++            }
++
+             Layout();
+         }
+ 
+         // Explicit Editor tooling calls the same layout without initializing gameplay.
+-        public void RefreshAuthoredLayout() { lastScreen = Vector2Int.zero; Layout(); }
++        public void RefreshAuthoredLayout()
++        {
++            lastScreen = Vector2Int.zero;
++            Layout();
++        }
+ 
+         // Only a resolution/safe-area change triggers reflow. No per-frame board rebuilding.
+         private void Layout()
+         {
+-            if (board == null || viewport == null || theme == null || Camera.main == null) return;
++            if (board == null || viewport == null || theme == null || Camera.main == null)
++            {
++                return;
++            }
++
+             var canvas = viewport.GetComponentInParent<Canvas>();
+             var uiCamera = canvas.renderMode == RenderMode.ScreenSpaceOverlay ? null : canvas.worldCamera;
+             viewport.GetWorldCorners(corners);
+@@ -51,12 +79,14 @@
+             Vector2 high = RectTransformUtility.WorldToScreenPoint(uiCamera, corners[2]);
+             var bounds = new Rect(low, high - low);
+             var screen = new Vector2Int(Screen.width, Screen.height);
+-            if (lastBounds == bounds && lastScreen == screen) return;
++            if (lastBounds == bounds && lastScreen == screen)
++            {
++                return;
++            }
++
+             lastBounds = bounds;
+             lastScreen = screen;
+-
+-            float referenceWidth = GridBoard.GRID_SIZE * theme.cellPixels
+-                + (GridBoard.GRID_SIZE - 1) * theme.gap + 2 * (theme.padding + theme.frame);
++            float referenceWidth = GridBoard.GRID_SIZE * theme.cellPixels + (GridBoard.GRID_SIZE - 1) * theme.gap + 2 * (theme.padding + theme.frame);
+             float fitWidth = bounds.width, fitHeight = bounds.height;
+             if (theme.scaleFrameArtwork)
+             {
+@@ -65,16 +95,26 @@
+                 fitWidth *= Mathf.Max(.1f, 1 - inset.x - inset.z) / innerFraction;
+                 fitHeight *= Mathf.Max(.1f, 1 - inset.y - inset.w) / innerFraction;
+             }
+-            float pixels = fitAuthoredViewport ? Mathf.Min(fitWidth, fitHeight)
+-                : Mathf.Min(fitWidth, fitHeight, Mathf.Min(referenceWidth, theme.boardMaxWidth) * canvas.scaleFactor);
++
++            float pixels = fitAuthoredViewport ?
++                Mathf.Min(fitWidth, fitHeight) :
++                Mathf.Min(fitWidth, fitHeight, Mathf.Min(referenceWidth, theme.boardMaxWidth) * canvas.scaleFactor);
+             var camera = Camera.main;
+             var plane = new Plane(Vector3.forward, new Vector3(0, 0, board.BoardZ));
+             var center = (low + high) * .5f;
+             var ray = camera.ScreenPointToRay(center);
+-            if (!plane.Raycast(ray, out float distance)) return;
++            if (!plane.Raycast(ray, out float distance))
++            {
++                return;
++            }
++
+             Vector3 world = ray.GetPoint(distance);
+             var edgeRay = camera.ScreenPointToRay(center + Vector2.right * pixels * .5f);
+-            if (!plane.Raycast(edgeRay, out float edgeDistance)) return;
++            if (!plane.Raycast(edgeRay, out float edgeDistance))
++            {
++                return;
++            }
++
+             float width = Vector3.Distance(world, edgeRay.GetPoint(edgeDistance)) * 2;
+             if (theme.scaleFrameArtwork)
+             {
+@@ -82,11 +122,10 @@
+                 float inner = width - 2 * width / referenceWidth * theme.frame;
+                 float frameWidth = inner / Mathf.Max(.1f, 1 - inset.x - inset.z);
+                 float frameHeight = inner / Mathf.Max(.1f, 1 - inset.y - inset.w);
+-                world -= new Vector3((inset.z - inset.x) * frameWidth * .5f,
+-                    (inset.w - inset.y) * frameHeight * .5f, 0);
++                world -= new Vector3((inset.z - inset.x) * frameWidth * .5f, (inset.w - inset.y) * frameHeight * .5f, 0);
+             }
+-            board.Reflow(world, width / referenceWidth * (theme.cellPixels + theme.gap),
+-                width / referenceWidth * theme.cellPixels);
++
++            board.Reflow(world, width / referenceWidth * (theme.cellPixels + theme.gap), width / referenceWidth * theme.cellPixels);
+             if (frame != null)
+             {
+                 frame.size = Vector2.one * width;
+@@ -100,13 +139,15 @@
+                     float frameHeight = inner / Mathf.Max(.1f, 1 - inset.y - inset.w);
+                     frame.transform.localScale = new Vector3(frameWidth / artwork.x, frameHeight / artwork.y, 1);
+                     frame.transform.rotation = Quaternion.identity;
+-                    frame.transform.position = board.transform.position + new Vector3(
+-                        (inset.z - inset.x) * frameWidth * .5f,
+-                        (inset.w - inset.y) * frameHeight * .5f, 0);
+-
++                    frame.transform.position = board.transform.position +
++                        new Vector3((inset.z - inset.x) * frameWidth * .5f, (inset.w - inset.y) * frameHeight * .5f, 0);
+                 }
+             }
+-            if (panel != null) panel.size = Vector2.one * (width - 2 * width / referenceWidth * theme.frame);
++
++            if (panel != null)
++            {
++                panel.size = Vector2.one * (width - 2 * width / referenceWidth * theme.frame);
++            }
+         }
+     }
+ }
+--- Assets/_Project/Scripts/UI/ButtonAudio.cs (task baseline)
++++ Assets/_Project/Scripts/UI/ButtonAudio.cs
+@@ -1,6 +1,7 @@
+ using UnityEngine;
+ using UnityEngine.UI;
+ using BlockBlast.Managers;
++
+ namespace BlockBlast.UI
+ {
+     // Button.onClick covers completed pointer clicks and keyboard/controller Submit.
+@@ -9,9 +10,13 @@
+     public sealed class ButtonAudio : MonoBehaviour
+     {
+         private Button button;
++
+         private void Awake() => button = GetComponent<Button>();
++
+         private void OnEnable() => button.onClick.AddListener(Play);
++
+         private void OnDisable() => button.onClick.RemoveListener(Play);
++
+         private void Play() => AudioManager.Instance?.PlayButtonSound();
+     }
+ }
+--- Assets/_Project/Scripts/UI/ButtonFeedback.cs (task baseline)
++++ Assets/_Project/Scripts/UI/ButtonFeedback.cs
+@@ -2,6 +2,7 @@
+ using UnityEngine;
+ using UnityEngine.EventSystems;
+ using UnityEngine.UI;
++
+ namespace BlockBlast.UI
+ {
+     public sealed class ButtonFeedback : MonoBehaviour, IPointerDownHandler, IPointerUpHandler, IPointerExitHandler
+@@ -10,19 +11,54 @@
+         bool initialized, controlled;
+         Selectable selectable;
+         Coroutine tween;
++
+         void Awake() => Initialize();
+-        void Initialize() { if (initialized) return; originalScale = transform.localScale; selectable = GetComponent<Selectable>(); initialized = true; }
+-        public void UseControlledFeedback() { Initialize(); controlled = true; }
++
++        void Initialize()
++        {
++            if (initialized)
++            {
++                return;
++            }
++
++            originalScale = transform.localScale;
++            selectable = GetComponent<Selectable>();
++            initialized = true;
++        }
++
++        public void UseControlledFeedback()
++        {
++            Initialize();
++            controlled = true;
++        }
++
+         public void OnPointerDown(PointerEventData e)
+         {
+             Initialize();
+             if (!controlled && isActiveAndEnabled && (e == null || e.button == PointerEventData.InputButton.Left) &&
+-                (selectable == null || (selectable.IsActive() && selectable.IsInteractable()))) Scale(.9f);
++                (selectable == null || (selectable.IsActive() && selectable.IsInteractable())))
++            {
++                Scale(.9f);
++            }
+         }
+-        public void OnPointerUp(PointerEventData e) { if (!controlled) Scale(1); }
+-        public void OnPointerExit(PointerEventData e) { if (!controlled) Scale(1); }
++
++        public void OnPointerUp(PointerEventData e)
++        {
++            if (!controlled)
++            {
++                Scale(1);
++            }
++        }
++
++        public void OnPointerExit(PointerEventData e)
++        {
++            if (!controlled)
++            {
++                Scale(1);
++            }
++        }
++
+         public void SetExpanded(bool expanded) => Scale(expanded ? 1.1f : 1);
+-
+ 
+         IEnumerator Animate(float factor)
+         {
+@@ -31,14 +67,38 @@
+             yield return UITween.RunRealtime(.1f, t => transform.localScale = Vector3.Lerp(from, target, UITween.Quad(t)));
+             transform.localScale = target;
+         }
++
+         void Scale(float factor)
+         {
+-            Initialize(); CancelTween();
+-            if (isActiveAndEnabled) tween = StartCoroutine(Animate(factor));
+-            else transform.localScale = originalScale;
++            Initialize();
++            CancelTween();
++            if (isActiveAndEnabled)
++            {
++                tween = StartCoroutine(Animate(factor));
++            }
++            else
++            {
++                transform.localScale = originalScale;
++            }
+         }
+-        void CancelTween() { if (tween != null) StopCoroutine(tween); tween = null; }
+-        public void ResetScale() { Initialize(); CancelTween(); transform.localScale = originalScale; }
++
++        void CancelTween()
++        {
++            if (tween != null)
++            {
++                StopCoroutine(tween);
++            }
++
++            tween = null;
++        }
++
++        public void ResetScale()
++        {
++            Initialize();
++            CancelTween();
++            transform.localScale = originalScale;
++        }
++
+         void OnDisable() => ResetScale();
+     }
+ }
+--- Assets/_Project/Scripts/UI/CellView.cs (task baseline)
++++ Assets/_Project/Scripts/UI/CellView.cs
+@@ -1,22 +1,31 @@
+ using UnityEngine;
++
+ namespace BlockBlast.UI
+ {
+     [RequireComponent(typeof(BlockBlast.Grid.GridCell))]
+     public sealed class CellView : MonoBehaviour
+     {
+-        [SerializeField] private UITheme theme;
+-        [SerializeField] private SpriteRenderer background;
++        [SerializeField]
++        private UITheme theme;
++        [SerializeField]
++        private SpriteRenderer background;
+         private Coroutine placement;
+         private Transform animatedFill;
+         private Vector3 restScale;
+         private SpriteRenderer placementGlow;
++
+         public UITheme Theme => theme;
++
+         public bool IsAnimating => placement != null;
+ 
+         public void Configure(UITheme value)
+         {
+             theme = value;
+-            if (background == null) background = GetComponent<SpriteRenderer>();
++            if (background == null)
++            {
++                background = GetComponent<SpriteRenderer>();
++            }
++
+             background.sprite = theme.cellSprite;
+             background.drawMode = SpriteDrawMode.Sliced;
+             background.size = Vector2.one * .96f;
+@@ -25,7 +34,11 @@
+ 
+         public void AnimatePlacement(Transform fill, SpriteRenderer glowSource = null)
+         {
+-            if (theme == null || !isActiveAndEnabled) return;
++            if (theme == null || !isActiveAndEnabled)
++            {
++                return;
++            }
++
+             ResetAnimation();
+             animatedFill = fill;
+             restScale = fill.localScale;
+@@ -44,6 +57,7 @@
+                 placementGlow.sortingLayerID = glowSource.sortingLayerID;
+                 placementGlow.sortingOrder = fill.GetComponent<SpriteRenderer>().sortingOrder + 1;
+             }
++
+             float bounce = Mathf.Max(.01f, theme.placementTime);
+             float flash = Mathf.Max(.01f, theme.placementHighlightDuration);
+             float duration = Mathf.Max(bounce, flash);
+@@ -58,23 +72,40 @@
+                     placementGlow.enabled = a > 0;
+                     placementGlow.color = new Color(1, 1, 1, theme.placementHighlightIntensity * a);
+                 }
+-            }, () => { RestoreVisual(); placement = null; }));
++            }, () =>
++            {
++                RestoreVisual();
++                placement = null;
++            }));
+         }
+ 
+         private void RestoreVisual()
+         {
+-            if (animatedFill != null) animatedFill.localScale = restScale;
++            if (animatedFill != null)
++            {
++                animatedFill.localScale = restScale;
++            }
++
+             animatedFill = null;
+-            if (placementGlow != null) placementGlow.enabled = false;
++            if (placementGlow != null)
++            {
++                placementGlow.enabled = false;
++            }
+         }
+ 
+         public void ResetAnimation()
+         {
+-            if (placement != null) StopCoroutine(placement);
++            if (placement != null)
++            {
++                StopCoroutine(placement);
++            }
++
+             placement = null;
+             RestoreVisual();
+         }
++
+         private void OnEnable() => BlockBlast.Core.GameEvents.OnGameOver += ResetAnimation;
++
+         private void OnDisable()
+         {
+             BlockBlast.Core.GameEvents.OnGameOver -= ResetAnimation;
+--- Assets/_Project/Scripts/UI/ClearPresentation.cs (task baseline)
++++ Assets/_Project/Scripts/UI/ClearPresentation.cs
+@@ -1,42 +1,226 @@
+-using System.Collections;using System.Collections.Generic;using UnityEngine;using TMPro;using BlockBlast.Grid;using BlockBlast.Core;
+-namespace BlockBlast.UI {
+-public sealed class ClearPresentation:MonoBehaviour {
+- [SerializeField]UITheme theme;[SerializeField]BlockBlast.Effects.BubblePopConfig clearConfig;[SerializeField]GridBoard board;[SerializeField]TextMeshProUGUI combo;
+- SpriteRenderer[] lines;Vector3[] lineStarts,lineEnds;int activeLines;Coroutine shake,pop,glow;Camera camera;Vector3 cameraRest;
+- void Awake(){camera=Camera.main;int size=board.Model!=null?board.Model.Size:GridBoard.GRID_SIZE;lines=new SpriteRenderer[size*2];lineStarts=new Vector3[lines.Length];lineEnds=new Vector3[lines.Length];for(int i=0;i<lines.Length;i++){var go=new GameObject("ClearGlow"+i);go.transform.SetParent(transform);lines[i]=go.AddComponent<SpriteRenderer>();lines[i].sprite=theme.squareParticle;lines[i].sortingOrder=30;lines[i].enabled=false;}combo.gameObject.SetActive(false);}
+- void OnEnable(){GameEvents.OnCellsCleared+=Clear;GameEvents.OnShapePlaced+=ResetEffects;GameEvents.OnGameOver+=ResetEffects;GameEvents.OnBoardReset+=BoardReset;}
+- void BoardReset(GridBoard source){if(source==board)ResetEffects();}
+- void OnDisable(){GameEvents.OnCellsCleared-=Clear;GameEvents.OnShapePlaced-=ResetEffects;GameEvents.OnGameOver-=ResetEffects;GameEvents.OnBoardReset-=BoardReset;ResetEffects();}
+- public void ResetEffects(){StopAllCoroutines();if(camera!=null&&shake!=null)camera.transform.position=cameraRest;shake=pop=glow=null;activeLines=0;if(lines!=null)foreach(var line in lines)line.enabled=false;if(combo!=null)combo.gameObject.SetActive(false);}
+- void Clear(GridBoard source,IReadOnlyList<ClearedCellInfo> cells){if(source!=board)return;int size=board.Model.Size;int[] rows=new int[size],cols=new int[size];var unique=new HashSet<Vector2Int>();foreach(var cell in cells){if(unique.Add(new Vector2Int(cell.Row,cell.Col))){rows[cell.Row]++;cols[cell.Col]++;}}int count=0;for(int i=0;i<size;i++){if(rows[i]==size){Line(count++,board.CellPosition(i,0),board.CellPosition(i,size-1));}if(cols[i]==size){Line(count++,board.CellPosition(0,i),board.CellPosition(size-1,i));}}
+- if(glow!=null)StopCoroutine(glow);activeLines=count;glow=StartCoroutine(Sweep(count));
+- if(shake!=null){StopCoroutine(shake);camera.transform.position=cameraRest;}cameraRest=camera.transform.position;float pixels=Vector2.Distance(camera.WorldToScreenPoint(board.transform.position),camera.WorldToScreenPoint(board.transform.position+Vector3.right));float amp=theme.shakePixels/Mathf.Max(1,pixels)*Mathf.Min(2,1+.15f*(count-1));shake=StartCoroutine(UITween.Run(theme.shakeTime,t=>camera.transform.position=cameraRest+new Vector3(Mathf.Sin(t*40),Mathf.Cos(t*35),0)*amp*(1-t),()=>{camera.transform.position=cameraRest;shake=null;}));
+- var scoreModel=BlockBlast.Managers.GameManager.Instance;
+- if(scoreModel!=null){if(pop!=null)StopCoroutine(pop);combo.text=(scoreModel.LastPerfectClear?"PERFECT CLEAR! +300\n":"")+(count==2?"DOUBLE CLEAR!\n":count==3?"TRIPLE CLEAR!\n":count>3?"AMAZING!\n":"")+(scoreModel.CurrentCombo>1?"COMBO x"+scoreModel.CurrentCombo+"\n":"")+"+"+scoreModel.LastScoreGain;combo.gameObject.SetActive(true);pop=StartCoroutine(UITween.Run(theme.comboTime,t=>{float s=t<.35f?Mathf.Lerp(.5f,1.2f,UITween.Quad(t/.35f)):Mathf.Lerp(1.2f,1,(t-.35f)/.65f);combo.transform.localScale=Vector3.one*s;combo.alpha=t<.6f?1:1-(t-.6f)/.4f;},()=>{combo.gameObject.SetActive(false);pop=null;}));}
+- Haptics.Pulse();
+- }
+- // Reuse the existing line renderers as moving energy streaks.
+- IEnumerator Sweep(int count){
+- float preview=clearConfig!=null?clearConfig.clearPreviewDuration:.08f;
+- float duration=clearConfig!=null?clearConfig.sweepDuration:.2f;
+- float elapsed=0;
+- while(elapsed<preview+duration){
+- elapsed+=Time.deltaTime;float t=Mathf.Clamp01((elapsed-preview)/duration);
+- for(int i=0;i<count;i++){
+- var line=lines[i];line.enabled=elapsed>=preview;
+- line.transform.position=Vector3.Lerp(lineStarts[i],lineEnds[i],t);
+- Color color=clearConfig!=null?clearConfig.energyColor:new Color(1,.76f,.16f,1);
+- color.a*=Mathf.Sin(t*Mathf.PI)*Mathf.Min(.9f,.7f+.05f*count);line.color=color;
+- }
+- yield return null;
+- }
+- foreach(var line in lines)line.enabled=false;activeLines=0;glow=null;
+- }
+- void Line(int index,Vector3 start,Vector3 end){
+- var line=lines[index];line.enabled=false;lineStarts[index]=start;lineEnds[index]=end;
+- line.transform.position=start;Vector3 direction=(end-start).normalized;
+- line.transform.rotation=Quaternion.Euler(0,0,Mathf.Atan2(direction.y,direction.x)*Mathf.Rad2Deg);
+- var size=theme.squareParticle.bounds.size;
+- line.transform.localScale=new Vector3(board.CellSize*1.35f/size.x,board.CellSize*.12f/size.y,1);
+- }
+-}}
++using System.Collections;
++using System.Collections.Generic;
++using UnityEngine;
++using TMPro;
++using BlockBlast.Grid;
++using BlockBlast.Core;
++
++namespace BlockBlast.UI
++{
++    public sealed class ClearPresentation : MonoBehaviour
++    {
++        [SerializeField]
++        UITheme theme;
++        [SerializeField]
++        BlockBlast.Effects.BubblePopConfig clearConfig;
++        [SerializeField]
++        GridBoard board;
++        [SerializeField]
++        TextMeshProUGUI combo;
++        SpriteRenderer[] lines;
++        Vector3[] lineStarts, lineEnds;
++        int activeLines;
++        Coroutine shake, pop, glow;
++        Camera camera;
++        Vector3 cameraRest;
++
++        void Awake()
++        {
++            camera = Camera.main;
++            int size = board.Model != null ? board.Model.Size : GridBoard.GRID_SIZE;
++            lines = new SpriteRenderer[size * 2];
++            lineStarts = new Vector3[lines.Length];
++            lineEnds = new Vector3[lines.Length];
++            for (int i = 0; i < lines.Length; i++)
++            {
++                var go = new GameObject("ClearGlow" + i);
++                go.transform.SetParent(transform);
++                lines[i] = go.AddComponent<SpriteRenderer>();
++                lines[i].sprite = theme.squareParticle;
++                lines[i].sortingOrder = 30;
++                lines[i].enabled = false;
++            }
++
++            combo.gameObject.SetActive(false);
++        }
++
++        void OnEnable()
++        {
++            GameEvents.OnCellsCleared += Clear;
++            GameEvents.OnShapePlaced += ResetEffects;
++            GameEvents.OnGameOver += ResetEffects;
++            GameEvents.OnBoardReset += BoardReset;
++        }
++
++        void BoardReset(GridBoard source)
++        {
++            if (source == board)
++            {
++                ResetEffects();
++            }
++        }
++
++        void OnDisable()
++        {
++            GameEvents.OnCellsCleared -= Clear;
++            GameEvents.OnShapePlaced -= ResetEffects;
++            GameEvents.OnGameOver -= ResetEffects;
++            GameEvents.OnBoardReset -= BoardReset;
++            ResetEffects();
++        }
++
++        public void ResetEffects()
++        {
++            StopAllCoroutines();
++            if (camera != null && shake != null)
++            {
++                camera.transform.position = cameraRest;
++            }
++
++            shake = pop = glow = null;
++            activeLines = 0;
++            if (lines != null)
++            {
++                foreach (var line in lines)
++                {
++                    line.enabled = false;
++                }
++            }
++
++            if (combo != null)
++            {
++                combo.gameObject.SetActive(false);
++            }
++        }
++
++        void Clear(GridBoard source, IReadOnlyList<ClearedCellInfo> cells)
++        {
++            if (source != board)
++            {
++                return;
++            }
++
++            int size = board.Model.Size;
++            int[] rows = new int[size], cols = new int[size];
++            var unique = new HashSet<Vector2Int>();
++            foreach (var cell in cells)
++            {
++                if (unique.Add(new Vector2Int(cell.Row, cell.Col)))
++                {
++                    rows[cell.Row]++;
++                    cols[cell.Col]++;
++                }
++            }
++
++            int count = 0;
++            for (int i = 0; i < size; i++)
++            {
++                if (rows[i] == size)
++                {
++                    Line(count++, board.CellPosition(i, 0), board.CellPosition(i, size - 1));
++                }
++
++                if (cols[i] == size)
++                {
++                    Line(count++, board.CellPosition(0, i), board.CellPosition(size - 1, i));
++                }
++            }
++
++            if (glow != null)
++            {
++                StopCoroutine(glow);
++            }
++
++            activeLines = count;
++            glow = StartCoroutine(Sweep(count));
++            if (shake != null)
++            {
++                StopCoroutine(shake);
++                camera.transform.position = cameraRest;
++            }
++
++            cameraRest = camera.transform.position;
++            float pixels = Vector2.Distance(
++                camera.WorldToScreenPoint(board.transform.position),
++                camera.WorldToScreenPoint(board.transform.position + Vector3.right));
++            float amp = theme.shakePixels / Mathf.Max(1, pixels) * Mathf.Min(2, 1 + .15f * (count - 1));
++            shake = StartCoroutine(UITween.Run(theme.shakeTime, t => camera.transform.position = cameraRest + new Vector3(Mathf.Sin(t * 40), Mathf.Cos(t * 35), 0) * amp * (1 - t), () =>
++            {
++                camera.transform.position = cameraRest;
++                shake = null;
++            }));
++            var scoreModel = BlockBlast.Managers.GameManager.Instance;
++            if (scoreModel != null)
++            {
++                if (pop != null)
++                {
++                    StopCoroutine(pop);
++                }
++
++                combo.text = (scoreModel.LastPerfectClear ? "PERFECT CLEAR! +300\n" : "") +
++                    (count == 2 ? "DOUBLE CLEAR!\n" : count == 3 ? "TRIPLE CLEAR!\n" : count > 3 ? "AMAZING!\n" : "") +
++                    (scoreModel.CurrentCombo > 1 ? "COMBO x" + scoreModel.CurrentCombo + "\n" : "") +
++                    "+" +
++                    scoreModel.LastScoreGain;
++                combo.gameObject.SetActive(true);
++                pop = StartCoroutine(UITween.Run(theme.comboTime, t =>
++                {
++                    float s = t < .35f ? Mathf.Lerp(.5f, 1.2f, UITween.Quad(t / .35f)) : Mathf.Lerp(1.2f, 1, (t - .35f) / .65f);
++                    combo.transform.localScale = Vector3.one * s;
++                    combo.alpha = t < .6f ? 1 : 1 - (t - .6f) / .4f;
++                }, () =>
++                {
++                    combo.gameObject.SetActive(false);
++                    pop = null;
++                }));
++            }
++
++            Haptics.Pulse();
++        }
++
++        // Reuse the existing line renderers as moving energy streaks.
++        IEnumerator Sweep(int count)
++        {
++            float preview = clearConfig != null ? clearConfig.clearPreviewDuration : .08f;
++            float duration = clearConfig != null ? clearConfig.sweepDuration : .2f;
++            float elapsed = 0;
++            while (elapsed < preview + duration)
++            {
++                elapsed += Time.deltaTime;
++                float t = Mathf.Clamp01((elapsed - preview) / duration);
++                for (int i = 0; i < count; i++)
++                {
++                    var line = lines[i];
++                    line.enabled = elapsed >= preview;
++                    line.transform.position = Vector3.Lerp(lineStarts[i], lineEnds[i], t);
++                    Color color = clearConfig != null ? clearConfig.energyColor : new Color(1, .76f, .16f, 1);
++                    color.a *= Mathf.Sin(t * Mathf.PI) * Mathf.Min(.9f, .7f + .05f * count);
++                    line.color = color;
++                }
++
++                yield return null;
++            }
++
++            foreach (var line in lines)
++            {
++                line.enabled = false;
++            }
++
++            activeLines = 0;
++            glow = null;
++        }
++
++        void Line(int index, Vector3 start, Vector3 end)
++        {
++            var line = lines[index];
++            line.enabled = false;
++            lineStarts[index] = start;
++            lineEnds[index] = end;
++            line.transform.position = start;
++            Vector3 direction = (end - start).normalized;
++            line.transform.rotation = Quaternion.Euler(0, 0, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg);
++            var size = theme.squareParticle.bounds.size;
++            line.transform.localScale = new Vector3(board.CellSize * 1.35f / size.x, board.CellSize * .12f / size.y, 1);
++        }
++    }
++}
+--- Assets/_Project/Scripts/UI/GameHUD.cs (task baseline)
++++ Assets/_Project/Scripts/UI/GameHUD.cs
+@@ -2,42 +2,108 @@
+ using TMPro;
+ using BlockBlast.Core;
+ using BlockBlast.Managers;
++
+ namespace BlockBlast.UI
+ {
+     public sealed class GameHUD : MonoBehaviour
+     {
+-        [SerializeField] UITheme theme;
++        [SerializeField]
++        UITheme theme;
+         // Preserve existing layout/references: left = record, central BEST = round score.
+-        [SerializeField] TextMeshProUGUI score, highScore;
+-        [SerializeField] bool separateScorePlates;
++        [SerializeField]
++        TextMeshProUGUI score, highScore;
++        [SerializeField]
++        bool separateScorePlates;
+         int displayed, displayedRecord, savedRecord;
+         Coroutine tween;
+         Vector3 originalScale;
+-        void Awake() { originalScale = highScore.transform.localScale; }
+-        void OnEnable() { GameEvents.OnScoreChanged += Score; GameEvents.OnHighScoreChanged += High; GameEvents.OnGameOver += RefreshImmediately; if(GameManager.Instance!=null)RefreshImmediately(); }
+-        void OnDisable() { GameEvents.OnScoreChanged -= Score; GameEvents.OnHighScoreChanged -= High; GameEvents.OnGameOver -= RefreshImmediately; StopAllCoroutines(); tween=null; highScore.transform.localScale=originalScale; }
++
++        void Awake()
++        {
++            originalScale = highScore.transform.localScale;
++        }
++
++        void OnEnable()
++        {
++            GameEvents.OnScoreChanged += Score;
++            GameEvents.OnHighScoreChanged += High;
++            GameEvents.OnGameOver += RefreshImmediately;
++            if (GameManager.Instance != null)
++            {
++                RefreshImmediately();
++            }
++        }
++
++        void OnDisable()
++        {
++            GameEvents.OnScoreChanged -= Score;
++            GameEvents.OnHighScoreChanged -= High;
++            GameEvents.OnGameOver -= RefreshImmediately;
++            StopAllCoroutines();
++            tween = null;
++            highScore.transform.localScale = originalScale;
++        }
++
+         void Start() => RefreshImmediately();
++
+         public void RefreshImmediately()
+         {
+-            var model=GameManager.Instance;if(model==null)return;
+-            StopAllCoroutines();tween=null;displayed=model.CurrentScore;
+-            savedRecord=displayedRecord=model.HighScore;Render();highScore.transform.localScale=originalScale;
++            var model = GameManager.Instance;
++            if (model == null)
++            {
++                return;
++            }
++
++            StopAllCoroutines();
++            tween = null;
++            displayed = model.CurrentScore;
++            savedRecord = displayedRecord = model.HighScore;
++            Render();
++            highScore.transform.localScale = originalScale;
+         }
+-        void High(int value) { savedRecord=value; }
+-        void Render() { score.text=displayedRecord.ToString();highScore.text=separateScorePlates?displayed.ToString():"<color=#FFD54A>BEST</color> <color=#FFFFFF>"+displayed+"</color>"; }
++
++        void High(int value)
++        {
++            savedRecord = value;
++        }
++
++        void Render()
++        {
++            score.text = displayedRecord.ToString();
++            highScore.text = separateScorePlates ? displayed.ToString() : "<color=#FFD54A>BEST</color> <color=#FFFFFF>" + displayed + "</color>";
++        }
++
+         void Score(int value)
+         {
+-            if(value==0){RefreshImmediately();return;}
+-            if(tween!=null)StopCoroutine(tween);
+-            int from=displayed, recordFrom=displayedRecord;
+-            int targetRecord=GameManager.Instance!=null?GameManager.Instance.HighScore:savedRecord;
+-            targetRecord=Mathf.Max(recordFrom,targetRecord);
+-            tween=StartCoroutine(UITween.Run(theme.scoreTime,t=>{
+-                float progress=UITween.Quad(t);
+-                displayed=Mathf.RoundToInt(Mathf.Lerp(from,value,progress));
+-                displayedRecord=Mathf.RoundToInt(Mathf.Lerp(recordFrom,targetRecord,progress));
+-                Render();highScore.transform.localScale=originalScale*(1+.08f*Mathf.Sin(t*Mathf.PI));
+-            },()=>{displayed=value;displayedRecord=targetRecord;Render();highScore.transform.localScale=originalScale;tween=null;}));
++            if (value == 0)
++            {
++                RefreshImmediately();
++                return;
++            }
++
++            if (tween != null)
++            {
++                StopCoroutine(tween);
++            }
++
++            int from = displayed, recordFrom = displayedRecord;
++            int targetRecord = GameManager.Instance != null ? GameManager.Instance.HighScore : savedRecord;
++            targetRecord = Mathf.Max(recordFrom, targetRecord);
++            tween = StartCoroutine(UITween.Run(theme.scoreTime, t =>
++            {
++                float progress = UITween.Quad(t);
++                displayed = Mathf.RoundToInt(Mathf.Lerp(from, value, progress));
++                displayedRecord = Mathf.RoundToInt(Mathf.Lerp(recordFrom, targetRecord, progress));
++                Render();
++                highScore.transform.localScale = originalScale * (1 + .08f * Mathf.Sin(t * Mathf.PI));
++            }, () =>
++            {
++                displayed = value;
++                displayedRecord = targetRecord;
++                Render();
++                highScore.transform.localScale = originalScale;
++                tween = null;
++            }));
+         }
+     }
+ }
+--- Assets/_Project/Scripts/UI/GameOverController.cs (task baseline)
++++ Assets/_Project/Scripts/UI/GameOverController.cs
+@@ -1,4 +1,3 @@
+-
+ using System.Collections;
+ using UnityEngine;
+ using UnityEngine.UI;
+@@ -14,51 +13,92 @@
+     /// <summary>Scene-owned presentation and ordered reset of the existing gameplay systems.</summary>
+     public sealed class GameOverController : MonoBehaviour
+     {
+-        [SerializeField] private UITheme theme;
+-        [SerializeField] private GridBoard board;
+-        [SerializeField] private TrayManager tray;
+-        [SerializeField] private GameManager scoreManager;
+-        [SerializeField] private GameObject popup;
+-        [SerializeField] private RectTransform panel;
+-        [SerializeField] private CanvasGroup group;
+-        [SerializeField] private TextMeshProUGUI finalScore, highScore;
+-        [SerializeField] private GameObject crown;
+-        [SerializeField] private Image recordGlow;
+-        [SerializeField] private Button replayButton, viewBoardButton;
+-        [SerializeField] private GameHUD hud;
+-        [SerializeField] private SettingsPanel settings;
+-        [SerializeField] private ClearPresentation clearPresentation;
+-        [SerializeField] private BlockBlast.Effects.BubblePopEffectPlayer bubbles;
+-
+-        [SerializeField] private RewardedGameplay rewards;
++        [SerializeField]
++        private UITheme theme;
++        [SerializeField]
++        private GridBoard board;
++        [SerializeField]
++        private TrayManager tray;
++        [SerializeField]
++        private GameManager scoreManager;
++        [SerializeField]
++        private GameObject popup;
++        [SerializeField]
++        private RectTransform panel;
++        [SerializeField]
++        private CanvasGroup group;
++        [SerializeField]
++        private TextMeshProUGUI finalScore, highScore;
++        [SerializeField]
++        private GameObject crown;
++        [SerializeField]
++        private Image recordGlow;
++        [SerializeField]
++        private Button replayButton, viewBoardButton;
++        [SerializeField]
++        private GameHUD hud;
++        [SerializeField]
++        private SettingsPanel settings;
++        [SerializeField]
++        private ClearPresentation clearPresentation;
++        [SerializeField]
++        private BlockBlast.Effects.BubblePopEffectPlayer bubbles;
++        [SerializeField]
++        private RewardedGameplay rewards;
++
+         public bool CanRequestRevive => isActiveAndEnabled && requested && !transitioning && popup.activeInHierarchy && group.interactable;
++
+         private bool requested, transitioning;
+         private int presentationVersion;
++
+         public bool IsPopupVisible => popup.activeInHierarchy;
+-        public int FinalScore { get; private set; }
+-        public bool IsNewRecord { get; private set; }
++
++        public int FinalScore
++        {
++            get; private set;
++        }
++
++        public bool IsNewRecord
++        {
++            get; private set;
++        }
+ 
+         // The redesigned popup may omit the decorative crown.
+         private void SetCrownVisible(bool visible)
+         {
+-            if (crown != null) crown.SetActive(visible);
++            if (crown != null)
++            {
++                crown.SetActive(visible);
++            }
+         }
+ 
+         private void Awake()
+         {
+             HidePopup();
+-            if (viewBoardButton != null) viewBoardButton.gameObject.SetActive(false);
++            if (viewBoardButton != null)
++            {
++                viewBoardButton.gameObject.SetActive(false);
++            }
++
+             SetCrownVisible(false);
+             recordGlow.color = Color.clear;
+             var replayLabel = replayButton.GetComponentInChildren<TMP_Text>(true);
+-            if (replayLabel != null) replayLabel.text = "Chơi lại";
+-        }
++            if (replayLabel != null)
++            {
++                replayLabel.text = "Chơi lại";
++            }
++        }
++
+         private void OnEnable()
+         {
+             GameEvents.OnGameOver += Show;
+             replayButton.onClick.AddListener(Replay);
+-            if (scoreManager != null && scoreManager.IsGameOver) Show();
+-        }
++            if (scoreManager != null && scoreManager.IsGameOver)
++            {
++                Show();
++            }
++        }
++
+         private void OnDisable()
+         {
+             GameEvents.OnGameOver -= Show;
+@@ -67,17 +107,26 @@
+             presentationVersion++;
+             requested = transitioning = false;
+             HidePopup();
+-            if (rewards != null) rewards.ResetRequests();
+-        }
++            if (rewards != null)
++            {
++                rewards.ResetRequests();
++            }
++        }
++
+         private void HidePopup()
+         {
+             popup.SetActive(false);
+             group.alpha = 0;
+             group.interactable = group.blocksRaycasts = false;
+         }
++
+         private void Show()
+         {
+-            if (requested) return;
++            if (requested)
++            {
++                return;
++            }
++
+             requested = true;
+             FinalScore = scoreManager.CurrentScore;
+             IsNewRecord = FinalScore > scoreManager.RoundStartHighScore;
+@@ -88,6 +137,7 @@
+             rewards.ResetRequests();
+             StartCoroutine(Open());
+         }
++
+         private IEnumerator Open()
+         {
+             yield return new WaitForSecondsRealtime(theme.gameOverDelay);
+@@ -103,8 +153,12 @@
+             group.alpha = 1;
+             panel.localScale = Vector3.one;
+             group.interactable = true;
+-            if (IsNewRecord) StartCoroutine(FlashRecord());
+-        }
++            if (IsNewRecord)
++            {
++                StartCoroutine(FlashRecord());
++            }
++        }
++
+         private IEnumerator FlashRecord()
+         {
+             yield return UITween.RunRealtime(theme.recordFlashTime, t =>
+@@ -115,34 +169,58 @@
+             });
+             recordGlow.color = Color.clear;
+         }
++
+         public void ViewBoard()
+         {
+             // Retained for old serialized callbacks; viewing the board is no longer supported.
+         }
++
+         public void Replay()
+         {
+-            if (!CanRequestRevive) return;
++            if (!CanRequestRevive)
++            {
++                return;
++            }
++
+             rewards.ResetRequests();
+             transitioning = true;
+             group.interactable = false;
+             int version = presentationVersion;
+             void Restart()
+             {
+-                if (this == null || !isActiveAndEnabled || !requested || version != presentationVersion) return;
++                if (this == null || !isActiveAndEnabled || !requested || version != presentationVersion)
++                {
++                    return;
++                }
++
+                 StartCoroutine(Close());
+             }
++
+             var ads = AdsManager.Instance;
+-            if (ads == null) Restart();
+-            else ads.ShowInterstitial(Restart);
+-        }
++            if (ads == null)
++            {
++                Restart();
++            }
++            else
++            {
++                ads.ShowInterstitial(Restart);
++            }
++        }
++
+         public void SetReplayInteractable(bool value) => replayButton.interactable = value;
++
+         public void RestartFromSettings()
+         {
+-            if (!settings.IsOpen || scoreManager.IsGameOver || transitioning) return;
++            if (!settings.IsOpen || scoreManager.IsGameOver || transitioning)
++            {
++                return;
++            }
++
+             transitioning = true;
+             ResetRound();
+             transitioning = false;
+         }
++
+         private IEnumerator Close()
+         {
+             transitioning = true;
+@@ -157,27 +235,56 @@
+             ResetRound();
+             transitioning = false;
+         }
++
+         public void Revive()
+         {
+-            if (!CanRequestRevive) return;
+-            StopAllCoroutines(); transitioning=true; group.interactable=false;
+-            settings.Close(); clearPresentation.ResetEffects(); bubbles.StopEffects();
+-            if(EventSystem.current!=null)EventSystem.current.SetSelectedGameObject(null);
+-            tray.ClearHand(); board.ResetBoard(); board.SyncModel(); scoreManager.PrepareRevive();
+-            hud.RefreshImmediately(); tray.SpawnNewHand();
+-            HidePopup();
+-            requested=transitioning=false; SetCrownVisible(false); recordGlow.color=Color.clear;
+-            scoreManager.UnlockNewRound(); tray.CheckGameOverCondition();
+-        }
+-        private void ResetRound()
+-        {
++            if (!CanRequestRevive)
++            {
++                return;
++            }
++
+             StopAllCoroutines();
+-            if (rewards != null) rewards.ResetRequests();
++            transitioning = true;
++            group.interactable = false;
+             settings.Close();
+-            HidePopup();
+             clearPresentation.ResetEffects();
+             bubbles.StopEffects();
+-            if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(null);
++            if (EventSystem.current != null)
++            {
++                EventSystem.current.SetSelectedGameObject(null);
++            }
++
++            tray.ClearHand();
++            board.ResetBoard();
++            board.SyncModel();
++            scoreManager.PrepareRevive();
++            hud.RefreshImmediately();
++            tray.SpawnNewHand();
++            HidePopup();
++            requested = transitioning = false;
++            SetCrownVisible(false);
++            recordGlow.color = Color.clear;
++            scoreManager.UnlockNewRound();
++            tray.CheckGameOverCondition();
++        }
++
++        private void ResetRound()
++        {
++            StopAllCoroutines();
++            if (rewards != null)
++            {
++                rewards.ResetRequests();
++            }
++
++            settings.Close();
++            HidePopup();
++            clearPresentation.ResetEffects();
++            bubbles.StopEffects();
++            if (EventSystem.current != null)
++            {
++                EventSystem.current.SetSelectedGameObject(null);
++            }
++
+             tray.ClearHand();
+             board.ResetBoard();
+             scoreManager.ResetRound();
+--- Assets/_Project/Scripts/UI/MockRewardedProvider.cs (task baseline)
++++ Assets/_Project/Scripts/UI/MockRewardedProvider.cs
+@@ -1,13 +1,18 @@
+ using System;
+ using UnityEngine;
++
+ namespace BlockBlast.UI
+ {
+     public sealed class MockRewardedProvider : RewardedProvider
+     {
+-        [SerializeField] bool ready = true;
++        [SerializeField]
++        bool ready = true;
+         Action<RewardResult> pending;
+-        public override bool IsReady {
+-            get {
++
++        public override bool IsReady
++        {
++            get
++            {
+ #if UNITY_EDITOR || DEVELOPMENT_BUILD
+                 return ready && pending == null && isActiveAndEnabled;
+ #else
+@@ -15,25 +20,59 @@
+ #endif
+             }
+         }
+-        public override void Show(Action<RewardResult> completed) {
+-            if(!IsReady){completed(RewardResult.Unavailable);return;}
+-            pending=completed;
++
++        public override void Show(Action<RewardResult> completed)
++        {
++            if (!IsReady)
++            {
++                completed(RewardResult.Unavailable);
++                return;
++            }
++
++            pending = completed;
+         }
+-        public void Complete(RewardResult result) {
++
++        public void Complete(RewardResult result)
++        {
+ #if UNITY_EDITOR || DEVELOPMENT_BUILD
+-            var callback=pending;pending=null;callback?.Invoke(result);
++            var callback = pending;
++            pending = null;
++            callback?.Invoke(result);
+ #endif
+         }
+-        public override void Cancel(){pending=null;}
+-        void OnDisable()=>Cancel();
+-        void OnGUI(){
++
++        public override void Cancel()
++        {
++            pending = null;
++        }
++
++        void OnDisable() => Cancel();
++
++        void OnGUI()
++        {
+ #if UNITY_EDITOR || DEVELOPMENT_BUILD
+-            if(pending==null)return;
+-            GUILayout.BeginArea(new Rect(20,20,Mathf.Min(Screen.width-40,500),220),GUI.skin.box);
++            if (pending == null)
++            {
++                return;
++            }
++
++            GUILayout.BeginArea(new Rect(20, 20, Mathf.Min(Screen.width - 40, 500), 220), GUI.skin.box);
+             GUILayout.Label("MOCK REWARDED — DEVELOPMENT ONLY");
+-            if(GUILayout.Button("Complete and earn reward",GUILayout.Height(45)))Complete(RewardResult.Earned);
+-            if(GUILayout.Button("Close without reward",GUILayout.Height(45)))Complete(RewardResult.Cancelled);
+-            if(GUILayout.Button("Simulate failure",GUILayout.Height(45)))Complete(RewardResult.Failed);
++            if (GUILayout.Button("Complete and earn reward", GUILayout.Height(45)))
++            {
++                Complete(RewardResult.Earned);
++            }
++
++            if (GUILayout.Button("Close without reward", GUILayout.Height(45)))
++            {
++                Complete(RewardResult.Cancelled);
++            }
++
++            if (GUILayout.Button("Simulate failure", GUILayout.Height(45)))
++            {
++                Complete(RewardResult.Failed);
++            }
++
+             GUILayout.EndArea();
+ #endif
+         }
+--- Assets/_Project/Scripts/UI/PieceView.cs (task baseline)
++++ Assets/_Project/Scripts/UI/PieceView.cs
+@@ -6,22 +6,41 @@
+ {
+     public sealed class PieceView : MonoBehaviour
+     {
+-        [SerializeField] UITheme theme;
++        [SerializeField]
++        UITheme theme;
++
+         public UITheme Theme => theme;
++
+         readonly List<Outline> dragOutlines = new List<Outline>();
+         Coroutine glowTween;
+-        public bool IsDragGlowActive { get; private set; }
+-        public void Configure(UITheme value) { theme = value; }
++
++        public bool IsDragGlowActive
++        {
++            get; private set;
++        }
++
++        public void Configure(UITheme value)
++        {
++            theme = value;
++        }
+ 
+         public void Appearance(int index, bool highlighted, bool disabled)
+         {
+-            if (theme == null) return;
++            if (theme == null)
++            {
++                return;
++            }
++
+             var owner = GetComponent<BlockBlast.Shape.DraggableShape>();
+             disabled |= owner != null && !owner.CanPlaceOnBoard;
+             var sprite = disabled ? theme.disabledSprites[index] : highlighted ? theme.highlightedSprites[index] : theme.blockSprites[index];
+             foreach (var image in GetComponentsInChildren<Image>())
+             {
+-                if (image.transform == transform) continue;
++                if (image.transform == transform)
++                {
++                    continue;
++                }
++
+                 image.sprite = sprite;
+                 image.color = owner != null ? owner.BlockTint : theme.TintFor(index);
+             }
+@@ -29,33 +48,61 @@
+ 
+         public void SetDragging(bool dragging)
+         {
+-            if (glowTween != null) StopCoroutine(glowTween);
++            if (glowTween != null)
++            {
++                StopCoroutine(glowTween);
++            }
++
+             glowTween = null;
+             IsDragGlowActive = dragging && theme != null && isActiveAndEnabled;
+             if (!IsDragGlowActive)
+             {
+-                foreach (var outline in dragOutlines) if (outline != null) outline.enabled = false;
++                foreach (var outline in dragOutlines)
++                {
++                    if (outline != null)
++                    {
++                        outline.enabled = false;
++                    }
++                }
++
+                 return;
+             }
++
+             dragOutlines.Clear();
+             foreach (var image in GetComponentsInChildren<Image>())
+             {
+-                if (image.transform == transform) continue;
++                if (image.transform == transform)
++                {
++                    continue;
++                }
++
+                 var outline = image.GetComponent<Outline>();
+-                if (outline == null) outline = image.gameObject.AddComponent<Outline>();
++                if (outline == null)
++                {
++                    outline = image.gameObject.AddComponent<Outline>();
++                }
++
+                 outline.effectDistance = Vector2.one * theme.dragGlowPixels;
+                 outline.useGraphicAlpha = true;
+                 outline.enabled = true;
+                 dragOutlines.Add(outline);
+             }
++
+             var owner = GetComponent<BlockBlast.Shape.DraggableShape>();
+             Color tint = Color.Lerp(owner != null ? theme.blockColors[owner.PaletteIndex] : Color.white, Color.white, .7f);
+             glowTween = StartCoroutine(UITween.RunRealtime(theme.dragLiftTime, t =>
+             {
+                 tint.a = theme.dragGlowIntensity * UITween.Quad(t);
+-                foreach (var outline in dragOutlines) if (outline != null) outline.effectColor = tint;
++                foreach (var outline in dragOutlines)
++                {
++                    if (outline != null)
++                    {
++                        outline.effectColor = tint;
++                    }
++                }
+             }, () => glowTween = null));
+         }
++
+         void OnDisable() => SetDragging(false);
+     }
+ }

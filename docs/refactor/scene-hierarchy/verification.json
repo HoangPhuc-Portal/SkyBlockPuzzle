@@ -1,0 +1,14 @@
+[
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "existingObjects": 95,
+    "addedGroups": 2,
+    "verified": true
+  },
+  {
+    "scene": "Assets/Scenes/GamePlay.unity",
+    "existingObjects": 322,
+    "addedGroups": 2,
+    "verified": true
+  }
+]

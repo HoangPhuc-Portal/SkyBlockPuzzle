@@ -1,0 +1,23 @@
+[
+  {
+    "scene": "MainMenu",
+    "unexpectedSerializedChanges": [],
+    "animatorPaths": [
+      {
+        "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_character",
+        "pathUnchanged": true
+      },
+      {
+        "path": "Canvas/MenuSafeArea/ReferenceComposition/AnimatedLayers/DesignCoordinates/img_dragon/DragonSheetArtwork",
+        "pathUnchanged": true
+      }
+    ],
+    "existingObjects": 95
+  },
+  {
+    "scene": "GamePlay",
+    "unexpectedSerializedChanges": [],
+    "animatorPaths": [],
+    "existingObjects": 322
+  }
+]

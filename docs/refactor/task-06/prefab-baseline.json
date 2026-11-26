@@ -1,0 +1,5 @@
+{
+  "cellPrefab": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab",
+  "piecePrefab": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab",
+  "modelInitiallyNull": true
+}

@@ -1,0 +1,9 @@
+{
+  "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs": "3ad200032a711fd0003542a9df88a9670eb11007ba5aff71869b320ed15020c3",
+  "Assets/_Project/Tests/Editor/CompletedLinePreviewTests.cs": "51a39c9eb93f9a436f9d2b5c37954d9a78eba9367c1bb40b00eca877894a6590",
+  "Assets/_Project/Tests/Editor/CompletedLinePreviewTests.cs.meta": "d86c7004fcc2c9711da44626110dd5f38d4a87e6f131b5dcfc3379fe8b6338c5",
+  "Assets/_Project/Tests/Editor/LinePreviewTests.cs": "e5592a22f8647873f7499ea11521cfd02cc5b4e356aa4823e50d35b8ab2e6be4",
+  "Assets/_Project/Tests/Editor/LinePreviewTests.cs.meta": "105ae0672265fd5e7a3f7ce3faa483924b7438605944572acddcab013a6df28a",
+  "Assets/_Project/Scripts/Gameplay/Grid/CompletedLinePreview.cs": "21aec0730805c3381899432764d672898ef242589e8e0517c1398971bc5d0365",
+  "Assets/_Project/Scripts/Gameplay/Grid/CompletedLinePreview.cs.meta": "3fb2f97fa5621d8eed016da562c8a9400d572993e6ee83659292c384a2b341bf"
+}

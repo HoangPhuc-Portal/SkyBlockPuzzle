@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "width": 720,
+  "height": 1280,
+  "orientations": 41,
+  "groups": [
+    "tap and sub-threshold movement leave Tray unchanged",
+    "all orientations: finger clearance, four directions, preview/drop equality and score; mouse/touch pointer IDs",
+    "outside clears preview, return restores parent/position/scale; second touch ignored",
+    "optional smoothing uses unscaled time and releases at visible preview without snapping to target",
+    "same-frame fast drag/release during lift commits visible footprint",
+    "row+column highlight clears/reappears; release clears both, perfect-clear score remains 341",
+    "application pause cancels drag without placement"
+  ],
+  "error": null,
+  "savedRecord": 474
+}

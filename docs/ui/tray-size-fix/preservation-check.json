@@ -1,0 +1,37 @@
+{
+  "before_task": {
+    "files": 1542,
+    "changed": [
+      "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+      "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs",
+      "Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs"
+    ],
+    "missing": [],
+    "added": [
+      "Assets/_Project/Editor/TraySizingChecks.cs",
+      "Assets/_Project/Editor/TraySizingChecks.cs.meta"
+    ]
+  },
+  "resume": {
+    "files": 1544,
+    "changed": [
+      "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs"
+    ],
+    "missing": [],
+    "added": []
+  },
+  "restored_prior_test_outputs": {
+    "audio-play-checks.txt": true,
+    "best-popup-fixed.png": true,
+    "block-interaction-after-continue.png": true,
+    "block-interaction-checks.txt": true,
+    "block-placement-flash.png": true,
+    "environment-gameplay-entry.png": true,
+    "environment-gameplay.png": true,
+    "environment-menu-before.png": true,
+    "environment-play-checks.txt": true,
+    "line-clear-checks.txt": true,
+    "line-clear-cross.png": true,
+    "offline-online-ads-checks.txt": true
+  }
+}

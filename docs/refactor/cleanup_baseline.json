@@ -1,0 +1,5290 @@
+{
+  "inventory": {
+    "playing": false,
+    "dirty": true,
+    "sprites": [
+      {
+        "path": "Assets/_Project/_Assets/_Menu/background.jpeg",
+        "guid": "8abe757aed99a274f9990f85e154519b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/_Menu/Menu chính Sky Block Puzzle bay bổng.png",
+        "guid": "4ea3e0e251155244986cafe5ceac10c7",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/_Menu/Menu.png",
+        "guid": "2deab30dbb2aebd48abb301633a47ffd",
+        "count": 26
+      },
+      {
+        "path": "Assets/_Project/_Assets/Background.png",
+        "guid": "4015b740920fa9e4299a4c165aeb15eb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/BackgroundSoft.png",
+        "guid": "da10bcfb5dec0b8204dc9302060e8d2e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Black.png",
+        "guid": "777c0ffeca267e84696b796314fd1385",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Black_Disabled.png",
+        "guid": "081719ef20a0afc362da47c9ad3ec857",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Black_Highlighted.png",
+        "guid": "dc5c233974617d43e4d73c5bfe16f38d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Black_Normal.png",
+        "guid": "ae076ab0688c2893677a465625ff0605",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/BlockBlast_Art_SpriteSheet.png",
+        "guid": "c17c0c8a65393692391bc0245647cdad",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Blue.png",
+        "guid": "cd2e075c926835d459c3bf48b22306df",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Blue_Disabled.png",
+        "guid": "810d2237cd1bd76c0fd76af1ca75673d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Blue_Highlighted.png",
+        "guid": "cb24853d2c3245ae652b298daca8085b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Blue_Normal.png",
+        "guid": "16004759de5e3acc8ae934aa369f7ad8",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Button_Settings_Blue.png",
+        "guid": "00359b484c34ff28176ca96c48c6c9e9",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/cell.png",
+        "guid": "57aabd969a32f4c4c88ee31ffc3d5c6b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/cell_empty.png",
+        "guid": "065550f6cf6aab848a8de6c86bb61ca4",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/cell_invalid.png",
+        "guid": "127c8ea8c5bcafe48bc77e33b289392b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/CrownIcon.png",
+        "guid": "c173613bce44bce951c337758a3bb70b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Cyan.png",
+        "guid": "2ca598dccbacb5741943858d964e2d14",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Cyan_Disabled.png",
+        "guid": "a62568b73e0dd41802e2a7a0a6202b4b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Cyan_Highlighted.png",
+        "guid": "c0daeb190d458c38e4f3aa6b1055e813",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Cyan_Normal.png",
+        "guid": "0c1943686672c70dd145f8c0c6136e6e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/GemCrest.png",
+        "guid": "3cabb2eebaa9f090e75671bff9f7b5ae",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Green.png",
+        "guid": "a17df85c2c195344481e5ff9b9daa938",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Green_Disabled.png",
+        "guid": "00ef4ee0ac52e2a92ab7ec340935283b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Green_Highlighted.png",
+        "guid": "34747a28e33f72f14aa3f9b42d7347ea",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Green_Normal.png",
+        "guid": "94075f495cd3f37095951310d59a9b75",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/HUD_Banner.png",
+        "guid": "c2cc3c7eb6c5d713bcfb4c020a7baa53",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Orange.png",
+        "guid": "812a8aa6864b6504a8c157c120127540",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Orange_Disabled.png",
+        "guid": "1227f260f05dd05a6e01582a6c9658fe",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Orange_Highlighted.png",
+        "guid": "59c088c03524bcc9946c82d5ccb79f5f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Orange_Normal.png",
+        "guid": "5cd497760180f3afd2f5cff4f9fa4ecb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Pink.png",
+        "guid": "9980fcb503c89424a8c021b5873219fb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Pink_Disabled.png",
+        "guid": "512f0af42e22bf8f7982b3cbfd15049f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Pink_Highlighted.png",
+        "guid": "525b08ae5c841915236832e6d99fae08",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Pink_Normal.png",
+        "guid": "32eebe7727bc9f11e825bbe53d690978",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Prop_Daisy.png",
+        "guid": "59995c2a03ee98818312a71780369b33",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Prop_Lantern.png",
+        "guid": "a7387ec34973f83b7bb1e0dea1ba0c02",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Purple.png",
+        "guid": "bcbf9e0cdeb1bb74bb74e554ca37c378",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Purple_Disabled.png",
+        "guid": "5d904bad996eecb8b0a919daa95d1347",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Purple_Highlighted.png",
+        "guid": "afeb228f43a12e44923522354a0d95d8",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Purple_Normal.png",
+        "guid": "f2db91bcfffc9a1eba2e396c0d97f13d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Red.png",
+        "guid": "cb4a82ab7e7a9c74ca42f3254a1b99ea",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Red_Disabled.png",
+        "guid": "716f2f75047dddac6b7790d7f434f8cb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Red_Highlighted.png",
+        "guid": "28c43d54e7d8e87dbe216aed43739fcd",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Red_Normal.png",
+        "guid": "4df2aac0f8a7321b3af8f7e1299963b5",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/ScorePlate.png",
+        "guid": "1d309d5032e08ed17ba05fbcd1bfd29c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SettingsIcon.png",
+        "guid": "7e67017ce094d00b30a37d51f3eb7963",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameover/button.png",
+        "guid": "e21d4efc3174a6f4bb0e16724baa6929",
+        "count": 4
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameover/frame.png",
+        "guid": "c64a786ec99bfb849800b5b911440de2",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameover/icon.png",
+        "guid": "8298e4a184353fc4c8be43d68409e20b",
+        "count": 9
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BestPlate.png",
+        "guid": "f524380a9b2a48919b4d9d06f2873e45",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png",
+        "guid": "da2fd51b395a4750a219e3ef0ff6f598",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockCoral.png",
+        "guid": "397d729572444a93b27976a54a4f6319",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockGold.png",
+        "guid": "1ac73e5e3791430db3dcc5e2e824c82c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockGreen.png",
+        "guid": "d85c868309b64852acbbdc891a309343",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockPurple.png",
+        "guid": "aa1ca215a70f496c9963e8e8eddd43e6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png",
+        "guid": "8f663cffe381366449aadb213f07649b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png",
+        "guid": "5004ff21564647dfb98095bde3d55422",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png",
+        "guid": "fa5c26c5e3d04184be7e55a9edf3fa90",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/BoardTraySteps.png",
+        "guid": "2f44351869f9431eabf1a03a23fca318",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/ButtercupPatch.png",
+        "guid": "ac73037ec5ad4d19aa50147d81641a9c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png",
+        "guid": "e2536ffae330e7941b08b00f97dd27be",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudBank.png",
+        "guid": "b1a0e18cfae04b91b76a993896d214f8",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudCorner.png",
+        "guid": "7ea36877c95d471195b4c4d1798febc9",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudCumulus.png",
+        "guid": "7587225bc50e4bbfbc84b202ebf5b12a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudWisps.png",
+        "guid": "6e4c2ca51ba248558e0dda488b045576",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/DaisyBorder.png",
+        "guid": "87341b9072ef4d0e87d133349528d84b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/Dragon.png",
+        "guid": "9bb3657cf46846aab16f9d31269f8aff",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/DragonPerch.png",
+        "guid": "34b164b2abfb4115b601d073659d404e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_0.asset",
+        "guid": "f44e4cfb89f9fa744a04c0eea5b5803a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_1.asset",
+        "guid": "e6e5cc194d5b1c945990e25ac4cfdb62",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_2.asset",
+        "guid": "86d89b3be8a797142a19624eb11d236c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_3.asset",
+        "guid": "d6125c63a499d81458f12a192b5899aa",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_4.asset",
+        "guid": "b8c52b939dcc87e4ca829ef7383d524b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_5.asset",
+        "guid": "6d443f73a9f3db34fba7f9500aa878a6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_6.asset",
+        "guid": "b1f907767eacd0844a514ac8ff6316cb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_0.asset",
+        "guid": "52ac566db70046942800aae531e27ebb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_6.asset",
+        "guid": "1e7b01eb77ca3434093c5be6205cde74",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_0.asset",
+        "guid": "9e87ee035a3466749ab45f0de5cd3f59",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_6.asset",
+        "guid": "3fa7d80ea23d36443aa1a6e60f225cb5",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_0.asset",
+        "guid": "ff56b7cf30d4929458a949640e7b8475",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_6.asset",
+        "guid": "93a9ac1ee2211c74a94d216ffa1b8ed5",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_0.asset",
+        "guid": "c1e2daf5434f0684abd8193804efb6d6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_1.asset",
+        "guid": "ed52a4b078c9a9043837758e673da08b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_2.asset",
+        "guid": "a2e9709583db6e44ea117f23d2006eb1",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_3.asset",
+        "guid": "ae1480eb3e1772842b1042607af4d7fb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_4.asset",
+        "guid": "695764e9c8ff83a4da036bf7ae6111c6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_5.asset",
+        "guid": "94065b8aea47b414288d978e7bd1eec6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_6.asset",
+        "guid": "f447532658fb89147af7871a89ba99b4",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/GrassTuft.png",
+        "guid": "56e32f0beded4ce5b5a2588a43e8db8e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/IslandBackground.png",
+        "guid": "49e3336fd88645a69d817ad3a3712eed",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+        "guid": "f2038d2f3aa2e1347ad55cdecf6fc421",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/PieceTray.png",
+        "guid": "e24f4d3d0aa9455a9e13b618c1e8fd9a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/PinkPurpleFlowers.png",
+        "guid": "01ddcb4a3e7a4e85a49755f83b7905d1",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/ScorePlate.png",
+        "guid": "3aa3be512223409bbdb3462a2b136f24",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/Settings.png",
+        "guid": "35d9d604bc8a443e945437e693584467",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/SquareParticle.png",
+        "guid": "40a1c646542ddda449e3cd9d892fde11",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png",
+        "guid": "cb4f653326f219140921bd302feb21e1",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandLoading/loading_title_gold.png",
+        "guid": "aa0a604609cf9834aac22f8bdab3fd9f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandLoading/progress_fill_gold.png",
+        "guid": "2b741c335f3d888408c5826c151d847c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandLoading/progress_track_empty.png",
+        "guid": "6287d991b63e2ea4595b5e6703f3431d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Blink.png",
+        "guid": "62f89bc5808d4834684f81b10267d831",
+        "count": 8
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png",
+        "guid": "47d01a48de8d5ab46aa532618515fa1f",
+        "count": 32
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Play_Reaction.png",
+        "guid": "3ae8bb92d8570654fa6d0b31aedc8e9b",
+        "count": 32
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Explorer.png",
+        "guid": "1d7c5db2909044cbade0b8fac6ffea27",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/MenuDragon.png",
+        "guid": "92e7d15245424ed7a6ac4db1498990cd",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/MenuIsland.png",
+        "guid": "64e5242806b84454b9a85ef6139dab4c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/PlayButton.png",
+        "guid": "6fc7fd25e81945d3b80ccdc65f159e2e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/SettingsButton.png",
+        "guid": "20a2921ceb834558a94faa0fbff8da6b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/TitleLogo.png",
+        "guid": "b6aa2be4647c460cb0c08ef51cae1c72",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+        "guid": "07fb1a8428ce19745b8cb0d18359ecb9",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_settings.png",
+        "guid": "2b60ea2f88fb31342af468ca195310df",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button.png",
+        "guid": "c6cb37ab2aab91348abd5259f2a43031",
+        "count": 4
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home_with_icon.png",
+        "guid": "56d175546cba6224091d43e9f826391a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay_with_icon.png",
+        "guid": "b909dcad4786d784bb72fe26de4d4321",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close_labeled.png",
+        "guid": "0a6527460d85cdb44804ef8ebbbd9768",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png",
+        "guid": "6ca6edb624fc96747b198ba92bb1841a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/slider.png",
+        "guid": "9e9377c9e2a490f4bb2bb71eeb6e1c2a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png",
+        "guid": "bcaf8cf4d71dae44c95b5a39c1d3f973",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png",
+        "guid": "9ccd4d2a29afedd469881b8bd975ac45",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png",
+        "guid": "7f5a3fa4f136bfd448479a38bf271865",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png",
+        "guid": "109229f26b340074392e2185a79e1797",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png",
+        "guid": "e67259eee322a1a41905418d2e49f69b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png",
+        "guid": "41b9ba68ecbaeee46abe168b27437097",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png",
+        "guid": "046e3808edfabb64995a14b694634a74",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png",
+        "guid": "6ca6aa97f1bb2184e86067917c08b5ee",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png",
+        "guid": "45b4fa8711c172d47a3519d025bf5103",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SkyIslandSetting/Bộ giao diện Sky Block Puzzle 3D.png",
+        "guid": "f7f6c46d4d3d3db47a408a54c8c66bf5",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/blockblast_assets/background_sky_fantasy.png",
+        "guid": "818fd33b9dc396c48872cbd9682c8bb5",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/blockblast_assets/board_base.png",
+        "guid": "cfbff5cfec10f1642942872372588b46",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/blockblast_assets/board_frame.png",
+        "guid": "60f1723b10386124eb7495d48ea3316b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/blockblast_assets/fantasy_lamp_left.png",
+        "guid": "877d0de6cf82f8e46aa58acbe0b91ac2",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/blockblast_assets/fantasy_lamp_right.png",
+        "guid": "e76ae9842033e2e4e80d4b7ca3196ac2",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/blockblast_assets/piece_slot_empty.png",
+        "guid": "7350cd4480aa9bb4eb8b72d01123fdb9",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/blockblast_assets/piece_tray_background.png",
+        "guid": "fd36dc6506bcf2f4ab4bdf2b9a85332d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/Bộ giao diện game xếp khối .png",
+        "guid": "89a76962477551047aff600ae8e15064",
+        "count": 126
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/setting.png",
+        "guid": "97669bdc6305a3e439b1c1200ee6d3a4",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/sky_block_sheet_transparent.png",
+        "guid": "314d88485957a8b4a80a714d0aadc6fe",
+        "count": 84
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/spriteBlocks/board-removebg-preview.png",
+        "guid": "49ae5a78d384aa346961b1f6e1d14617",
+        "count": 2
+      },
+      {
+        "path": "Assets/_Project/_Assets/sprite/spriteBlocks/gpt-image-2-724bd9f2a28d0819f15fdd865a7a05c7 1.png",
+        "guid": "4c04cc0516f13904fb8d893ad32fe85e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/SquareParticle.png",
+        "guid": "1a12701880cae55131134e5695a21b2f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/StoneFrame.png",
+        "guid": "7ef51a7c5a5b2da143190e77b23c45a2",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/TrayFrame.png",
+        "guid": "854c467f9870b66f80264d5e7826f320",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/TraySlot.png",
+        "guid": "565c3b8436270b0b92bbcc3619f7da96",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/TrophyIcon.png",
+        "guid": "591e2d356e91715a286fc542afe8c5b4",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/BackgroundSoft.png",
+        "guid": "1f8a14108d8926c17b96cbba9d9ec45e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block0Disabled.png",
+        "guid": "34f13837f5724189466b94ca2732d5cc",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block0Highlighted.png",
+        "guid": "2a58438b67d1d38a0338125845305070",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block0Normal.png",
+        "guid": "f16d6ab6a9365357924b2ec3cf1f57ab",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block1Disabled.png",
+        "guid": "cfdc4e7df29e7864902dbb38915ca969",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block1Highlighted.png",
+        "guid": "015f0f8af82a59c14b41664a388c5e51",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block1Normal.png",
+        "guid": "a50b5b94b900a378b71680355dda54f3",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block2Disabled.png",
+        "guid": "a4f710fff85db92dc0568843450c9a9e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block2Highlighted.png",
+        "guid": "fc3eb67d88dbf4b173ef9b26393ecf68",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block2Normal.png",
+        "guid": "c522e43bd0462062961b49ecd6ef0441",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block3Disabled.png",
+        "guid": "2bd7252932e8adfa4fec2a7cedcf474f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block3Highlighted.png",
+        "guid": "986c1446b0af78fbe8794c4000faf3ad",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block3Normal.png",
+        "guid": "3784a0b5a5ca07cf3d9b5f8194c28ab4",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block4Disabled.png",
+        "guid": "839957fbf07513477d2114a4cd679338",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block4Highlighted.png",
+        "guid": "4d617aa8eb313c20ccad21103c29e579",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block4Normal.png",
+        "guid": "c3c34511cd7b0f395116f5d30ed8a080",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block5Disabled.png",
+        "guid": "4cd4af8aac76850b6dfc38800d024fcc",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block5Highlighted.png",
+        "guid": "27141407182abed585837d621f35393f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block5Normal.png",
+        "guid": "a1ecfc1831e9c49823f8cb97398e9b4d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block6Disabled.png",
+        "guid": "8ca751ae91326771e20767fff9533eed",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block6Highlighted.png",
+        "guid": "2b0ce62f73b87100a0f69b351f12026b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block6Normal.png",
+        "guid": "a90c0de9d2a7b1b2e9f659f5701e92bd",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block7Disabled.png",
+        "guid": "db19b781aae0de25acacfa7a1d8e420a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block7Highlighted.png",
+        "guid": "2b73b91e1eb336ae485d2235fd7c5fcf",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block7Normal.png",
+        "guid": "1650412e6550142b63162e745acc88d4",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/BlockBlast_Art_SpriteSheet.png",
+        "guid": "84e959c6c643688f127e333c4bfa0083",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/BlockWhite.png",
+        "guid": "2779ebacb2f6073fc6303869c1697faf",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/CellBeveled.png",
+        "guid": "1282e8bad9a8b588d7cb8118ebd45178",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/CrownIcon.png",
+        "guid": "900ba07f4ebf27c63ceb777051fcae15",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/Panel.png",
+        "guid": "534a4efc7cbcc54ce2c05413bf8fcb65",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/SettingsIcon.png",
+        "guid": "7504f27f2aa1d94d6b723cc94ed34ef8",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/SquareParticle.png",
+        "guid": "7e8f55943bc22a8fa58c40c0b38c3e28",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/StoneFrame.png",
+        "guid": "dd82464d4a4d98c5393dd775389208d7",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/TraySlot.png",
+        "guid": "80bdc6a22c89d6629099506cdaceb4fe",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/TrophyIcon.png",
+        "guid": "515f41b2f99fadc3e415bb1ba476c209",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Disabled.png",
+        "guid": "4a777674a5e0e830e681d105620eceaf",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Highlighted.png",
+        "guid": "d55f92e07f0591e4eb09c6e731ee6087",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Normal.png",
+        "guid": "cca9f0741c806bb31a12957bd7398acf",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Disabled.png",
+        "guid": "4836c01c3711650bfbf24974188a9839",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Highlighted.png",
+        "guid": "251b115a273f61a9fa10ff37d88e8acf",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Normal.png",
+        "guid": "7d4e59d1625e849a07f6c7259a21ed73",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Disabled.png",
+        "guid": "fb3ebea5bdc201b70992d6bc475fe02f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Highlighted.png",
+        "guid": "360cfd30e4caf41be0998d0326160171",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Normal.png",
+        "guid": "f74fddfd2ed96c8f3ebfd44afbbd9e4e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Disabled.png",
+        "guid": "5838a2c6c98c8e6a382c4a2c1bfbd93a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Highlighted.png",
+        "guid": "a47dd4f116dcf92fcb3baccdb44c40ca",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Normal.png",
+        "guid": "5cff23efcc143a223149b9dae8a84d65",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Disabled.png",
+        "guid": "59800cac3a2afaa9200f74e5f740b116",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Highlighted.png",
+        "guid": "390199340d5426b8448e5c18eb646721",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Normal.png",
+        "guid": "585fbb1a166b0859cc7fbd826f817525",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Disabled.png",
+        "guid": "e9b777e28dd627c3f8a44d27a9b71fea",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Highlighted.png",
+        "guid": "ecb9c5aac730a634eb2d877e6e588969",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Normal.png",
+        "guid": "6d5e5df2a6513ae4b607d82eae88e924",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/BackgroundSoft.png",
+        "guid": "28e6a62f95993a74a9e2dbd8a4ca5cf1",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block0Disabled.png",
+        "guid": "3c89bdacb5dd2ed48803135518a58a31",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block0Highlighted.png",
+        "guid": "47e9c6337b6e96a4db3b1eb420543f99",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block0Normal.png",
+        "guid": "71578ba30ff448328bff94be09991cde",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block1Disabled.png",
+        "guid": "dd19ed06eda902443b9fe71b39b26615",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block1Highlighted.png",
+        "guid": "a47b5d35082c61b42bc8fe4a0cdf7436",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block1Normal.png",
+        "guid": "73b341fafa314676af9b747bb1269df5",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block2Disabled.png",
+        "guid": "0b75abfaef8411f429f2a90c47f66dc0",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block2Highlighted.png",
+        "guid": "adce75885423d094abe5c37d3b4b39cd",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block2Normal.png",
+        "guid": "5d58df27a3dd4610b1fe7be4153a4fbb",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block3Disabled.png",
+        "guid": "45fb2f145d1858c42b9448893e136aea",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block3Highlighted.png",
+        "guid": "1ec208d32205a224591137f36b11ef27",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block3Normal.png",
+        "guid": "3e53aba25d9742feb0ebf91abc49c823",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block4Disabled.png",
+        "guid": "c9da168c19eb9ae4ba330fe89bfc1d94",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block4Highlighted.png",
+        "guid": "f11b45828b348984ab5e0b3928ad4874",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block4Normal.png",
+        "guid": "c000cd65df794506a7f4fdecd18a0128",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block5Disabled.png",
+        "guid": "0bde669c2c53a5d4cae9ad0a7122a829",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block5Highlighted.png",
+        "guid": "e67eff8a2dd6b474e943ee32745977c1",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block5Normal.png",
+        "guid": "3ae8c3fbf2844dd1b0b3d845bbed8667",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block6Disabled.png",
+        "guid": "49ed065d50fd9494c91802b8db7086af",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block6Highlighted.png",
+        "guid": "6316af1de5ae50a4c9f2f12a3db721b3",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block6Normal.png",
+        "guid": "a1d802040d824b9abbd861037dbeb2a3",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block7Disabled.png",
+        "guid": "53ae5b435a154b645bd99269b824b529",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block7Highlighted.png",
+        "guid": "f53ce5c84fe1a464fb43e20e027c8cad",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/Block7Normal.png",
+        "guid": "bc81fc3e151741acbbf442d92a32c7b6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/BlockBlast_Art_SpriteSheet.png",
+        "guid": "b0e052c013af4c4f9ff8ef2fd5c2fd7b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/BlockWhite.png",
+        "guid": "474bc36323be0924a91a4056d90b2718",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/CellBeveled.png",
+        "guid": "6abb93a4c43537e48af8b32860b35ce0",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/SettingsIcon.png",
+        "guid": "c2dace9dc24067c47a1d980e1411c857",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/StoneFrame.png",
+        "guid": "33f3fbc37a979cf4db67791eb6f07857",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/TrophyIcon.png",
+        "guid": "7aca23cc87e5f7f48b6971a71a175b61",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Disabled.png",
+        "guid": "65785541b537432db9ee2964ba0f276a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Highlighted.png",
+        "guid": "94b72216367e41e5b7ff621344d1bef9",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Normal.png",
+        "guid": "4aec9a6d97334d3baba232b0714d253f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Disabled.png",
+        "guid": "fc9daee1ca53454a86ea6fd4926af76d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Highlighted.png",
+        "guid": "c8a1e1e80cef4236b4f3be6000729047",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Normal.png",
+        "guid": "1b8ef5ea99c6447899a1b5e71b3c65db",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Disabled.png",
+        "guid": "fd99688a56544d8bbe7735a1797ccfd6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Highlighted.png",
+        "guid": "b37453dbb0074c7dbae7636ee685bd5e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Normal.png",
+        "guid": "58112988d28c4dae92a646601066dc23",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Disabled.png",
+        "guid": "d5b257f8a262488b9f6f88d52fa306f3",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Highlighted.png",
+        "guid": "98cc8b42d26a44f5b7d57e9d34ca7424",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Normal.png",
+        "guid": "e726652dd4334022abd2a76cbf3c3b8d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Disabled.png",
+        "guid": "500d116eae3c49a7b80bcb96d3f7a425",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Highlighted.png",
+        "guid": "91c9c72f35df4e5f87a6db81a5c4f0b7",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Normal.png",
+        "guid": "512a8ff167ca481889e584207263d26d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Disabled.png",
+        "guid": "674d5671c1b64631a6c1558c00a8cc65",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Highlighted.png",
+        "guid": "9ca5d45adf434cc4b7df318e50ebaca6",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Normal.png",
+        "guid": "30ced4e8f6484f998ce3d793162a361d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BackgroundCliffs.png",
+        "guid": "656bf277a642fe94ba068cde4c33755f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlue.png",
+        "guid": "93ff932a58820c94596eb2954b24fa0e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueDisabled.png",
+        "guid": "8193d5cfaa54a354fb2329f09d378782",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueHighlighted.png",
+        "guid": "d341576f84a8794468572f591ecb30e5",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyan.png",
+        "guid": "ed522f53135460143b3d4e02d5aea67c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanDisabled.png",
+        "guid": "ac512774c84ba0b47a0dda542eae37e8",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanHighlighted.png",
+        "guid": "41ddb92a808c80d439993b8deb235b1c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreen.png",
+        "guid": "b70b20a8d7b4cf9479040fc4e4ea699e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenDisabled.png",
+        "guid": "16cda7a9c59f6974c8db304d86c43d34",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenHighlighted.png",
+        "guid": "0e94224998c2893419ef6608410b54af",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrange.png",
+        "guid": "e754c8cdda8adca4db826a184cc348aa",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeDisabled.png",
+        "guid": "38c4188596234264e83dce9a949f6c87",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeHighlighted.png",
+        "guid": "cb52831e768c60843b089157e688980d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPink.png",
+        "guid": "b2e2bd85f7672fb4483ed0ebc5aaac2c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkDisabled.png",
+        "guid": "b37160f58519e0648877646047912545",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkHighlighted.png",
+        "guid": "1893c814d7498e64b8d950717f4f007a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurple.png",
+        "guid": "fdc5ce40b9efb9143adcb57746a8b95f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleDisabled.png",
+        "guid": "edc794376b3b9a349841b0fd0ec2154d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleHighlighted.png",
+        "guid": "ce6832b72183b4f44862b21c088c9e93",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockRed.png",
+        "guid": "245dc0b856f39014da74646af7a73bb2",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedDisabled.png",
+        "guid": "db47d6fd170967a47a8d0d2fc9bfefc0",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedHighlighted.png",
+        "guid": "174b871729b74f84dac4cd2189d681d7",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockWhiteDisabled.png",
+        "guid": "2e5dc47eb74cc444eaca888f2bf33444",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockWhiteHighlighted.png",
+        "guid": "886490a02b654954aab508c3d90f4517",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellow.png",
+        "guid": "68541bec3ddf9ed4b9e211e4a98b8d96",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowDisabled.png",
+        "guid": "6a1ded1acdaf53b4f90b0b1166b5fd9f",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowHighlighted.png",
+        "guid": "974f22f93f843884c9a005474782e00b",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BoardCrest.png",
+        "guid": "b2f8cba33ce208943aa8361f526e4bc3",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/BoardStone.png",
+        "guid": "9d374b8e01c52fa40a642b15f737031d",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/CellBlue.png",
+        "guid": "bc71c11f211f050458fc4ed0ba047edd",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/Crown.png",
+        "guid": "7a28466812cdee14298c638fb237d71e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/HUDWood.png",
+        "guid": "95f45c3d4dd7a5b48a3c7da177f45c97",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/SettingsButton.png",
+        "guid": "dbc8a518c15dbcd4a9c82d9b08a649bc",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI/ReferenceArt/TrayWood.png",
+        "guid": "50094e1896d54cc41ae76cb45e821747",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/UI_game_nen_trong_suot.png",
+        "guid": "97b41ebb4203cff49947a7a74f04718b",
+        "count": 71
+      },
+      {
+        "path": "Assets/_Project/_Assets/White.png",
+        "guid": "e71c37570425c854aa16fabed0e276cc",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/White_Disabled.png",
+        "guid": "b6088ab22efead09862ccdec92cfb338",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/White_Highlighted.png",
+        "guid": "0a47fd7f001259b4af80921791893d64",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/White_Normal.png",
+        "guid": "d224edfbfa3fe82d837ad8ab4aa398a4",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Yellow.png",
+        "guid": "a7cfb7a112aa6154284b87d5bf4d372a",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Yellow_Disabled.png",
+        "guid": "884b01f5112666c3da03893d7e4b5d6c",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Yellow_Highlighted.png",
+        "guid": "7f6e1508dabeeaf9fe6ff81340fa8b7e",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/_Assets/Yellow_Normal.png",
+        "guid": "497bc57d16fc4acf79d147ed18974035",
+        "count": 1
+      },
+      {
+        "path": "Assets/_Project/Animations/dragon_fly_spritesheet.png",
+        "guid": "6eb671c1f06931a4ea82c7a316eddbd8",
+        "count": 8
+      },
+      {
+        "path": "Assets/_Project/Animations/thac_nuoc_transparent.png",
+        "guid": "4a56a5f11f1dfae48835ecaac988d0a2",
+        "count": 20
+      },
+      {
+        "path": "Assets/_Project/Animations/waterfall_sheet_transparent.png",
+        "guid": "5cfa6049c9957a54185cddaab6055111",
+        "count": 14
+      },
+      {
+        "path": "Assets/_Project/Animations/waterfall_spritesheet.png",
+        "guid": "11662b4143621aa4ca4beb5e894ae172",
+        "count": 12
+      },
+      {
+        "path": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+        "guid": "031964b2aaf4d29458f1d38c69d411e9",
+        "count": 2
+      },
+      {
+        "path": "Assets/_Project/Materials/Textures/BlueBlock1.png",
+        "guid": "74826093612d72d4a99ec21043053a8e",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/300x250.png",
+        "guid": "898f886a39d714db5b90d2c36676c894",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x50.png",
+        "guid": "5a6531d4c9c484d679a2d6f9e6fefed5",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x100.png",
+        "guid": "1a2723ddf964e4565a408007ab387283",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x480.png",
+        "guid": "77d9c04b43d404f44ab60d7159b279bb",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/468x60.png",
+        "guid": "74358f5fb13a549aabac4a5a7ac76739",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/480x320.png",
+        "guid": "d30303c99ba3f4b9b9924da34e6d742d",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/728x90.png",
+        "guid": "cfead63ff9d9d48e2b4ba3c2dee7cea9",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/768x1024.png",
+        "guid": "8a53f9c63a5e94b14a98698a7b07365b",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/1024x768.png",
+        "guid": "4c69db43dbd474a2987be5807129b4cc",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/AdInspectorHome.png",
+        "guid": "d271d6a1aed6848559ecad6252e333b1",
+        "count": 1
+      },
+      {
+        "path": "Assets/GoogleMobileAds/Editor/Resources/Ump/ConsentForm.png",
+        "guid": "cb0d255b8cd434556a80e3ae50b24b9c",
+        "count": 1
+      }
+    ]
+  },
+  "deps": [
+    {
+      "path": "Assets/_Project/Prefabs/Flower/DaisyBorder.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/SkyIslandGameplay/DaisyBorder.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Button_Settings_Blue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Green_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Settings/SampleSceneProfile.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/MotionBlur.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Bloom.cs",
+        "Packages/com.unity.render-pipelines.core/Runtime/Volume/VolumeProfile.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Tonemapping.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Vignette.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Shape/ShapeController.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/SettingsButton.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AppOpen/1024x768.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/1024x768.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockGold.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockGreen.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockPurple.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/SquareParticle.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BoardCrest.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockCoral.png",
+        "Assets/_Project/Scripts/UI/UITheme.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/SquareParticle.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Background.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/buttons_sheet_transparent.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro.cginc",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/TrayWood.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/spriteBlocks/gpt-image-2-e3a3c8b32d75b6b5be1ba0bbce36c025 1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/board_frame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/BackgroundView.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/TrayController.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/LEADERBOARD.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/728x90.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/menu_fix.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/UITheme.asset",
+      "deps": [
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleDisabled.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleHighlighted.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedDisabled.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreen.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlue.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueDisabled.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkDisabled.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowHighlighted.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeHighlighted.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockRed.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeDisabled.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellow.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanHighlighted.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockPink.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedHighlighted.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/SquareParticle.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyan.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurple.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkHighlighted.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BoardCrest.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrange.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowDisabled.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenHighlighted.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenDisabled.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanDisabled.png",
+        "Assets/_Project/Scripts/UI/UITheme.cs",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueHighlighted.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/BrickBlock1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_2.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/TraySlot.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/CrownIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/FULL_BANNER.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/468x60.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/BlockBlast_Art_SpriteSheet.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonBrick2.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block4Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/AndroidBuildPreProcessor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Cyan_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Prefabs/MenuSettingsPopup.prefab",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs",
+        "Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs",
+        "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Toggle.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Difficulty/HandSelector.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdInspector/768x1024.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/AdInspectorHome.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Text.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/Flipboard.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/grass03.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/PinkPurpleFlowers.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block1Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/waterfall_spritesheet.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/WorkBlock3.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/CrownIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/sky_block_sheet_transparent.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/Haptics.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Pink_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/TrophyIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block0Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Red_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/UITheme.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Readme.asset",
+      "deps": [
+        "Assets/TutorialInfo/Scripts/Readme.cs",
+        "Assets/TutorialInfo/Icons/URP.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/ExtendedSky.mat",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuSky.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Orange.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Blue_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/background_sky_fantasy.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Common.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_31_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSettings.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block6Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/block_yellow_1x1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block5Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Green.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudBank.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_6.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSKAdNetworkItems.xml",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_0.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/CrownIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/BlockBlast_Art_SpriteSheet.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/PListProcessor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Ump.iOS.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/EditorPathUtils.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/DifficultyChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block4Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block0Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/WorkBlock2.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/BlueBlock2.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/CellBeveled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/sliders_toggles_sheet_transparent.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Orange_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph",
+      "deps": [
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphMetadata.cs",
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphImporter.cs",
+        "Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/UniversalMetadata.cs",
+        "Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/cell_invalid.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/Google.VersionHandler.pdb",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.VersionHandlerImpl.pdb",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/Ump/ConsentForm.prefab",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/LayoutElement.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Text.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Assets/GoogleMobileAds/Editor/Resources/Ump/ConsentForm.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Pink_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/LICENSE",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/ShapeDataEditor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/RewardedReplayChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonWork4.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Pink_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_0.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Audio/drag_block.mp3",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandLoading/progress_track_empty.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Blink.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TutorialInfo/Icons/URP.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/waterfall_sheet_transparent_0.controller",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameover/icon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/MenuDragon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_2.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPink.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Difficulty/DifficultyState.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/ADAPTIVE.prefab",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Text.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_round_blue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/BANNER.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x50.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BoardCrest.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/LargeCorner_5.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/SettingsIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/HUD_Banner.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/AdInspectorHome.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/White_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameover/button.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/PieceTray.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameover/giao dien gmaeover .png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Settings/PC_Renderer.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_1.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/ProbeVolumeSamplingDebugPositionNormal.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/HDRDebugView.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_6.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_0.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/ScreenSpaceAmbientOcclusion.cs",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_3.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/DebugReplacement.shader",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Data/PostProcessData.asset",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalRendererData.cs",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_5.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_4.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/ScreenSpaceAmbientOcclusion.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_2.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/Star.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Purple_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.PackageManagerResolver.pdb",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuShine.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Shapes/Block_1x1.prefab",
+      "deps": [
+        "Assets/_Project/_Assets/sprite/spriteBlocks/Block_1x1.fbx"
+      ]
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/CHANGELOG.md",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/StoneFrame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_restart.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/block_red_1x1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/LogoShine.mat",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuShine.shader"
+      ]
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.JarResolver.pdb",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/AdMobChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Interstitials/1024x768.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/1024x768.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Panel.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block7Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block6Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/piece_slot_empty.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block1Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.IOSResolver.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.iOS.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/Wood.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/gma_settings_editor_localization_data.json",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block4Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_6.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph",
+      "deps": [
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphMetadata.cs",
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphImporter.cs",
+        "Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/UniversalMetadata.cs",
+        "Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Difficulty/BoardOpportunity.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block4Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc",
+      "deps": []
+    },
+    {
+      "path": "Assets/Plugins/Android/proguard-user.txt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockBlueHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/480x320.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/GameOverChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/gameplay.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/BoardView.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Materials/ComboEnergy.mat",
+      "deps": [
+        "Assets/_Project/Environment/Materials/ComboEnergy.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_crystal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Line_5.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockRed.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/DragonPerch.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block0Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/RewardedGameplayInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Green_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/Warter_2.anim",
+      "deps": [
+        "Assets/_Project/Animations/waterfall_sheet_transparent.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/block_green_1x1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/MenuIsland.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Prefabs/ComboEnvironment.prefab",
+      "deps": [
+        "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+        "Assets/_Project/Environment/Materials/ComboEnergy.mat",
+        "Assets/_Project/Environment/Configs/ComboEnvironment.asset",
+        "Assets/_Project/_Assets/SquareParticle.png"
+      ]
+    },
+    {
+      "path": "Assets/Plugins/iOS/unity-plugin-library.xcframework",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/BlueBlock1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/468x60.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Square_2x2.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/BlockBlast_Art_SpriteSheet.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Scenes/TestQC.unity",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalCameraData.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventSystem.cs",
+        "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/DefaultInputActions.inputactions",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalLightData.cs",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_5.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Green_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Audio/xoa_hang_cot.mp3",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/icon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block2Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block1Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.IOSResolver.pdb",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset",
+      "deps": [
+        "Assets/TextMesh Pro/Sprites/EmojiOne.png",
+        "Packages/com.unity.ugui/Runtime/TMP/TMP_SpriteAsset.cs",
+        "Assets/TextMesh Pro/Shaders/TMP_Sprite.shader"
+      ]
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.JarResolver.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/Plugins/Android/gradleTemplate.properties",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_6.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.VersionHandlerImpl.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_0.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/BlockSpriteSet.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+        "Assets/_Project/_Assets/UI_game_nen_trong_suot.png"
+      ]
+    },
+    {
+      "path": "Assets/InputSystem_Actions.inputactions",
+      "deps": [
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Actions/InputActionAsset.cs",
+        "Packages/com.unity.inputsystem/InputSystem/Editor/AssetImporter/InputActionImporter.cs",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Actions/InputActionReference.cs"
+      ]
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/SMART_BANNER.prefab",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+        "Assets/_Project/Environment/Materials/IslandWater.mat",
+        "Assets/_Project/Environment/Art/CloudLeafAtlas.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Settings.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Configs/MainMenuEnvironment.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+        "Assets/_Project/Environment/Materials/IslandWater.mat",
+        "Assets/_Project/Environment/Art/CloudLeafAtlas.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block3Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/CENTER.prefab",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/block_blue_1x1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/White.mat",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/GreenCube2.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/UI/BlockTileUI.prefab",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BackgroundCliffs.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Settings/Mobile_Renderer.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/ProbeVolumeSamplingDebugPositionNormal.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/HDRDebugView.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/DebugReplacement.shader",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Data/PostProcessData.asset",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalRendererData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/SettingsIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/Google.VersionHandler.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudCumulus.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/ShapeLibraryRebuild.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/ScoringChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/TrayFrame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/HUDWood.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block1Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Data/ShapeData.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block2Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/WorkBlock6.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/AudioIntegrationInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Grid/GridBoard.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BestPlate.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block7Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/cell_empty.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Blue_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block7Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/CHANGELOG.md",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Art/AppIcon/SkyBlockPuzzle-Dragon-Icon-v1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/BubblePopRegressionChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Line_4.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonIdle.anim",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Grid/BoardModel.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/UIArtVariants.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Core.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/Lever.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/Scripts/Grid/GridCell.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset",
+        "Assets/_Project/Scripts/UI/CellView.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home_with_icon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/GrassTuft.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/SpeedBlock.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/TraySlot.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/block_purple_1x1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Plugins/iOS/NativeTemplates/GADTMediumTemplateView.xib",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_2.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Resources/AdsConfiguration.asset",
+      "deps": [
+        "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Cyan_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/White_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/TitleLogo.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameover/frame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_3.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/GoogleMobileAds/link.xml",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_1.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block5Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_settings_gear.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Tests/Editor/BlockBlast.Editor.Tests.asmdef",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph",
+      "deps": [
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphMetadata.cs",
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphImporter.cs",
+        "Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/waterfall_sheet_transparent_1.controller",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Prefabs/MainMenuEnvironment.prefab",
+      "deps": [
+        "Assets/_Project/Environment/Configs/MainMenuEnvironment.asset",
+        "Assets/_Project/Scripts/Environment/IslandEnvironment.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/spriteBlocks/Bộ tài sản giao diện game puzzle 1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block5Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/LARGE_BANNER.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x100.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/BlockWhite.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block3Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/CellView.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_home.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block0Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/BlockWhite.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/cell.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerMenu.controller",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerDepart.anim",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerIdle.anim"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonPlayReaction.anim",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Play_Reaction.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x480.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Black.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Difficulty/HandViability.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/DaisyBorder.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/waterfall_sheet_transparent_1 1.controller",
+      "deps": [
+        "Assets/_Project/Animations/Warter_2.anim"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/fantasy_lamp_left.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI_game_nen_trong_suot.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/setting.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_empty.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Prop_Lantern.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Yellow.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/1.2.188/Google.PackageManagerResolver.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreen.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/WarterFall.anim",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonBlink.anim",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Blink.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/spriteBlocks/Block_1x1.fbx",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrange.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/BubblePopConfig.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+        "Assets/_Project/_Assets/UI_game_nen_trong_suot.png",
+        "Assets/_Project/Prefabs/Effects/BubblePopEffect.prefab"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat",
+      "deps": [
+        "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/fantasy_lamp_right.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/EditorLocalizationData.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/White.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/GoogleUmpDependencies.xml",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Shape/BlockTileUI.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonBrick1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_28.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockGold.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/Bộ giao diện Sky Block Puzzle 3D.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Black_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/Checkpoint.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPinkHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_1.png",
+        "Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VoxelizeScene.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LutBuilderHdr.shader",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Common/Utilities/CopyBuffer.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree7.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/StencilDitherMaskSeed.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_0.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/OcclusionCullingDebug.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/CopyDepth.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/HDRDebugView.shader",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/InstanceTransformUpdateKernels.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/ScalingSetup.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_3.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/SpriteMask-Default.mat",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/Sampling.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium03.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/Vrs/Shaders/VrsVisualization.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree8_PBRLit.shadergraph",
+        "Packages/com.unity.render-pipelines.universal/Shaders/XR/XROcclusionMesh.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Thin02.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/SMAA/AreaTex.tga",
+        "Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_17.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_24.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_27.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackError.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/CoreBlitColorAndDepth.shader",
+        "Packages/com.unity.render-pipelines.universal/Editor/Volume/DefaultVolumeProfile.asset",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LensFlareScreenSpace.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/UberPost.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/2D/Shadow2D-Unshadow-Sprite.shader",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/bit_histogram.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/Debug/ProbeSamplingDebugMesh.fbx",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_2.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Large02.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_15.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_30.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_21.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_4.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_16.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/Debug/ProbeVolumeNumbersDisplayTex.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium01.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalRenderPipelineGlobalSettings.cs",
+        "Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractive.shadergraph",
+        "Packages/com.unity.render-pipelines.universal/Shaders/2D/Shadow2D-Projected.shader",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/InstanceDataBufferUploadKernels.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Common/GeometryPool/GeometryPoolKernels.compute",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_22.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/ClusterDeferred.shader",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/DebugOcclusionTest.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_6.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/DebugFont.tga",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/DebugReplacement.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_8.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Lit-Default.mat",
+        "Packages/com.unity.render-pipelines.core/Runtime/Vrs/Shaders/VrsTexture.compute",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Decal/DBuffer/DBufferClear.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/ScreenSpaceAmbientOcclusion.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_4.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_28.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_13.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/OnTileUberPost.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_18.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveMasked.shadergraph",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_29.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/CameraMotionVectors.shader",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_14.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/InstanceDataBufferCopyKernels.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/PaniniProjection.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Terrain/WavingGrass.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_31.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/Bloom.shader",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Mesh2D-Lit-Default.mat",
+        "Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/GaussianDepthOfField.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/XR/XRMirrorView.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_1.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_3.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/block_reduce_part.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/Debug/ProbeVolumeFragmentationDebug.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_2.png",
+        "Assets/Settings/DefaultVolumeProfile.asset",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LutBuilderLdr.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_23.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium02.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/BokehDepthOfField.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/XR/XRMotionVector.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/2D/Shadow2D-Shadow-Geometry.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_6.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree9_URP.shadergraph",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/build_hlbvh.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/StopNaN.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/2D/Light2D.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Thin01.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/Lighting/ProbeVolume/ProbeVolumeUploadDataL2.compute",
+        "Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/ProbeVolumeSubdivide.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/Debug/ProbeVolumeOffsetDebug.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/StencilDeferred.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/TemporalAA.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainDetailLit.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_26.png",
+        "Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/ProbeVolumeCellDilation.compute",
+        "Packages/com.unity.render-pipelines.core/Shaders/CoreCopy.shader",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Decal.mat",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_9.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/Debug/ProbeVolumeSamplingDebug.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/CoreBlit.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_5.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/SMAA/SearchTex.tga",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/CopyPositions.compute",
+        "Packages/com.unity.render-pipelines.universal/Textures/BayerMatrix.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_19.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/OccluderDepthPyramidKernels.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/InstanceWindDataUpdateKernels.compute",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium04.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveTransparent.shadergraph",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Debug/ProbeVolumeSamplingDebugPositionNormal.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Terrain/WavingGrassBillboard.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/LensFlareDataDriven.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise64/L/LDR_LLL1_0.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_7.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Large01.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/STP/StpSetup.compute",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_0.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/Debug/ProbeVolumeDebug.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/2D/Shadow2D-Shadow-Sprite.shader",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/TerrainLit.mat",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium05.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/ParticlesUnlit.mat",
+        "Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_12.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium06.png",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/EdgeAdaptiveSpatialUpsampling.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/CameraMotionBlur.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_25.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise256/LDR_LLL1_5.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/InstanceOcclusionCullingKernels.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/2D/Shadow2D-Unshadow-Geometry.shader",
+        "Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/DebugOccluder.shader",
+        "Packages/com.unity.render-pipelines.core/Runtime/STP/StpPreTaa.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/scatter.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/STP/StpTaa.compute",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/block_scan.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/SubpixelMorphologicalAntialiasing.shader",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_11.png",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_10.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/restructure_bvh.compute",
+        "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/FinalPost.shader",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Utils/BlitHDROverlay.shader",
+        "Packages/com.unity.render-pipelines.core/Runtime/Lighting/ProbeVolume/ProbeVolumeUploadData.compute",
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise16/L/LDR_LLL1_20.png",
+        "Packages/com.unity.render-pipelines.core/Runtime/Lighting/ProbeVolume/ProbeVolumeBlendStates.compute"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/GameplaySkyExtension.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Red_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/BackgroundSoft.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Audio/drop_block.mp3",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Square_3x3.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/SettingsNavigationChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellow.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonWork6.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/Plugins/Android/settingsTemplate.gradle",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockWhiteHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Yellow_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block3Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_30_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/spriteBlocks/Bảng ý tưởng giao diện game xếp khối 3D.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/BlockBlastRegressionChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Unity.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Audio/select_button.mp3",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_4.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Materials/BrickBlock1.mat",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Materials/ComboEnergy.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockGreen.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Configs/ComboEnvironment.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Animations/Warter_1.anim",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Ump.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Resources/GoogleMobileAdsSettings.asset",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSettings.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/UIRegressionChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockCoral.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/IslandBackground.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Yellow_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_32.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/UI_game_nen_trong_suot.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block6Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/spriteBlocks/board-removebg-preview.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_31_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Orange_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Prop_Daisy.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/TrophyIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_4.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Line_3.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat",
+      "deps": [
+        "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/BuildPreProcessor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/Bộ giao diện game xếp khối .png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Plugins/Android/mainTemplate.gradle",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/300x250.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Pink.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Scenes/GamePlay.unity",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs",
+        "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/LargeCorner_5.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_4.asset",
+        "Assets/_Project/_Assets/UI/Generated/StoneFrame.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/HorizontalLayoutGroup.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/T_4.asset",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_0.asset",
+        "Assets/_Project/Prefabs/Audio/AudioManager.prefab",
+        "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+        "Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs",
+        "Assets/_Project/Environment/Prefabs/GamePlayEnvironment.prefab",
+        "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Packages/com.unity.render-pipelines.core/Runtime/Volume/Volume.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/S_4.asset",
+        "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png",
+        "Assets/_Project/Scripts/UI/GameOverController.cs",
+        "Assets/_Project/Resources/DifficultyConfig.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Dragon.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/EventSystem/Raycasters/PhysicsRaycaster.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_home_with_icon.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/PinkPurpleFlowers.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_2.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_5.asset",
+        "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/ScorePlate.png",
+        "Assets/_Project/Scripts/UI/BoardView.cs",
+        "Assets/_Project/Scripts/UI/TrayController.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/J_4.asset",
+        "Assets/_Project/Scripts/Grid/GridCell.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/PieceTray.png",
+        "Assets/_Project/Scripts/Shape/TrayManager.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png",
+        "Assets/_Project/ScriptableObjects/UITheme.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png",
+        "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/DaisyBorder.png",
+        "Assets/_Project/Environment/Materials/IslandWater.mat",
+        "Assets/_Project/_Assets/UI/Generated/SettingsIcon.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferencePostProcessing.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_0.asset",
+        "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png",
+        "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay_with_icon.png",
+        "Assets/_Project/_Assets/SkyIslandGameover/button.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_0.asset",
+        "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Settings.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+        "Assets/_Project/_Assets/SkyIslandGameover/frame.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs",
+        "Assets/_Project/Scripts/UI/BackgroundView.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/SmallCorner_3.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_2.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Rectangle_2x3.asset",
+        "Assets/_Project/Scripts/Grid/GridBoard.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_5.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_6.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_5.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_4.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Square_2x2.asset",
+        "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+        "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_3.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_3.asset",
+        "Assets/_Project/Environment/Materials/ComboEnergy.mat",
+        "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Single.asset",
+        "Assets/_Project/Environment/Configs/ComboEnvironment.asset",
+        "Assets/_Project/Scripts/UI/UIManager.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_0.asset",
+        "Assets/_Project/ScriptableObjects/BubblePopConfig.asset",
+        "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_6.asset",
+        "Assets/_Project/Scripts/UI/GameHUD.cs",
+        "Assets/_Project/_Assets/SquareParticle.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalLightData.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/IslandBackground.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Toggle.cs",
+        "Assets/_Project/_Assets/UI/Generated/BackgroundSoft.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/L_4.asset",
+        "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png",
+        "Assets/_Project/Scripts/UI/SafeArea.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/ButtercupPatch.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Z_4.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/LayoutElement.cs",
+        "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalCameraData.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_0.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_1.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset",
+        "Assets/_Project/ScriptableObjects/BlockSpriteSet.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_2.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_6.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_6.asset",
+        "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png",
+        "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Square_3x3.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/AspectRatioFitter.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_4.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_1.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_2.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_6.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_3.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventSystem.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BestPlate.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/DragonPerch.png",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/DefaultInputActions.inputactions",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardTraySteps.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/SkyExtension.mat",
+        "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_3.asset",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/PlayShine.mat",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuShine.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block6Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_replay_with_icon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Gameplay.spriteatlas",
+      "deps": [
+        "Assets/_Project/_Assets/UI/Generated",
+        "Assets/_Project/_Assets/UI/Generated/CellBeveled.png",
+        "Assets/_Project/_Assets/UI_game_nen_trong_suot.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png",
+        "Assets/_Project/_Assets/Blue.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block4Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/ManifestProcessor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Z_4.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/TMP/TMP_StyleSheet.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_yellow_close_labeled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/White_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Resources/DifficultyConfig.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Difficulty/DifficultyConfig.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SquareParticle.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/EditorLocalization.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x100.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockGold.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/RewardedProvider.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/WorkBlock4.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block0Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/ScorePlate.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Rectangle_2x3.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block5Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Play_Reaction.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_30.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockGreen.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/WorkBlock1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds_version-11.5.0_manifest.txt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/thac_nuoc_transparent.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/DragonMascotChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_27_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/320x50.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_29.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockCoral.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Flower/ButtercupPatch.prefab",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/ButtercupPatch.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat"
+      ]
+    },
+    {
+      "path": "Assets/Plugins/iOS/NativeTemplates/GADTSmallTemplateView.xib",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/CellBeveled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Grid/GridCell.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockYellowDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Audio/gameOver.mp3",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/Crown.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/TrophyIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/768x1024.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/RewardedRequest.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSettingsEditor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/_Menu/background.jpeg",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandLoading/loading_title_gold.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockPurple.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Scenes/MainMenu.unity",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png",
+        "Assets/_Project/Prefabs/Audio/AudioManager.prefab",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png",
+        "Assets/_Project/_Assets/SkyIslandLoading/progress_fill_gold.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/ExtendedSky.mat",
+        "Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs",
+        "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerMenu.controller",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+        "Assets/_Project/Environment/Prefabs/MainMenuEnvironment.prefab",
+        "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/VFX/SoftLight.png",
+        "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalLightData.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_vibration.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Toggle.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_fill_green.png",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_handle_crystal.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/IslandFlow.mat",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/MenuDragon.controller",
+        "Assets/_Project/_Assets/SkyIslandLoading/loading_title_gold.png",
+        "Assets/_Project/Scripts/UI/SafeArea.cs",
+        "Assets/_Project/_Assets/_Menu/background.jpeg",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/SettingsButton.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Dragon_Idle.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/MenuDragon.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/MenuIsland.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalCameraData.cs",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Explorer.png",
+        "Assets/_Project/_Assets/SkyIslandLoading/progress_track_empty.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/PlayShine.mat",
+        "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/LogoShine.mat",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/AspectRatioFitter.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png",
+        "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventSystem.cs",
+        "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/PlayButton.png",
+        "Assets/_Project/_Assets/SkyIslandGameover/button.png",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/DefaultInputActions.inputactions",
+        "Assets/_Project/Resources/AdsConfiguration.asset",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/TitleLogo.png",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs",
+        "Assets/_Project/Environment/Art/CloudLeafAtlas.png",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/slider_track_blue.png",
+        "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+        "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_on.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Audio/AudioManager.prefab",
+      "deps": [
+        "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+        "Assets/_Project/Audio/gameOver.mp3",
+        "Assets/_Project/Audio/xoa_hang_cot.mp3",
+        "Assets/_Project/Audio/drag_block.mp3",
+        "Assets/_Project/Audio/drop_block.mp3",
+        "Assets/_Project/Audio/select_button.mp3"
+      ]
+    },
+    {
+      "path": "Assets/Plugins/Android/googlemobileads-unity.aar",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph",
+      "deps": [
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphMetadata.cs",
+        "Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphImporter.cs",
+        "Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/BackgroundSoft.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Banners/MEDIUM_RECTANGLE.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/300x250.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TutorialInfo/Layout.wlt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/ComboEnvironmentChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/T_4.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block2Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/Fan.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block5Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_31.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockPurple.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/01_SettingsPanel/settings_panel_settings.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block7Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandLoading/progress_fill_gold.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block3Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block6Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/README.md",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Unity.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/Settings/PC_RPAsset.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise64/L/LDR_LLL1_0.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Data/UniversalRenderPipelineAsset.cs",
+        "Assets/Settings/PC_Renderer.asset",
+        "Assets/Settings/SampleSceneProfile.asset",
+        "Packages/com.unity.render-pipelines.universal/Textures/BayerMatrix.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerIdle.anim",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/SafeArea.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/DifficultyInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/ReferenceGameplayInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuIsland.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Dragon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/GameOverInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/Settings/DefaultVolumeProfile.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/LiftGammaGain.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/FilmGrain.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/SplitToning.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/MotionBlur.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/PaniniProjection.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/ChromaticAberration.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/ChannelMixer.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/WhiteBalance.cs",
+        "Packages/com.unity.render-pipelines.core/Runtime/Lighting/ProbeVolume/ProbeVolumesOptions.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/ShadowsMidtonesHighlights.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/DepthOfField.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/ColorLookup.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Bloom.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Tonemapping.cs",
+        "Packages/com.unity.render-pipelines.core/Runtime/Volume/VolumeProfile.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/ColorCurves.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/LensDistortion.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Vignette.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/ColorAdjustments.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/ScreenSpaceLensFlare.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab",
+      "deps": [
+        "Assets/_Project/Scripts/UI/PieceView.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png",
+        "Assets/_Project/Scripts/Shape/DraggableShape.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Assets/_Project/Prefabs/UI/BlockTileUI.prefab"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockOrangeHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Blue_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAds.Editor.asmdef",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_3.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Red.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/Ump/ConsentForm.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockRedDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/SettingsButton.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block7Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/waterfall_spritesheet_0.controller",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/AdMobLifecycleChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_29_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Cyan_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/ExternalDependencyManager/Editor/external-dependency-manager_version-1.2.188_manifest.txt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/GreenCube1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/GameOverController.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Mat_Fill.mat",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader"
+      ]
+    },
+    {
+      "path": "Assets/Plugins/iOS/GADUAdNetworkExtras.h",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/ExplorerDepart.anim",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsDependencies.xml",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Cyan.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block0Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/GemCrest.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/spriteBlocks/gpt-image-2-724bd9f2a28d0819f15fdd865a7a05c7 1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block5Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_27.prefab",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat"
+      ]
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/1024x768.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/BrickBlock2.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Orange_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Animations/waterfall_sheet_transparent.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_30_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Shapes/Square.prefab",
+      "deps": [
+        "Assets/_Project/_Assets/cell.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/04_Sliders_Toggles/toggle_off.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/frame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Materials/IslandWater.mat",
+      "deps": [
+        "Assets/_Project/Environment/Materials/IslandWater.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Shape/DraggableShape.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block6Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/LineClearChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_32_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_music.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyanDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/ButtercupPatch.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Rewarded/1024x768.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/1024x768.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/CellBlue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block7Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/tile_icon_blue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Purple.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_27_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/Cylinder.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/SmallCorner_3.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Tests/Editor/BlockBlastRegressionTests.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Black_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/LICENSE",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TutorialInfo/Scripts/Readme.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/panel_transparent.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_28_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block2Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/ScorePlate.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/WorkBlock5.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Explorer.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuSky.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/_Menu/Menu.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs",
+        "Assets/_Project/_Assets/UI/Generated/BlockWhite.png",
+        "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+        "Assets/_Project/Scripts/Grid/GridBoard.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/LargeCorner_5.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Rectangle_2x3.asset",
+        "Assets/_Project/_Assets/UI/Generated/StoneFrame.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Square_2x2.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/SmallCorner_3.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_5.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/HorizontalLayoutGroup.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_4.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/T_4.asset",
+        "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+        "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+        "Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs",
+        "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+        "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BoardStone.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Single.asset",
+        "Assets/_Project/Scripts/UI/UIManager.cs",
+        "Assets/_Project/ScriptableObjects/BubblePopConfig.asset",
+        "Assets/_Project/Scripts/UI/GameHUD.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/S_4.asset",
+        "Assets/_Project/_Assets/UI/ReferenceArt/TrayWood.png",
+        "Assets/_Project/Scripts/UI/GameOverController.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Toggle.cs",
+        "Assets/_Project/_Assets/UI/ReferenceArt/SettingsButton.png",
+        "Assets/_Project/Resources/DifficultyConfig.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/L_4.asset",
+        "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_2.asset",
+        "Assets/_Project/Scripts/UI/SafeArea.cs",
+        "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Z_4.asset",
+        "Assets/_Project/_Assets/sprite/blockblast_assets/board_frame.png",
+        "Assets/_Project/_Assets/UI/ReferenceArt/Crown.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_2.asset",
+        "Assets/_Project/Scripts/UI/BoardView.cs",
+        "Assets/_Project/ScriptableObjects/BlockSpriteSet.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/J_4.asset",
+        "Assets/_Project/Scripts/UI/TrayController.cs",
+        "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/AspectRatioFitter.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Square_3x3.asset",
+        "Assets/_Project/_Assets/UI_game_nen_trong_suot.png",
+        "Assets/_Project/Prefabs/Shapes/GridCell.prefab",
+        "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png",
+        "Assets/_Project/ScriptableObjects/UITheme.asset",
+        "Assets/_Project/Scripts/Shape/TrayManager.cs",
+        "Assets/_Project/_Assets/UI/ReferenceArt/HUDWood.png",
+        "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_3.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+        "Assets/_Project/Materials/White.mat",
+        "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_3.asset",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Configs/GamePlayEnvironment.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+        "Assets/_Project/Environment/Materials/IslandWater.mat",
+        "Assets/_Project/Environment/Art/CloudLeafAtlas.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block4Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Red_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Materials/IslandFlow.mat",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Shaders/MenuIsland.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Purple_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block2Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_0_5.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/spriteBlocks/Bảng ý tưởng giao diện game xếp khối 3D 1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_32_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Utils.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AppOpen/768x1024.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/768x1024.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/Difficulty/DifficultyConfig.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/UI_game_nen_trong_suot_28_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BoardStone.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/MovingBlock.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Android.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block2Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferencePostProcessing.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/MotionBlur.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Bloom.cs",
+        "Packages/com.unity.render-pipelines.core/Runtime/Volume/VolumeProfile.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Tonemapping.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Vignette.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Editor/ReferenceGameplayArt.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/Blue.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/StoneFrame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block1Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonWork1.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_1.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockCyan.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/J_4.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurple.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/piece_tray_background.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/UI_game_nen_trong_suot_29_Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Shape/TrayManager.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Editor/BlockInteractionChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockGreenHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block3Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_1_6.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/decoration_crystal_gold.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+      "deps": [
+        "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+        "Packages/com.unity.ugui/Runtime/TMP/TMP_FontAsset.cs",
+        "Assets/TextMesh Pro/Fonts/LiberationSans.ttf"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockWhiteDisabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonWork5.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/S_4.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/Generated/Block3Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonWork3.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/_Menu/Menu chính Sky Block Puzzle bay bổng.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Rewarded/768x1024.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/768x1024.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/L_4.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/Settings/Mobile_RPAsset.asset",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Textures/BlueNoise64/L/LDR_LLL1_0.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Data/UniversalRenderPipelineAsset.cs",
+        "Assets/Settings/Mobile_Renderer.asset",
+        "Assets/Settings/SampleSceneProfile.asset",
+        "Packages/com.unity.render-pipelines.universal/Textures/BayerMatrix.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Animations/dragon_fly_spritesheet.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+      "deps": [
+        "Assets/_Project/Scripts/UI/PieceView.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockBlue.png",
+        "Assets/_Project/Scripts/Shape/DraggableShape.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Assets/_Project/Prefabs/UI/BlockTileUI.prefab"
+      ]
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudWisps.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/CloudCorner.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/UITween.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/StoneFrame.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SettingsIcon.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/SquareParticle.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/slider.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/Interstitials/768x1024.prefab",
+      "deps": [
+        "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/768x1024.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_0.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_4_3.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Black_Normal.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Backups/GamePlay_BeforeTask01.unity",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs",
+        "Assets/_Project/_Assets/UI/Generated/BlockWhite.png",
+        "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+        "Assets/_Project/Scripts/Grid/GridBoard.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/LargeCorner_5.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/SmallCorner_3.asset",
+        "Assets/_Project/_Assets/UI/Generated/StoneFrame.png",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Square_2x2.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_5.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_4.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/T_4.asset",
+        "Assets/_Project/Prefabs/Audio/AudioManager.prefab",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/HorizontalLayoutGroup.cs",
+        "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Rectangle_2x3.asset",
+        "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+        "Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs",
+        "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+        "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+        "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Single.asset",
+        "Assets/_Project/Scripts/UI/UIManager.cs",
+        "Assets/_Project/ScriptableObjects/BubblePopConfig.asset",
+        "Assets/_Project/Scripts/UI/GameHUD.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Packages/com.unity.render-pipelines.core/Runtime/Volume/Volume.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalLightData.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/S_4.asset",
+        "Assets/Settings/SampleSceneProfile.asset",
+        "Assets/_Project/Scripts/UI/GameOverController.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Toggle.cs",
+        "Assets/_Project/_Assets/UI/Generated/BackgroundSoft.png",
+        "Assets/_Project/Resources/DifficultyConfig.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/EventSystem/Raycasters/PhysicsRaycaster.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/L_4.asset",
+        "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_2.asset",
+        "Assets/_Project/Scripts/UI/SafeArea.cs",
+        "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Z_4.asset",
+        "Assets/_Project/_Assets/sprite/blockblast_assets/board_frame.png",
+        "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalCameraData.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_2.asset",
+        "Assets/_Project/Scripts/UI/BoardView.cs",
+        "Assets/_Project/ScriptableObjects/BlockSpriteSet.asset",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/J_4.asset",
+        "Assets/_Project/Scripts/UI/TrayController.cs",
+        "Assets/_Project/_Assets/sprite/setting.png",
+        "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Square_3x3.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Assets/_Project/_Assets/UI/ReferenceArt/BackgroundCliffs.png",
+        "Assets/_Project/Prefabs/Shapes/GridCell.prefab",
+        "Assets/_Project/Scripts/Shape/TrayManager.cs",
+        "Assets/_Project/_Assets/SkyIslandGameplay/TraySlot.png",
+        "Assets/_Project/ScriptableObjects/UITheme.asset",
+        "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/AspectRatioFitter.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Assets/_Project/_Assets/UI/Generated/SettingsIcon.png",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Core/Line_3.asset",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Panel.png",
+        "Assets/_Project/_Assets/sprite/sky_block_sheet_transparent.png",
+        "Assets/_Project/Materials/White.mat",
+        "Assets/_Project/_Assets/sprite/Bộ giao diện game xếp khối .png",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/DefaultInputActions.inputactions",
+        "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs",
+        "Assets/_Project/ScriptableObjects/Shapes/Diagonal/Diagonal_3.asset",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+        "Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventSystem.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/ReferenceArt/BlockPurpleHighlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/Plugins/Android/GoogleMobileAdsPlugin.androidlib",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/05_SpriteSheets/icons_sheet_transparent.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/GradleProcessor.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Prefabs/GamePlayEnvironment.prefab",
+      "deps": [
+        "Assets/_Project/Environment/Configs/GamePlayEnvironment.asset",
+        "Assets/_Project/Scripts/Environment/IslandEnvironment.cs"
+      ]
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Single.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/BackgroundSoft.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BoardTraySteps.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/02_ButtonBackgrounds/button_blue_navigation.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/ScriptableObjects/Shapes/Core/Line_2.asset",
+      "deps": [
+        "Assets/_Project/Scripts/Data/ShapeData.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_2_6.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/TMP Settings.asset",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/TMP/TMP_Settings.cs",
+        "Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+        "Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset",
+        "Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt",
+        "Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Backups/MainMenu_BeforeTask01.unity",
+      "deps": [
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs",
+        "Assets/_Project/_Assets/_Menu/background.jpeg",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalCameraData.cs",
+        "Assets/_Project/_Assets/_Menu/Menu.png",
+        "Assets/_Project/Prefabs/Audio/AudioManager.prefab",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs",
+        "Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs",
+        "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+        "Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventSystem.cs",
+        "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+        "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/DefaultInputActions.inputactions",
+        "Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs",
+        "Assets/_Project/Resources/AdsConfiguration.asset",
+        "Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalLightData.cs",
+        "Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+        "Assets/_Project/Scripts/UI/PlaySceneLoader.cs"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Materials/Textures/OctagonWork2.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/PlayButton.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Effects/BubblePopEffect.prefab",
+      "deps": [
+        "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandSetting/03_Icons/icon_sound.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Materials/Mat_Glow.mat",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs",
+        "Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Yellow_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Tests/Editor/BubblePopTests.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne.json",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+      "deps": [
+        "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+        "Packages/com.unity.ugui/Runtime/TMP/TMP_FontAsset.cs",
+        "Assets/TextMesh Pro/Fonts/LiberationSans.ttf"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/MenuDragon.controller",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonIdle.anim",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonBlink.anim",
+        "Assets/_Project/_Assets/SkyIslandMainMenu/Animations/DragonPlayReaction.anim"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Shapes/BlockCell2D.prefab",
+      "deps": [
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/Blue.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/Purple_Highlighted.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/GoogleMobileAds.Ump.Android.dll",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Sprite.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/GoogleMobileAds/Editor/Resources/PlaceholderAds/AdImages/728x90.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/UI/AntigravityGen/Block1Disabled.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/sprite/blockblast_assets/board_base.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Flower/PinkPurpleFlowers.prefab",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/PinkPurpleFlowers.png",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat"
+      ]
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs",
+      "deps": []
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne.png",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/Environment/Materials/IslandWater.shader",
+      "deps": []
+    },
+    {
+      "path": "Assets/_Project/_Assets/SkyIslandGameplay/FrameSlices/Segment_3_0.asset",
+      "deps": [
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardFrame.png"
+      ]
+    },
+    {
+      "path": "Assets/_Project/Prefabs/Shapes/GridCell.prefab",
+      "deps": [
+        "Assets/_Project/Scripts/Grid/GridCell.cs",
+        "Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BoardCell.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/cell_highlight.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/BlockWhite.png",
+        "Assets/_Project/_Assets/SkyIslandGameplay/Configs/GameplayTheme.asset",
+        "Assets/_Project/Scripts/UI/CellView.cs"
+      ]
+    }
+  ]
+}

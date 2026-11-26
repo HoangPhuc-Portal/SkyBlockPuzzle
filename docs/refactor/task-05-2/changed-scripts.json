@@ -1,0 +1,65 @@
+[
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "beforeLines": 421,
+    "afterLines": 421,
+    "beforeSha256": "1f6a5a14e8471f479f451969f36570dba47dc9b90667a2852e31a541e881ea1c",
+    "afterSha256": "d7f80e0972df060fbefaf2f8ae75396fb25f46db581bc785b02358537a579268"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "beforeLines": 554,
+    "afterLines": 553,
+    "beforeSha256": "741777f67a879dcdedc4f8f64c9dfdcf5e341d367edb7dde82202e406bee6091",
+    "afterSha256": "bf20f5bf375a228e4979b44f6ac3b43ab0f5b02417dec98ab0a5b7d118fde304"
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "beforeLines": 471,
+    "afterLines": 472,
+    "beforeSha256": "e4447d29924275bd196e0a9ad9a1caf78f9e543b54b0c61fa5a73bbe48ea755e",
+    "afterSha256": "41506089db4225c20e6668925166f03bfd32ee535a30c781e1ff5d05b6d54ba7"
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "beforeLines": 22,
+    "afterLines": 76,
+    "beforeSha256": "017ac0d277c3018ae8f5d6b8878043cc6868be7b2a9958011b9d025f8280fcf9",
+    "afterSha256": "6d0fa15519dcd0d0c55cd54b3047d42e507123e3e6224584763bd282629ff163"
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "beforeLines": 382,
+    "afterLines": 370,
+    "beforeSha256": "394284c0c75855538c27c0b5378062f11cb6bf6aad9a05e8ab7bf5864a073b5f",
+    "afterSha256": "66a5fd2250943382e3a89d6e58e670cf19048282f12744899bb0b23c5d131cbb"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "beforeLines": 115,
+    "afterLines": 122,
+    "beforeSha256": "7be8287c47c8049f329383acc63f7ffa02ac38b96bfd1a4f41e6b682a0379fa8",
+    "afterSha256": "88b13dcc9317c42e472f22d6463c6896a72f9c09d38aacea9c9efc1754fde960"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "beforeLines": 109,
+    "afterLines": 114,
+    "beforeSha256": "69086d61177890dddc40b2fd158c41015253991262587a28825476feb6fdf6a0",
+    "afterSha256": "509a867aead02eef1ea2ef79a5e562a48cd95e779a890213fb9e27e175100c32"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "beforeLines": 229,
+    "afterLines": 236,
+    "beforeSha256": "4d83b39d97a273dea23c09e2525e4e561788dc0cf0ed1365c7d0200acfd5be63",
+    "afterSha256": "be9f9cd33abb95e42fa7e9a291664b0fb9bb6550d56d8a6eceb7bef7e4b77884"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "beforeLines": 260,
+    "afterLines": 265,
+    "beforeSha256": "196e13a5c2d10864480837a4bed4a1bf41cd2fbf3e2df75763c22f9eab6afaaf",
+    "afterSha256": "7680875777385a8dbce054babbf6f005128e2ff378b9af3cba12c879f37f6ab1"
+  }
+]

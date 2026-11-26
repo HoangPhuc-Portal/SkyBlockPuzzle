@@ -1,0 +1,90 @@
+--- 
++++ 
+@@ -31,9 +31,10 @@
+         [SerializeField] private BlockBlast.Effects.BubblePopEffectPlayer bubbles;
+ 
+         [SerializeField] private RewardedGameplay rewards;
+-        public bool CanRequestRevive => requested && !transitioning && popup.activeSelf && group.interactable;
++        public bool CanRequestRevive => isActiveAndEnabled && requested && !transitioning && popup.activeInHierarchy && group.interactable;
+         private bool requested, transitioning;
+-        public bool IsPopupVisible => popup.activeSelf;
++        private int presentationVersion;
++        public bool IsPopupVisible => popup.activeInHierarchy;
+         public int FinalScore { get; private set; }
+         public bool IsNewRecord { get; private set; }
+ 
+@@ -45,7 +46,7 @@
+ 
+         private void Awake()
+         {
+-            popup.SetActive(false);
++            HidePopup();
+             if (viewBoardButton != null) viewBoardButton.gameObject.SetActive(false);
+             SetCrownVisible(false);
+             recordGlow.color = Color.clear;
+@@ -56,12 +57,23 @@
+         {
+             GameEvents.OnGameOver += Show;
+             replayButton.onClick.AddListener(Replay);
++            if (scoreManager != null && scoreManager.IsGameOver) Show();
+         }
+         private void OnDisable()
+         {
+             GameEvents.OnGameOver -= Show;
+             replayButton.onClick.RemoveListener(Replay);
+             StopAllCoroutines();
++            presentationVersion++;
++            requested = transitioning = false;
++            HidePopup();
++            if (rewards != null) rewards.ResetRequests();
++        }
++        private void HidePopup()
++        {
++            popup.SetActive(false);
++            group.alpha = 0;
++            group.interactable = group.blocksRaycasts = false;
+         }
+         private void Show()
+         {
+@@ -113,9 +125,10 @@
+             rewards.ResetRequests();
+             transitioning = true;
+             group.interactable = false;
++            int version = presentationVersion;
+             void Restart()
+             {
+-                if (this == null || !isActiveAndEnabled || !requested) return;
++                if (this == null || !isActiveAndEnabled || !requested || version != presentationVersion) return;
+                 StartCoroutine(Close());
+             }
+             var ads = AdsManager.Instance;
+@@ -140,8 +153,7 @@
+                 group.alpha = fromAlpha * (1 - t);
+                 panel.localScale = Vector3.one * Mathf.Lerp(1, .85f, UITween.Quad(t));
+             });
+-            popup.SetActive(false);
+-            group.blocksRaycasts = false;
++            HidePopup();
+             ResetRound();
+             transitioning = false;
+         }
+@@ -153,7 +165,7 @@
+             if(EventSystem.current!=null)EventSystem.current.SetSelectedGameObject(null);
+             tray.ClearHand(); board.ResetBoard(); board.SyncModel(); scoreManager.PrepareRevive();
+             hud.RefreshImmediately(); tray.SpawnNewHand();
+-            popup.SetActive(false); group.blocksRaycasts=false; group.alpha=0;
++            HidePopup();
+             requested=transitioning=false; SetCrownVisible(false); recordGlow.color=Color.clear;
+             scoreManager.UnlockNewRound(); tray.CheckGameOverCondition();
+         }
+@@ -162,9 +174,7 @@
+             StopAllCoroutines();
+             if (rewards != null) rewards.ResetRequests();
+             settings.Close();
+-            popup.SetActive(false);
+-            group.interactable = group.blocksRaycasts = false;
+-            group.alpha = 0;
++            HidePopup();
+             clearPresentation.ResetEffects();
+             bubbles.StopEffects();
+             if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(null);

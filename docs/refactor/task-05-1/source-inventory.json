@@ -1,0 +1,1073 @@
+[
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 44,
+    "max_line": 452,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "2ad7c9a2f0ef770861d751cb076fb7627b227143f2540d363720ea8aa332f098"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 88,
+    "max_line": 191,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "f0265d7488a71f0b9ccf4581783477ffe953d4849b1d7807e9767f13d244d5be"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 110,
+    "max_line": 212,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1f8f2fff756af7bf9019fd22aea8b8bb46925efb7467a72c0294c20991f8b6c3"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 101,
+    "max_line": 222,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "d6d85338cd68cce839fc6519752b0b474c53ef4130bc1cc940629420d3b64852"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 153,
+    "max_line": 183,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "ded537b1a868873e1cb0e60b8d1783a3e5eac56c35e45dda11ee84ba003eeb61"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 51,
+    "max_line": 376,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "639d7fca8cee75ef77eadf8866f0dcedf29ddb30b5c54f5194c015ce277ebf07"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 55,
+    "max_line": 203,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "4440882e9c56328765aaeb3580922fae1985befbaba43c45163a0bee931e75e9"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 124,
+    "max_line": 342,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "5df73d9497908ea63f4fb3ccbad5aac1a8fc0d34567ed5f36accf2f0b85dc12a"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 168,
+    "max_line": 288,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "b608793391314de6ac1aa8c815b48a3fdcce48a963c2ea47ada69c9ffcdd50b8"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 13,
+    "max_line": 177,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "e814818004710cca7b8397ca734e76dbdacc19cf5f8771d0d3b289fe30695eeb"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 25,
+    "max_line": 139,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "299a1d3a5212982418c385f1021256b664d64cda8c2328eed24767ba02c91cf3"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 115,
+    "max_line": 139,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "58c5f4991f852cd48e40533f300acd154a2b1cc773970d0bd8429e3dcfd5294f"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+    "excluded": "Protected asset folder (read-only)",
+    "lines": 63,
+    "max_line": 154,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "38f4aa8ebaba8e0eb3479d1e4b94da58c33c3969998e01c62a98d53caa303f0c"
+  },
+  {
+    "path": "Assets/_Project/Editor/AdMobChecks.cs",
+    "excluded": "",
+    "lines": 40,
+    "max_line": 205,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "04ec680d787a4e5e13720050de0f7e0601b8a752ed986287f1af379e43ef5e96"
+  },
+  {
+    "path": "Assets/_Project/Editor/AdMobLifecycleChecks.cs",
+    "excluded": "",
+    "lines": 67,
+    "max_line": 216,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "9b76e670fe33600ccb28e7278b27bd68c11db57bede5bbb138daaccb67e26dc4"
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+    "excluded": "",
+    "lines": 107,
+    "max_line": 424,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "6d210187cef7a2619872c2369f7789548a6b1dd616fa33b451c4c528f06ebb6e"
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationInstaller.cs",
+    "excluded": "",
+    "lines": 86,
+    "max_line": 196,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "481837d5b9222fafd6c315ba58c7523b64ca12213d607ad4fe2c6f52a45e876c"
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockBlastRegressionChecks.cs",
+    "excluded": "",
+    "lines": 170,
+    "max_line": 131,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "9b36134bcb911d050c5d62e1abb580dec2ac643695ef7f338192d29f346fd33b"
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockInteractionChecks.cs",
+    "excluded": "",
+    "lines": 142,
+    "max_line": 323,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "8810b23a05fb7d7c424b95c410428807b53c9d974f6f74abb187fdf475fca7f9"
+  },
+  {
+    "path": "Assets/_Project/Editor/BubblePopRegressionChecks.cs",
+    "excluded": "",
+    "lines": 153,
+    "max_line": 150,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "ad58cf2b043480bedb858d6d26b480fdd0d35057f0401cc220689a9917edcb4c"
+  },
+  {
+    "path": "Assets/_Project/Editor/ComboEnvironmentChecks.cs",
+    "excluded": "",
+    "lines": 78,
+    "max_line": 283,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "28f4a5336ec46d13a750eeb3e4565124560fd28f3ebc849fcd38fe7a58b1c8e2"
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyChecks.cs",
+    "excluded": "",
+    "lines": 131,
+    "max_line": 291,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "232f66d1abcc334170181bd032630120821bce6f244e1b5ab3349892542248cf"
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyInstaller.cs",
+    "excluded": "",
+    "lines": 42,
+    "max_line": 245,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "ac8f57466f44fff2dd508aa218d6563793f446a2d16aa7a2e0bae80b239afe39"
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+    "excluded": "",
+    "lines": 86,
+    "max_line": 455,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "b43119fd38cc78ba6332fc284b02442764aeffe013b9652bf0300a8256d0d848"
+  },
+  {
+    "path": "Assets/_Project/Editor/DragonMascotChecks.cs",
+    "excluded": "",
+    "lines": 45,
+    "max_line": 799,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "4fe513d23fb9cebc2d824c9d0a50c9e89c8a6c47e525a89a4da97a621faa4440"
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "excluded": "",
+    "lines": 248,
+    "max_line": 330,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "e4d723d0d3b920ea77718a89410e8492c9f045ac1544078f442374911642eaf6"
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverInstaller.cs",
+    "excluded": "",
+    "lines": 123,
+    "max_line": 131,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "a3f6164eb5a52d5a2b97b684d2cbbc49ad851f8fd9461bc929a32ebb686bbf3b"
+  },
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "excluded": "",
+    "lines": 73,
+    "max_line": 847,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "5f3fdef76bc2117208324e1ce5e853ff92c9e996708fbcaa0a4177264e8886df"
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+    "excluded": "",
+    "lines": 114,
+    "max_line": 317,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "faff632b15f700a87eb971e993609ced78f58815ff50f9223f83611e6ef01320"
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+    "excluded": "",
+    "lines": 77,
+    "max_line": 167,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "29d59404f8e7ff3257020e3b920dde61c28f35476fccf637408e728be43ab7ea"
+  },
+  {
+    "path": "Assets/_Project/Editor/LevelPlayMigrationChecks.cs",
+    "excluded": "",
+    "lines": 143,
+    "max_line": 228,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "f22968cabe84abab51add4a1b527071482a4496b116eae191c847367bbabdcbc"
+  },
+  {
+    "path": "Assets/_Project/Editor/LineClearChecks.cs",
+    "excluded": "",
+    "lines": 205,
+    "max_line": 502,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "b2697644053dba43ac175583f8b16377b9b50b04174834eaa3a7e23821ec42f6"
+  },
+  {
+    "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+    "excluded": "",
+    "lines": 185,
+    "max_line": 303,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "4a175cbef41435b631483eb4dc8cdcef1063f7ac378121f6312002bbd6aba55c"
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "excluded": "",
+    "lines": 176,
+    "max_line": 221,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "94dd27fc7e6affc190c9f69dd0033bb1ec6604220f831b9b7dc53f437fcc37e5"
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayArt.cs",
+    "excluded": "",
+    "lines": 102,
+    "max_line": 141,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "55881deb3005b201bebcc8e7d9ee63bfac61d611a1418c0f882eec355e02ea36"
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayInstaller.cs",
+    "excluded": "",
+    "lines": 106,
+    "max_line": 241,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "be5c4e96460094d2cb25fd9270df69cd9a2fc2534ae03139da42462285e8e33a"
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedGameplayInstaller.cs",
+    "excluded": "",
+    "lines": 24,
+    "max_line": 428,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "ad0f193897a6ade6bdebbaae524f36962b2b38985a9d066f30ffb7d8f68a052c"
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedReplayChecks.cs",
+    "excluded": "",
+    "lines": 8,
+    "max_line": 73,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "2208a593b33e185e2ddf5a4d48e91138c4c6fb08a2f53bfb53485499f6838dad"
+  },
+  {
+    "path": "Assets/_Project/Editor/SceneHierarchyOrganizer.cs",
+    "excluded": "",
+    "lines": 119,
+    "max_line": 234,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "8da732380f1139cb26209ffc3a13aeed0b0947084bc293dc2976f1c061cccfbc"
+  },
+  {
+    "path": "Assets/_Project/Editor/ScoringChecks.cs",
+    "excluded": "",
+    "lines": 34,
+    "max_line": 169,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "092ebaaff60235aed85d461c352b4904589f0498ce160ea49d97791032b3fdd6"
+  },
+  {
+    "path": "Assets/_Project/Editor/SettingsNavigationChecks.cs",
+    "excluded": "",
+    "lines": 7,
+    "max_line": 67,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "818f25de02cda43019642a37f536c80adb4603a225a508ade939e79068f95bbd"
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeDataEditor.cs",
+    "excluded": "",
+    "lines": 33,
+    "max_line": 247,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "d15c41b4169ac27e2bd540481d3ead90271a3e7fd54e0e302d3e6a11fe2b07e5"
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+    "excluded": "",
+    "lines": 122,
+    "max_line": 407,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "43d792da7240c087c1df1447f25183bacc01fd172c2bf06cca4fd2906c419d4b"
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryRebuild.cs",
+    "excluded": "",
+    "lines": 114,
+    "max_line": 438,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1ebc83be2452d8410fbb8991322707ca073dee77eef5ed95b5d766d03ff12c1a"
+  },
+  {
+    "path": "Assets/_Project/Editor/UIArtVariants.cs",
+    "excluded": "",
+    "lines": 9,
+    "max_line": 1020,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "5e6e13cadd1bc92390e77efb3ce216a9681fdc3016422f8e1b4c6938ab55aad6"
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRefactorChecks.cs",
+    "excluded": "",
+    "lines": 327,
+    "max_line": 168,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "4b9bacf423b88df3f8c4a94a47174551a2c45cf10411fb84b19586ce5388d165"
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRegressionChecks.cs",
+    "excluded": "",
+    "lines": 87,
+    "max_line": 138,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1dbbd157a2425f0e39c802482f47c5d571acd2942e6e95f9a1547dd67f83c0a6"
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+    "excluded": "",
+    "lines": 26,
+    "max_line": 103,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "81d33cc584be3181ea04380deb9a4c29820423b4381360502bad928f45f76a1e"
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+    "excluded": "",
+    "lines": 18,
+    "max_line": 97,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "d28d25a8f01099a4afbefb02396ed30d95fad7f24cb9cec1bd60e67297d3b689"
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs",
+    "excluded": "",
+    "lines": 40,
+    "max_line": 124,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "300ca1d9730b9812eda0c5d91cd488b620a29f11111fd6fb00c38cb46c5a82e3"
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+    "excluded": "",
+    "lines": 423,
+    "max_line": 245,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "59f5d4c333d8a9eef419aed1ee0aca6e7acce9512b4b078658ff05896ee00fc0"
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/RewardedRequest.cs",
+    "excluded": "",
+    "lines": 33,
+    "max_line": 141,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1e841b7d1cd5735884e8513711015ff85746c680580e02c87326622317cdbebc"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs",
+    "excluded": "",
+    "lines": 130,
+    "max_line": 123,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "3ca7bedf7acd462c48206de34e587174c914b72690434b66f65156099e12b45f"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "excluded": "",
+    "lines": 121,
+    "max_line": 113,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "973b33d87a6a1932cb5bcb61477abca07e0095b0dee3984cafb11aa9ff3c5e0a"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs",
+    "excluded": "",
+    "lines": 25,
+    "max_line": 109,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "073e2035e76300f9327b40d3a8e373192f4633950c9cc3c4fbd50d9b332fe357"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+    "excluded": "",
+    "lines": 54,
+    "max_line": 107,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "74942ed5e3fa451e15cc58b014a4ab8acbbb399078a1132cfc159afa6b291f6d"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+    "excluded": "",
+    "lines": 149,
+    "max_line": 113,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "ac64c5d120e96f4f1d69629b90b8a8a0e1f675644c8cced8cf8c01128711281a"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs",
+    "excluded": "",
+    "lines": 67,
+    "max_line": 112,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "f83f3325ded7e037f0f238dd704227587386a27760b805110c1d7d3804c1b199"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+    "excluded": "",
+    "lines": 55,
+    "max_line": 69,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "ab49deffc7f559f99d565f5cc750d100607a007aa9872ac3e81d509ebd529b5d"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+    "excluded": "",
+    "lines": 45,
+    "max_line": 141,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "06b87a51865f0ea58f4359691788aad39b48287006caebdcceb836c10bec3c14"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeData.cs",
+    "excluded": "",
+    "lines": 64,
+    "max_line": 146,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "ed04a31be1a3857be411560e740c8af38aa587e0afdb1a1472a4ade6b5a97a56"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs",
+    "excluded": "",
+    "lines": 46,
+    "max_line": 197,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "acb390f1f04d99b2fbe7458a3a00a759392b0b122ead711f4f95e151aaa45bc7"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+    "excluded": "",
+    "lines": 62,
+    "max_line": 121,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "a4cbe0de682878415115cf2f1cfe4a0afb2724c86d517f9a37051abc3aafe3a1"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+    "excluded": "",
+    "lines": 185,
+    "max_line": 198,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "73ac50a734f19c4fa2aa53300e4b108849f62fb96b4878554739545c0ce1e020"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+    "excluded": "",
+    "lines": 121,
+    "max_line": 122,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "8a43b143d8a0b4c620284e34d34d0b1cf69d5902e0f79844bdb89586104fb8d8"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+    "excluded": "",
+    "lines": 94,
+    "max_line": 428,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "be9632f08cc6c997e70794d6aacbdb766434ded82d17b2574023fba44fda6bab"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs",
+    "excluded": "",
+    "lines": 20,
+    "max_line": 164,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "bdfe3b4dfc08dc93750401b961530ebacc3c99adc1ed0481f5dec34ae7074b2c"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+    "excluded": "",
+    "lines": 132,
+    "max_line": 188,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1e60eed35f7a7aa4fbfacc5759799d591256a72cc63fe0db45daccb7b1249597"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+    "excluded": "",
+    "lines": 29,
+    "max_line": 83,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "40e3dd42395f513ba4e0028172a7d25993a459194a6cf3ad24e89421259aa386"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+    "excluded": "",
+    "lines": 102,
+    "max_line": 241,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "53ac12b536a094cb87de99157c64dd65001795f9dbdf7319bfd854d98bafeda2"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs",
+    "excluded": "",
+    "lines": 71,
+    "max_line": 169,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "5aca701e303dd4fa2d520ddfbcf03f231e80a23ca89894e182fae27019c8473b"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs",
+    "excluded": "",
+    "lines": 60,
+    "max_line": 191,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "df1c0297135cd8a4aae460f3480220af61b03242fb6beaa8674d13b89f714c86"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs",
+    "excluded": "",
+    "lines": 152,
+    "max_line": 375,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "a16223e8346ee5af7ad679a9c37d2e4a94e67cf976b8cd54decbad5f5811eed6"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+    "excluded": "",
+    "lines": 54,
+    "max_line": 140,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "174a515bda8d7ae4dcdf8269b6baa8243d46711179f981e86c4ec182f21986ff"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs",
+    "excluded": "",
+    "lines": 26,
+    "max_line": 257,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "f5d93b5a4dcbc23950fc72dc0cbbec4a9f17e59d540abd68993052203de366ce"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "excluded": "",
+    "lines": 364,
+    "max_line": 244,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "7109717b155bc47c172f0a8df1c0e98c7e9a658c99eae0b853b8974b6843d5f8"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs",
+    "excluded": "",
+    "lines": 179,
+    "max_line": 223,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "026549081547f82c4fd00c7be39b459b05a42aea1758efcbe7d3685905d1b209"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "excluded": "",
+    "lines": 77,
+    "max_line": 62,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "15fe48a9949ae1fb4d6dbd23f2f51f73f89ccb6aa796866396c07e08bc0bea4c"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs",
+    "excluded": "",
+    "lines": 321,
+    "max_line": 298,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "852ca765ce9bad19f3fbff53f6f03727f3fa40bfec180ef6dfb222855ab688a1"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "excluded": "",
+    "lines": 62,
+    "max_line": 94,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "f9b39a1793a5edd13961946fc88ba076d2db9190e3a08682a430d88f35bd9998"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs",
+    "excluded": "",
+    "lines": 200,
+    "max_line": 159,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "3d4ebee069f894d249e3177e5abb4120b78406163f1d06f1c69bcef762276b3c"
+  },
+  {
+    "path": "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+    "excluded": "",
+    "lines": 103,
+    "max_line": 204,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "bad3c9ce2b95c0b1551d8d735f0a6b8b697e27388be15e85b7946f4646188784"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BackgroundView.cs",
+    "excluded": "",
+    "lines": 95,
+    "max_line": 119,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "676f4b1ce72dd7f55aec3f8971a5ac36b9ab3e762fa9c39f14d1f0f6f2f1a1df"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BoardView.cs",
+    "excluded": "",
+    "lines": 112,
+    "max_line": 118,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "784e4161fec8b1bc07e6b673cc2c45e0a0dc1edd4710e575eb0ba510cc1232b8"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+    "excluded": "",
+    "lines": 17,
+    "max_line": 85,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "432ee28a5671f2e208090cb2695b025ae43f86732cddd85b57267cbe41cfd49d"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+    "excluded": "",
+    "lines": 44,
+    "max_line": 153,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "95e0fccb90804ffa694c3121a1b35af4f74e6ac7a3e788403432af213e5b956d"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "excluded": "",
+    "lines": 84,
+    "max_line": 104,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "d742cf1869986ab211edfa24fadbb6bea0f1d1d4b5391822b14f443c652ad83e"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "excluded": "",
+    "lines": 42,
+    "max_line": 605,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "048b240af68db5aaff53df62196bde42afc1736aad6e754fbd43a7b1932b6b77"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+    "excluded": "",
+    "lines": 43,
+    "max_line": 227,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "3648b7fceb3c13487a3b2496b64a5a5568232d17e7a991d1ea44eeb357574dfd"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameOverController.cs",
+    "excluded": "",
+    "lines": 193,
+    "max_line": 139,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "7249bf4099011084e8a7456ed803f01f565cd5b2455209d4131ec18d335230cb"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/Haptics.cs",
+    "excluded": "",
+    "lines": 15,
+    "max_line": 53,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "2643dd35c85597e8861f0fa911f6410af858c03d32dcfcda3eafc07cadc80ded"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+    "excluded": "",
+    "lines": 41,
+    "max_line": 111,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "386ab5ce3c69f58a53a561e35f7129331c7d8dec73f379c8acb1c8c9597260ea"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "excluded": "",
+    "lines": 61,
+    "max_line": 141,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "2e07872013b29696646733a9ca6dffe8a52e87d0c74541bcf0e6f2630c6fa025"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+    "excluded": "",
+    "lines": 98,
+    "max_line": 114,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1629d5326ee7fd0215e8a06ea5bd7ca7297ec6818863cc21be3d4b2e04e7f283"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+    "excluded": "",
+    "lines": 105,
+    "max_line": 128,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "3a4495640839fdee07c6a2b26abbc024a4538fbd5a55a4172419dbe6e8cbcfb4"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedProvider.cs",
+    "excluded": "",
+    "lines": 19,
+    "max_line": 111,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "e2b17e49f207a2e871c49d047e8d7e5da771cd1a5af997ad1788a2668dc7280f"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SafeArea.cs",
+    "excluded": "",
+    "lines": 11,
+    "max_line": 169,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "5d59ff193aed06ca3e11177faa220efe9a05916d8f67553ca7c2487d81f7ec2d"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+    "excluded": "",
+    "lines": 189,
+    "max_line": 111,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "24cea1c57fe966c89fcdc0a31b5835d82bda9cca0e462a1c33dc090e48f113cc"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/TrayController.cs",
+    "excluded": "",
+    "lines": 49,
+    "max_line": 82,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "8762d3d527f0af448f4d5257b877b786573aadc90baa22f031fce1fb2cffaeea"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+    "excluded": "",
+    "lines": 84,
+    "max_line": 107,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "9e8ec9441a9207d4387d86ffb11a9a8259c583119ae99b1e1d2b736df993e5c6"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITheme.cs",
+    "excluded": "",
+    "lines": 71,
+    "max_line": 116,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "05483d617751ad5f425ba13734c68c748d31cc6ac21250120457cd7ca9d0d2ae"
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITween.cs",
+    "excluded": "",
+    "lines": 16,
+    "max_line": 229,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "4074e7cc6478b8d269d71c2cae4c438c16928b3356432515a28dba9db0804c56"
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BlockBlastRegressionTests.cs",
+    "excluded": "",
+    "lines": 24,
+    "max_line": 120,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "99d372d8acdec9ff57046638f8905791b6e43e3e19cdd1633875e07b007286f5"
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BubblePopTests.cs",
+    "excluded": "",
+    "lines": 24,
+    "max_line": 91,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "61ed4bb55c71bcf6315e6e68cddffc549c613157356a0c767d48661b4040823d"
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "excluded": "",
+    "lines": 8,
+    "max_line": 147,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "d93b652681277d178d2d99ea4e29c7d88b6b1295c3b3196c6a419d7200c586f1"
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+    "excluded": "",
+    "lines": 31,
+    "max_line": 88,
+    "bom": false,
+    "newline": "LF",
+    "sha256": "037c6222c45486cbffe14c8bc7b88c6024996e7ee26c9fb57ece3a3f47f089e4"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/AndroidBuildPreProcessor.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 259,
+    "max_line": 356,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "514cc35ef8ca75dcd48ca19637aab713a04c2b20648d0d8dcd479513b135036b"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/BuildPreProcessor.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 55,
+    "max_line": 129,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "48638019981d116a95801a37291d2e644fa25cff8a868a7d892c4f2084452a67"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/EditorLocalization.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 172,
+    "max_line": 97,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1ecd764fdb04cff7e4293958a8010d6cd83012225a6b4a4671b69753bc860956"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/EditorLocalizationData.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 11,
+    "max_line": 96,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "e5b1c5030ba99c81945b3bca6407b8ba1570e89f2913a09f3309c9d40a2e4586"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/EditorPathUtils.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 54,
+    "max_line": 79,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "579c3fe9f079bd116e207d8271f6c98f24670ee47565ad0c16f49646314598e9"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSettings.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 158,
+    "max_line": 96,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "7867f01810c448d5038230da88e6b99f88fe5d0742349bbf867375d4d98776b6"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSettingsEditor.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 246,
+    "max_line": 338,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "111bd2e24c436e7589ec4638680bcc5c00ae6442661b0dd9d14815404c00d371"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/GradleProcessor.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 140,
+    "max_line": 97,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "1f0444735bba9fe7c75d72541bd1b482c39dcd77e3ae68f47cf052431b3af1d2"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/ManifestProcessor.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 208,
+    "max_line": 195,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "75c986a9888aff4bddc5d536405eb46cbbffeda127bd3fc9eadbaf43fa1a856b"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/PListProcessor.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 199,
+    "max_line": 103,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "e08032942bd8b703ee7279d19511b3e8926cd9cd962dc50949be0e0ba8753535"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/Utils.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 115,
+    "max_line": 105,
+    "bom": false,
+    "newline": "CRLF",
+    "sha256": "65b4e46be922a78edcdbf66972bbc5a3c3f20fb6bebb22f20a6d0cd200ff52ea"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 242,
+    "max_line": 115,
+    "bom": true,
+    "newline": "LF",
+    "sha256": "d2023934bc2be23af69cd930ade85eff41c5db0a6f6666b05324b975befdb5b5"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Readme.cs",
+    "excluded": "Third-party/tutorial source outside project-owned _Project",
+    "lines": 16,
+    "max_line": 51,
+    "bom": true,
+    "newline": "LF",
+    "sha256": "c09c93844f93eb252a6fb39c222d169c63a63e96008fd040b9e7628c3e7ccc2e"
+  }
+]

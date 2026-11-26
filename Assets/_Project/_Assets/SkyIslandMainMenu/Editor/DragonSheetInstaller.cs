@@ -30,7 +30,7 @@ public static class DragonSheetInstaller
     {
         if(EditorApplication.isPlaying)throw new Exception("Edit Mode required");
         var p=UnityEngine.Object.FindFirstObjectByType<MenuPresentation>();
-        if(p==null||p.dragonAnimation!=null)throw new Exception("Missing menu or already installed");
+        if(p==null||p.dragon==null||p.dragonIdle==null||p.dragonAnimation!=null)throw new Exception("Requires a separate dragon container and mascot. Current menu may already include the dragon in its artwork.");
         var idle=Frames("Dragon_Idle");var blink=Frames("Dragon_Blink");var play=Frames("Dragon_Play_Reaction");
         if(idle.Length!=32||blink.Length!=8||play.Length!=32)throw new Exception("Unexpected frame counts");
         var ordered=new[]{blink[0],blink[1],blink[2],blink[3],blink[7],blink[6],blink[5],blink[4]};

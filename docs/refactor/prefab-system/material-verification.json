@@ -1,0 +1,12 @@
+[
+  {
+    "path": "Assets/_Project/Prefabs/UI/BlockTileUI.prefab",
+    "customMaterialCleared": true,
+    "effectiveMaterial": "Default UI Material"
+  },
+  {
+    "path": "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+    "customMaterialCleared": true,
+    "effectiveMaterial": "Default UI Material"
+  }
+]

@@ -1,0 +1,2 @@
+PASS
+warning: in the working copy of 'Assets/_Project/Tests/Editor/GameOverTests.cs', LF will be replaced by CRLF the next time Git touches it

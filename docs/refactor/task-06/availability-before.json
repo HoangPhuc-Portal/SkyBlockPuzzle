@@ -1,0 +1,12 @@
+{
+  "scene": "isolated inactive cells",
+  "callsPerSample": 500,
+  "samplesMilliseconds": [
+    32.251000000000005,
+    28.6168,
+    33.864200000000004,
+    28.017000000000003,
+    25.075200000000002
+  ],
+  "medianMilliseconds": 28.6168
+}

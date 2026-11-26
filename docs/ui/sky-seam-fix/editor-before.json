@@ -1,0 +1,18 @@
+{
+  "gameViewIndex": 18,
+  "scene": "Assets/Scenes/GamePlay.unity",
+  "dirty": false,
+  "colorSpace": "Linear",
+  "sorting": [
+    {
+      "name": "GameplayExtendedSky",
+      "layer": 0,
+      "order": -21
+    },
+    {
+      "name": "Background",
+      "layer": 0,
+      "order": -20
+    }
+  ]
+}

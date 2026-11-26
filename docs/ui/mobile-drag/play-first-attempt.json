@@ -1,0 +1,16 @@
+{
+  "status": "FAIL",
+  "width": 540,
+  "height": 1170,
+  "orientations": 41,
+  "groups": [
+    "tap and sub-threshold movement leave Tray unchanged",
+    "all orientations: finger clearance, four directions, preview/drop equality and score; mouse/touch pointer IDs",
+    "outside clears preview, return restores parent/position/scale; second touch ignored",
+    "optional smoothing uses unscaled time and releases at visible preview without snapping to target",
+    "same-frame fast drag/release during lift commits visible footprint",
+    "row+column highlight clears/reappears; release clears both, perfect-clear score remains 341"
+  ],
+  "error": "System.InvalidOperationException: Pause left drag active\r\n  at MobileDragPlayChecks+<Exercise>d__35.MoveNext () [0x00db5] in C:\\unity\\BlockBlast\\Assets\\_Project\\Editor\\MobileDragPlayChecks.cs:317 \r\n  at MobileDragPlayChecks.Tick () [0x0002e] in C:\\unity\\BlockBlast\\Assets\\_Project\\Editor\\MobileDragPlayChecks.cs:76 ",
+  "savedRecord": 474
+}

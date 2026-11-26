@@ -14,49 +14,120 @@ namespace BlockBlast.Menu
         public Slider music, sfx;
         public Toggle haptic;
         ButtonFeedback feedback;
-        public bool IsOpen => popup != null && popup.activeSelf;
+        bool popupOpen;
+        bool playWasInteractable;
+
+        public bool IsOpen => popup != null && popup.activeInHierarchy;
+
         void Awake()
         {
             feedback = open.GetComponent<ButtonFeedback>();
-            feedback.UseControlledFeedback();
-            music.SetValueWithoutNotify(PlayerPrefs.GetFloat("UI.Music", .7f));
-            sfx.SetValueWithoutNotify(PlayerPrefs.GetFloat("UI.SFX", 1));
+            feedback?.UseControlledFeedback();
+            music.wholeNumbers = sfx.wholeNumbers = false;
+            music.SetValueWithoutNotify(Mathf.Lerp(music.minValue, music.maxValue, Mathf.Clamp01(PlayerPrefs.GetFloat("UI.Music", .7f))));
+            sfx.SetValueWithoutNotify(Mathf.Lerp(sfx.minValue, sfx.maxValue, Mathf.Clamp01(PlayerPrefs.GetFloat("UI.SFX", 1))));
             haptic.SetIsOnWithoutNotify(PlayerPrefs.GetInt("UI.Haptic", 1) != 0);
             popup.SetActive(false);
         }
+
         void OnEnable()
         {
-            open.onClick.AddListener(Open); close.onClick.AddListener(Close);
-            music.onValueChanged.AddListener(Music); sfx.onValueChanged.AddListener(Sfx);
+            open.onClick.AddListener(Open);
+            close.onClick.AddListener(Close);
+            music.onValueChanged.AddListener(Music);
+            sfx.onValueChanged.AddListener(Sfx);
             haptic.onValueChanged.AddListener(Haptic);
+            SynchronizePopup();
         }
+
         public void Open()
         {
-            if (!play.interactable) return;
-            popup.SetActive(true); popup.transform.SetAsLastSibling();
-            play.interactable = false; feedback.SetExpanded(true);
+            if (!isActiveAndEnabled || IsOpen || !play.interactable)
+            {
+                return;
+            }
+
+            popup.SetActive(true);
+            popup.transform.SetAsLastSibling();
+            SynchronizePopup();
         }
+
         public void Close()
         {
-            if (!IsOpen) return;
-            popup.SetActive(false); play.interactable = true;
-            feedback.SetExpanded(false); PlayerPrefs.Save();
+            popup.SetActive(false);
+            SynchronizePopup();
+            PlayerPrefs.Save();
         }
-        void Music(float value) { PlayerPrefs.SetFloat("UI.Music", value); Apply(); }
-        void Sfx(float value) { PlayerPrefs.SetFloat("UI.SFX", value); Apply(); }
-        void Haptic(bool value) => PlayerPrefs.SetInt("UI.Haptic", value ? 1 : 0);
-        void Apply() => AudioManager.Instance?.ApplyVolumes(music.value, sfx.value);
+
+        void SynchronizePopup()
+        {
+            bool visible = IsOpen;
+            if (popupOpen == visible)
+            {
+                return;
+            }
+
+            popupOpen = visible;
+            if (visible)
+            {
+                playWasInteractable = play.interactable;
+                play.interactable = false;
+            }
+            else
+            {
+                play.interactable = playWasInteractable;
+            }
+
+            feedback?.SetExpanded(visible);
+        }
+
+        void Music(float value)
+        {
+            PlayerPrefs.SetFloat("UI.Music", music.normalizedValue);
+            AudioManager.Instance?.SetMusicVolume(music.normalizedValue);
+        }
+
+        void Sfx(float value)
+        {
+            PlayerPrefs.SetFloat("UI.SFX", sfx.normalizedValue);
+            AudioManager.Instance?.SetSfxVolume(sfx.normalizedValue);
+        }
+
+        void Haptic(bool value)
+        {
+            PlayerPrefs.SetInt("UI.Haptic", value ? 1 : 0);
+            if (value)
+            {
+                Haptics.Pulse();
+            }
+        }
+
+        void OnApplicationPause(bool paused)
+        {
+            if (paused)
+            {
+                PlayerPrefs.Save();
+            }
+        }
+
         void Update()
         {
-            if (IsOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) Close();
+            SynchronizePopup();
+            if (IsOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+            {
+                Close();
+            }
         }
+
         void OnDisable()
         {
-            open.onClick.RemoveListener(Open); close.onClick.RemoveListener(Close);
-            music.onValueChanged.RemoveListener(Music); sfx.onValueChanged.RemoveListener(Sfx);
+            open.onClick.RemoveListener(Open);
+            close.onClick.RemoveListener(Close);
+            music.onValueChanged.RemoveListener(Music);
+            sfx.onValueChanged.RemoveListener(Sfx);
             haptic.onValueChanged.RemoveListener(Haptic);
-            if (feedback != null) feedback.ResetScale();
-            PlayerPrefs.Save();
+            Close();
+            feedback?.ResetScale();
         }
     }
 }

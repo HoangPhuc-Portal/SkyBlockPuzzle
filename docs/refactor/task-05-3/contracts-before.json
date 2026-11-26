@@ -1,0 +1,2612 @@
+[
+  {
+    "name": "ShapeLibraryPlayChecks",
+    "path": "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+    "fields": [
+      "const BindingFlags Flags = BindingFlags . Instance | BindingFlags . NonPublic ;",
+      "static IEnumerator routine ;",
+      "static double deadline ;",
+      "static float next ;",
+      "static bool hadRecord , background ;",
+      "static int record ;",
+      "static UnityEngine . Random . State random ;",
+      "static int tested ;"
+    ],
+    "methods": [
+      "static T Field \u003C T \u003E ( object o , string n )",
+      "static void Check ( bool value , string reason )",
+      "static void ForceVariant ( DraggableShape piece , ShapeRuntimeData variant )",
+      "static void Fresh ( )",
+      "static Vector2 DropPoint ( DraggableShape p )",
+      "[ MenuItem ( \u0022Block Blast/Tests/Shape Library Play Checks\u0022 ) ] public static void Run ( )",
+      "static void Tick ( )",
+      "static IEnumerator Exercise ( )",
+      "static void Finish ( string error )"
+    ],
+    "properties": [
+      "static GridCell [  ] Cells =\u003E GridBoard . Instance . GetComponentsInChildren \u003C GridCell \u003E ( ) ;"
+    ]
+  },
+  {
+    "name": "ReferenceGameplayArt",
+    "path": "Assets/_Project/Editor/ReferenceGameplayArt.cs",
+    "fields": [
+      "public const string Folder = \u0022Assets/_Project/UI/ReferenceArt\u0022 ;",
+      "private static Texture2D source ;"
+    ],
+    "methods": [
+      "private static Texture2D Crop ( int x , int top , int w , int h )",
+      "private static void Clear ( Texture2D tex , int x , int top , int w , int h )",
+      "private static void Wood ( Texture2D tex , int x , int top , int w , int h )",
+      "private static void Save ( Texture2D tex , string name , Vector4 border )",
+      "[ MenuItem ( \u0022Block Blast/UI/Extract Reference Gameplay Art\u0022 ) ] public static void Generate ( )",
+      "private static void Variants ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "UIArtVariants",
+    "path": "Assets/_Project/Editor/UIArtVariants.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/UI/Generated/\u0022 ;"
+    ],
+    "methods": [
+      "static Texture2D Read ( Texture source , int width , int height )",
+      "static Sprite Save ( string name , Texture2D texture )",
+      "public static string Generate ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameplayEditModeChecks",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs",
+    "fields": [],
+    "methods": [
+      "public static void SetView ( int width , int height )",
+      "static string Path ( Transform t )",
+      "static Snapshot Read ( )",
+      "public static string Capture ( )",
+      "public static string Compare ( )",
+      "public static void CaptureGameView ( string name )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameplayEditModeChecks.Entry",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs",
+    "fields": [
+      "public string path ;",
+      "public Vector3 position , scale ;",
+      "public Color color ;",
+      "public string sprite ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "GameplayEditModeChecks.Snapshot",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs",
+    "fields": [
+      "public Entry [  ] entries ;",
+      "public int cells , home , replay ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "LevelPlayMigrationChecks",
+    "path": "Assets/_Project/Editor/LevelPlayMigrationChecks.cs",
+    "fields": [
+      "private static int stage ;",
+      "private static double next , deadline ;",
+      "private static bool background ;",
+      "private static BlockBlast . UI . GameOverController flow ;"
+    ],
+    "methods": [
+      "[ MenuItem ( \u0022Block Blast/Ads/Close simulated interstitial\u0022 ) ] public static void CloseSimulatedInterstitial ( )",
+      "[ MenuItem ( \u0022Block Blast/Ads/Simulator controls\u0022 ) ] public static void OpenControls ( )",
+      "[ MenuItem ( \u0022Block Blast/Tests/LevelPlay Editor gameplay flow\u0022 ) ] public static void GameplayFlow ( )",
+      "private static void Tick ( )",
+      "private static void CloseMock ( string typeName )",
+      "private static void Finish ( string result )",
+      "[ MenuItem ( \u0022Block Blast/Tests/LevelPlay Editor readiness\u0022 ) ] public static void Readiness ( )",
+      "[ MenuItem ( \u0022Block Blast/Tests/LevelPlay reward lifecycle\u0022 ) ] public static void Run ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "LevelPlaySimulatorControls",
+    "path": "Assets/_Project/Editor/LevelPlayMigrationChecks.cs",
+    "fields": [],
+    "methods": [
+      "private void OnGUI ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameplayLayoutAuthoring",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs",
+    "fields": [
+      "static double next ;",
+      "static string previous ;"
+    ],
+    "methods": [
+      "static BoardView View ( )",
+      "static void Preview ( )",
+      "public static void Refresh ( BoardView view )",
+      "[ MenuItem ( \u0022Block Blast/Gameplay/Prepare Editable Scene\u0022 ) ] public static void Prepare ( )"
+    ],
+    "properties": [
+      "static bool CanPreview =\u003E ! EditorApplication . isPlayingOrWillChangePlaymode \u0026\u0026 ! EditorApplication . isCompiling \u0026\u0026 ! EditorApplication . isUpdating \u0026\u0026 PrefabStageUtility . GetCurrentPrefabStage ( ) == null ;"
+    ]
+  },
+  {
+    "name": "AuthoredBoardViewInspector",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs",
+    "fields": [],
+    "methods": [
+      "public override void OnInspectorGUI ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "PrefabContractValidator",
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "fields": [
+      "public const string ReportFolder = \u0022docs/refactor/prefab-system/\u0022 ;",
+      "static readonly string [  ] ProtectedNames = { \u0022SkyIslandSetting\u0022 , \u0022SkyIslandMainMenu\u0022 , \u0022SkyIslandLoading\u0022 , \u0022SkyIslandGameplay\u0022 , \u0022SkyIslandGameover\u0022 , \u0022SkyIsland\u0022 } ;"
+    ],
+    "methods": [
+      "public static bool IsProtected ( string path )",
+      "static UnityEngine . Object Reference ( Component owner , string field )",
+      "static void Required ( Component owner , string field , string node , List \u003C string \u003E issues )",
+      "private static void RequiredFields ( Component owner , string node , List \u003C string \u003E issues , string [  ] fields )",
+      "public static string [  ] Inspect ( GameObject root )",
+      "private static void InspectSerializedProperties ( Component component , string node , List \u003C string \u003E issues )",
+      "[ MenuItem ( \u0022Block Blast/Prefabs/Validate open scene contracts\u0022 ) ] public static void RunScene ( )",
+      "[ MenuItem ( \u0022Block Blast/Prefabs/Validate project prefab contracts\u0022 ) ] public static void Run ( )",
+      "[ MenuItem ( \u0022Block Blast/Prefabs/Normalize audited references\u0022 ) ] public static void NormalizeAuditedReferences ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockInteractionChecks",
+    "path": "Assets/_Project/Editor/BlockInteractionChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static bool hadRecord ;",
+      "static int record ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "const BindingFlags Flags = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      "static T Field \u003C T \u003E ( object o , string name )",
+      "static void Check ( bool ok , string reason )",
+      "static PointerEventData Pointer ( Vector2 point )",
+      "static Vector2 DropPoint ( DraggableShape p )",
+      "static void Begin ( DraggableShape p )",
+      "static void Settled ( DraggableShape p , Transform parent , Vector2 pos , Vector3 scale )",
+      "[ MenuItem ( \u0022Block Blast/Tests/Run Block Interaction Play Checks\u0022 ) ] static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string result )",
+      "static IEnumerator Exercise ( )"
+    ],
+    "properties": [
+      "static GridCell [  ] Cells =\u003E UnityEngine . Object . FindObjectsByType \u003C GridCell \u003E ( FindObjectsSortMode . None ) ;",
+      "static int Occupied =\u003E Cells . Count ( c =\u003E c . IsOccupied ) ;",
+      "static DraggableShape Piece =\u003E TrayManager . Instance . Pieces . First ( p =\u003E p != null ) ;"
+    ]
+  },
+  {
+    "name": "GameplayReferenceChecks",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static bool background ;",
+      "static readonly StringBuilder log = new StringBuilder ( ) ;",
+      "const BindingFlags Private = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      "static void Check ( bool pass , string message )",
+      "public static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string error )",
+      "static IEnumerator Exercise ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "AdMobLifecycleChecks",
+    "path": "Assets/_Project/Editor/AdMobLifecycleChecks.cs",
+    "fields": [
+      "private static int stage , managerId ;",
+      "private static double deadline , nextCheck ;"
+    ],
+    "methods": [
+      "[ MenuItem ( \u0022Block Blast/Tests/AdMob scene lifecycle (Play Mode)\u0022 ) ] private static void Start ( )",
+      "private static int VisibleBanners ( )",
+      "private static void Tick ( )",
+      "private static void Finish ( string result )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "UIRegressionChecks",
+    "path": "Assets/_Project/Editor/UIRegressionChecks.cs",
+    "fields": [],
+    "methods": [
+      "public static string GhostFallback ( )",
+      "private static void Require ( bool condition , string message )",
+      "public static string Model ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameplayReferenceLayout",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/_Assets/SkyIslandGameplay/\u0022 ;"
+    ],
+    "methods": [
+      "static void Box ( RectTransform rect , float x , float top , float width , float height )",
+      "static void Set ( Object target , string field , Object value )",
+      "static void Text ( TextMeshProUGUI text , float x , float y , float w , float h , float size , bool gold )",
+      "public static string Apply ( )",
+      "static void BuildFrame ( Transform parent )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "DragonSheetInstaller",
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/_Assets/SkyIslandMainMenu/\u0022 ;"
+    ],
+    "methods": [
+      "static Sprite [  ] Frames ( string name )",
+      "static AnimationClip Clip ( string name , Sprite [  ] frames , float duration , bool loop , float size , float y )",
+      "public static string Install ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "AudioIntegrationChecks",
+    "path": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+    "fields": [
+      "static int stage , identity , record ;",
+      "static double deadline ;",
+      "static bool hadRecord ;",
+      "static readonly string [  ] keys = { \u0022UI.Music\u0022 , \u0022UI.SFX\u0022 , \u0022UI.Music.Enabled\u0022 , \u0022UI.SFX.Enabled\u0022 } ;",
+      "static bool [  ] exists ;",
+      "static float [  ] values ;",
+      "static AudioManager audio ;",
+      "static ShapeData shape ;",
+      "static readonly BindingFlags F = BindingFlags . NonPublic | BindingFlags . Instance ;"
+    ],
+    "methods": [
+      "static T Get \u003C T \u003E ( object o , string n )",
+      "static void Check ( bool ok , string reason )",
+      "static void Count ( int before , int delta , string why )",
+      "[ MenuItem ( \u0022Block Blast/Audio/Run Play checks\u0022 ) ] static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string result )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "LineClearChecks",
+    "path": "Assets/_Project/Editor/LineClearChecks.cs",
+    "fields": [
+      "const BindingFlags F = BindingFlags . NonPublic | BindingFlags . Instance ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static bool hadRecord ;",
+      "static int record ;",
+      "static readonly List \u003C ShapeData \u003E temporary = new List \u003C ShapeData \u003E ( ) ;",
+      "static IReadOnlyList \u003C ClearedCellInfo \u003E captured ;",
+      "static GridCell [  ] cells ;"
+    ],
+    "methods": [
+      "static T Get \u003C T \u003E ( object o , string name )",
+      "static void Check ( bool ok , string reason )",
+      "static ShapeRuntimeData Shape ( int rows , int cols )",
+      "static void Capture ( GridBoard source , IReadOnlyList \u003C ClearedCellInfo \u003E batch )",
+      "[ MenuItem ( \u0022Block Blast/Tests/Run Line Clear Play Checks\u0022 ) ] static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string message )",
+      "static IEnumerator Exercise ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "AdMobChecks",
+    "path": "Assets/_Project/Editor/AdMobChecks.cs",
+    "fields": [],
+    "methods": [
+      "[ MenuItem ( \u0022Block Blast/Tests/Rewarded callback safety\u0022 ) ] public static void RunMenu ( )",
+      "public static string Run ( )",
+      "private static void Check ( string name , Action \u003C RewardedRequest \u003E sequence , RewardResult expected , List \u003C string \u003E passed )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "ScoringChecks",
+    "path": "Assets/_Project/Editor/ScoringChecks.cs",
+    "fields": [],
+    "methods": [
+      "[ MenuItem ( \u0022Block Blast/Run Scoring Checks\u0022 ) ] public static void RunMenu ( )",
+      "public static string Run ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "AudioIntegrationInstaller",
+    "path": "Assets/_Project/Editor/AudioIntegrationInstaller.cs",
+    "fields": [
+      "const string Prefab = \u0022Assets/_Project/Prefabs/Audio/AudioManager.prefab\u0022 ;"
+    ],
+    "methods": [
+      "static void Set ( UnityEngine . Object target , string name , UnityEngine . Object value )",
+      "static AudioSource Source ( Transform parent , string name , bool loop )",
+      "static void Buttons ( GameObject root )",
+      "[ MenuItem ( \u0022Block Blast/Audio/Install and validate\u0022 ) ] public static void Install ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "MenuInstaller",
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/_Assets/SkyIslandMainMenu/\u0022 ;"
+    ],
+    "methods": [
+      "static RectTransform Rect ( string name , Transform parent )",
+      "static void Full ( RectTransform r )",
+      "static void Place ( RectTransform r , Vector2 position , Vector2 size )",
+      "static Sprite Sprite ( string name )",
+      "static Image Image ( string name , Transform parent , Sprite sprite , Vector2 position , Vector2 size )",
+      "static Material Material ( string name , string shader )",
+      "static Sprite Dot ( )",
+      "static void Set ( UnityEngine . Object obj , string property , UnityEngine . Object value )",
+      "[ MenuItem ( \u0022Block Blast/Main Menu/Install Reference Layout\u0022 ) ] public static void Install ( )",
+      "static RuntimeAnimatorController HumanAnimation ( )",
+      "static void BuildSettings ( Transform parent , Button open , Button play )",
+      "public static void Polish ( )",
+      "static T Map \u003C T \u003E ( SerializedObject so , string name , GameObject source , GameObject clone ) where T : Component"
+    ],
+    "properties": []
+  },
+  {
+    "name": "RewardedGameplayInstaller",
+    "path": "Assets/_Project/Editor/RewardedGameplayInstaller.cs",
+    "fields": [],
+    "methods": [
+      "static void Set ( Object o , string k , Object v )",
+      "static T Get \u003C T \u003E ( Object o , string k ) where T : Object",
+      "static RectTransform Node ( string n , Transform p , Vector2 a , Vector2 b )",
+      "static TMP_Text Text ( string n , Transform p , Vector2 a , Vector2 b , string value , TMP_FontAsset font , float size )",
+      "static Button Button ( string n , Transform p , Vector2 a , Vector2 b , string label , UITheme theme , TMP_FontAsset font )",
+      "public static void Install ( GameObject root )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameOverInstaller",
+    "path": "Assets/_Project/Editor/GameOverInstaller.cs",
+    "fields": [],
+    "methods": [
+      "private static void Set ( UnityEngine . Object target , string field , UnityEngine . Object value )",
+      "private static RectTransform Node ( string name , Transform parent , Vector2 min , Vector2 max )",
+      "private static Image Surface ( string name , Transform parent , Vector2 min , Vector2 max , Sprite sprite , Color color )",
+      "private static TextMeshProUGUI Label ( string name , Transform parent , Vector2 min , Vector2 max , string value , float size , TMP_FontAsset font , Color color )",
+      "private static Button Button ( string name , Transform parent , Vector2 min , Vector2 max , string title , UITheme theme , TMP_FontAsset font , Color color )",
+      "public static void Install ( GameObject root )",
+      "[ MenuItem ( \u0022Block Blast/UI/Install Game Over\u0022 ) ] public static void InstallScene ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "IslandEnvironmentInstaller",
+    "path": "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/Environment\u0022 ;"
+    ],
+    "methods": [
+      "static void Set ( UnityEngine . Object o , string field , UnityEngine . Object value )",
+      "[ MenuItem ( \u0022Block Blast/Environment/Install Task 01\u0022 ) ] public static void Install ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "TrayFeedbackChecks",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static readonly System . Text . StringBuilder log = new System . Text . StringBuilder ( ) ;"
+    ],
+    "methods": [
+      "static void Check ( bool value , string message )",
+      "public static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string error )",
+      "static IEnumerator Exercise ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameplayUIInstaller",
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "fields": [
+      "const string Root = \u0022Assets/_Project/UI/Generated\u0022 ;",
+      "static UITheme theme ;"
+    ],
+    "methods": [
+      "static void Set ( UnityEngine . Object target , string field , UnityEngine . Object value )",
+      "static Sprite Asset ( string name )",
+      "static Sprite SpriteAt ( string path , string name = null )",
+      "static Sprite Texture ( string name , Color top , Color bottom , int radius , int border = 0 , bool stone = false )",
+      "[ MenuItem ( \u0022Block Blast/UI/Generate Placeholder Art\u0022 ) ] public static void GenerateArt ( )",
+      "static RectTransform Node ( string name , Transform parent , Vector2 min , Vector2 max )",
+      "static Image Image ( string name , Transform parent , Color color , Sprite sprite = null )",
+      "static TextMeshProUGUI Text ( string name , Transform parent , string value , float size , Color color )",
+      "static Button Button ( string name , Transform parent , string label , Vector2 min , Vector2 max )",
+      "static Slider Slider ( string name , Transform parent , Vector2 min , Vector2 max )",
+      "[ MenuItem ( \u0022Block Blast/UI/Install Gameplay UI\u0022 ) ] public static string Install ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BubblePopRegressionChecks",
+    "path": "Assets/_Project/Editor/BubblePopRegressionChecks.cs",
+    "fields": [
+      "private const BindingFlags Private = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      "private static void Check ( bool condition , string message )",
+      "public static string SpriteSelection ( )",
+      "public static string EffectPool ( )",
+      "public static string ClearSnapshots ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "ComboEnvironmentChecks",
+    "path": "Assets/_Project/Editor/ComboEnvironmentChecks.cs",
+    "fields": [
+      "static IEnumerator run ;",
+      "static double next , deadline ;",
+      "static bool had , backgroundSimulation ;",
+      "static int record ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;"
+    ],
+    "methods": [
+      "static void Check ( bool value , string message )",
+      "[ MenuItem ( \u0022Block Blast/Environment/Run Combo Play checks\u0022 ) ] public static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string result )",
+      "static void Score ( GameManager gm , int lines )",
+      "static IEnumerator Exercise ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "ShapeLibraryRebuild",
+    "path": "Assets/_Project/Editor/ShapeLibraryRebuild.cs",
+    "fields": [
+      "public const string Folder = \u0022Assets/_Project/ScriptableObjects/Shapes\u0022 ;",
+      "public static readonly string [  ] Names = { \u0022Single\u0022 , \u0022Line_2\u0022 , \u0022Line_3\u0022 , \u0022Line_4\u0022 , \u0022Line_5\u0022 , \u0022Square_2x2\u0022 , \u0022Square_3x3\u0022 , \u0022Rectangle_2x3\u0022 , \u0022SmallCorner_3\u0022 , \u0022L_4\u0022 , \u0022J_4\u0022 , \u0022LargeCorner_5\u0022 , \u0022T_4\u0022 , \u0022S_4\u0022 , \u0022Z_4\u0022 , \u0022Diagonal_2\u0022 , \u0022Diagonal_3\u0022 } ;",
+      "public static readonly string [  ] Designs = { \u00221\u0022 , \u002211\u0022 , \u0022111\u0022 , \u00221111\u0022 , \u002211111\u0022 , \u002211/11\u0022 , \u0022111/111/111\u0022 , \u0022111/111\u0022 , \u002210/11\u0022 , \u002210/10/11\u0022 , \u002201/01/11\u0022 , \u0022100/100/111\u0022 , \u0022111/010\u0022 , \u0022011/110\u0022 , \u0022110/011\u0022 , \u002210/01\u0022 , \u0022100/010/001\u0022 } ;",
+      "public static readonly int [  ] RotationCounts = { 1 , 2 , 2 , 2 , 2 , 1 , 1 , 2 , 4 , 4 , 4 , 4 , 4 , 2 , 2 , 2 , 2 } ;"
+    ],
+    "methods": [
+      "public static ShapeData [  ] Load ( )",
+      "public static string PathFor ( int i )",
+      "public static bool [  ,  ] Matrix ( string design )",
+      "public static void Configure ( ShapeData shape , string design , bool diagonal )",
+      "static void Assign ( TrayManager tray , ShapeData [  ] shapes )",
+      "public static string Rebuild ( )",
+      "[ MenuItem ( \u0022Block Blast/Tests/Validate Shape Catalog\u0022 ) ] public static void ValidateMenu ( )",
+      "public static string Validate ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "DifficultyChecks",
+    "path": "Assets/_Project/Editor/DifficultyChecks.cs",
+    "fields": [],
+    "methods": [
+      "static void Check ( bool value , string why )",
+      "static string Key ( BoardModel b )",
+      "public static BoardModel Fixture ( int index )",
+      "static DifficultyState State ( int best , bool skilled , DifficultyConfig config )",
+      "public static void VerifyProof ( BoardModel board , HandSelection result )",
+      "static bool [  ,  ] Matrix ( ShapeRuntimeData shape )",
+      "[ MenuItem ( \u0022Block Blast/Tests/DDA Simulation Checks\u0022 ) ] public static void RunMenu ( )",
+      "public static string Run ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "ReferenceGameplayInstaller",
+    "path": "Assets/_Project/Editor/ReferenceGameplayInstaller.cs",
+    "fields": [],
+    "methods": [
+      "private static Sprite Art ( string name )",
+      "private static void Set ( UnityEngine . Object obj , string field , UnityEngine . Object value )",
+      "private static void Rect ( Transform transform , Vector2 min , Vector2 max )",
+      "private static RectTransform Node ( string name , Transform parent )",
+      "private static void Text ( TextMeshProUGUI text , float size )",
+      "private static void SkinButton ( Transform button , string art , Vector2 min , Vector2 max )",
+      "public static void Apply ( GameObject root )",
+      "[ MenuItem ( \u0022Block Blast/UI/Apply Reference Gameplay\u0022 ) ] public static void Scene ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameplayArtInstaller",
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs",
+    "fields": [
+      "const string R = \u0022Assets/_Project/_Assets/SkyIslandGameplay/\u0022 ;"
+    ],
+    "methods": [
+      "static Sprite S ( string n )",
+      "static void Set ( Object o , string field , Object v )",
+      "static void Area ( RectTransform t , Transform parent , float x , float y , float w , float h )",
+      "static Image Art ( string name , Transform parent , string sprite , float x , float y , float w , float h )",
+      "static void Label ( Transform parent , string value , float y )",
+      "public static string Install ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "SettingsNavigationChecks",
+    "path": "Assets/_Project/Editor/SettingsNavigationChecks.cs",
+    "fields": [],
+    "methods": [
+      "[ MenuItem ( \u0022Block Blast/Tests/Settings Navigation (Play Mode)\u0022 ) ] public static void Run ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "DragonMascotChecks",
+    "path": "Assets/_Project/Editor/DragonMascotChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static double deadline ;",
+      "static float next ;",
+      "static bool had , background ;",
+      "static int record ;",
+      "static ShapeData shape ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;"
+    ],
+    "methods": [
+      "static void Check ( bool b , string s )",
+      "[ MenuItem ( \u0022Block Blast/Tests/Run Dragon Mascot Play Checks\u0022 ) ] public static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string s )",
+      "static DragonMascot Find ( )",
+      "static Rect ScreenRect ( RectTransform r )",
+      "static void Score ( GameManager gm , int lines )",
+      "static void PlaceClear ( int rows )",
+      "static IEnumerator Exercise ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "IslandEnvironmentChecks",
+    "path": "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+    "fields": [
+      "static int stage ;",
+      "static double stamp , deadline ;",
+      "static float oldScale , frozen ;",
+      "static Vector3 cloudPosition , boardPosition , cameraPosition ;",
+      "static Quaternion cameraRotation ;",
+      "static Matrix4x4 projection ;",
+      "static IslandEnvironment env ;",
+      "static Camera camera ;",
+      "static int children ;",
+      "static int previousEnvironmentId ;",
+      "static readonly BindingFlags F = BindingFlags . NonPublic | BindingFlags . Instance ;"
+    ],
+    "methods": [
+      "static T Get \u003C T \u003E ( object o , string field )",
+      "static void Check ( bool ok , string message )",
+      "static void CheckEntry ( )",
+      "[ MenuItem ( \u0022Block Blast/Environment/Run Play checks\u0022 ) ] static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string result )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "ShapeDataEditor",
+    "path": "Assets/_Project/Editor/ShapeDataEditor.cs",
+    "fields": [],
+    "methods": [
+      "public override void OnInspectorGUI ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "OfflineAdsCheckProvider",
+    "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+    "fields": [
+      "public bool Ready = true ;",
+      "public int Shows , Prepares ;",
+      "public Action \u003C RewardResult \u003E Pending ;"
+    ],
+    "methods": [
+      "public override void Prepare ( )",
+      "public override void Show ( Action \u003C RewardResult \u003E callback )",
+      "public override void Cancel ( )",
+      "public void Complete ( RewardResult result )"
+    ],
+    "properties": [
+      "public override bool HasNetwork =\u003E AdsManager . NetworkAvailable ;",
+      "public override bool IsReady =\u003E Ready \u0026\u0026 Pending == null ;"
+    ]
+  },
+  {
+    "name": "OfflineAdsChecks",
+    "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+    "fields": [
+      "static readonly BindingFlags Fields = BindingFlags . Instance | BindingFlags . NonPublic ;",
+      "static readonly FieldInfo Network = typeof ( AdsManager ) . GetField ( \u0022NetworkOverrideForTests\u0022 , BindingFlags . Static | BindingFlags . NonPublic ) ;",
+      "static IEnumerator routine ;",
+      "static double deadline ;",
+      "static float next ;",
+      "static bool background ;",
+      "static object previousNetwork ;",
+      "static readonly Dictionary \u003C string , string \u003E saved = new Dictionary \u003C string , string \u003E ( ) ;",
+      "static readonly List \u003C string \u003E passed = new List \u003C string \u003E ( ) ;",
+      "static RewardedGameplay rewards ;",
+      "static RewardedProvider original ;",
+      "static OfflineAdsCheckProvider provider ;",
+      "static GameOverController flow ;",
+      "static SettingsPanel settings ;",
+      "static GameManager gm ;"
+    ],
+    "methods": [
+      "static T Get \u003C T \u003E ( object target , string name )",
+      "static void Set ( object target , string name , object value )",
+      "static void Check ( bool value , string reason )",
+      "static void Pass ( string message )",
+      "static void Click ( object target , string name )",
+      "static void Score ( )",
+      "static void Seed ( )",
+      "static void AssertNewRound ( int high , int coins , int [  ] old )",
+      "[ MenuItem ( \u0022Block Blast/Tests/Offline Online Gameplay and Ads (Play Mode)\u0022 ) ] public static void Run ( )",
+      "static void Tick ( )",
+      "static IEnumerator Exercise ( )",
+      "static void Finish ( string error )"
+    ],
+    "properties": [
+      "static GridCell [  ] Cells =\u003E GridBoard . Instance . GetComponentsInChildren \u003C GridCell \u003E ( ) ;"
+    ]
+  },
+  {
+    "name": "UIRefactorChecks",
+    "path": "Assets/_Project/Editor/UIRefactorChecks.cs",
+    "fields": [
+      "const string Folder = \u0022docs/refactor/ui-system/\u0022 ;",
+      "const BindingFlags Fields = BindingFlags . Instance | BindingFlags . NonPublic | BindingFlags . Public ;",
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static int minimumFrame ;",
+      "static bool background ;",
+      "static string resultFile ;",
+      "static readonly List \u003C string \u003E log = new List \u003C string \u003E ( ) ;"
+    ],
+    "methods": [
+      "static T Get \u003C T \u003E ( object o , string name )",
+      "static void Require ( bool ok , string message )",
+      "static void Pass ( string message )",
+      "static int Listeners ( UnityEventBase e , object owner , string method )",
+      "static void Start ( IEnumerator exercise , string file , double seconds )",
+      "static void Tick ( )",
+      "static void Finish ( string error )",
+      "[ MenuItem ( \u0022Block Blast/UI/Run lifecycle checks (Play Mode)\u0022 ) ] static void RunLifecycle ( )",
+      "[ MenuItem ( \u0022Block Blast/UI/Run responsive checks (Play Mode)\u0022 ) ] static void RunResponsive ( )",
+      "static IEnumerator Lifecycle ( )",
+      "static void Capture ( string path )",
+      "static void PopupRaycast ( Button button , GameObject popup )",
+      "static void InScreen ( RectTransform rect , string label , float transparentPadding = 1 )",
+      "static IEnumerator Responsive ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "UIRefactorChecks.ViewScope",
+    "path": "Assets/_Project/Editor/UIRefactorChecks.cs",
+    "fields": [
+      "readonly Assembly assembly = typeof ( Editor ) . Assembly ;",
+      "readonly object group ;",
+      "readonly EditorWindow view ;",
+      "readonly int initialCustomCount , originalIndex ;"
+    ],
+    "methods": [
+      "public void Set ( int width , int height )",
+      "public void Dispose ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "DifficultyInstaller",
+    "path": "Assets/_Project/Editor/DifficultyInstaller.cs",
+    "fields": [
+      "public const string ConfigPath = \u0022Assets/_Project/Resources/DifficultyConfig.asset\u0022 ;"
+    ],
+    "methods": [
+      "public static string Install ( )",
+      "static void Assign ( TrayManager tray , DifficultyConfig config )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "SceneHierarchyOrganizer",
+    "path": "Assets/_Project/Editor/SceneHierarchyOrganizer.cs",
+    "fields": [
+      "const string Folder = \u0022docs/refactor/scene-hierarchy/\u0022 ;",
+      "static readonly string [  ] Paths = { \u0022Assets/Scenes/MainMenu.unity\u0022 , \u0022Assets/Scenes/GamePlay.unity\u0022 } ;"
+    ],
+    "methods": [
+      "static string Id ( UnityEngine . Object o )",
+      "static IEnumerable \u003C Transform \u003E All ( Scene scene )",
+      "static string HierarchyPath ( Transform t )",
+      "static string Serialized ( Component c )",
+      "static JObject Snapshot ( Scene scene )",
+      "static void Group ( Scene scene , string label , string [  ] names )",
+      "[ MenuItem ( \u0022Block Blast/Hierarchy/Organize audited scene roots\u0022 ) ] public static void Run ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameOverChecks",
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "fields": [
+      "private const BindingFlags Private = BindingFlags . Instance | BindingFlags . NonPublic ;",
+      "private const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "private static IEnumerator runner ;",
+      "private static bool hadPref ;",
+      "private static int savedPref ;",
+      "private static float savedScale ;",
+      "private static ShapeData small , large ;",
+      "private static int events ;",
+      "private static Action ended ;",
+      "private static bool waitingForPlay ;",
+      "private static float stamp ;"
+    ],
+    "methods": [
+      "private static object Get ( object target , string name )",
+      "private static void Set ( object target , string name , object value )",
+      "private static void Check ( bool condition , string message )",
+      "[ InitializeOnLoadMethod ] private static void ResumeAfterReload ( )",
+      "public static string RunScoreAndLock ( )",
+      "[ MenuItem ( \u0022Block Blast/Run Game Over Play Checks\u0022 ) ] public static void StartPlayChecks ( )",
+      "private static void Begin ( )",
+      "private static IEnumerator RuntimeRunner ( )",
+      "private static void Tick ( )",
+      "private static ShapeData Shape ( int n )",
+      "private static IEnumerator Wait ( float seconds )",
+      "private static IEnumerator Play ( )",
+      "private static void Finish ( Exception error )"
+    ],
+    "properties": [
+      "public static string LastResult { get ; private set ; }"
+    ]
+  },
+  {
+    "name": "BlockBlastRegressionChecks",
+    "path": "Assets/_Project/Editor/BlockBlastRegressionChecks.cs",
+    "fields": [
+      "private const BindingFlags Private = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      "private static void Check ( bool condition , string message )",
+      "private static void Set ( object target , string name , object value )",
+      "private static object Get ( object target , string name )",
+      "private static ShapeData Shape ( int rows , int cols , params int [  ] indices )",
+      "[ MenuItem ( \u0022Block Blast/Run Regression Checks\u0022 ) ] public static void RunMenu ( )",
+      "public static string Run ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "MenuChecks",
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static double next , deadline ;",
+      "static readonly StringBuilder log = new StringBuilder ( ) ;",
+      "static bool background ;",
+      "static float music , sfx ;",
+      "static int haptic ;",
+      "static bool hm , hs , hh ;",
+      "const BindingFlags Flags = BindingFlags . Instance | BindingFlags . Public | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      "static void Check ( bool pass , string message )",
+      "public static string Validate ( )",
+      "public static void SetView ( int width , int height )",
+      "[ MenuItem ( \u0022Block Blast/Main Menu/Run Play QA (5 minutes)\u0022 ) ] public static void Run ( )",
+      "static void Tick ( )",
+      "static void Finish ( string error )",
+      "static IEnumerator Exercise ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "DifficultyPlayChecks",
+    "path": "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+    "fields": [
+      "static IEnumerator routine ;",
+      "static float next ;",
+      "static double deadline ;",
+      "static bool hadRecord , background ;",
+      "static int record , placed ;",
+      "static UnityEngine . Random . State random ;",
+      "const string Key = \u0022BlockBlast_HighScore\u0022 ;",
+      "const BindingFlags Flags = BindingFlags . Instance | BindingFlags . NonPublic ;"
+    ],
+    "methods": [
+      "static void Check ( bool value , string why )",
+      "static float Offset ( DraggableShape p )",
+      "[ MenuItem ( \u0022Block Blast/Tests/DDA Play Checks\u0022 ) ] public static void Run ( )",
+      "static void Tick ( )",
+      "static IEnumerator Exercise ( )",
+      "static void Finish ( string error )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "RewardedReplayChecks",
+    "path": "Assets/_Project/Editor/RewardedReplayChecks.cs",
+    "fields": [],
+    "methods": [
+      "[ MenuItem ( \u0022Block Blast/Tests/Replay without Ads (Play Mode)\u0022 ) ] public static void Run ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.GameOverController",
+    "path": "Assets/_Project/Scripts/UI/GameOverController.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private GridBoard board ;",
+      "[ SerializeField ] private TrayManager tray ;",
+      "[ SerializeField ] private GameManager scoreManager ;",
+      "[ SerializeField ] private GameObject popup ;",
+      "[ SerializeField ] private RectTransform panel ;",
+      "[ SerializeField ] private CanvasGroup group ;",
+      "[ SerializeField ] private TextMeshProUGUI finalScore , highScore ;",
+      "[ SerializeField ] private GameObject crown ;",
+      "[ SerializeField ] private Image recordGlow ;",
+      "[ SerializeField ] private Button replayButton , viewBoardButton ;",
+      "[ SerializeField ] private GameHUD hud ;",
+      "[ SerializeField ] private SettingsPanel settings ;",
+      "[ SerializeField ] private ClearPresentation clearPresentation ;",
+      "[ SerializeField ] private BlockBlast . Effects . BubblePopEffectPlayer bubbles ;",
+      "[ SerializeField ] private RewardedGameplay rewards ;",
+      "private bool requested , transitioning ;",
+      "private int presentationVersion ;"
+    ],
+    "methods": [
+      "private void SetCrownVisible ( bool visible )",
+      "private void Awake ( )",
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void HidePopup ( )",
+      "private void Show ( )",
+      "private IEnumerator Open ( )",
+      "private IEnumerator FlashRecord ( )",
+      "public void ViewBoard ( )",
+      "public void Replay ( )",
+      "public void SetReplayInteractable ( bool value )",
+      "public void RestartFromSettings ( )",
+      "private IEnumerator Close ( )",
+      "public void Revive ( )",
+      "private void ResetRound ( )"
+    ],
+    "properties": [
+      "public bool CanRequestRevive =\u003E isActiveAndEnabled \u0026\u0026 requested \u0026\u0026 ! transitioning \u0026\u0026 popup . activeInHierarchy \u0026\u0026 group . interactable ;",
+      "public bool IsPopupVisible =\u003E popup . activeInHierarchy ;",
+      "public int FinalScore { get ; private set ; }",
+      "public bool IsNewRecord { get ; private set ; }"
+    ]
+  },
+  {
+    "name": "AdsConfiguration",
+    "path": "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs",
+    "fields": [
+      "[ Header ( \u0022LevelPlay Android mediation\u0022 ) ] [ Tooltip ( \u0022Use the LevelPlay SDK\u0027s simulated ads in Unity Editor only. Does not enable test ads on Android.\u0022 ) ] public bool simulateLevelPlayInEditor = true ;",
+      "[ Tooltip ( \u0022Android app key from the LevelPlay dashboard. Not an AdMob App ID.\u0022 ) ] public string androidLevelPlayAppKey = \u0022\u0022 ;",
+      "public string levelPlayBannerAdUnitId = \u0022\u0022 ;",
+      "public string levelPlayRewardedAdUnitId = \u0022\u0022 ;",
+      "[ Tooltip ( \u0022Reserved only; no interstitial placement is currently implemented.\u0022 ) ] public string levelPlayInterstitialAdUnitId = \u0022\u0022 ;",
+      "public string levelPlayRewardedPlacement = \u0022\u0022 ;",
+      "[ Tooltip ( \u0022Integration gate only. Does not represent user consent or replace a CMP.\u0022 ) ] public bool levelPlayPrivacyIntegrationReady ;",
+      "public string mainMenuScene = \u0022MainMenu\u0022 ;",
+      "[ Tooltip ( \u0022Keep enabled until production IDs and audience/privacy setup are confirmed.\u0022 ) ] public bool useTestAds = true ;",
+      "public bool productionApproved ;",
+      "public string androidBanner = \u0022ca-app-pub-8282327217241136/5746621358\u0022 ;",
+      "public string androidRewarded = \u0022ca-app-pub-8282327217241136/4050396302\u0022 ;",
+      "public string iosBanner = \u0022\u0022 ;",
+      "public string iosRewarded = \u0022\u0022 ;"
+    ],
+    "methods": [
+      "private string GetId ( bool rewarded )"
+    ],
+    "properties": [
+      "public bool TestMode =\u003E Application . isEditor || Debug . isDebugBuild || useTestAds || ! productionApproved ;",
+      "public string BannerId =\u003E GetId ( false ) ;",
+      "public string RewardedId =\u003E GetId ( true ) ;"
+    ]
+  },
+  {
+    "name": "RewardedRequest",
+    "path": "Assets/_Project/Scripts/AdManager/RewardedRequest.cs",
+    "fields": [
+      "private Action \u003C RewardResult \u003E callback ;",
+      "private bool earned , finished ;",
+      "private Action displayClosed ;",
+      "private bool closed ;"
+    ],
+    "methods": [
+      "public void Earn ( )",
+      "public void CancelRecipient ( )",
+      "public void NotifyDisplayClosed ( )",
+      "public void Close ( )",
+      "public void Fail ( )",
+      "private void Finish ( RewardResult result )"
+    ],
+    "properties": [
+      "public bool HasEarned =\u003E earned ;"
+    ]
+  },
+  {
+    "name": "ShapeController",
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "fields": [
+      "private Vector3 originalPosition ;",
+      "private Transform boardTransform ;",
+      "private Camera mainCamera ;"
+    ],
+    "methods": [
+      "private void Start ( )",
+      "public void OnBeginDrag ( PointerEventData eventData )",
+      "public void OnDrag ( PointerEventData eventData )",
+      "public void OnEndDrag ( PointerEventData eventData )",
+      "private bool TryPlaceOnBoard ( PointerEventData eventData )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Data.BlockSpriteSet",
+    "path": "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+    "fields": [
+      "[ SerializeField ] private Sprite [  ] sprites = new Sprite [ 0 ] ;"
+    ],
+    "methods": [
+      "public Sprite SelectByIndex ( int index )",
+      "private void OnValidate ( )"
+    ],
+    "properties": [
+      "public IReadOnlyList \u003C Sprite \u003E Sprites =\u003E sprites ;",
+      "public int ValidCount { get { int count = 0 ; if ( sprites != null ) { foreach ( var sprite in sprites ) { if ( sprite != null ) { count \u002B\u002B ; } } } return count ; } }"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ButtonAudio",
+    "path": "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+    "fields": [
+      "private Button button ;"
+    ],
+    "methods": [
+      "private void Awake ( )",
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void Play ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Shape.TrayManager",
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs",
+    "fields": [
+      "[ Header ( \u0022References\u0022 ) ] [ SerializeField ] private Transform [  ] slots = new Transform [ 3 ] ;",
+      "[ SerializeField ] private DraggableShape shapePrefab ;",
+      "[ SerializeField ] private List \u003C ShapeData \u003E availableShapes ;",
+      "[ SerializeField ] private BlockSpriteSet spriteSet ;",
+      "[ SerializeField ] private DifficultyConfig difficultyConfig ;",
+      "private HandSelector selector ;",
+      "private readonly DifficultyState difficultyState = new DifficultyState ( ) ;",
+      "private int difficultyRun = - 1 ;",
+      "private DraggableShape [  ] currentShapes = new DraggableShape [ 3 ] ;",
+      "private readonly HashSet \u003C DraggableShape \u003E spawnedShapes = new HashSet \u003C DraggableShape \u003E ( ) ;",
+      "private bool gameOverConfirmed ;"
+    ],
+    "methods": [
+      "private void Awake ( )",
+      "private void Start ( )",
+      "public void SpawnNewHand ( )",
+      "public void OnShapePlaced ( DraggableShape shape )",
+      "public void ClearHand ( )",
+      "private void OnDestroy ( )",
+      "private void Update ( )",
+      "public void CheckGameOverCondition ( )"
+    ],
+    "properties": [
+      "public static TrayManager Instance { get ; private set ; }",
+      "public DifficultyState DifficultyState =\u003E difficultyState ;",
+      "public HandSelection LastSelection { get ; private set ; }",
+      "public System . Collections . Generic . IReadOnlyList \u003C DraggableShape \u003E Pieces =\u003E currentShapes ;"
+    ]
+  },
+  {
+    "name": "AdMobRewardedProvider",
+    "path": "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+    "fields": [
+      "private RewardedRequest ownedRequest ;"
+    ],
+    "methods": [
+      "public override void Prepare ( )",
+      "private void Awake ( )",
+      "public override void Show ( Action \u003C RewardResult \u003E completed )",
+      "public override void Show ( Action \u003C RewardResult \u003E completed , Action displayClosed )",
+      "public override void Cancel ( )",
+      "private void OnDisable ( )"
+    ],
+    "properties": [
+      "public override bool IsReady =\u003E AdsManager . Instance != null \u0026\u0026 AdsManager . Instance . IsRewardedReady ;",
+      "public override bool HasNetwork =\u003E AdsManager . NetworkAvailable ;",
+      "public override string UnavailableMessage =\u003E AdsManager . Instance != null ? AdsManager . Instance . RewardedStatus : \u0022\u0110ang kh\u1EDFi t\u1EA1o qu\u1EA3ng c\u00E1o. Vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Core.StateMachine.GameStateManager",
+    "path": "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+    "fields": [],
+    "methods": [
+      "private void Awake ( )",
+      "private void Start ( )",
+      "public void ChangeState ( GameState newState )"
+    ],
+    "properties": [
+      "public static GameStateManager Instance { get ; private set ; }",
+      "public GameState CurrentState { get ; private set ; }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandSelection",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs",
+    "fields": [
+      "public ShapeRuntimeData [  ] hand ;",
+      "public PlacementStep [  ] path ;",
+      "public BoardOpportunity board ;",
+      "public DifficultyDecision decision ;",
+      "public int rejected , searchNodes ;",
+      "public bool fallback , complete , policyRelaxed , noLegalMoves ;",
+      "public double milliseconds ;"
+    ],
+    "methods": [
+      "public string Summary ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandSelector",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs",
+    "fields": [
+      "readonly List \u003C ShapeCandidate \u003E candidates = new List \u003C ShapeCandidate \u003E ( ) ;",
+      "readonly System . Random random ;",
+      "readonly HandViability viability = new HandViability ( ) ;"
+    ],
+    "methods": [
+      "ShapeCandidate Pick ( Vector3 weights , DifficultyConfig config , bool onlyLegal = false )",
+      "static float ContextWeight ( ShapeCandidate c , DifficultyConfig config )",
+      "public HandSelection Select ( BoardModel realBoard , int score , DifficultyState state , DifficultyConfig config )"
+    ],
+    "properties": [
+      "public IReadOnlyList \u003C ShapeCandidate \u003E Candidates =\u003E candidates ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Effects.BubblePopConfig",
+    "path": "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+    "fields": [
+      "[ Header ( \u0022Assets\u0022 ) ] public BubblePopEffect effectPrefab ;",
+      "public Sprite bubbleSprite ;",
+      "public Sprite ringSprite ;",
+      "public BlockBlast . UI . UITheme theme ;",
+      "public bool useBlockColor = true ;",
+      "public float gravity = .3f ;",
+      "public Color bubbleColor = new Color ( .65f , .95f , 1f , 1f ) ;",
+      "[ Header ( \u0022Golden line clear\u0022 ) ] public Color energyColor = new Color ( 1f , .76f , .16f , 1f ) ;",
+      "[ Range ( .01f , .1f ) ] public float outlineWidth = .035f ;",
+      "[ Min ( .05f ) ] public float sweepDuration = .2f ;",
+      "[ Header ( \u0022Timing\u0022 ) ] [ Min ( 0f ) ] public float clearPreviewDuration = .08f ;",
+      "[ Range ( 0f , 1f ) ] public float clearHighlightIntensity = .35f ;",
+      "[ Range ( 0f , .5f ) ] public float multiClearIntensity = .18f ;",
+      "[ Range ( .5f , 1.5f ) ] public float clearEffectScale = 1f ;",
+      "[ Tooltip ( \u0022Pop duration after preview and wave delay.\u0022 ) ] [ Min ( .05f ) ] public float duration = .48f ;",
+      "[ Range ( .05f , .9f ) ] public float inflateFraction = .3f ;",
+      "[ Min ( 1f ) ] public float inflateScale = 1.15f ;",
+      "[ Min ( 0f ) ] public float staggerDelay = .02f ;",
+      "[ Min ( 0f ) ] public float maximumStagger = .16f ;",
+      "[ Min ( .01f ) ] public float ringDuration = .16f ;",
+      "public AnimationCurve inflateCurve = AnimationCurve . EaseInOut ( 0 , 0 , 1 , 1 ) ;",
+      "public AnimationCurve burstCurve = AnimationCurve . EaseInOut ( 0 , 0 , 1 , 1 ) ;",
+      "public AnimationCurve fadeCurve = AnimationCurve . Linear ( 0 , 1 , 1 , 0 ) ;",
+      "[ Header ( \u0022Burst\u0022 ) ] [ Range ( 1 , 12 ) ] public int bubbleCount = 6 ;",
+      "[ Min ( .01f ) ] public float bubbleSize = .18f ;",
+      "[ Min ( 0f ) ] public float travelDistance = .65f ;",
+      "[ Min ( .01f ) ] public float ringStartSize = .4f ;",
+      "[ Min ( .01f ) ] public float ringEndSize = 1.3f ;",
+      "[ Min ( 1 ) ] public int sortingOrderOffset = 3 ;",
+      "[ Header ( \u0022Pool\u0022 ) ] [ Min ( 1 ) ] public int prewarmCount = 64 ;",
+      "[ Min ( 1 ) ] public int maximumCount = 256 ;"
+    ],
+    "methods": [
+      "private void OnValidate ( )"
+    ],
+    "properties": [
+      "public bool HasValidReferences =\u003E effectPrefab != null \u0026\u0026 bubbleSprite != null ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UITheme",
+    "path": "Assets/_Project/Scripts/UI/UITheme.cs",
+    "fields": [
+      "[ Header ( \u0022Palette\u0022 ) ] public Color panel = new Color32 ( 22 , 35 , 58 , 255 ) ;",
+      "public Color cell = new Color32 ( 42 , 60 , 95 , 255 ) ;",
+      "public Color bevelLight = new Color32 ( 61 , 84 , 128 , 255 ) ;",
+      "public Color bevelDark = new Color32 ( 30 , 44 , 72 , 255 ) ;",
+      "public Color ghostValid = new Color ( 74 / 255f , 222 / 255f , 128 / 255f , .6f ) ;",
+      "public Color ghostInvalid = new Color ( 239 / 255f , 68 / 255f , 68 / 255f , .6f ) ;",
+      "public Color overlay = new Color ( 27 / 255f , 42 / 255f , 58 / 255f , .55f ) ;",
+      "[ Header ( \u0022Layout (reference pixels)\u0022 ) ] public float cellPixels = 96 , gap = 6 , padding = 20 , frame = 28 ;",
+      "public float boardMaxWidth = 1024 , trayCellPixels = 68 , bottomInset = 40 ;",
+      "public bool scaleFrameArtwork ;",
+      "public Vector4 frameArtworkInsets = new Vector4 ( .11f , .162f , .09f , .104f ) ;",
+      "public Sprite boardCrest ;",
+      "public float boardCrestWidthRatio = .13f ;",
+      "[ Header ( \u0022Drag\u0022 ) ] public float dragScale = 1.1f , dragAlpha = .9f , dragOffset = 100 ;",
+      "[ Header ( \u0022Block interaction\u0022 ) ] [ Min ( .01f ) ] public float dragLiftTime = .1f ;",
+      "[ Range ( 0 , 8 ) ] public float dragGlowPixels = 3 ;",
+      "[ Range ( 0 , 1 ) ] public float dragGlowIntensity = .55f ;",
+      "[ Range ( 0 , .2f ) ] public float placeBounceStrength = .06f ;",
+      "[ Min ( .01f ) ] public float placementHighlightDuration = .18f ;",
+      "[ Range ( 0 , 1 ) ] public float placementHighlightIntensity = .45f ;",
+      "public bool returnWithOvershoot = false ;",
+      "[ Header ( \u0022Animation (seconds)\u0022 ) ] public float placementTime = .15f , snapTime = .12f , returnTime = .25f ;",
+      "public float scoreTime = .35f , flashTime = .08f , clearTime = .2f ;",
+      "public float shakePixels = 4 , shakeTime = .15f , comboTime = .6f ;",
+      "[ Header ( \u0022Game Over\u0022 ) ] public float gameOverDelay = .5f , gameOverOpenTime = .25f , gameOverCloseTime = .15f , recordFlashTime = 1.2f ;",
+      "public Color recordGold = new Color32 ( 255 , 213 , 74 , 255 ) ;",
+      "[ Header ( \u0022Sliced surfaces and effects\u0022 ) ] public Sprite panelSprite , cellSprite , frameSprite , slotSprite , whiteBlock , squareParticle ;",
+      "[ Header ( \u0022Normal / hover / unavailable palette\u0022 ) ] public Sprite [  ] blockSprites = new Sprite [ 8 ] ;",
+      "public bool [  ] blockUsesTint = { false , false , false , false , false , false , true , true } ;",
+      "public Sprite [  ] highlightedSprites = new Sprite [ 8 ] , disabledSprites = new Sprite [ 8 ] ;",
+      "public Color [  ] blockColors = { new Color32 ( 59 , 130 , 246 , 255 ) , new Color32 ( 250 , 204 , 21 , 255 ) , new Color32 ( 239 , 68 , 68 , 255 ) , new Color32 ( 34 , 197 , 94 , 255 ) , new Color32 ( 6 , 182 , 212 , 255 ) , new Color32 ( 168 , 85 , 247 , 255 ) , new Color32 ( 249 , 115 , 22 , 255 ) , new Color32 ( 236 , 72 , 153 , 255 ) } ;"
+    ],
+    "methods": [
+      "public Color TintFor ( int index )",
+      "private void OnValidate ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.TrayController",
+    "path": "Assets/_Project/Scripts/UI/TrayController.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private TrayManager tray ;",
+      "[ SerializeField ] private CanvasGroup [  ] slots ;",
+      "[ SerializeField ] private float slotFadeSeconds = .2f ;",
+      "[ SerializeField ] private bool anchorToSafeBottom = true ;"
+    ],
+    "methods": [
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void Start ( )",
+      "private void Refresh ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Shape.BlockTileUI",
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "fields": [
+      "[ Header ( \u0022References\u0022 ) ] [ SerializeField ] private Image image ;"
+    ],
+    "methods": [
+      "private void Awake ( )",
+      "public void SetSprite ( Sprite sprite )",
+      "public void Clear ( )"
+    ],
+    "properties": [
+      "public Sprite Sprite { get { return image != null ? image . sprite : null ; } }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Effects.BubblePopEffectPlayer",
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+    "fields": [
+      "[ SerializeField ] private GridBoard board ;",
+      "[ SerializeField ] private BubblePopConfig config ;",
+      "[ SerializeField ] private BlockBlast . UI . UITheme theme ;",
+      "private BubblePopConfig runtimeConfig ;",
+      "private BubblePopEffectPool pool ;",
+      "private List \u003C BubblePopEffect \u003E active ;",
+      "private Coroutine runner ;"
+    ],
+    "methods": [
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void OnDestroy ( )",
+      "private void OnGameStateChanged ( GameState state )",
+      "private void PlayCells ( GridBoard source , IReadOnlyList \u003C ClearedCellInfo \u003E cells )",
+      "private void BoardReset ( GridBoard source )",
+      "private IEnumerator Animate ( )",
+      "public void StopEffects ( )"
+    ],
+    "properties": [
+      "public int ActiveCount =\u003E pool != null ? pool . ActiveCount : 0 ;",
+      "public int CreatedCount =\u003E pool != null ? pool . CreatedCount : 0 ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyBand",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs",
+    "fields": [
+      "public string name ;",
+      "[ Range ( 0 , 1 ) ] public float index ;",
+      "public Vector3 weights ;",
+      "public ViabilityPolicy viability = ViabilityPolicy . CompleteHand ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyConfig",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs",
+    "fields": [
+      "public bool enabledDda = true ;",
+      "[ Header ( \u0022Score progression: Developing, Skilled, Near Record, Advanced\u0022 ) ] public Vector4 scoreRatios = new Vector4 ( .45f , .75f , .93f , 1.10f ) ;",
+      "[ Tooltip ( \u0022First-run endpoints. Typical placement=1-9, one-line clear=10*combo, perfect clear adds 300.\u0022 ) ] public float firstRunScore = 600 , firstRunPlacements = 45 , firstRunLines = 12 ;",
+      "public Vector3 firstRunWeights = new Vector3 ( .4f , .35f , .25f ) ;",
+      "public Vector3 indexWeights = new Vector3 ( .45f , .35f , .20f ) ;",
+      "[ Header ( \u0022Recent successful placements (no persistent/personal telemetry)\u0022 ) ] [ Range ( 3 , 20 ) ] public int historyLength = 6 ;",
+      "public bool useSpeed = false ;",
+      "[ Min ( .1f ) ] public float fastSeconds = 4.2f ;",
+      "[ Range ( 0 , .15f ) ] public float speedInfluence = .05f ;",
+      "[ Range ( 0 , 1 ) ] public float performanceForChallenge = .55f , opportunityForChallenge = .45f ;",
+      "public float comboReference = 8 ;",
+      "[ Header ( \u0022Board pressure\u0022 ) ] public Vector2 occupancyRange = new Vector2 ( .45f , .9f ) ;",
+      "public Vector3 dangerThresholds = new Vector3 ( .35f , .6f , .8f ) ;",
+      "public Vector4 dangerWeights = new Vector4 ( .4f , .3f , .15f , .15f ) ;",
+      "[ Min ( 1 ) ] public float legalPlacementReference = 12 ;",
+      "[ Header ( \u0022Smoothing and relief (per new hand)\u0022 ) ] [ Range ( .01f , 1 ) ] public float increaseStep = .12f , decreaseStep = .25f ;",
+      "[ Range ( 0 , 1 ) ] public float pressureAdjustment = .4f , hardRelief = .85f , easyFloor = .10f ;",
+      "[ Min ( 1 ) ] public int noClearReliefTurns = 4 , reliefHands = 2 ;",
+      "[ Range ( 0 , 1 ) ] public float struggleClearRate = .2f ;",
+      "[ Min ( 1 ) ] public int tinyHandLimit = 3 ;",
+      "[ Range ( 1 , 3 ) ] public int maxHardPerHand = 2 ;",
+      "[ Range ( 0 , 1 ) ] public float contextFloor = .15f ;",
+      "[ Header ( \u0022Bounded candidate and placement search\u0022 ) ] [ Range ( 1 , 30 ) ] public int candidateAttempts = 10 ;",
+      "[ Range ( 100 , 50000 ) ] public int searchNodeBudget = 5000 ;",
+      "[ Range ( 1 , 50 ) ] public float searchMilliseconds = 8 ;",
+      "public bool logDecisions ;",
+      "public DifficultyBand [  ] bands = { new DifficultyBand ( \u0022Starter\u0022 , 0 , new Vector3 ( .75f , .25f , 0 ) ) , new DifficultyBand ( \u0022Developing\u0022 , .25f , new Vector3 ( .55f , .35f , .10f ) ) , new DifficultyBand ( \u0022Skilled\u0022 , .5f , new Vector3 ( .35f , .45f , .20f ) ) { viability = ViabilityPolicy . PreferThreeMinimumTwo } , new DifficultyBand ( \u0022Advanced\u0022 , .75f , new Vector3 ( .20f , .45f , .35f ) ) { viability = ViabilityPolicy . PreferThreeMinimumTwo } , new DifficultyBand ( \u0022Expert\u0022 , 1 , new Vector3 ( .15f , .40f , .45f ) ) { viability = ViabilityPolicy . PreferThreeInitialMove } } ;"
+    ],
+    "methods": [
+      "public static Vector3 Normalize ( Vector3 weights )",
+      "void OnValidate ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "SpriteFrameAnimator",
+    "path": "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs",
+    "fields": [
+      "[ Header ( \u0022Frames\u0022 ) ] [ SerializeField ] private Sprite [  ] frames ;",
+      "[ Header ( \u0022Playback\u0022 ) ] [ SerializeField , Min ( 1f ) ] private float framesPerSecond = 12f ;",
+      "[ Tooltip ( \u0022Frame t\u1EEB ch\u1EC9 s\u1ED1 n\u00E0y tr\u1EDF \u0111i s\u1EBD l\u1EB7p. Frame tr\u01B0\u1EDBc \u0111\u00F3 ch\u1EC9 ph\u00E1t 1 l\u1EA7n.\u0022 ) ] [ SerializeField , Min ( 0 ) ] private int loopStartIndex = 15 ;",
+      "[ SerializeField ] private bool playOnAwake = true ;",
+      "[ SerializeField ] private bool useUnscaledTime = false ;",
+      "[ Header ( \u0022Target (g\u00E1n 1 trong 2)\u0022 ) ] [ SerializeField ] private SpriteRenderer spriteRenderer ;",
+      "[ SerializeField ] private Image uiImage ;",
+      "private float elapsed ;",
+      "private bool isPlaying ;",
+      "private int lastShownIndex = - 1 ;"
+    ],
+    "methods": [
+      "private void Awake ( )",
+      "private void Update ( )",
+      "public void Play ( bool restart = true )",
+      "public void Stop ( )",
+      "private void ShowFrame ( int index )",
+      "private bool Validate ( )",
+      "[ ContextMenu ( \u0022Sort Frames By Trailing Number\u0022 ) ] private void SortFrames ( )",
+      "private static int ExtractIndex ( Sprite s )",
+      "private void OnValidate ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyState",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs",
+    "fields": [
+      "readonly Queue \u003C Turn \u003E recent = new Queue \u003C Turn \u003E ( ) ;",
+      "float lastPlacement , handStarted ;"
+    ],
+    "methods": [
+      "public void Reset ( int best )",
+      "public void Tick ( float seconds )",
+      "public void StartHand ( )",
+      "public void CompleteHand ( )",
+      "public void Continue ( )",
+      "public void NoMoves ( )",
+      "public void Danger ( )",
+      "public void Record ( int lines , int combo , float occupancy , DifficultyConfig config )",
+      "public float Performance ( DifficultyConfig config )"
+    ],
+    "properties": [
+      "public int BestScoreAtRunStart { get ; private set ; }",
+      "public int Placements { get ; private set ; }",
+      "public int Lines { get ; private set ; }",
+      "public int MultiClears { get ; private set ; }",
+      "public int NoClearStreak { get ; private set ; }",
+      "public int NoMoveEvents { get ; private set ; }",
+      "public int DangerHands { get ; private set ; }",
+      "public int ReliefRemaining { get ; set ; }",
+      "public int TinyHands { get ; set ; }",
+      "public int HardHands { get ; set ; }",
+      "public float Index { get ; set ; }",
+      "public float ActiveSeconds { get ; private set ; }",
+      "public float LastHandSeconds { get ; private set ; }",
+      "public float LastContextPressure { get ; set ; }",
+      "public int RecentCount =\u003E recent . Count ;",
+      "public float ClearRate { get { if ( recent . Count == 0 ) { return 0 ; } int cleared = 0 ; foreach ( var t in recent ) { if ( t . lines \u003E 0 ) { cleared \u002B\u002B ; } } return ( float ) cleared / recent . Count ; } }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyState.Turn",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs",
+    "fields": [
+      "public int lines , combo ;",
+      "public float seconds , occupancy ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.PlaySceneLoader",
+    "path": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+    "fields": [
+      "[ SerializeField ] string destination = \u0022GamePlay\u0022 ;",
+      "[ SerializeField ] Button playButton ;",
+      "[ SerializeField ] GameObject loadingPanel ;",
+      "[ SerializeField ] Slider progressBar ;",
+      "[ SerializeField ] TMP_Text percentage ;",
+      "[ SerializeField ] BlockBlast . Menu . MenuPresentation menuPresentation ;",
+      "bool loading ;",
+      "AsyncOperation operation ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "public void Play ( )",
+      "IEnumerator Load ( )",
+      "void ShowProgress ( float value )",
+      "void OnDestroy ( )",
+      "void RestoreMenu ( )",
+      "void OnDisable ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Grid.GridBoard",
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "fields": [
+      "public const int GRID_SIZE = 8 ;",
+      "[ Header ( \u0022Board Settings\u0022 ) ] [ SerializeField ] private GridCell cellPrefab ;",
+      "[ SerializeField ] private Transform boardParent ;",
+      "[ SerializeField ] private float cellSize = 1.1f ;",
+      "[ SerializeField ] private GridCell [  ] authoredCells = new GridCell [ 0 ] ;",
+      "private GridCell [  ,  ] grid = new GridCell [ GRID_SIZE , GRID_SIZE ] ;",
+      "private List \u003C GridCell \u003E currentPreviewCells = new List \u003C GridCell \u003E ( ) ;",
+      "private List \u003C GridCell \u003E currentHighlightedLineCells = new List \u003C GridCell \u003E ( ) ;",
+      "private ShapeRuntimeData previewShape ;",
+      "private Sprite previewSprite ;",
+      "private int previewRow = int . MinValue ;",
+      "private int previewCol = int . MinValue ;"
+    ],
+    "methods": [
+      "public void ResetBoard ( )",
+      "private void Awake ( )",
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void OnDestroy ( )",
+      "private void GenerateBoard ( )",
+      "public void UpdateDragPreview ( ShapeRuntimeData shapeData , Vector3 worldPosition , Sprite sprite = null )",
+      "private void SimulateAndHighlightLines ( List \u003C Vector2Int \u003E footprint )",
+      "public void ClearPreviewAndHighlights ( )",
+      "public bool TryPlaceShape ( ShapeRuntimeData shapeData , Vector3 worldPosition , Sprite sprite = null , Color ? tint = null )",
+      "private void ProcessCompletedLines ( int placedCells )",
+      "public bool IsValid ( ShapeRuntimeData shape , Vector3 world )",
+      "public Vector3 SnapCenter ( ShapeRuntimeData shape , Vector3 world )",
+      "public void Reflow ( Vector3 center , float spacing , float cellWidth )",
+      "public Vector3 CellPosition ( int r , int c )",
+      "public void SyncModel ( )",
+      "public bool CanPlaceShapeAnywhere ( ShapeRuntimeData shapeData )",
+      "private bool CanPlaceShape ( bool [  ,  ] matrix , int startRow , int startCol )",
+      "private bool GetGridCoordinatesFromWorld ( Vector3 worldPos , out int row , out int col )"
+    ],
+    "properties": [
+      "public static GridBoard Instance { get ; private set ; }",
+      "public float BoardZ =\u003E transform . position . z ;",
+      "public float CellSize =\u003E cellSize ;",
+      "public bool HasAuthoredCells =\u003E authoredCells != null \u0026\u0026 authoredCells . Length == GRID_SIZE * GRID_SIZE ;",
+      "public BoardModel Model { get ; private set ; }",
+      "public bool IsInputLocked =\u003E BlockBlast . Managers . GameManager . Instance != null \u0026\u0026 BlockBlast . Managers . GameManager . Instance . IsInputLocked ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.GameHUD",
+    "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+    "fields": [
+      "[ SerializeField ] UITheme theme ;",
+      "[ SerializeField ] TextMeshProUGUI score , highScore ;",
+      "[ SerializeField ] bool separateScorePlates ;",
+      "int displayed , displayedRecord , savedRecord ;",
+      "Coroutine tween ;",
+      "Vector3 originalScale ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void OnEnable ( )",
+      "void OnDisable ( )",
+      "void Start ( )",
+      "public void RefreshImmediately ( )",
+      "void High ( int value )",
+      "void Render ( )",
+      "void Score ( int value )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Menu.MenuSettings",
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+    "fields": [
+      "public GameObject popup ;",
+      "public Button open , close , play ;",
+      "public Slider music , sfx ;",
+      "public Toggle haptic ;",
+      "ButtonFeedback feedback ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void OnEnable ( )",
+      "public void Open ( )",
+      "public void Close ( )",
+      "void Music ( float value )",
+      "void Sfx ( float value )",
+      "void Haptic ( bool value )",
+      "void OnApplicationPause ( bool paused )",
+      "void Update ( )",
+      "void OnDisable ( )"
+    ],
+    "properties": [
+      "public bool IsOpen =\u003E popup != null \u0026\u0026 popup . activeSelf ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UITween",
+    "path": "Assets/_Project/Scripts/UI/UITween.cs",
+    "fields": [],
+    "methods": [
+      "public static float Back ( float t )",
+      "public static float Quad ( float t )",
+      "public static IEnumerator RunRealtime ( float seconds , Action \u003C float \u003E frame , Action done = null )",
+      "public static IEnumerator Run ( float seconds , Action \u003C float \u003E frame , Action done = null )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Mascot.DragonMascot",
+    "path": "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+    "fields": [
+      "[ SerializeField ] bool gameplay ;",
+      "[ SerializeField ] Image artwork ;",
+      "[ SerializeField ] RectTransform safeArea , topBar ;",
+      "[ SerializeField ] float idlePixels = 3 , idleAngle = 1.2f , happyPixels = 9 , excitedPixels = 17 ;",
+      "[ SerializeField ] float happyDuration = .65f , excitedDuration = 1.1f , encourageDuration = 1.2f ;",
+      "[ SerializeField ] int [  ] excitedThresholds = { 6 , 8 } ;",
+      "[ SerializeField ] Vector2 gameplaySize = new Vector2 ( 130 , 172 ) ;",
+      "RectTransform rect ;",
+      "Vector3 originalScale ;",
+      "Quaternion originalRotation ;",
+      "Vector2 originalPosition ;",
+      "Button tap ;",
+      "float clock , reactionTime , duration , amplitude ;",
+      "int lastCombo ;",
+      "bool initialized , visible = true , over ;",
+      "readonly Vector3 [  ] corners = new Vector3 [ 4 ] ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void OnEnable ( )",
+      "void OnDisable ( )",
+      "void Tap ( )",
+      "void Clear ( int lines )",
+      "void Combo ( int combo )",
+      "void GameOver ( )",
+      "void BoardReset ( GridBoard source )",
+      "void StateChanged ( GameState state )",
+      "void Begin ( Reaction reaction , float seconds , float pixels )",
+      "void ResetPose ( )",
+      "void Update ( )",
+      "void Layout ( )"
+    ],
+    "properties": [
+      "public Reaction State { get ; private set ; }",
+      "public int ReactionCount { get ; private set ; }",
+      "public bool IsVisible =\u003E visible ;",
+      "public bool IsGameplay =\u003E gameplay ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.RewardedGameplay",
+    "path": "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+    "fields": [
+      "[ SerializeField ] private RewardedProvider provider ;",
+      "[ SerializeField ] private GameOverController gameOver ;",
+      "[ SerializeField ] private SettingsPanel settings ;",
+      "[ SerializeField ] private Button continueButton ;",
+      "[ SerializeField ] private TMP_Text reviveStatus ;",
+      "private bool busy ;",
+      "private bool awaitingResult ;",
+      "private int request ;"
+    ],
+    "methods": [
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void WatchRevive ( )",
+      "public void WatchReplay ( )",
+      "public void WatchSettingsReplay ( )",
+      "private void SetBusy ( bool value )",
+      "private void Watch ( )",
+      "private void Complete ( int token , TMP_Text status , RewardResult result )",
+      "public void ResetRequests ( )"
+    ],
+    "properties": [
+      "public bool IsBusy =\u003E busy ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Core.Pool.BubblePopEffectPool",
+    "path": "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs",
+    "fields": [
+      "private readonly BubblePopConfig config ;",
+      "private readonly Transform parent ;",
+      "private readonly Stack \u003C BubblePopEffect \u003E available ;",
+      "private readonly HashSet \u003C BubblePopEffect \u003E leased ;",
+      "private readonly List \u003C BubblePopEffect \u003E instances ;"
+    ],
+    "methods": [
+      "private BubblePopEffect Create ( )",
+      "public BubblePopEffect Rent ( )",
+      "public void Return ( BubblePopEffect effect )",
+      "public void ReleaseAll ( )"
+    ],
+    "properties": [
+      "public int CreatedCount =\u003E instances . Count ;",
+      "public int ActiveCount =\u003E leased . Count ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.BackgroundView",
+    "path": "Assets/_Project/Scripts/UI/BackgroundView.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private SpriteRenderer dim ;",
+      "[ SerializeField ] private SpriteRenderer soft ;",
+      "[ SerializeField ] private Transform plane ;",
+      "private Vector2Int lastSize ;",
+      "[ SerializeField ] private SpriteRenderer background ;",
+      "[ SerializeField ] private RectTransform artworkViewport ;",
+      "[ SerializeField ] private SpriteRenderer extendedSky ;",
+      "private readonly Vector3 [  ] corners = new Vector3 [ 4 ] ;",
+      "private Rect lastArtworkBounds ;",
+      "private MaterialPropertyBlock skyProperties ;"
+    ],
+    "methods": [
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "public void RefreshAuthoredLayout ( )",
+      "private void Layout ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Data.ShapeData",
+    "path": "Assets/_Project/Scripts/Data/ShapeData.cs",
+    "fields": [
+      "[ HideInInspector ] public int rows = 3 , columns = 3 ;",
+      "[ SerializeField , HideInInspector ] bool [  ] matrixData ;",
+      "[ SerializeField ] bool [  ] cells = new bool [ 9 ] ;",
+      "[ SerializeField , HideInInspector ] bool migrated ;",
+      "[ SerializeField , Range ( 3 , 5 ) ] int designSize = 3 ;",
+      "[ Tooltip ( \u0022Enable only for shapes whose cells intentionally touch at corners, such as diagonals.\u0022 ) ] public bool allowCornerConnections ;",
+      "public Color blockColor = Color . cyan ;",
+      "public RotationPolicy rotationPolicy = RotationPolicy . UniqueRotations ;",
+      "public ShapeDifficulty difficulty = ShapeDifficulty . Medium ;"
+    ],
+    "methods": [
+      "public bool [  ,  ] DesignMatrix ( )",
+      "public bool Migrate ( )",
+      "public void ResizeDesign ( int size )",
+      "public List \u003C ShapeRuntimeData \u003E Variants ( )",
+      "public ShapeRuntimeData CreateRuntime ( )",
+      "public bool [  ,  ] GetMatrix ( )"
+    ],
+    "properties": [
+      "public int DesignSize =\u003E ! migrated \u0026\u0026 matrixData != null ? Mathf . Clamp ( Mathf . Max ( designSize , rows , columns ) , 3 , 5 ) : Mathf . Clamp ( designSize , 3 , 5 ) ;",
+      "public bool IsValid =\u003E ShapeRuntimeData . Connected ( DesignMatrix ( ) , allowCornerConnections ) ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Environment.IslandEnvironment",
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+    "fields": [
+      "[ SerializeField ] private IslandEnvironmentSettings settings ;",
+      "[ SerializeField ] private SpriteRenderer background ;",
+      "[ SerializeField ] private Camera viewCamera ;",
+      "[ SerializeField ] private bool gameplay ;",
+      "private SpriteRenderer [  ] clouds , leaves ;",
+      "private float [  ] ages , lifetimes , phases ;",
+      "private bool [  ] live ;",
+      "private Material originalMaterial ;",
+      "private MaterialPropertyBlock block , originalBlock ;",
+      "private System . Random random ;",
+      "private float elapsed , spawnClock , density ;",
+      "private Vector3 lower , upper ;",
+      "private bool initialized ;",
+      "private static readonly int TimeId = Shader . PropertyToID ( \u0022_EnvironmentTime\u0022 ) , StrengthId = Shader . PropertyToID ( \u0022_WaterStrength\u0022 ) ;",
+      "private static readonly int [  ] AreaIds = { Shader . PropertyToID ( \u0022_WaterArea0\u0022 ) , Shader . PropertyToID ( \u0022_WaterArea1\u0022 ) , Shader . PropertyToID ( \u0022_WaterArea2\u0022 ) , Shader . PropertyToID ( \u0022_WaterArea3\u0022 ) } ;"
+    ],
+    "methods": [
+      "private void Awake ( )",
+      "private SpriteRenderer Make ( string name , Sprite sprite )",
+      "private void OnEnable ( )",
+      "private void ApplyWater ( )",
+      "private void OnDisable ( )",
+      "private Vector3 Point ( float x , float y )",
+      "private void Layout ( )",
+      "private void LateUpdate ( )",
+      "private void Spawn ( )",
+      "private void Place ( SpriteRenderer r , float x , float y , float width , bool foreground = false )",
+      "private void Draw ( )"
+    ],
+    "properties": [
+      "public float AnimationTime =\u003E elapsed ;",
+      "public int PoolSize =\u003E leaves == null ? 0 : leaves . Length ;",
+      "public int ActiveLeaves { get { int n = 0 ; if ( live != null ) { foreach ( bool b in live ) { if ( b ) { n \u002B\u002B ; } } } return n ; } }"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.UIManager",
+    "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+    "fields": [
+      "[ Header ( \u0022Top Bar UI Elements\u0022 ) ] [ SerializeField ] private TextMeshProUGUI coinText ;",
+      "[ SerializeField ] private TextMeshProUGUI scoreText ;",
+      "[ SerializeField ] private TextMeshProUGUI highScoreText ;",
+      "[ Header ( \u0022Game Over Modal\u0022 ) ] [ SerializeField ] private GameObject gameOverPanel ;",
+      "[ SerializeField ] private TextMeshProUGUI finalScoreText ;"
+    ],
+    "methods": [
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void Start ( )",
+      "private void RefreshFromModel ( )",
+      "private void UpdateScore ( int score )",
+      "private void UpdateHighScore ( int highScore )",
+      "private void UpdateCoins ( int coins )",
+      "private void ShowGameOverModal ( )",
+      "public void OnClickRestartButton ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.Haptics",
+    "path": "Assets/_Project/Scripts/UI/Haptics.cs",
+    "fields": [],
+    "methods": [
+      "public static void Pulse ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Environment.IslandEnvironmentSettings",
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+    "fields": [
+      "public Sprite cloudSprite , leafSprite ;",
+      "public Material waterMaterial ;",
+      "[ Header ( \u0022Clouds (viewport units per second)\u0022 ) ] [ Range ( 0 , .03f ) ] public float cloudSpeed = .006f ;",
+      "public Vector2 cloudMovementRange = new Vector2 ( .38f , .012f ) ;",
+      "[ Range ( 0 , .5f ) ] public float cloudOpacity = .22f ;",
+      "[ Range ( .2f , .9f ) ] public float cloudWidth = .65f ;",
+      "[ Header ( \u0022Water\u0022 ) ] [ Range ( 0 , 3 ) ] public float waterAnimationSpeed = 1 ;",
+      "[ Range ( 0 , .5f ) ] public float waterStrength = .13f ;",
+      "public Vector4 [  ] waterAreas = new Vector4 [ 4 ] ;",
+      "[ Header ( \u0022Leaves (fixed pool)\u0022 ) ] [ Range ( 0 , 2 ) ] public float leafSpawnRate = .25f ;",
+      "[ Range ( .01f , .15f ) ] public float leafMovementSpeed = .045f ;",
+      "[ Range ( 0 , 12 ) ] public int maximumActiveLeaves = 5 ;",
+      "[ Range ( 0 , 12 ) ] public int initialLeaves = 4 ;",
+      "[ Range ( .02f , .09f ) ] public float leafWidth = .065f ;",
+      "[ Range ( 0 , 1 ) ] public float particleDensity = 1 ;",
+      "[ Header ( \u0022Lifecycle\u0022 ) ] public bool pauseWithGameplayModal = true ;",
+      "public bool reduceOnLowQuality = true ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Menu.MenuDragonAnimation",
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs",
+    "fields": [
+      "Animator animator ;",
+      "float nextBlink ;",
+      "bool departing ;",
+      "readonly System . Random random = new System . Random ( ) ;",
+      "static readonly int Idle = Animator . StringToHash ( \u0022Idle\u0022 ) ;",
+      "static readonly int Blink = Animator . StringToHash ( \u0022Blink\u0022 ) ;",
+      "static readonly int Reaction = Animator . StringToHash ( \u0022PlayReaction\u0022 ) ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void OnEnable ( )",
+      "void Schedule ( )",
+      "void Update ( )",
+      "public void PlayReaction ( )",
+      "public void ResetIdle ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Menu.MenuPresentation",
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs",
+    "fields": [
+      "public EffectQuality quality = EffectQuality . Medium ;",
+      "public RectTransform composition , playArt , dragon , explorer ;",
+      "public Animator explorerAnimator ;",
+      "public DragonMascot dragonIdle ;",
+      "public MenuDragonAnimation dragonAnimation ;",
+      "public Button settings ;",
+      "public CanvasGroup fade ;",
+      "public Image [  ] clouds , motes , smoke , leaves , mist ;",
+      "public Image island ;",
+      "Vector3 playScale , dragonScale ;",
+      "Vector2 dragonPosition ;",
+      "Quaternion dragonRotation ;",
+      "float clock ;",
+      "bool reacting ;",
+      "static readonly int Depart = Animator . StringToHash ( \u0022Depart\u0022 ) ;",
+      "static readonly int Idle = Animator . StringToHash ( \u0022Idle\u0022 ) ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void OnEnable ( )",
+      "void Update ( )",
+      "public IEnumerator PlayReaction ( )",
+      "public void Restore ( )",
+      "void OnDisable ( )"
+    ],
+    "properties": [
+      "public bool IsReacting =\u003E reacting ;",
+      "public float AnimationTime =\u003E clock ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.MockRewardedProvider",
+    "path": "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+    "fields": [
+      "[ SerializeField ] bool ready = true ;",
+      "Action \u003C RewardResult \u003E pending ;"
+    ],
+    "methods": [
+      "public override void Show ( Action \u003C RewardResult \u003E completed )",
+      "public void Complete ( RewardResult result )",
+      "public override void Cancel ( )",
+      "void OnDisable ( )",
+      "void OnGUI ( )"
+    ],
+    "properties": [
+      "public override bool IsReady { get { return ready \u0026\u0026 pending == null \u0026\u0026 isActiveAndEnabled ; } }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Menu.MenuDesignScale",
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs",
+    "fields": [
+      "RectTransform rect , parent ;"
+    ],
+    "methods": [
+      "void OnEnable ( )",
+      "void OnDisable ( )",
+      "void Refresh ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.ButtonFeedback",
+    "path": "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+    "fields": [
+      "Vector3 originalScale ;",
+      "bool initialized , controlled ;",
+      "Selectable selectable ;",
+      "Coroutine tween ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void Initialize ( )",
+      "public void UseControlledFeedback ( )",
+      "public void OnPointerDown ( PointerEventData e )",
+      "public void OnPointerUp ( PointerEventData e )",
+      "public void OnPointerExit ( PointerEventData e )",
+      "public void SetExpanded ( bool expanded )",
+      "IEnumerator Animate ( float factor )",
+      "void Scale ( float factor )",
+      "void CancelTween ( )",
+      "public void ResetScale ( )",
+      "void OnDisable ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.BoardView",
+    "path": "Assets/_Project/Scripts/UI/BoardView.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private GridBoard board ;",
+      "[ SerializeField ] private RectTransform viewport ;",
+      "[ SerializeField ] private SpriteRenderer panel ;",
+      "[ SerializeField ] private SpriteRenderer frame ;",
+      "[ Tooltip ( \u0022Fit the authored viewport, including any parent design-space scale.\u0022 ) ] [ SerializeField ] private bool fitAuthoredViewport ;",
+      "[ Tooltip ( \u0022Allow the Editor-only layout preview for this scene. Does not run game initialization.\u0022 ) ] [ SerializeField ] private bool previewLayoutInEditor ;",
+      "private readonly Vector3 [  ] corners = new Vector3 [ 4 ] ;",
+      "private Rect lastBounds ;",
+      "private Vector2Int lastScreen ;"
+    ],
+    "methods": [
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void Start ( )",
+      "public void RefreshAuthoredLayout ( )",
+      "private void Layout ( )"
+    ],
+    "properties": [
+      "public bool PreviewLayoutInEditor =\u003E previewLayoutInEditor ;",
+      "public UITheme Theme =\u003E theme ;"
+    ]
+  },
+  {
+    "name": "AdPrivacyButton",
+    "path": "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+    "fields": [
+      "[ SerializeField ] private Button button ;",
+      "[ SerializeField ] private CanvasGroup visibility ;"
+    ],
+    "methods": [
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void Update ( )",
+      "private void Open ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.SettingsPanel",
+    "path": "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+    "fields": [
+      "[ SerializeField ] private GameObject popup ;",
+      "[ SerializeField ] private Slider music , sfx ;",
+      "[ SerializeField ] private Toggle haptic ;",
+      "[ SerializeField ] private Button open , close ;",
+      "private ButtonFeedback feedback ;",
+      "private bool wasOpen , leaving ;",
+      "[ SerializeField ] private Button home , replay ;",
+      "[ SerializeField ] private TMP_Text replayStatus ;",
+      "[ SerializeField ] private RewardedGameplay rewards ;",
+      "private GameOverController roundController ;"
+    ],
+    "methods": [
+      "private void BuildNavigation ( )",
+      "private Button NavigationButton ( string name , string label , float left , float right )",
+      "public void SetNavigationBusy ( bool value )",
+      "public void Home ( )",
+      "public void Replay ( )",
+      "private void Awake ( )",
+      "private void OnEnable ( )",
+      "private void Start ( )",
+      "private void OnDisable ( )",
+      "private void Open ( )",
+      "public void Close ( )",
+      "private void SynchronizeVisibility ( bool visible )",
+      "private void LateUpdate ( )",
+      "private void Music ( float value )",
+      "private void Sfx ( float value )",
+      "private void Haptic ( bool value )",
+      "private void OnApplicationPause ( bool paused )"
+    ],
+    "properties": [
+      "public bool IsOpen =\u003E popup != null \u0026\u0026 popup . activeInHierarchy ;",
+      "public TMP_Text ReplayStatus =\u003E replayStatus ;",
+      "private bool Busy =\u003E leaving || ( rewards != null \u0026\u0026 rewards . IsBusy ) ;",
+      "public static bool HapticEnabled =\u003E PlayerPrefs . GetInt ( \u0022UI.Haptic\u0022 , 1 ) == 1 ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.PieceView",
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "fields": [
+      "[ SerializeField ] UITheme theme ;",
+      "readonly List \u003C Outline \u003E dragOutlines = new List \u003C Outline \u003E ( ) ;",
+      "Coroutine glowTween ;"
+    ],
+    "methods": [
+      "public void Configure ( UITheme value )",
+      "public void Appearance ( int index , bool highlighted , bool disabled )",
+      "public void SetDragging ( bool dragging )",
+      "private void ConfigureDragOutlines ( )",
+      "void OnDisable ( )"
+    ],
+    "properties": [
+      "public UITheme Theme =\u003E theme ;",
+      "public bool IsDragGlowActive { get ; private set ; }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Core.GameEvents",
+    "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+    "fields": [
+      "public static Action \u003C int \u003E OnScoreChanged ;",
+      "public static Action \u003C int \u003E OnHighScoreChanged ;",
+      "public static Action \u003C int \u003E OnCoinsChanged ;",
+      "public static Action \u003C int \u003E OnComboChanged ;",
+      "public static Action \u003C GameState \u003E OnGameStateChanged ;",
+      "public static Action \u003C GridBoard , IReadOnlyList \u003C ClearedCellInfo \u003E \u003E OnCellsCleared ;",
+      "public static Action \u003C GridBoard \u003E OnBoardReset ;",
+      "public static Action \u003C int \u003E OnLinesCleared ;",
+      "public static Action OnShapePlaced ;",
+      "public static Action OnGameOver ;",
+      "public static Action OnPlayBlockPlaceSound ;",
+      "public static Action OnPlayLineClearSound ;"
+    ],
+    "methods": [
+      "public static void TriggerScoreChanged ( int newScore )",
+      "public static void TriggerHighScoreChanged ( int highScore )",
+      "public static void TriggerCoinsChanged ( int newCoins )",
+      "public static void TriggerGameStateChanged ( GameState state )",
+      "public static void TriggerLinesCleared ( int lineCount )",
+      "public static void TriggerCellsCleared ( GridBoard board , IReadOnlyList \u003C ClearedCellInfo \u003E cells )",
+      "public static void TriggerShapePlaced ( )",
+      "public static void TriggerGameOver ( )",
+      "public static void TriggerPlayBlockPlaceSound ( )",
+      "public static void TriggerPlayLineClearSound ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.PlacementStep",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+    "fields": [
+      "public int piece , row , column ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.ViabilityResult",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+    "fields": [
+      "public bool complete , exhausted ;",
+      "public int depth , nodes ;",
+      "public PlacementStep [  ] path ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.HandViability",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+    "fields": [
+      "BoardModel [  ] boards ;",
+      "readonly PlacementStep [  ] path = new PlacementStep [ 3 ] ;",
+      "ShapeRuntimeData [  ] hand ;",
+      "ViabilityResult result ;",
+      "int limit ;",
+      "Stopwatch clock ;",
+      "double deadline ;"
+    ],
+    "methods": [
+      "public ViabilityResult Check ( BoardModel board , ShapeRuntimeData [  ] selected , int nodeLimit , Stopwatch timer , double deadlineMilliseconds )",
+      "bool Search ( int depth , int used )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Core.ClearedCellInfo",
+    "path": "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs",
+    "fields": [
+      "public readonly int Row ;",
+      "public readonly int Col ;",
+      "public readonly Vector3 Position ;",
+      "public readonly Sprite Sprite ;",
+      "public readonly Color Color ;",
+      "public readonly Vector3 Scale ;",
+      "public readonly Quaternion Rotation ;",
+      "public readonly int SortingLayerID ;",
+      "public readonly int SortingOrder ;"
+    ],
+    "methods": [],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.UI.CellView",
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "fields": [
+      "[ SerializeField ] private UITheme theme ;",
+      "[ SerializeField ] private SpriteRenderer background ;",
+      "private Coroutine placement ;",
+      "private Transform animatedFill ;",
+      "private Vector3 restScale ;",
+      "private SpriteRenderer placementGlow ;"
+    ],
+    "methods": [
+      "public void Configure ( UITheme value )",
+      "public void AnimatePlacement ( Transform fill , SpriteRenderer glowSource = null )",
+      "private void EnsurePlacementGlow ( Transform fill , SpriteRenderer glowSource )",
+      "private void RestoreVisual ( )",
+      "public void ResetAnimation ( )",
+      "private void OnEnable ( )",
+      "private void OnDisable ( )"
+    ],
+    "properties": [
+      "public UITheme Theme =\u003E theme ;",
+      "public bool IsAnimating =\u003E placement != null ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.ClearPresentation",
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "fields": [
+      "[ SerializeField ] UITheme theme ;",
+      "[ SerializeField ] BlockBlast . Effects . BubblePopConfig clearConfig ;",
+      "[ SerializeField ] GridBoard board ;",
+      "[ SerializeField ] TextMeshProUGUI combo ;",
+      "SpriteRenderer [  ] lines ;",
+      "Vector3 [  ] lineStarts , lineEnds ;",
+      "int activeLines ;",
+      "Coroutine shake , pop , glow ;",
+      "Camera camera ;",
+      "Vector3 cameraRest ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void OnEnable ( )",
+      "void BoardReset ( GridBoard source )",
+      "void OnDisable ( )",
+      "public void ResetEffects ( )",
+      "void Clear ( GridBoard source , IReadOnlyList \u003C ClearedCellInfo \u003E cells )",
+      "private int CreateLineSweeps ( IReadOnlyList \u003C ClearedCellInfo \u003E cells )",
+      "IEnumerator Sweep ( int count )",
+      "void Line ( int index , Vector3 start , Vector3 end )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Grid.BoardModel",
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs",
+    "fields": [
+      "readonly bool [  ,  ] occupied ;",
+      "readonly bool [  ] clearRows , clearCols ;"
+    ],
+    "methods": [
+      "public bool Occupied ( int r , int c )",
+      "public void Set ( int r , int c , bool value )",
+      "public BoardModel Clone ( )",
+      "public void CopyFrom ( BoardModel source )",
+      "public int PlaceAndClear ( bool [  ,  ] shape , int row , int col )",
+      "public bool CanPlace ( bool [  ,  ] shape , int row , int col )",
+      "public int CompletedBy ( bool [  ,  ] shape , int row , int col )"
+    ],
+    "properties": [
+      "public int Size { get ; }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Effects.BubblePopEffect",
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+    "fields": [
+      "[ SerializeField ] private SpriteRenderer blockVisual ;",
+      "[ SerializeField ] private SpriteRenderer [  ] bubbleVisuals ;",
+      "[ SerializeField ] private SpriteRenderer ringVisual ;",
+      "private BubblePopConfig config ;",
+      "private ClearedCellInfo snapshot ;",
+      "private float elapsed ;",
+      "private float delay ;",
+      "private float extent ;",
+      "private Color burstColor ;",
+      "private float intensity = 1f ;",
+      "private LineRenderer outline ;"
+    ],
+    "methods": [
+      "public void Initialize ( BubblePopConfig settings )",
+      "public void Begin ( ClearedCellInfo cell , float startDelay , float strength = 1f )",
+      "private void SetSorting ( SpriteRenderer renderer , ClearedCellInfo cell )",
+      "private static void SetSize ( SpriteRenderer renderer , float size )",
+      "public bool Tick ( float deltaTime )",
+      "public void ResetVisuals ( )"
+    ],
+    "properties": [
+      "public bool IsConfigured =\u003E blockVisual != null \u0026\u0026 ringVisual != null \u0026\u0026 bubbleVisuals != null \u0026\u0026 bubbleVisuals . Length \u003E 0 ;",
+      "public int BubbleCapacity =\u003E bubbleVisuals != null ? bubbleVisuals . Length : 0 ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.ShapeCandidate",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+    "fields": [
+      "public ShapeRuntimeData shape ;",
+      "public int legal , possible , sourceVariants ;"
+    ],
+    "methods": [],
+    "properties": [
+      "public float ContextDifficulty =\u003E 1 - ( float ) legal / Mathf . Max ( 1 , possible ) ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Difficulty.BoardOpportunity",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+    "fields": [
+      "public float occupancy , legalRatio , largestEmptyRatio , largeShapeAvailability , danger ;",
+      "public int totalLegal , largestEmptyRegion , dangerLevel ;"
+    ],
+    "methods": [
+      "public static float Occupancy ( BoardModel board )",
+      "public static int CountLegal ( BoardModel board , ShapeRuntimeData shape )",
+      "public static BoardOpportunity Evaluate ( BoardModel board , List \u003C ShapeCandidate \u003E candidates , DifficultyConfig config )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Difficulty.DifficultyDecision",
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+    "fields": [
+      "public float progress , index , performance ;",
+      "public Vector3 weights ;",
+      "public string tier ;",
+      "public ViabilityPolicy policy ;",
+      "public bool relief ;"
+    ],
+    "methods": [
+      "public static DifficultyDecision Evaluate ( int score , DifficultyState state , BoardOpportunity board , DifficultyConfig config )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "AdsManager",
+    "path": "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+    "fields": [
+      "[ SerializeField ] private AdsConfiguration configuration ;",
+      "[ SerializeField , HideInInspector ] private string bannerAdUnitId , rewardedAdUnitId , interstitialAdUnitId ;",
+      "[ SerializeField , HideInInspector ] private bool loadBannerOnStart , bannerAtTop ;",
+      "private readonly ConcurrentQueue \u003C Action \u003E mainThread = new ConcurrentQueue \u003C Action \u003E ( ) ;",
+      "private LevelPlayBannerAd bannerView ;",
+      "private LevelPlayRewardedAd rewardedAd ;",
+      "private LevelPlayInterstitialAd interstitialAd ;",
+      "private Action interstitialCompletion ;",
+      "private float interstitialRetryAt ;",
+      "private RewardedRequest activeRequest ;",
+      "private RewardedRequest closedRequest ;",
+      "private LevelPlayRewardedAd closedRewardedAd ;",
+      "private bool alive , consentPending , consentReady , initializeStarted , isInitialized ;",
+      "private bool bannerLoaded , bannerLoading , rewardLoading , showing , menuLeaving , privacyShowing ;",
+      "private int bannerGeneration , rewardGeneration , bannerFailures , rewardFailures , consentGeneration ;",
+      "private float bannerRetryAt , rewardRetryAt , consentRetryAt , bannerDeadline , rewardDeadline , rewardLoadedAt ;",
+      "private int bannerWidth , bannerScreenHeight ;",
+      "private bool networkWasAvailable ;",
+      "private float consentDeadline , initializationDeadline , initializationRetryAt , displayDeadline ;",
+      "private int initializationGeneration ;",
+      "internal static bool ? NetworkOverrideForTests ;"
+    ],
+    "methods": [
+      "[ RuntimeInitializeOnLoadMethod ( RuntimeInitializeLoadType . AfterSceneLoad ) ] private static void Bootstrap ( )",
+      "public static AdsManager EnsureInstance ( )",
+      "private void Awake ( )",
+      "private void Start ( )",
+      "private void Post ( Action action )",
+      "private void Update ( )",
+      "private static float RetryDelay ( int attempts )",
+      "public void InitializeAds ( )",
+      "private void FinishConsent ( FormError error )",
+      "private void InitializeSdk ( )",
+      "private void OnLevelPlayInitialized ( LevelPlayConfiguration result )",
+      "private void OnLevelPlayInitFailed ( LevelPlayInitError error )",
+      "public void ShowPrivacyOptions ( )",
+      "private void SceneChanged ( Scene previous , Scene next )",
+      "public void LeaveMainMenu ( )",
+      "public void ResumeMainMenu ( )",
+      "public void LoadBanner ( )",
+      "public void ShowBanner ( )",
+      "public void HideBanner ( )",
+      "public void DestroyBanner ( )",
+      "public void LoadRewarded ( )",
+      "public RewardedRequest ShowRewarded ( Action \u003C RewardResult \u003E completed )",
+      "public RewardedRequest ShowRewarded ( Action \u003C RewardResult \u003E completed , Action displayClosed )",
+      "public void PrepareRewarded ( )",
+      "public void ShowRewarded ( Action onRewardEarned )",
+      "private void FinishDisplay ( LevelPlayRewardedAd ad , RewardedRequest ticket , bool failed )",
+      "private void DestroyRewarded ( )",
+      "private void ClearClosedReward ( )",
+      "public void LoadInterstitial ( )",
+      "public void ShowInterstitial ( )",
+      "public void ShowInterstitial ( Action completed )",
+      "private void FinishInterstitial ( )",
+      "private void OnDestroy ( )"
+    ],
+    "properties": [
+      "public static AdsManager Instance { get ; private set ; }",
+      "public static bool NetworkAvailable { get { if ( NetworkOverrideForTests . HasValue ) { return NetworkOverrideForTests . Value ; } return Application . internetReachability != NetworkReachability . NotReachable ; } }",
+      "public string RewardedStatus =\u003E ! NetworkAvailable ? \u0022B\u1EA1n c\u1EA7n k\u1EBFt n\u1ED1i Internet \u0111\u1EC3 xem qu\u1EA3ng c\u00E1o.\u0022 : ! isInitialized ? Status : rewardLoading ? \u0022Qu\u1EA3ng c\u00E1o \u0111ang \u0111\u01B0\u1EE3c t\u1EA3i, vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 : \u0022Qu\u1EA3ng c\u00E1o ch\u01B0a s\u1EB5n s\u00E0ng. Vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 ;",
+      "public bool IsInitialized =\u003E isInitialized ;",
+      "public bool IsShowing =\u003E showing ;",
+      "public bool IsRewardedReady =\u003E NetworkAvailable \u0026\u0026 isInitialized \u0026\u0026 consentReady \u0026\u0026 ! privacyShowing \u0026\u0026 ! showing \u0026\u0026 rewardedAd != null \u0026\u0026 rewardedAd . IsAdReady ( ) ;",
+      "public bool BannerVisible { get ; private set ; }",
+      "public bool PrivacyOptionsRequired =\u003E ConsentInformation . PrivacyOptionsRequirementStatus == PrivacyOptionsRequirementStatus . Required ;",
+      "public int InitializationCalls { get ; private set ; }",
+      "public int BannerCreations { get ; private set ; }",
+      "public string Status { get ; private set ; } = \u0022Ch\u01B0a kh\u1EDFi t\u1EA1o\u0022 ;",
+      "private bool MenuAllowed =\u003E configuration != null \u0026\u0026 ! menuLeaving \u0026\u0026 ! privacyShowing \u0026\u0026 ! showing \u0026\u0026 SceneManager . GetActiveScene ( ) . name == configuration . mainMenuScene ;",
+      "public bool IsInterstitialReady =\u003E NetworkAvailable \u0026\u0026 isInitialized \u0026\u0026 consentReady \u0026\u0026 ! privacyShowing \u0026\u0026 ! showing \u0026\u0026 interstitialAd != null \u0026\u0026 interstitialAd . IsAdReady ( ) ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Managers.AudioManager",
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "fields": [
+      "[ SerializeField ] private AudioSource sfxSource , bgmSource ;",
+      "[ SerializeField ] private AudioClip blockPlaceClip , lineClearClip , gameOverClip ;",
+      "[ SerializeField ] private AudioClip buttonClip , dragClip ;",
+      "private bool subscribed ;"
+    ],
+    "methods": [
+      "private void Awake ( )",
+      "private void ConfigureSources ( )",
+      "public void ReloadPreferences ( )",
+      "public void ApplyVolumes ( float music , float sfx )",
+      "public void SetSfxEnabled ( bool value )",
+      "public void SetMusicVolume ( float value )",
+      "public void SetSfxVolume ( float value )",
+      "public void SetMusicEnabled ( bool value )",
+      "public void PlayMusic ( AudioClip clip )",
+      "public void StopMusic ( )",
+      "public void PauseMusic ( )",
+      "public void ResumeMusic ( )",
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void OnDestroy ( )",
+      "private void PlaySfx ( AudioClip clip )",
+      "public void PlayButtonSound ( )",
+      "public void PlayDragSound ( )",
+      "private void PlayBlockPlaceSound ( )",
+      "private void PlayLineClearSound ( int count )",
+      "private void PlayGameOverSound ( )",
+      "private void OnApplicationPause ( bool paused )",
+      "private void OnApplicationQuit ( )"
+    ],
+    "properties": [
+      "public static AudioManager Instance { get ; private set ; }",
+      "public bool SfxEnabled { get ; private set ; }",
+      "public bool MusicEnabled { get ; private set ; }",
+      "public float MusicVolume { get ; private set ; }",
+      "public float SfxVolume { get ; private set ; }",
+      "public int PlayedSfxCount { get ; private set ; }",
+      "public AudioClip LastPlayedClip { get ; private set ; }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Data.ShapeRuntimeData",
+    "path": "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs",
+    "fields": [
+      "readonly bool [  ,  ] matrix ;"
+    ],
+    "methods": [
+      "internal bool [  ,  ] GetMatrix ( )",
+      "public static bool [  ,  ] Rotate ( bool [  ,  ] source )",
+      "public static bool Connected ( bool [  ,  ] m , bool allowCorners = false )"
+    ],
+    "properties": [
+      "public ShapeData Source { get ; }",
+      "public int Rotation { get ; }",
+      "public int rows =\u003E matrix . GetLength ( 0 ) ;",
+      "public int columns =\u003E matrix . GetLength ( 1 ) ;",
+      "public Color blockColor { get ; }",
+      "public IReadOnlyList \u003C Vector2Int \u003E Cells { get ; }",
+      "public string Key { get ; }"
+    ]
+  },
+  {
+    "name": "BlockBlast.Environment.ComboEnvironment",
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+    "fields": [
+      "public ComboEnvironmentSettings settings ;",
+      "public Renderer boardFrame ;",
+      "public Camera viewCamera ;",
+      "public Sprite glowSprite ;",
+      "public Material energyMaterial ;",
+      "SpriteRenderer [  ] crystals , halos ;",
+      "ParticleSystem particles ;",
+      "float emission , ambient , rate , startEmission , startAmbient , startRate , targetEmission , targetAmbient , targetRate , progress = 1 , spawn ;",
+      "int emitted ;",
+      "bool initialized ;",
+      "MaterialPropertyBlock tint ;",
+      "static readonly int TintId = Shader . PropertyToID ( \u0022_EnergyTint\u0022 ) ;",
+      "readonly Dictionary \u003C SpriteRenderer , Color \u003E appliedTint = new Dictionary \u003C SpriteRenderer , Color \u003E ( ) ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "SpriteRenderer Make ( string label )",
+      "void OnEnable ( )",
+      "void Start ( )",
+      "void Sync ( )",
+      "void OnDisable ( )",
+      "void ResetBoard ( GridBoard board )",
+      "void GameOver ( )",
+      "void Clear ( )",
+      "void Combo ( int combo )",
+      "void LateUpdate ( )",
+      "void Draw ( SpriteRenderer r , Vector3 position , float width , float alpha )"
+    ],
+    "properties": [
+      "public int Level { get ; private set ; }",
+      "public float Intensity =\u003E emission ;",
+      "public int ParticleCount =\u003E particles == null ? 0 : particles . particleCount ;",
+      "public float CurrentRate =\u003E rate ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Grid.GridCell",
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs",
+    "fields": [
+      "[ Header ( \u0022Renderers\u0022 ) ] [ SerializeField ] private Renderer cellBackgroundRenderer ;",
+      "[ SerializeField ] private GameObject fillVisual ;",
+      "[ SerializeField ] private Renderer fillRenderer ;",
+      "[ SerializeField ] private GameObject highlightGlowVisual ;",
+      "private BoardModel model ;",
+      "private bool localOccupied ;",
+      "private SpriteRenderer ghost ;",
+      "private Sprite defaultFillSprite ;",
+      "private Vector3 defaultFillScale ;",
+      "private Vector3 defaultFillSize ;",
+      "private bool initializedVisual ;"
+    ],
+    "methods": [
+      "public void BindModel ( BoardModel value )",
+      "private void InitializeVisual ( )",
+      "private void ShowSprite ( Sprite sprite )",
+      "public Core . ClearedCellInfo CaptureVisual ( )",
+      "private void Awake ( )",
+      "private static void SetColor ( Renderer renderer , Color color )",
+      "public void Init ( int row , int col )",
+      "public void SetOccupied ( bool occupied , Color color = default , Sprite sprite = null )",
+      "public void SetStateNormal ( )",
+      "public void SetStatePreview ( Color color , Sprite sprite = null )",
+      "private void ShowGhost ( Color color , Sprite sprite )",
+      "public void SetStateInvalidPreview ( )",
+      "public void SetStateHighlightLine ( )"
+    ],
+    "properties": [
+      "public int Row { get ; private set ; }",
+      "public int Col { get ; private set ; }",
+      "public bool IsOccupied =\u003E model != null ? model . Occupied ( Row , Col ) : localOccupied ;",
+      "public Color CurrentColor { get ; private set ; }",
+      "public Sprite CurrentSprite { get ; private set ; }"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.RewardedProvider",
+    "path": "Assets/_Project/Scripts/UI/RewardedProvider.cs",
+    "fields": [],
+    "methods": [
+      "public virtual void Prepare ( )",
+      "public abstract void Show ( Action \u003C RewardResult \u003E completed )",
+      "public virtual void Show ( Action \u003C RewardResult \u003E completed , Action displayClosed )",
+      "public abstract void Cancel ( )"
+    ],
+    "properties": [
+      "public abstract bool IsReady { get ; }",
+      "public virtual bool HasNetwork =\u003E Application . internetReachability != NetworkReachability . NotReachable ;",
+      "public virtual string UnavailableMessage =\u003E \u0022Qu\u1EA3ng c\u00E1o ch\u01B0a s\u1EB5n s\u00E0ng. Vui l\u00F2ng th\u1EED l\u1EA1i sau.\u0022 ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.Shape.DraggableShape",
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs",
+    "fields": [
+      "[ Header ( \u0022Drag Settings\u0022 ) ] [ SerializeField ] private float dragOffsetYScreen = 100f ;",
+      "[ Header ( \u0022Tray Display\u0022 ) ] [ SerializeField ] private float trayTileSize = 60f ;",
+      "[ SerializeField , Range ( 0.8f , 1f ) ] private float tileFillRatio = 0.92f ;",
+      "[ SerializeField ] private float hitAreaPadding = 40f ;",
+      "[ Header ( \u0022Prefab for UI Tiles\u0022 ) ] [ SerializeField ] private GameObject blockTilePrefab ;",
+      "private RectTransform rectTransform ;",
+      "private Canvas parentCanvas ;",
+      "private CanvasGroup canvasGroup ;",
+      "private Transform originalParent ;",
+      "private int originalSiblingIndex ;",
+      "private Vector2 originalAnchoredPosition ;",
+      "private Vector3 originalScale ;",
+      "private float currentTileSize ;",
+      "private bool isDragging ;",
+      "private bool returning ;",
+      "private Coroutine motion ;",
+      "private bool restoreOnEnable ;"
+    ],
+    "methods": [
+      "public void RefreshPlacementAvailability ( )",
+      "private void Awake ( )",
+      "public void Setup ( ShapeData data , Sprite blockSprite = null )",
+      "public void SetupRuntime ( ShapeRuntimeData data , Sprite blockSprite = null )",
+      "private void BuildVisualShape ( )",
+      "public void OnBeginDrag ( PointerEventData eventData )",
+      "public void OnDrag ( PointerEventData eventData )",
+      "public void OnEndDrag ( PointerEventData eventData )",
+      "private void OnEnable ( )",
+      "private void LateUpdate ( )",
+      "private void OnDisable ( )",
+      "private void OnApplicationFocus ( bool focused )",
+      "public void OnCancel ( BaseEventData eventData )",
+      "private void CancelDrag ( )",
+      "public void Discard ( )",
+      "private bool CanDrag ( )",
+      "private void UpdateDrag ( Vector2 pointerPosition )",
+      "private void RememberTrayTransform ( )",
+      "private void ReturnToTray ( )",
+      "private void StopMotion ( )",
+      "private void RestoreTray ( )",
+      "private float GetBoardScaleFactor ( )",
+      "private Camera GetUICamera ( )",
+      "private Vector3 GetShapeAnchorWorldPosition ( Vector2 screenPosition )"
+    ],
+    "properties": [
+      "public ShapeRuntimeData ShapeData { get ; private set ; }",
+      "public Sprite BlockSprite { get ; private set ; }",
+      "public bool CanPlaceOnBoard { get ; private set ; } = true ;",
+      "public Color BlockTint { get ; private set ; } = Color . white ;",
+      "public int PaletteIndex { get ; private set ; }",
+      "private BlockBlast . UI . UITheme Theme =\u003E GetComponent \u003C BlockBlast . UI . PieceView \u003E ( ) ? . Theme ;"
+    ]
+  },
+  {
+    "name": "BlockBlast.UI.SafeArea",
+    "path": "Assets/_Project/Scripts/UI/SafeArea.cs",
+    "fields": [
+      "RectTransform rect ;",
+      "Rect last ;",
+      "Vector2Int screen ;"
+    ],
+    "methods": [
+      "void Awake ( )",
+      "void OnEnable ( )",
+      "void OnDisable ( )",
+      "void Refresh ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Environment.ComboEnvironmentSettings",
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs",
+    "fields": [
+      "public int [  ] comboThresholds = { 1 , 3 , 6 } ;",
+      "public float [  ] crystalEmissionIntensity = { 0 , .25f , .5f , .85f } ;",
+      "public float [  ] particleEmissionRate = { 0 , 3 , 7 , 12 } ;",
+      "public float [  ] ambientEffectIntensity = { 0 , .08f , .16f , .25f } ;",
+      "[ Min ( .05f ) ] public float transitionDuration = .65f ;",
+      "[ Range ( 0 , 64 ) ] public int maximumParticleCount = 24 ;",
+      "[ Range ( 0 , 1 ) ] public float lowQualityMultiplier = .5f ;",
+      "public bool effectsEnabled = true ;",
+      "public Color energyColor = new Color ( .25f , .8f , 1 , 1 ) ;",
+      "public Vector2 [  ] crystalAnchors = { new Vector2 ( .08f , .9f ) , new Vector2 ( .5f , .94f ) , new Vector2 ( .92f , .9f ) , new Vector2 ( .08f , .08f ) , new Vector2 ( .92f , .08f ) } ;"
+    ],
+    "methods": [
+      "public int Level ( int combo )",
+      "public float At ( float [  ] values , int level )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BlockBlast.Managers.GameManager",
+    "path": "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+    "fields": [
+      "private bool inputLocked ;",
+      "private const string HIGH_SCORE_KEY = \u0022BlockBlast_HighScore\u0022 ;"
+    ],
+    "methods": [
+      "private void Awake ( )",
+      "private void OnEnable ( )",
+      "private void OnDisable ( )",
+      "private void Start ( )",
+      "internal void ScorePlacement ( int cellCount , int lineCount , bool boardEmpty )",
+      "private void UpdateRecord ( )",
+      "private void HandleGameOver ( )",
+      "public bool ConfirmGameOver ( )",
+      "public void PrepareRevive ( )",
+      "public void ResetRound ( )",
+      "public void UnlockNewRound ( )",
+      "private void OnDestroy ( )"
+    ],
+    "properties": [
+      "public static GameManager Instance { get ; private set ; }",
+      "public int CurrentScore { get ; private set ; }",
+      "public int HighScore { get ; private set ; }",
+      "public int CurrentCombo { get ; private set ; }",
+      "public int ConsecutiveNoClearTurns { get ; private set ; }",
+      "public int LastScoreGain { get ; private set ; }",
+      "public bool LastPerfectClear { get ; private set ; }",
+      "public int Coins { get ; private set ; }",
+      "public int RoundStartHighScore { get ; private set ; }",
+      "public int RunSequence { get ; private set ; }",
+      "public int LastClearedLines { get ; private set ; }",
+      "public bool RewardModalOpen { get ; set ; }",
+      "public bool IsInputLocked { get =\u003E inputLocked || RewardModalOpen ; private set =\u003E inputLocked = value ; }",
+      "public bool IsGameOver { get ; private set ; }"
+    ]
+  },
+  {
+    "name": "BlockBlastRegressionTests",
+    "path": "Assets/_Project/Tests/Editor/BlockBlastRegressionTests.cs",
+    "fields": [],
+    "methods": [
+      "[ Test ] public void PlacementPreviewClearAndScoreRemainSynchronized ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameOverTests",
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "fields": [
+      "private const string HighScoreKey = \u0022BlockBlast_HighScore\u0022 ;"
+    ],
+    "methods": [
+      "[ TestCase ( 0 ) ] [ TestCase ( 474 ) ] [ TestCase ( 1000 ) ] public void RecordCheckRestoresExistingHighScore ( int storedRecord )",
+      "[ Test ] public void RecordCheckRestoresMissingHighScoreKey ( )",
+      "private static void RestoreHighScore ( bool existed , int previous )",
+      "[ Test ] public void RecordIsStrictAndResetPreservesHighScore ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "GameplayUITests",
+    "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+    "fields": [],
+    "methods": [
+      "[ Test ] public void MissingFillSpriteDoesNotBreakGhostOrPlacement ( )",
+      "[ Test ] public void BoardModelFindsClearPriorityWithoutMutatingState ( )"
+    ],
+    "properties": []
+  },
+  {
+    "name": "BubblePopTests",
+    "path": "Assets/_Project/Tests/Editor/BubblePopTests.cs",
+    "fields": [],
+    "methods": [
+      "[ TestCase ( \u0022SpriteSelection\u0022 ) ] [ TestCase ( \u0022EffectPool\u0022 ) ] [ TestCase ( \u0022ClearSnapshots\u0022 ) ] public void RandomSpritesAndBubblePopRemainIndependentOfGameplay ( string check )"
+    ],
+    "properties": []
+  }
+]

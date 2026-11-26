@@ -1,0 +1,194 @@
+--- Assets/_Project/Editor/GameOverChecks.cs (before layout review)
++++ Assets/_Project/Editor/GameOverChecks.cs
+@@ -39,7 +39,8 @@
+ 
+     public static string LastResult
+     {
+-        get; private set;
++        get;
++        private set;
+     }
+ 
+     private static bool waitingForPlay;
+@@ -393,7 +394,8 @@
+             UnityEngine.Object.FindObjectsByType<DraggableShape>(FindObjectsSortMode.None).Length == 3,
+             "Orphan or duplicate piece");
+         Check(
+-            cells.Cast<GridCell>().All(c => !c.IsOccupied && !((GameObject)Get(c, "fillVisual")).activeSelf &&
++            cells.Cast<GridCell>().All(c =>
++            !c.IsOccupied && !((GameObject)Get(c, "fillVisual")).activeSelf &&
+             !((GameObject)Get(c, "highlightGlowVisual")).activeSelf),
+             "Replay left visuals/highlights");
+         Check(
+--- Assets/_Project/Editor/IslandEnvironmentChecks.cs (before layout review)
++++ Assets/_Project/Editor/IslandEnvironmentChecks.cs
+@@ -42,7 +42,8 @@
+         Check(clouds.Count(r => r.enabled && r.color.a >= .4f) >= 2, "Entry clouds too faint");
+         var cam = Get<Camera>(env, "viewCamera");
+         Check(
+-            clouds.Any(r => r.enabled && cam.WorldToViewportPoint(r.transform.position).x > .1f &&
++            clouds.Any(r =>
++            r.enabled && cam.WorldToViewportPoint(r.transform.position).x > .1f &&
+             cam.WorldToViewportPoint(r.transform.position).x < .9f),
+             "Clouds outside view on entry");
+     }
+--- Assets/_Project/Editor/PrefabContractValidator.cs (before layout review)
++++ Assets/_Project/Editor/PrefabContractValidator.cs
+@@ -23,7 +23,8 @@
+     };
+ 
+     public static bool IsProtected(string path) =>
+-        ProtectedNames.Any(n => path == "Assets/_Project/_Assets/" + n ||
++        ProtectedNames.Any(n =>
++        path == "Assets/_Project/_Assets/" + n ||
+         path.StartsWith("Assets/_Project/_Assets/" + n + "/", StringComparison.Ordinal));
+ 
+     static UnityEngine.Object Reference(Component owner, string field) => new SerializedObject(owner).FindProperty(field)?.objectReferenceValue;
+@@ -272,7 +273,13 @@
+             throw new InvalidOperationException("Run in Edit Mode.");
+         }
+ 
+-        var reports = AssetDatabase.FindAssets("t:Prefab", new[] { "Assets/_Project" }).Select(AssetDatabase.GUIDToAssetPath).OrderBy(p => p).Select(path => new { path, protectedAsset = IsProtected(path), issues = Inspect(AssetDatabase.LoadAssetAtPath<GameObject>(path)) }).ToArray();
++        var reports = AssetDatabase.FindAssets("t:Prefab", new[] { "Assets/_Project" }).Select(AssetDatabase.GUIDToAssetPath).OrderBy(p => p).Select(path =>
++            new
++            {
++                path,
++                protectedAsset = IsProtected(path),
++                issues = Inspect(AssetDatabase.LoadAssetAtPath<GameObject>(path))
++            }).ToArray();
+         Directory.CreateDirectory(ReportFolder);
+         File.WriteAllText(
+             ReportFolder + "contract-validation.json",
+--- Assets/_Project/Scripts/AdManager/AdsConfiguration.cs (before layout review)
++++ Assets/_Project/Scripts/AdManager/AdsConfiguration.cs
+@@ -33,7 +33,11 @@
+     private string GetId(bool rewarded)
+     {
+ #if UNITY_IOS && !UNITY_EDITOR
+-        if (TestMode) return rewarded ? "ca-app-pub-3940256099942544/1712485313" : "ca-app-pub-3940256099942544/2435281174";
++        if (TestMode)
++        {
++            return rewarded ? "ca-app-pub-3940256099942544/1712485313" : "ca-app-pub-3940256099942544/2435281174";
++        }
++
+         return rewarded ? iosRewarded : iosBanner;
+ #else
+         if (TestMode)
+--- Assets/_Project/Scripts/AdManager/AdsManager.cs (before layout review)
++++ Assets/_Project/Scripts/AdManager/AdsManager.cs
+@@ -11,7 +11,8 @@
+ {
+     public static AdsManager Instance
+     {
+-        get; private set;
++        get;
++        private set;
+     }
+ 
+     [SerializeField]
+@@ -76,22 +77,26 @@
+ 
+     public bool BannerVisible
+     {
+-        get; private set;
++        get;
++        private set;
+     }
+ 
+     public bool PrivacyOptionsRequired => ConsentInformation.PrivacyOptionsRequirementStatus == PrivacyOptionsRequirementStatus.Required;
+ 
+     public int InitializationCalls
+     {
+-        get; private set;
++        get;
++        private set;
+     }
+ 
+     public int BannerCreations
+     {
+-        get; private set;
+-    }
+-
+-    public string Status { get; private set; } = "Chưa khởi tạo";
++        get;
++        private set;
++    }
++
++    public string Status { get;
++        private set; } = "Chưa khởi tạo";
+ 
+     private bool MenuAllowed =>
+         configuration != null && !menuLeaving && !privacyShowing && !showing &&
+--- Assets/_Project/Scripts/Core/Managers/AudioManager.cs (before layout review)
++++ Assets/_Project/Scripts/Core/Managers/AudioManager.cs
+@@ -8,7 +8,8 @@
+     {
+         public static AudioManager Instance
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         [SerializeField]
+@@ -20,33 +21,39 @@
+ 
+         public bool SfxEnabled
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public bool MusicEnabled
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public float MusicVolume
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public float SfxVolume
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+ #if UNITY_EDITOR
+         public int PlayedSfxCount
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public AudioClip LastPlayedClip
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+ #endif
+--- Assets/_Project/Scripts/Core/Managers/GameEvents.cs (before layout review)
++++ Assets/_Project/Scripts/Core/Managers/GameEvents.cs
+@@ -6,9 +6,9 @@
+ namespace BlockBlast.Core
+ {
+     /// <summary>
+-        /// Hệ thống Observer Pattern trung gian để truyền nhận các sự kiện toàn cục trong game
+-        /// </summary>
+-            public static class GameEvents
++    /// Hệ thống Observer Pattern trung gian để truyền nhận các sự kiện toàn cục trong game
++    /// </summary>
++    public static class GameEvents
+     {
+         // Sự kiện Dữ liệu (Điểm số, Điểm cao nhất, Số xu)
+         public static Action<int> OnScoreChanged;

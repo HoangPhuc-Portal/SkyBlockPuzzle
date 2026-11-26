@@ -1,0 +1,14 @@
+[
+  {
+    "scene": "Assets/Scenes/MainMenu.unity",
+    "issues": [],
+    "buttons": 6,
+    "persistentButtonCalls": 1
+  },
+  {
+    "scene": "Assets/Scenes/GamePlay.unity",
+    "issues": [],
+    "buttons": 7,
+    "persistentButtonCalls": 0
+  }
+]

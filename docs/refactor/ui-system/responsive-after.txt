@@ -1,0 +1,9 @@
+PASS: MainMenu/Settings/Loading bounds and popup raycasts at 540x960
+PASS: Gameplay board/tray/score/settings/gameover bounds and popup raycasts at 540x960
+PASS: MainMenu/Settings/Loading bounds and popup raycasts at 540x1080
+PASS: Gameplay board/tray/score/settings/gameover bounds and popup raycasts at 540x1080
+PASS: MainMenu/Settings/Loading bounds and popup raycasts at 540x1170
+PASS: Gameplay board/tray/score/settings/gameover bounds and popup raycasts at 540x1170
+PASS: MainMenu/Settings/Loading bounds and popup raycasts at 540x1200
+PASS: Gameplay board/tray/score/settings/gameover bounds and popup raycasts at 540x1200
+ALL PASS (Editor UI checks; no native ad validation).

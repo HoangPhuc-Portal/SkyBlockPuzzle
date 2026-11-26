@@ -1,0 +1,180 @@
+--- Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs (before layout review)
++++ Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs
+@@ -27,15 +27,18 @@
+ 
+         public ShapeRuntimeData ShapeData
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public Sprite BlockSprite
+         {
+-            get; private set;
+-        }
+-
+-        public bool CanPlaceOnBoard { get; private set; } = true;
++            get;
++            private set;
++        }
++
++        public bool CanPlaceOnBoard { get;
++            private set; } = true;
+ 
+         public void RefreshPlacementAvailability()
+         {
+@@ -71,11 +74,13 @@
+         private Coroutine motion;
+         private bool restoreOnEnable;
+ 
+-        public Color BlockTint { get; private set; } = Color.white;
++        public Color BlockTint { get;
++            private set; } = Color.white;
+ 
+         public int PaletteIndex
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         private BlockBlast.UI.UITheme Theme => GetComponent<BlockBlast.UI.PieceView>()?.Theme;
+@@ -203,11 +208,14 @@
+             StopMotion();
+             Vector3 liftFrom = transform.localScale;
+             Vector3 liftTo = originalScale * GetBoardScaleFactor() * (Theme != null ? Theme.dragScale : 1.1f);
+-            motion = StartCoroutine(BlockBlast.UI.UITween.RunRealtime(Theme != null ? Theme.dragLiftTime : .1f, t => transform.localScale = Vector3.Lerp(liftFrom, liftTo, BlockBlast.UI.UITween.Quad(t)), () =>
+-            {
+-                transform.localScale = liftTo;
+-                motion = null;
+-            }));
++            motion = StartCoroutine(BlockBlast.UI.UITween.RunRealtime(
++                Theme != null ? Theme.dragLiftTime : .1f,
++                t => transform.localScale = Vector3.Lerp(liftFrom, liftTo, BlockBlast.UI.UITween.Quad(t)),
++                () =>
++                {
++                    transform.localScale = liftTo;
++                    motion = null;
++                }));
+             UpdateDrag(eventData.position);
+         }
+ 
+--- Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs (before layout review)
++++ Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs
+@@ -8,13 +8,14 @@
+ namespace BlockBlast.Shape
+ {
+     /// <summary>
+-        /// Quản lý khay chứa 3 khối gạch bên dưới màn hình và kiểm tra điều kiện thua game
+-        /// </summary>
+-            public class TrayManager : MonoBehaviour
++    /// Quản lý khay chứa 3 khối gạch bên dưới màn hình và kiểm tra điều kiện thua game
++    /// </summary>
++    public class TrayManager : MonoBehaviour
+     {
+         public static TrayManager Instance
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         [Header("References")]
+@@ -36,7 +37,8 @@
+ 
+         public HandSelection LastSelection
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public System.Collections.Generic.IReadOnlyList<DraggableShape> Pieces => currentShapes;
+--- Assets/_Project/Scripts/Mascot/DragonMascot.cs (before layout review)
++++ Assets/_Project/Scripts/Mascot/DragonMascot.cs
+@@ -48,12 +48,14 @@
+ 
+         public Reaction State
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int ReactionCount
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public bool IsVisible => visible;
+--- Assets/_Project/Scripts/UI/ClearPresentation.cs (before layout review)
++++ Assets/_Project/Scripts/UI/ClearPresentation.cs
+@@ -144,11 +144,14 @@
+                 camera.WorldToScreenPoint(board.transform.position),
+                 camera.WorldToScreenPoint(board.transform.position + Vector3.right));
+             float amp = theme.shakePixels / Mathf.Max(1, pixels) * Mathf.Min(2, 1 + .15f * (count - 1));
+-            shake = StartCoroutine(UITween.Run(theme.shakeTime, t => camera.transform.position = cameraRest + new Vector3(Mathf.Sin(t * 40), Mathf.Cos(t * 35), 0) * amp * (1 - t), () =>
+-            {
+-                camera.transform.position = cameraRest;
+-                shake = null;
+-            }));
++            shake = StartCoroutine(UITween.Run(
++                theme.shakeTime,
++                t => camera.transform.position = cameraRest + new Vector3(Mathf.Sin(t * 40), Mathf.Cos(t * 35), 0) * amp * (1 - t),
++                () =>
++                {
++                    camera.transform.position = cameraRest;
++                    shake = null;
++                }));
+             var scoreModel = BlockBlast.Managers.GameManager.Instance;
+             if (scoreModel != null)
+             {
+--- Assets/_Project/Scripts/UI/GameOverController.cs (before layout review)
++++ Assets/_Project/Scripts/UI/GameOverController.cs
+@@ -55,12 +55,14 @@
+ 
+         public int FinalScore
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public bool IsNewRecord
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         // The redesigned popup may omit the decorative crown.
+--- Assets/_Project/Scripts/UI/PieceView.cs (before layout review)
++++ Assets/_Project/Scripts/UI/PieceView.cs
+@@ -16,7 +16,8 @@
+ 
+         public bool IsDragGlowActive
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public void Configure(UITheme value)
+--- Assets/_Project/Scripts/UI/UIManager.cs (before layout review)
++++ Assets/_Project/Scripts/UI/UIManager.cs
+@@ -6,9 +6,9 @@
+ namespace BlockBlast.UI
+ {
+     /// <summary>
+-        /// Điều khiển toàn bộ giao diện người dùng UI (Thanh điểm, Xu, Bảng Game Over)
+-        /// </summary>
+-            public class UIManager : MonoBehaviour
++    /// Điều khiển toàn bộ giao diện người dùng UI (Thanh điểm, Xu, Bảng Game Over)
++    /// </summary>
++    public class UIManager : MonoBehaviour
+     {
+         [Header("Top Bar UI Elements")]
+         [SerializeField]

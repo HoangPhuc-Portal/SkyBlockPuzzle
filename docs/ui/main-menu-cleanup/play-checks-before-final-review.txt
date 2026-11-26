@@ -1,0 +1,107 @@
+MainMenu QA 2026-11-21T10:50:41.0675881Z
+PASS No missing scripts
+PASS Shader SkyBlock/MenuIsland
+PASS Shader SkyBlock/MenuShine
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Shader UI/Default
+PASS Fixed VFX pool 28 objects
+PASS No floating-cloud objects
+PASS Optional explorer controller valid
+PASS Settings references assigned
+PASS Single persistent Play handler
+PASS No broken serialized references
+PASS Game View resolution 960
+PASS Visible Play_btn at 960
+PASS Visible SettingsButton at 960
+PASS Top raycast reaches Play_btn
+PASS Top raycast reaches SettingsButton
+PASS Top raycast reaches Close
+PASS Game View resolution 1080
+PASS Visible Play_btn at 1080
+PASS Visible SettingsButton at 1080
+PASS Top raycast reaches Play_btn
+PASS Top raycast reaches SettingsButton
+PASS Top raycast reaches Close
+PASS Game View resolution 1170
+PASS Visible Play_btn at 1170
+PASS Visible SettingsButton at 1170
+PASS Top raycast reaches Play_btn
+PASS Top raycast reaches SettingsButton
+PASS Top raycast reaches Close
+PASS Game View resolution 1200
+PASS Visible Play_btn at 1200
+PASS Visible SettingsButton at 1200
+PASS Top raycast reaches Play_btn
+PASS Top raycast reaches SettingsButton
+PASS Top raycast reaches Close
+PASS Settings opens and blocks Play
+PASS Settings closes and restores scale
+PASS Settings opens and blocks Play
+PASS Settings closes and restores scale
+PASS Settings opens and blocks Play
+PASS Settings closes and restores scale
+PASS Settings opens and blocks Play
+PASS Settings closes and restores scale
+PASS External popup hide restores Play and scale
+PASS Disable closes Settings and restores Play
+PASS Exactly one Open listener after enable cycle
+PASS External popup hide restores Play and scale
+PASS Disable closes Settings and restores Play
+PASS Exactly one Open listener after enable cycle
+PASS External popup hide restores Play and scale
+PASS Disable closes Settings and restores Play
+PASS Exactly one Open listener after enable cycle
+PASS External popup hide restores Play and scale
+PASS Disable closes Settings and restores Play
+PASS Exactly one Open listener after enable cycle
+PASS Closing Settings preserves an existing Play lock
+PASS Music saved/applied immediately
+PASS SFX and haptic saved
+PASS Cancelled loading reaction restores menu input
+PASS Play reaction precedes scene load
+PASS Play loads Gameplay exactly once cycle 0
+PASS Gameplay initializes 3 pieces
+PASS Gameplay keeps 64 cells
+PASS New game score zero; saved BEST unchanged
+PASS Return has exactly one menu controller
+PASS Play reaction precedes scene load
+PASS Play loads Gameplay exactly once cycle 1
+PASS Gameplay initializes 3 pieces
+PASS Gameplay keeps 64 cells
+PASS New game score zero; saved BEST unchanged
+PASS Return has exactly one menu controller
+PASS Play reaction precedes scene load
+PASS Play loads Gameplay exactly once cycle 2
+PASS Gameplay initializes 3 pieces
+PASS Gameplay keeps 64 cells
+PASS New game score zero; saved BEST unchanged
+PASS Return has exactly one menu controller
+ALL CHECKS PASSED

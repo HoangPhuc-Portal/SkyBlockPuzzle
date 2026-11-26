@@ -1,0 +1,4 @@
+Disabled button changed scale=True
+Settings after disable: popup=True, input lock=True
+GameOver disable during opening: model=True, popup=False, canContinue=False
+Loading disabled before async: loading=True

@@ -1,0 +1,4 @@
+adb devices -l
+List of devices attached
+
+No connected Android device/emulator. Native Android Touch, APK/AAB/IL2CPP and live ads: NOT TESTED.

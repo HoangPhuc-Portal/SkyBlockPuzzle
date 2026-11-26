@@ -1,0 +1,30 @@
+--- a/Assets/_Project/Scripts/Core/Managers/GameManager.cs
++++ b/Assets/_Project/Scripts/Core/Managers/GameManager.cs
+@@ -138,22 +138,11 @@
+ 
+             int previousCombo = CurrentCombo;
+             LastClearedLines = lineCount;
+-            if (lineCount > 0)
+-            {
+-                CurrentCombo = Mathf.Min(8, CurrentCombo + 1);
+-                ConsecutiveNoClearTurns = 0;
+-            }
+-            else
+-            {
+-                ConsecutiveNoClearTurns = Mathf.Min(3, ConsecutiveNoClearTurns + 1);
+-                if (ConsecutiveNoClearTurns == 3)
+-                {
+-                    CurrentCombo = 0;
+-                }
+-            }
+-
+-            LastPerfectClear = lineCount > 0 && boardEmpty;
+-            LastScoreGain = cellCount + 10 * lineCount * lineCount * CurrentCombo + (LastPerfectClear ? 300 : 0);
++            var result = PlacementScore.Calculate(cellCount, lineCount, boardEmpty, CurrentCombo, ConsecutiveNoClearTurns);
++            CurrentCombo = result.Combo;
++            ConsecutiveNoClearTurns = result.NoClearTurns;
++            LastPerfectClear = result.PerfectClear;
++            LastScoreGain = result.Gain;
+             CurrentScore += LastScoreGain;
+             if (CurrentCombo != previousCombo)
+             {

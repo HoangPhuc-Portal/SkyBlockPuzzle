@@ -1,0 +1,23 @@
+{
+  "width": 540,
+  "height": 1170,
+  "minWidth": 13.1142273,
+  "maxWidth": 13.1142578,
+  "minHeight": 13.1142578,
+  "maxHeight": 13.1142883,
+  "score": 0,
+  "rows": [
+    {
+      "key": "1x1:1",
+      "parent": "slot_0"
+    },
+    {
+      "key": "1x2:11",
+      "parent": "slot_1"
+    },
+    {
+      "key": "2x2:1011",
+      "parent": "slot_2"
+    }
+  ]
+}

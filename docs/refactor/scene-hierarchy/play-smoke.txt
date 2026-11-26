@@ -1,0 +1,3 @@
+PASS menu Settings open/close
+PASS Play -> GamePlay, board 64 cells, tray 3 pieces; loading observed=True
+PASS gameplay Settings open/close

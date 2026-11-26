@@ -1,0 +1,104 @@
+[
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayCell.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Prefabs/GameplayPiece.prefab",
+    "issues": [
+      ": broken reference Image.m_Material"
+    ]
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Prefabs/MenuSettingsPopup.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Environment/Prefabs/ComboEnvironment.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Environment/Prefabs/GamePlayEnvironment.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Environment/Prefabs/MainMenuEnvironment.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Audio/AudioManager.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_27.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_28.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_29.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_30.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_31.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Blocks/UI_game_nen_trong_suot_32.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Effects/BubblePopEffect.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Environment/Flowers/ButtercupPatch.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Environment/Flowers/DaisyBorder.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Environment/Flowers/PinkPurpleFlowers.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/Block_1x1.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/BlockCell2D.prefab",
+    "issues": [
+      ": broken reference SpriteRenderer.m_Sprite"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/GridCell.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/Shapes/Square.prefab",
+    "issues": [
+      ": broken reference SpriteRenderer.m_Sprite"
+    ]
+  },
+  {
+    "path": "Assets/_Project/Prefabs/UI/BlockTileUI.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/UI/DraggableShape.prefab",
+    "issues": []
+  },
+  {
+    "path": "Assets/_Project/Prefabs/UI/GameplayScreen.prefab",
+    "issues": []
+  }
+]

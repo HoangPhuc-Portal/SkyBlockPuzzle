@@ -1,0 +1,142 @@
+--- 
++++ 
+@@ -326,7 +326,7 @@
+   m_LocalScale: {x: 1, y: 1, z: 1}
+   m_ConstrainProportionsScale: 0
+   m_Children: []
+-  m_Father: {fileID: 0}
++  m_Father: {fileID: 1651180140}
+   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+ --- !u!114 &46933299
+ MonoBehaviour:
+@@ -432,6 +432,39 @@
+   m_FillOrigin: 0
+   m_UseSpriteMesh: 0
+   m_PixelsPerUnitMultiplier: 1
++--- !u!1 &109285358
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 109285359}
++  m_Layer: 0
++  m_Name: Environment
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &109285359
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 109285358}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
++  m_LocalPosition: {x: 0, y: 0, z: 0}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 2144583718}
++  - {fileID: 1111944790}
++  m_Father: {fileID: 0}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &113468176
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -3608,7 +3641,7 @@
+   serializedVersion: 2
+   m_Modification:
+     serializedVersion: 3
+-    m_TransformParent: {fileID: 0}
++    m_TransformParent: {fileID: 109285359}
+     m_Modifications:
+     - target: {fileID: 1486065908104538373, guid: 1725cee391f85df4b8501857497c73b7, type: 3}
+       propertyPath: m_LocalPosition.x
+@@ -3671,6 +3704,11 @@
+     m_AddedGameObjects: []
+     m_AddedComponents: []
+   m_SourcePrefab: {fileID: 100100000, guid: 1725cee391f85df4b8501857497c73b7, type: 3}
++--- !u!4 &1111944790 stripped
++Transform:
++  m_CorrespondingSourceObject: {fileID: 1486065908104538373, guid: 1725cee391f85df4b8501857497c73b7, type: 3}
++  m_PrefabInstance: {fileID: 1111944789}
++  m_PrefabAsset: {fileID: 0}
+ --- !u!1 &1119015520
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -5704,6 +5742,39 @@
+   m_FillOrigin: 0
+   m_UseSpriteMesh: 0
+   m_PixelsPerUnitMultiplier: 1
++--- !u!1 &1651180139
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1651180140}
++  m_Layer: 0
++  m_Name: SceneLighting
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1651180140
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1651180139}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
++  m_LocalPosition: {x: 0, y: 0, z: 0}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1958870528}
++  - {fileID: 46933298}
++  m_Father: {fileID: 0}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1693030920
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -6704,7 +6775,7 @@
+   m_LocalScale: {x: 1, y: 1, z: 1}
+   m_ConstrainProportionsScale: 0
+   m_Children: []
+-  m_Father: {fileID: 0}
++  m_Father: {fileID: 1651180140}
+   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!114 &1958870529
+ MonoBehaviour:
+@@ -7818,17 +7889,15 @@
+   m_LocalScale: {x: 3, y: 3, z: 1}
+   m_ConstrainProportionsScale: 0
+   m_Children: []
+-  m_Father: {fileID: 0}
++  m_Father: {fileID: 109285359}
+   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1660057539 &9223372036854775807
+ SceneRoots:
+   m_ObjectHideFlags: 0
+   m_Roots:
+-  - {fileID: 1958870528}
+-  - {fileID: 46933298}
+-  - {fileID: 2144583718}
++  - {fileID: 1651180140}
++  - {fileID: 109285359}
+   - {fileID: 1965150122}
+   - {fileID: 337430998}
+   - {fileID: 325618161}
+   - {fileID: 1803178436}
+-  - {fileID: 1111944789}

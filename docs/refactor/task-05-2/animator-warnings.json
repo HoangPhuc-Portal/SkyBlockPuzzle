@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "message": "Retrieved 4 log entries.",
+  "data": [
+    {
+      "type": "Warning",
+      "message": "Animator.GotoState: State could not be found",
+      "file": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+      "line": 61,
+      "stackTrace": "UnityEngine.Animator:Play (int,int,single)\nBlockBlast.Menu.MenuPresentation/<PlayReaction>d__32:MoveNext () (at Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs:88)\nUnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)\nBlockBlast.UI.PlaySceneLoader:Play () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:61)\nUIRefactorChecks/<Lifecycle>d__18:MoveNext () (at Assets/_Project/Editor/UIRefactorChecks.cs:256)\nUIRefactorChecks:Tick () (at Assets/_Project/Editor/UIRefactorChecks.cs:88)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+    },
+    {
+      "type": "Warning",
+      "message": "Animator.GotoState: State could not be found",
+      "file": "Assets/_Project/Editor/UIRefactorChecks.cs",
+      "line": 257,
+      "stackTrace": "UnityEngine.Animator:Play (int,int,single)\nBlockBlast.Menu.MenuPresentation:Restore () (at Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs:111)\nBlockBlast.UI.PlaySceneLoader:RestoreMenu () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:149)\nBlockBlast.UI.PlaySceneLoader:OnDisable () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:170)\nUnityEngine.GameObject:SetActive (bool)\nUIRefactorChecks/<Lifecycle>d__18:MoveNext () (at Assets/_Project/Editor/UIRefactorChecks.cs:257)\nUIRefactorChecks:Tick () (at Assets/_Project/Editor/UIRefactorChecks.cs:88)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+    },
+    {
+      "type": "Warning",
+      "message": "Animator.GotoState: State could not be found",
+      "file": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+      "line": 61,
+      "stackTrace": "UnityEngine.Animator:Play (int,int,single)\nBlockBlast.Menu.MenuPresentation/<PlayReaction>d__32:MoveNext () (at Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs:88)\nUnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)\nBlockBlast.UI.PlaySceneLoader:Play () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:61)\nUIRefactorChecks/<Lifecycle>d__18:MoveNext () (at Assets/_Project/Editor/UIRefactorChecks.cs:262)\nUIRefactorChecks:Tick () (at Assets/_Project/Editor/UIRefactorChecks.cs:88)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+    },
+    {
+      "type": "Warning",
+      "message": "Animator.GotoState: State could not be found",
+      "file": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+      "line": 107,
+      "stackTrace": "UnityEngine.Animator:Play (int,int,single)\nBlockBlast.Menu.MenuPresentation/<PlayReaction>d__32:MoveNext () (at Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs:88)\nUnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)\nBlockBlast.UI.PlaySceneLoader:Play () (at Assets/_Project/Scripts/UI/PlaySceneLoader.cs:61)\nUnityEngine.Events.UnityEvent:Invoke ()\nAudioIntegrationChecks:Tick () (at Assets/_Project/Editor/AudioIntegrationChecks.cs:107)\nUnityEditor.EditorApplication:Internal_CallUpdateFunctions ()\n"
+    }
+  ]
+}

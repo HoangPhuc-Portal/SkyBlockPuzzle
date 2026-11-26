@@ -1,0 +1,29 @@
+{
+  "baselineFileCount": 1536,
+  "existingFilesChanged": [
+    "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs"
+  ],
+  "missingBaselineFiles": [],
+  "newFiles": [
+    "Assets/_Project/Scripts/Gameplay/Grid/CompletedLinePreview.cs",
+    "Assets/_Project/Scripts/Gameplay/Grid/CompletedLinePreview.cs.meta",
+    "Assets/_Project/Tests/Editor/CompletedLinePreviewTests.cs",
+    "Assets/_Project/Tests/Editor/CompletedLinePreviewTests.cs.meta",
+    "Assets/_Project/Tests/Editor/LinePreviewTests.cs",
+    "Assets/_Project/Tests/Editor/LinePreviewTests.cs.meta"
+  ],
+  "protectedFilesUnchanged": 308,
+  "scenePrefabAssetsPackagesProjectSettingsAndExistingMetasUnchanged": true,
+  "prefabContractSnapshotUnchanged": true,
+  "restoredPriorQaOutputs": [
+    "docs/ads/levelplay-editor-flow.txt",
+    "Temp/LevelPlayMigration/request-checks.txt",
+    "docs/refactor/ui-system/lifecycle-after.txt",
+    "Captures/block-interaction-checks.txt",
+    "Captures/line-clear-checks.txt",
+    "Captures/audio-play-checks.txt",
+    "docs/refactor/ui-system/MainMenu-after.png",
+    "docs/refactor/ui-system/GamePlay-after.png",
+    "docs/refactor/ui-system/GameOver-after.png"
+  ]
+}

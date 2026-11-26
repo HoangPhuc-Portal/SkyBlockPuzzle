@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/Scenes/GamePlay.unity",
+  "cellCount": 64,
+  "boardSize": 8,
+  "pieces": 3,
+  "score": 0,
+  "record": 474,
+  "storedRecord": 474,
+  "gameManagers": 1,
+  "inputLocked": false
+}

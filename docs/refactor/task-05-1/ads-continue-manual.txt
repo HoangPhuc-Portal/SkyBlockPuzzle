@@ -1,0 +1,1 @@
+FAIL: closed the SDK mock with m_Preview=true; actual close-before-reward callbacks revive; showing=True; gameOver=True; popup=True

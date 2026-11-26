@@ -1,0 +1,7517 @@
+[
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayArtInstaller.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayEditModeChecks.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayLayoutAuthoring.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceChecks.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandGameplay/Editor/TrayFeedbackChecks.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/DragonSheetInstaller.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDesignScale.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuDragonAnimation.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuSettings.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "Protected folder"
+  },
+  {
+    "path": "Assets/_Project/Editor/AdMobChecks.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "RunMenu",
+        "owner": "AdMobChecks",
+        "line": 8,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "AdMobChecks",
+        "line": 11,
+        "lines": 59,
+        "statements": 37,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "AdMobChecks",
+        "line": 71,
+        "lines": 17,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/AdMobLifecycleChecks.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Start",
+        "owner": "AdMobLifecycleChecks",
+        "line": 14,
+        "lines": 15,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "VisibleBanners",
+        "owner": "AdMobLifecycleChecks",
+        "line": 30,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "AdMobLifecycleChecks",
+        "line": 33,
+        "lines": 77,
+        "statements": 33,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "AdMobLifecycleChecks",
+        "line": 111,
+        "lines": 14,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Get",
+        "owner": "AudioIntegrationChecks",
+        "line": 34,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "AudioIntegrationChecks",
+        "line": 36,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Count",
+        "owner": "AudioIntegrationChecks",
+        "line": 44,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "AudioIntegrationChecks",
+        "line": 46,
+        "lines": 22,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "AudioIntegrationChecks",
+        "line": 69,
+        "lines": 169,
+        "statements": 116,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "AudioIntegrationChecks",
+        "line": 239,
+        "lines": 50,
+        "statements": 20,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/AudioIntegrationInstaller.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Set",
+        "owner": "AudioIntegrationInstaller",
+        "line": 17,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Source",
+        "owner": "AudioIntegrationInstaller",
+        "line": 24,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Buttons",
+        "owner": "AudioIntegrationInstaller",
+        "line": 35,
+        "lines": 10,
+        "statements": 3,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Install",
+        "owner": "AudioIntegrationInstaller",
+        "line": 46,
+        "lines": 151,
+        "statements": 67,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockBlastRegressionChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Check",
+        "owner": "BlockBlastRegressionChecks",
+        "line": 16,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Set",
+        "owner": "BlockBlastRegressionChecks",
+        "line": 24,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Get",
+        "owner": "BlockBlastRegressionChecks",
+        "line": 26,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Shape",
+        "owner": "BlockBlastRegressionChecks",
+        "line": 28,
+        "lines": 15,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RunMenu",
+        "owner": "BlockBlastRegressionChecks",
+        "line": 44,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "BlockBlastRegressionChecks",
+        "line": 47,
+        "lines": 178,
+        "statements": 114,
+        "depth": 3,
+        "eventOperations": [
+          "GameEvents . OnShapePlaced += placed",
+          "GameEvents . OnLinesCleared += cleared",
+          "GameEvents . OnScoreChanged += scored",
+          "GameEvents . OnShapePlaced -= placed",
+          "GameEvents . OnLinesCleared -= cleared",
+          "GameEvents . OnScoreChanged -= scored"
+        ],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/BlockInteractionChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Field",
+        "owner": "BlockInteractionChecks",
+        "line": 26,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "BlockInteractionChecks",
+        "line": 28,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Pointer",
+        "owner": "BlockInteractionChecks",
+        "line": 42,
+        "lines": 4,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "DropPoint",
+        "owner": "BlockInteractionChecks",
+        "line": 47,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Begin",
+        "owner": "BlockInteractionChecks",
+        "line": 54,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Settled",
+        "owner": "BlockInteractionChecks",
+        "line": 56,
+        "lines": 9,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "BlockInteractionChecks",
+        "line": 66,
+        "lines": 21,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "BlockInteractionChecks",
+        "line": 88,
+        "lines": 23,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "BlockInteractionChecks",
+        "line": 112,
+        "lines": 30,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Exercise",
+        "owner": "BlockInteractionChecks",
+        "line": 143,
+        "lines": 101,
+        "statements": 82,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/BubblePopRegressionChecks.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Check",
+        "owner": "BubblePopRegressionChecks",
+        "line": 16,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SpriteSelection",
+        "owner": "BubblePopRegressionChecks",
+        "line": 24,
+        "lines": 25,
+        "statements": 15,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "EffectPool",
+        "owner": "BubblePopRegressionChecks",
+        "line": 50,
+        "lines": 49,
+        "statements": 37,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ClearSnapshots",
+        "owner": "BubblePopRegressionChecks",
+        "line": 100,
+        "lines": 76,
+        "statements": 49,
+        "depth": 4,
+        "eventOperations": [
+          "GameEvents . OnLinesCleared += lines",
+          "GameEvents . OnCellsCleared += snapshots",
+          "GameEvents . OnLinesCleared -= lines",
+          "GameEvents . OnCellsCleared -= snapshots"
+        ],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/ComboEnvironmentChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Check",
+        "owner": "ComboEnvironmentChecks",
+        "line": 21,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "ComboEnvironmentChecks",
+        "line": 29,
+        "lines": 18,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "ComboEnvironmentChecks",
+        "line": 48,
+        "lines": 23,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "ComboEnvironmentChecks",
+        "line": 72,
+        "lines": 32,
+        "statements": 15,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Score",
+        "owner": "ComboEnvironmentChecks",
+        "line": 105,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Exercise",
+        "owner": "ComboEnvironmentChecks",
+        "line": 110,
+        "lines": 88,
+        "statements": 66,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyChecks.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Check",
+        "owner": "DifficultyChecks",
+        "line": 15,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Key",
+        "owner": "DifficultyChecks",
+        "line": 23,
+        "lines": 13,
+        "statements": 5,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Fixture",
+        "owner": "DifficultyChecks",
+        "line": 37,
+        "lines": 16,
+        "statements": 6,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "State",
+        "owner": "DifficultyChecks",
+        "line": 54,
+        "lines": 15,
+        "statements": 7,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "VerifyProof",
+        "owner": "DifficultyChecks",
+        "line": 70,
+        "lines": 21,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Matrix",
+        "owner": "DifficultyChecks",
+        "line": 92,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RunMenu",
+        "owner": "DifficultyChecks",
+        "line": 103,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "DifficultyChecks",
+        "line": 106,
+        "lines": 222,
+        "statements": 126,
+        "depth": 4,
+        "eventOperations": [
+          "GameEvents . OnShapePlaced += placed",
+          "GameEvents . OnScoreChanged += score",
+          "GameEvents . OnLinesCleared += score",
+          "GameEvents . OnShapePlaced -= placed",
+          "GameEvents . OnScoreChanged -= score",
+          "GameEvents . OnLinesCleared -= score"
+        ],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyInstaller.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Install",
+        "owner": "DifficultyInstaller",
+        "line": 14,
+        "lines": 97,
+        "statements": 39,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Assign",
+        "owner": "DifficultyInstaller",
+        "line": 112,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/DifficultyPlayChecks.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Check",
+        "owner": "DifficultyPlayChecks",
+        "line": 27,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Offset",
+        "owner": "DifficultyPlayChecks",
+        "line": 35,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "DifficultyPlayChecks",
+        "line": 37,
+        "lines": 21,
+        "statements": 14,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "DifficultyPlayChecks",
+        "line": 59,
+        "lines": 23,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Exercise",
+        "owner": "DifficultyPlayChecks",
+        "line": 83,
+        "lines": 91,
+        "statements": 57,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "DifficultyPlayChecks",
+        "line": 175,
+        "lines": 36,
+        "statements": 17,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/DragonMascotChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Check",
+        "owner": "DragonMascotChecks",
+        "line": 27,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "DragonMascotChecks",
+        "line": 35,
+        "lines": 18,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "DragonMascotChecks",
+        "line": 54,
+        "lines": 23,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "DragonMascotChecks",
+        "line": 78,
+        "lines": 37,
+        "statements": 17,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Find",
+        "owner": "DragonMascotChecks",
+        "line": 116,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ScreenRect",
+        "owner": "DragonMascotChecks",
+        "line": 118,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Score",
+        "owner": "DragonMascotChecks",
+        "line": 129,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlaceClear",
+        "owner": "DragonMascotChecks",
+        "line": 134,
+        "lines": 14,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Exercise",
+        "owner": "DragonMascotChecks",
+        "line": 149,
+        "lines": 82,
+        "statements": 74,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverChecks.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "Get",
+        "owner": "GameOverChecks",
+        "line": 20,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Set",
+        "owner": "GameOverChecks",
+        "line": 22,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "GameOverChecks",
+        "line": 24,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResumeAfterReload",
+        "owner": "GameOverChecks",
+        "line": 49,
+        "lines": 15,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RunScoreAndLock",
+        "owner": "GameOverChecks",
+        "line": 65,
+        "lines": 48,
+        "statements": 31,
+        "depth": 2,
+        "eventOperations": [
+          "GameEvents . OnGameOver += listener",
+          "GameEvents . OnGameOver -= listener"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "StartPlayChecks",
+        "owner": "GameOverChecks",
+        "line": 114,
+        "lines": 25,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Begin",
+        "owner": "GameOverChecks",
+        "line": 140,
+        "lines": 11,
+        "statements": 8,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnGameOver += ended"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "RuntimeRunner",
+        "owner": "GameOverChecks",
+        "line": 152,
+        "lines": 24,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "GameOverChecks",
+        "line": 177,
+        "lines": 34,
+        "statements": 12,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Shape",
+        "owner": "GameOverChecks",
+        "line": 212,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Wait",
+        "owner": "GameOverChecks",
+        "line": 221,
+        "lines": 8,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Play",
+        "owner": "GameOverChecks",
+        "line": 230,
+        "lines": 190,
+        "statements": 116,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "GameOverChecks",
+        "line": 421,
+        "lines": 50,
+        "statements": 23,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnGameOver -= ended"
+        ],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/GameOverInstaller.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Set",
+        "owner": "GameOverInstaller",
+        "line": 14,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Node",
+        "owner": "GameOverInstaller",
+        "line": 21,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Surface",
+        "owner": "GameOverInstaller",
+        "line": 32,
+        "lines": 13,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Label",
+        "owner": "GameOverInstaller",
+        "line": 46,
+        "lines": 16,
+        "statements": 13,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Button",
+        "owner": "GameOverInstaller",
+        "line": 63,
+        "lines": 9,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Install",
+        "owner": "GameOverInstaller",
+        "line": 73,
+        "lines": 86,
+        "statements": 46,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "InstallScene",
+        "owner": "GameOverInstaller",
+        "line": 160,
+        "lines": 13,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/GameplayUIInstaller.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "UNUSED_CANDIDATE",
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "Set",
+        "owner": "GameplayUIInstaller",
+        "line": 19,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Asset",
+        "owner": "GameplayUIInstaller",
+        "line": 26,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SpriteAt",
+        "owner": "GameplayUIInstaller",
+        "line": 28,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Texture",
+        "owner": "GameplayUIInstaller",
+        "line": 30,
+        "lines": 67,
+        "statements": 40,
+        "depth": 6,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GenerateArt",
+        "owner": "GameplayUIInstaller",
+        "line": 98,
+        "lines": 41,
+        "statements": 21,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Node",
+        "owner": "GameplayUIInstaller",
+        "line": 140,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Image",
+        "owner": "GameplayUIInstaller",
+        "line": 151,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Text",
+        "owner": "GameplayUIInstaller",
+        "line": 162,
+        "lines": 12,
+        "statements": 9,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Button",
+        "owner": "GameplayUIInstaller",
+        "line": 175,
+        "lines": 13,
+        "statements": 10,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Slider",
+        "owner": "GameplayUIInstaller",
+        "line": 189,
+        "lines": 15,
+        "statements": 12,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": [
+          {
+            "name": "bg",
+            "initializer": "Image(\"Track\", r, new Color(.15f, .24f, .36f), theme.panelSprite)",
+            "line": 192
+          }
+        ]
+      },
+      {
+        "name": "Install",
+        "owner": "GameplayUIInstaller",
+        "line": 205,
+        "lines": 216,
+        "statements": 172,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentChecks.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Get",
+        "owner": "IslandEnvironmentChecks",
+        "line": 26,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "IslandEnvironmentChecks",
+        "line": 28,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CheckEntry",
+        "owner": "IslandEnvironmentChecks",
+        "line": 36,
+        "lines": 14,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "IslandEnvironmentChecks",
+        "line": 51,
+        "lines": 19,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "IslandEnvironmentChecks",
+        "line": 71,
+        "lines": 168,
+        "statements": 96,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "IslandEnvironmentChecks",
+        "line": 240,
+        "lines": 19,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/IslandEnvironmentInstaller.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Set",
+        "owner": "IslandEnvironmentInstaller",
+        "line": 14,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Install",
+        "owner": "IslandEnvironmentInstaller",
+        "line": 21,
+        "lines": 152,
+        "statements": 76,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/LevelPlayMigrationChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "CloseSimulatedInterstitial",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 9,
+        "lines": 11,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OpenControls",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 21,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GameplayFlow",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 29,
+        "lines": 12,
+        "statements": 8,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 42,
+        "lines": 82,
+        "statements": 40,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CloseMock",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 125,
+        "lines": 13,
+        "statements": 5,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 139,
+        "lines": 15,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Readiness",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 155,
+        "lines": 44,
+        "statements": 11,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "LevelPlayMigrationChecks",
+        "line": 200,
+        "lines": 63,
+        "statements": 45,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnGUI",
+        "owner": "LevelPlaySimulatorControls",
+        "line": 269,
+        "lines": 11,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/LineClearChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Get",
+        "owner": "LineClearChecks",
+        "line": 30,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "LineClearChecks",
+        "line": 32,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Shape",
+        "owner": "LineClearChecks",
+        "line": 40,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Capture",
+        "owner": "LineClearChecks",
+        "line": 51,
+        "lines": 10,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "LineClearChecks",
+        "line": 62,
+        "lines": 22,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "LineClearChecks",
+        "line": 85,
+        "lines": 23,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "LineClearChecks",
+        "line": 109,
+        "lines": 40,
+        "statements": 18,
+        "depth": 2,
+        "eventOperations": [
+          "GameEvents . OnCellsCleared -= Capture"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Exercise",
+        "owner": "LineClearChecks",
+        "line": 150,
+        "lines": 228,
+        "statements": 120,
+        "depth": 3,
+        "eventOperations": [
+          "GameEvents . OnCellsCleared += Capture",
+          "GameEvents . OnCellsCleared -= Capture"
+        ],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/OfflineAdsChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Prepare",
+        "owner": "OfflineAdsCheckProvider",
+        "line": 28,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Show",
+        "owner": "OfflineAdsCheckProvider",
+        "line": 33,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Cancel",
+        "owner": "OfflineAdsCheckProvider",
+        "line": 39,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Complete",
+        "owner": "OfflineAdsCheckProvider",
+        "line": 44,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Get",
+        "owner": "OfflineAdsChecks",
+        "line": 71,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Set",
+        "owner": "OfflineAdsChecks",
+        "line": 73,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "OfflineAdsChecks",
+        "line": 75,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Pass",
+        "owner": "OfflineAdsChecks",
+        "line": 83,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Click",
+        "owner": "OfflineAdsChecks",
+        "line": 88,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Score",
+        "owner": "OfflineAdsChecks",
+        "line": 92,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Seed",
+        "owner": "OfflineAdsChecks",
+        "line": 94,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "AssertNewRound",
+        "owner": "OfflineAdsChecks",
+        "line": 103,
+        "lines": 25,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "OfflineAdsChecks",
+        "line": 129,
+        "lines": 38,
+        "statements": 16,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "OfflineAdsChecks",
+        "line": 168,
+        "lines": 23,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Exercise",
+        "owner": "OfflineAdsChecks",
+        "line": 192,
+        "lines": 148,
+        "statements": 114,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "OfflineAdsChecks",
+        "line": 341,
+        "lines": 55,
+        "statements": 25,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/PrefabContractValidator.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "DUPLICATE_CODE",
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "IsProtected",
+        "owner": "PrefabContractValidator",
+        "line": 25,
+        "lines": 4,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Reference",
+        "owner": "PrefabContractValidator",
+        "line": 30,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Required",
+        "owner": "PrefabContractValidator",
+        "line": 32,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Inspect",
+        "owner": "PrefabContractValidator",
+        "line": 40,
+        "lines": 218,
+        "statements": 76,
+        "depth": 6,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RunScene",
+        "owner": "PrefabContractValidator",
+        "line": 259,
+        "lines": 13,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "PrefabContractValidator",
+        "line": 273,
+        "lines": 24,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "NormalizeAuditedReferences",
+        "owner": "PrefabContractValidator",
+        "line": 298,
+        "lines": 84,
+        "statements": 41,
+        "depth": 5,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayArt.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Crop",
+        "owner": "ReferenceGameplayArt",
+        "line": 11,
+        "lines": 16,
+        "statements": 8,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Clear",
+        "owner": "ReferenceGameplayArt",
+        "line": 28,
+        "lines": 15,
+        "statements": 5,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Wood",
+        "owner": "ReferenceGameplayArt",
+        "line": 44,
+        "lines": 19,
+        "statements": 8,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Save",
+        "owner": "ReferenceGameplayArt",
+        "line": 64,
+        "lines": 21,
+        "statements": 18,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Generate",
+        "owner": "ReferenceGameplayArt",
+        "line": 86,
+        "lines": 77,
+        "statements": 43,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Variants",
+        "owner": "ReferenceGameplayArt",
+        "line": 164,
+        "lines": 63,
+        "statements": 27,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/ReferenceGameplayInstaller.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Art",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 16,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Set",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 18,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Rect",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 25,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Node",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 34,
+        "lines": 13,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Text",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 48,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SkinButton",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 59,
+        "lines": 16,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Apply",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 76,
+        "lines": 106,
+        "statements": 68,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Scene",
+        "owner": "ReferenceGameplayInstaller",
+        "line": 183,
+        "lines": 91,
+        "statements": 59,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedGameplayInstaller.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Set",
+        "owner": "RewardedGameplayInstaller",
+        "line": 9,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Get",
+        "owner": "RewardedGameplayInstaller",
+        "line": 16,
+        "lines": 5,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Node",
+        "owner": "RewardedGameplayInstaller",
+        "line": 22,
+        "lines": 9,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Text",
+        "owner": "RewardedGameplayInstaller",
+        "line": 32,
+        "lines": 14,
+        "statements": 11,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Button",
+        "owner": "RewardedGameplayInstaller",
+        "line": 47,
+        "lines": 13,
+        "statements": 10,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Install",
+        "owner": "RewardedGameplayInstaller",
+        "line": 61,
+        "lines": 34,
+        "statements": 25,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/RewardedReplayChecks.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Run",
+        "owner": "RewardedReplayChecks",
+        "line": 6,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/SceneHierarchyOrganizer.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Id",
+        "owner": "SceneHierarchyOrganizer",
+        "line": 21,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "All",
+        "owner": "SceneHierarchyOrganizer",
+        "line": 23,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "HierarchyPath",
+        "owner": "SceneHierarchyOrganizer",
+        "line": 25,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Serialized",
+        "owner": "SceneHierarchyOrganizer",
+        "line": 27,
+        "lines": 19,
+        "statements": 5,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Snapshot",
+        "owner": "SceneHierarchyOrganizer",
+        "line": 47,
+        "lines": 37,
+        "statements": 11,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Group",
+        "owner": "SceneHierarchyOrganizer",
+        "line": 85,
+        "lines": 35,
+        "statements": 20,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "SceneHierarchyOrganizer",
+        "line": 121,
+        "lines": 111,
+        "statements": 44,
+        "depth": 5,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/ScoringChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "RunMenu",
+        "owner": "ScoringChecks",
+        "line": 9,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "ScoringChecks",
+        "line": 12,
+        "lines": 113,
+        "statements": 48,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/SettingsNavigationChecks.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Run",
+        "owner": "SettingsNavigationChecks",
+        "line": 5,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeDataEditor.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "OnInspectorGUI",
+        "owner": "ShapeDataEditor",
+        "line": 8,
+        "lines": 61,
+        "statements": 34,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryPlayChecks.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Field",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 29,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Check",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 31,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ForceVariant",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 41,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Fresh",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 48,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "DropPoint",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 57,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 64,
+        "lines": 20,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 85,
+        "lines": 23,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Exercise",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 109,
+        "lines": 127,
+        "statements": 72,
+        "depth": 5,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "ShapeLibraryPlayChecks",
+        "line": 237,
+        "lines": 36,
+        "statements": 17,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/ShapeLibraryRebuild.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Load",
+        "owner": "ShapeLibraryRebuild",
+        "line": 75,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PathFor",
+        "owner": "ShapeLibraryRebuild",
+        "line": 77,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Matrix",
+        "owner": "ShapeLibraryRebuild",
+        "line": 79,
+        "lines": 15,
+        "statements": 7,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Configure",
+        "owner": "ShapeLibraryRebuild",
+        "line": 95,
+        "lines": 23,
+        "statements": 17,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Assign",
+        "owner": "ShapeLibraryRebuild",
+        "line": 119,
+        "lines": 13,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Rebuild",
+        "owner": "ShapeLibraryRebuild",
+        "line": 134,
+        "lines": 115,
+        "statements": 50,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ValidateMenu",
+        "owner": "ShapeLibraryRebuild",
+        "line": 250,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Validate",
+        "owner": "ShapeLibraryRebuild",
+        "line": 253,
+        "lines": 100,
+        "statements": 26,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/UIArtVariants.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "Read",
+        "owner": "UIArtVariants",
+        "line": 11,
+        "lines": 13,
+        "statements": 10,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Save",
+        "owner": "UIArtVariants",
+        "line": 25,
+        "lines": 20,
+        "statements": 17,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Generate",
+        "owner": "UIArtVariants",
+        "line": 46,
+        "lines": 96,
+        "statements": 54,
+        "depth": 5,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRefactorChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Get",
+        "owner": "UIRefactorChecks",
+        "line": 29,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Require",
+        "owner": "UIRefactorChecks",
+        "line": 31,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Pass",
+        "owner": "UIRefactorChecks",
+        "line": 39,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Listeners",
+        "owner": "UIRefactorChecks",
+        "line": 41,
+        "lines": 16,
+        "statements": 8,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "UIRefactorChecks",
+        "line": 58,
+        "lines": 18,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "UIRefactorChecks",
+        "line": 77,
+        "lines": 25,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "UIRefactorChecks",
+        "line": 103,
+        "lines": 25,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RunLifecycle",
+        "owner": "UIRefactorChecks",
+        "line": 129,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RunResponsive",
+        "owner": "UIRefactorChecks",
+        "line": 132,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Lifecycle",
+        "owner": "UIRefactorChecks",
+        "line": 135,
+        "lines": 154,
+        "statements": 117,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Capture",
+        "owner": "UIRefactorChecks",
+        "line": 290,
+        "lines": 36,
+        "statements": 22,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PopupRaycast",
+        "owner": "UIRefactorChecks",
+        "line": 327,
+        "lines": 16,
+        "statements": 8,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "InScreen",
+        "owner": "UIRefactorChecks",
+        "line": 344,
+        "lines": 15,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Responsive",
+        "owner": "UIRefactorChecks",
+        "line": 360,
+        "lines": 94,
+        "statements": 73,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Set",
+        "owner": "ViewScope",
+        "line": 473,
+        "lines": 18,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Dispose",
+        "owner": "ViewScope",
+        "line": 492,
+        "lines": 10,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Editor/UIRegressionChecks.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "GhostFallback",
+        "owner": "UIRegressionChecks",
+        "line": 7,
+        "lines": 60,
+        "statements": 43,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Require",
+        "owner": "UIRegressionChecks",
+        "line": 68,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Model",
+        "owner": "UIRegressionChecks",
+        "line": 76,
+        "lines": 41,
+        "statements": 17,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdMobRewardedProvider.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Prepare",
+        "owner": "AdMobRewardedProvider",
+        "line": 14,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Awake",
+        "owner": "AdMobRewardedProvider",
+        "line": 16,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Show",
+        "owner": "AdMobRewardedProvider",
+        "line": 18,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Show",
+        "owner": "AdMobRewardedProvider",
+        "line": 20,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Cancel",
+        "owner": "AdMobRewardedProvider",
+        "line": 31,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "AdMobRewardedProvider",
+        "line": 37,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdPrivacyButton.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "OnEnable",
+        "owner": "AdPrivacyButton",
+        "line": 12,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [
+          "button . onClick . AddListener ( Open )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "AdPrivacyButton",
+        "line": 14,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [
+          "button . onClick . RemoveListener ( Open )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Update",
+        "owner": "AdPrivacyButton",
+        "line": 16,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Open",
+        "owner": "AdPrivacyButton",
+        "line": 23,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsConfiguration.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "GetId",
+        "owner": "AdsConfiguration",
+        "line": 33,
+        "lines": 18,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/AdsManager.cs",
+    "categories": [
+      "LONG_METHOD",
+      "UNUSED_CANDIDATE",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Bootstrap",
+        "owner": "AdsManager",
+        "line": 108,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "EnsureInstance",
+        "owner": "AdsManager",
+        "line": 111,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Awake",
+        "owner": "AdsManager",
+        "line": 122,
+        "lines": 19,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "AdsManager",
+        "line": 142,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Post",
+        "owner": "AdsManager",
+        "line": 150,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Update",
+        "owner": "AdsManager",
+        "line": 155,
+        "lines": 143,
+        "statements": 60,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RetryDelay",
+        "owner": "AdsManager",
+        "line": 299,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "InitializeAds",
+        "owner": "AdsManager",
+        "line": 301,
+        "lines": 74,
+        "statements": 38,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "FinishConsent",
+        "owner": "AdsManager",
+        "line": 376,
+        "lines": 18,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "InitializeSdk",
+        "owner": "AdsManager",
+        "line": 395,
+        "lines": 23,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": [
+          {
+            "name": "generation",
+            "initializer": "++initializationGeneration",
+            "line": 404
+          }
+        ]
+      },
+      {
+        "name": "OnLevelPlayInitialized",
+        "owner": "AdsManager",
+        "line": 419,
+        "lines": 16,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnLevelPlayInitFailed",
+        "owner": "AdsManager",
+        "line": 436,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowPrivacyOptions",
+        "owner": "AdsManager",
+        "line": 444,
+        "lines": 31,
+        "statements": 15,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SceneChanged",
+        "owner": "AdsManager",
+        "line": 476,
+        "lines": 22,
+        "statements": 11,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "LeaveMainMenu",
+        "owner": "AdsManager",
+        "line": 499,
+        "lines": 12,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResumeMainMenu",
+        "owner": "AdsManager",
+        "line": 512,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "LoadBanner",
+        "owner": "AdsManager",
+        "line": 518,
+        "lines": 70,
+        "statements": 35,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowBanner",
+        "owner": "AdsManager",
+        "line": 589,
+        "lines": 22,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "HideBanner",
+        "owner": "AdsManager",
+        "line": 612,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "DestroyBanner",
+        "owner": "AdsManager",
+        "line": 622,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "LoadRewarded",
+        "owner": "AdsManager",
+        "line": 631,
+        "lines": 51,
+        "statements": 26,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowRewarded",
+        "owner": "AdsManager",
+        "line": 683,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowRewarded",
+        "owner": "AdsManager",
+        "line": 685,
+        "lines": 81,
+        "statements": 42,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PrepareRewarded",
+        "owner": "AdsManager",
+        "line": 767,
+        "lines": 20,
+        "statements": 7,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowRewarded",
+        "owner": "AdsManager",
+        "line": 789,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "FinishDisplay",
+        "owner": "AdsManager",
+        "line": 797,
+        "lines": 27,
+        "statements": 11,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "DestroyRewarded",
+        "owner": "AdsManager",
+        "line": 825,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ClearClosedReward",
+        "owner": "AdsManager",
+        "line": 834,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "LoadInterstitial",
+        "owner": "AdsManager",
+        "line": 847,
+        "lines": 48,
+        "statements": 22,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowInterstitial",
+        "owner": "AdsManager",
+        "line": 896,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowInterstitial",
+        "owner": "AdsManager",
+        "line": 898,
+        "lines": 23,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "FinishInterstitial",
+        "owner": "AdsManager",
+        "line": 922,
+        "lines": 11,
+        "statements": 8,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDestroy",
+        "owner": "AdsManager",
+        "line": 934,
+        "lines": 25,
+        "statements": 17,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/AdManager/RewardedRequest.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Earn",
+        "owner": "RewardedRequest",
+        "line": 25,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CancelRecipient",
+        "owner": "RewardedRequest",
+        "line": 33,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "NotifyDisplayClosed",
+        "owner": "RewardedRequest",
+        "line": 40,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Close",
+        "owner": "RewardedRequest",
+        "line": 53,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Fail",
+        "owner": "RewardedRequest",
+        "line": 55,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Finish",
+        "owner": "RewardedRequest",
+        "line": 57,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Animation/SpriteFrameAnimator.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "SpriteFrameAnimator",
+        "line": 31,
+        "lines": 23,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Update",
+        "owner": "SpriteFrameAnimator",
+        "line": 55,
+        "lines": 19,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Play",
+        "owner": "SpriteFrameAnimator",
+        "line": 75,
+        "lines": 16,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Stop",
+        "owner": "SpriteFrameAnimator",
+        "line": 92,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowFrame",
+        "owner": "SpriteFrameAnimator",
+        "line": 94,
+        "lines": 18,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Validate",
+        "owner": "SpriteFrameAnimator",
+        "line": 113,
+        "lines": 31,
+        "statements": 14,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SortFrames",
+        "owner": "SpriteFrameAnimator",
+        "line": 146,
+        "lines": 11,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ExtractIndex",
+        "owner": "SpriteFrameAnimator",
+        "line": 158,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnValidate",
+        "owner": "SpriteFrameAnimator",
+        "line": 169,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/AudioManager.cs",
+    "categories": [
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "AudioManager",
+        "line": 62,
+        "lines": 22,
+        "statements": 14,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ReloadPreferences",
+        "owner": "AudioManager",
+        "line": 85,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ApplyVolumes",
+        "owner": "AudioManager",
+        "line": 92,
+        "lines": 13,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetSfxEnabled",
+        "owner": "AudioManager",
+        "line": 106,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetMusicVolume",
+        "owner": "AudioManager",
+        "line": 115,
+        "lines": 11,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetSfxVolume",
+        "owner": "AudioManager",
+        "line": 127,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetMusicEnabled",
+        "owner": "AudioManager",
+        "line": 135,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlayMusic",
+        "owner": "AudioManager",
+        "line": 148,
+        "lines": 19,
+        "statements": 8,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "StopMusic",
+        "owner": "AudioManager",
+        "line": 168,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PauseMusic",
+        "owner": "AudioManager",
+        "line": 170,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResumeMusic",
+        "owner": "AudioManager",
+        "line": 172,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "AudioManager",
+        "line": 180,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnShapePlaced += PlayBlockPlaceSound",
+          "GameEvents . OnLinesCleared += PlayLineClearSound",
+          "GameEvents . OnGameOver += PlayGameOverSound"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "AudioManager",
+        "line": 193,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnShapePlaced -= PlayBlockPlaceSound",
+          "GameEvents . OnLinesCleared -= PlayLineClearSound",
+          "GameEvents . OnGameOver -= PlayGameOverSound"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDestroy",
+        "owner": "AudioManager",
+        "line": 206,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlaySfx",
+        "owner": "AudioManager",
+        "line": 214,
+        "lines": 14,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlayButtonSound",
+        "owner": "AudioManager",
+        "line": 229,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlayDragSound",
+        "owner": "AudioManager",
+        "line": 231,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlayBlockPlaceSound",
+        "owner": "AudioManager",
+        "line": 233,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlayLineClearSound",
+        "owner": "AudioManager",
+        "line": 239,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlayGameOverSound",
+        "owner": "AudioManager",
+        "line": 247,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnApplicationPause",
+        "owner": "AudioManager",
+        "line": 249,
+        "lines": 8,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnApplicationQuit",
+        "owner": "AudioManager",
+        "line": 258,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/ClearedCellInfo.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameEvents.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "TriggerScoreChanged",
+        "owner": "GameEvents",
+        "line": 30,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerHighScoreChanged",
+        "owner": "GameEvents",
+        "line": 32,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerCoinsChanged",
+        "owner": "GameEvents",
+        "line": 34,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerGameStateChanged",
+        "owner": "GameEvents",
+        "line": 36,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerLinesCleared",
+        "owner": "GameEvents",
+        "line": 38,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerCellsCleared",
+        "owner": "GameEvents",
+        "line": 40,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerShapePlaced",
+        "owner": "GameEvents",
+        "line": 42,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerGameOver",
+        "owner": "GameEvents",
+        "line": 44,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerPlayBlockPlaceSound",
+        "owner": "GameEvents",
+        "line": 46,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TriggerPlayLineClearSound",
+        "owner": "GameEvents",
+        "line": 48,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Managers/GameManager.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "GameManager",
+        "line": 99,
+        "lines": 15,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "GameManager",
+        "line": 115,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnGameOver += HandleGameOver"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "GameManager",
+        "line": 120,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnGameOver -= HandleGameOver"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "GameManager",
+        "line": 125,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ScorePlacement",
+        "owner": "GameManager",
+        "line": 132,
+        "lines": 36,
+        "statements": 19,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UpdateRecord",
+        "owner": "GameManager",
+        "line": 169,
+        "lines": 15,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "HandleGameOver",
+        "owner": "GameManager",
+        "line": 185,
+        "lines": 15,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ConfirmGameOver",
+        "owner": "GameManager",
+        "line": 201,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PrepareRevive",
+        "owner": "GameManager",
+        "line": 214,
+        "lines": 9,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetRound",
+        "owner": "GameManager",
+        "line": 224,
+        "lines": 15,
+        "statements": 12,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UnlockNewRound",
+        "owner": "GameManager",
+        "line": 240,
+        "lines": 14,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDestroy",
+        "owner": "GameManager",
+        "line": 255,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/Pool/BubblePopEffectPool.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Create",
+        "owner": "BubblePopEffectPool",
+        "line": 33,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Rent",
+        "owner": "BubblePopEffectPool",
+        "line": 41,
+        "lines": 21,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Return",
+        "owner": "BubblePopEffectPool",
+        "line": 63,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ReleaseAll",
+        "owner": "BubblePopEffectPool",
+        "line": 74,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "GameStateManager",
+        "line": 23,
+        "lines": 12,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "GameStateManager",
+        "line": 36,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ChangeState",
+        "owner": "GameStateManager",
+        "line": 41,
+        "lines": 20,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/BlockSpriteSet.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "SelectByIndex",
+        "owner": "BlockSpriteSet",
+        "line": 35,
+        "lines": 24,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnValidate",
+        "owner": "BlockSpriteSet",
+        "line": 60,
+        "lines": 21,
+        "statements": 8,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeData.cs",
+    "categories": [
+      "DEEP_NESTING",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "DesignMatrix",
+        "owner": "ShapeData",
+        "line": 46,
+        "lines": 27,
+        "statements": 10,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Migrate",
+        "owner": "ShapeData",
+        "line": 74,
+        "lines": 23,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResizeDesign",
+        "owner": "ShapeData",
+        "line": 98,
+        "lines": 29,
+        "statements": 14,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Variants",
+        "owner": "ShapeData",
+        "line": 130,
+        "lines": 23,
+        "statements": 11,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CreateRuntime",
+        "owner": "ShapeData",
+        "line": 154,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GetMatrix",
+        "owner": "ShapeData",
+        "line": 161,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Data/ShapeRuntimeData.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "GetMatrix",
+        "owner": "ShapeRuntimeData",
+        "line": 81,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Rotate",
+        "owner": "ShapeRuntimeData",
+        "line": 85,
+        "lines": 14,
+        "statements": 6,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Connected",
+        "owner": "ShapeRuntimeData",
+        "line": 100,
+        "lines": 65,
+        "statements": 22,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopConfig.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "OnValidate",
+        "owner": "BubblePopConfig",
+        "line": 68,
+        "lines": 14,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffect.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Initialize",
+        "owner": "BubblePopEffect",
+        "line": 27,
+        "lines": 23,
+        "statements": 14,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Begin",
+        "owner": "BubblePopEffect",
+        "line": 51,
+        "lines": 53,
+        "statements": 34,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetSorting",
+        "owner": "BubblePopEffect",
+        "line": 105,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetSize",
+        "owner": "BubblePopEffect",
+        "line": 111,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "BubblePopEffect",
+        "line": 123,
+        "lines": 81,
+        "statements": 56,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetVisuals",
+        "owner": "BubblePopEffect",
+        "line": 205,
+        "lines": 17,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Effects/BubblePopEffectPlayer.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "OnEnable",
+        "owner": "BubblePopEffectPlayer",
+        "line": 27,
+        "lines": 27,
+        "statements": 14,
+        "depth": 2,
+        "eventOperations": [
+          "GameEvents . OnCellsCleared += PlayCells",
+          "GameEvents . OnShapePlaced += StopEffects",
+          "GameEvents . OnBoardReset += BoardReset",
+          "GameEvents . OnGameOver += StopEffects",
+          "GameEvents . OnGameStateChanged += OnGameStateChanged"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "BubblePopEffectPlayer",
+        "line": 55,
+        "lines": 9,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnCellsCleared -= PlayCells",
+          "GameEvents . OnShapePlaced -= StopEffects",
+          "GameEvents . OnBoardReset -= BoardReset",
+          "GameEvents . OnGameOver -= StopEffects",
+          "GameEvents . OnGameStateChanged -= OnGameStateChanged"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDestroy",
+        "owner": "BubblePopEffectPlayer",
+        "line": 65,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnGameStateChanged",
+        "owner": "BubblePopEffectPlayer",
+        "line": 73,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlayCells",
+        "owner": "BubblePopEffectPlayer",
+        "line": 81,
+        "lines": 79,
+        "statements": 39,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "BoardReset",
+        "owner": "BubblePopEffectPlayer",
+        "line": 161,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Animate",
+        "owner": "BubblePopEffectPlayer",
+        "line": 169,
+        "lines": 22,
+        "statements": 10,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "StopEffects",
+        "owner": "BubblePopEffectPlayer",
+        "line": 192,
+        "lines": 11,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironment.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "ComboEnvironment",
+        "line": 38,
+        "lines": 46,
+        "statements": 35,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Make",
+        "owner": "ComboEnvironment",
+        "line": 85,
+        "lines": 11,
+        "statements": 8,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "ComboEnvironment",
+        "line": 97,
+        "lines": 15,
+        "statements": 7,
+        "depth": 2,
+        "eventOperations": [
+          "GameEvents . OnComboChanged += Combo",
+          "GameEvents . OnGameOver += GameOver",
+          "GameEvents . OnBoardReset += ResetBoard"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "ComboEnvironment",
+        "line": 113,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Sync",
+        "owner": "ComboEnvironment",
+        "line": 118,
+        "lines": 11,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "ComboEnvironment",
+        "line": 130,
+        "lines": 10,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnComboChanged -= Combo",
+          "GameEvents . OnGameOver -= GameOver",
+          "GameEvents . OnBoardReset -= ResetBoard"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetBoard",
+        "owner": "ComboEnvironment",
+        "line": 141,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GameOver",
+        "owner": "ComboEnvironment",
+        "line": 146,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Clear",
+        "owner": "ComboEnvironment",
+        "line": 151,
+        "lines": 26,
+        "statements": 11,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Combo",
+        "owner": "ComboEnvironment",
+        "line": 178,
+        "lines": 21,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "LateUpdate",
+        "owner": "ComboEnvironment",
+        "line": 200,
+        "lines": 75,
+        "statements": 39,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Draw",
+        "owner": "ComboEnvironment",
+        "line": 276,
+        "lines": 20,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/ComboEnvironmentSettings.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Level",
+        "owner": "ComboEnvironmentSettings",
+        "line": 52,
+        "lines": 16,
+        "statements": 6,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "At",
+        "owner": "ComboEnvironmentSettings",
+        "line": 69,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironment.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "IslandEnvironment",
+        "line": 59,
+        "lines": 48,
+        "statements": 30,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Make",
+        "owner": "IslandEnvironment",
+        "line": 108,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "IslandEnvironment",
+        "line": 119,
+        "lines": 27,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ApplyWater",
+        "owner": "IslandEnvironment",
+        "line": 147,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "IslandEnvironment",
+        "line": 155,
+        "lines": 29,
+        "statements": 11,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Point",
+        "owner": "IslandEnvironment",
+        "line": 185,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Layout",
+        "owner": "IslandEnvironment",
+        "line": 192,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "LateUpdate",
+        "owner": "IslandEnvironment",
+        "line": 198,
+        "lines": 37,
+        "statements": 17,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Spawn",
+        "owner": "IslandEnvironment",
+        "line": 236,
+        "lines": 14,
+        "statements": 7,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Place",
+        "owner": "IslandEnvironment",
+        "line": 251,
+        "lines": 24,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Draw",
+        "owner": "IslandEnvironment",
+        "line": 276,
+        "lines": 42,
+        "statements": 25,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/BoardOpportunity.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Occupancy",
+        "owner": "BoardOpportunity",
+        "line": 21,
+        "lines": 16,
+        "statements": 6,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CountLegal",
+        "owner": "BoardOpportunity",
+        "line": 38,
+        "lines": 16,
+        "statements": 6,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Evaluate",
+        "owner": "BoardOpportunity",
+        "line": 55,
+        "lines": 87,
+        "statements": 45,
+        "depth": 5,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Evaluate",
+        "owner": "DifficultyDecision",
+        "line": 152,
+        "lines": 114,
+        "statements": 64,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyConfig.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Normalize",
+        "owner": "DifficultyConfig",
+        "line": 98,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnValidate",
+        "owner": "DifficultyConfig",
+        "line": 105,
+        "lines": 23,
+        "statements": 16,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Reset",
+        "owner": "DifficultyState",
+        "line": 104,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tick",
+        "owner": "DifficultyState",
+        "line": 113,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "StartHand",
+        "owner": "DifficultyState",
+        "line": 118,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CompleteHand",
+        "owner": "DifficultyState",
+        "line": 124,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Continue",
+        "owner": "DifficultyState",
+        "line": 129,
+        "lines": 9,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "NoMoves",
+        "owner": "DifficultyState",
+        "line": 139,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Danger",
+        "owner": "DifficultyState",
+        "line": 144,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Record",
+        "owner": "DifficultyState",
+        "line": 149,
+        "lines": 17,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Performance",
+        "owner": "DifficultyState",
+        "line": 189,
+        "lines": 22,
+        "statements": 9,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandSelector.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Summary",
+        "owner": "HandSelection",
+        "line": 20,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Pick",
+        "owner": "HandSelector",
+        "line": 69,
+        "lines": 67,
+        "statements": 31,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ContextWeight",
+        "owner": "HandSelector",
+        "line": 137,
+        "lines": 2,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Select",
+        "owner": "HandSelector",
+        "line": 140,
+        "lines": 277,
+        "statements": 139,
+        "depth": 7,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Difficulty/HandViability.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Check",
+        "owner": "HandViability",
+        "line": 30,
+        "lines": 23,
+        "statements": 12,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Search",
+        "owner": "HandViability",
+        "line": 54,
+        "lines": 70,
+        "statements": 29,
+        "depth": 5,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/BoardModel.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Occupied",
+        "owner": "BoardModel",
+        "line": 24,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Set",
+        "owner": "BoardModel",
+        "line": 26,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Clone",
+        "owner": "BoardModel",
+        "line": 29,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CopyFrom",
+        "owner": "BoardModel",
+        "line": 36,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "PlaceAndClear",
+        "owner": "BoardModel",
+        "line": 46,
+        "lines": 65,
+        "statements": 28,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CanPlace",
+        "owner": "BoardModel",
+        "line": 112,
+        "lines": 21,
+        "statements": 9,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CompletedBy",
+        "owner": "BoardModel",
+        "line": 134,
+        "lines": 42,
+        "statements": 20,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING",
+      "UNUSED_CANDIDATE",
+      "HIGH_RISK",
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "ResetBoard",
+        "owner": "GridBoard",
+        "line": 49,
+        "lines": 19,
+        "statements": 9,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Awake",
+        "owner": "GridBoard",
+        "line": 73,
+        "lines": 15,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "GridBoard",
+        "line": 94,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnGameOver += ClearPreviewAndHighlights"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "GridBoard",
+        "line": 96,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnGameOver -= ClearPreviewAndHighlights"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDestroy",
+        "owner": "GridBoard",
+        "line": 102,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GenerateBoard",
+        "owner": "GridBoard",
+        "line": 110,
+        "lines": 39,
+        "statements": 21,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UpdateDragPreview",
+        "owner": "GridBoard",
+        "line": 151,
+        "lines": 54,
+        "statements": 27,
+        "depth": 5,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SimulateAndHighlightLines",
+        "owner": "GridBoard",
+        "line": 206,
+        "lines": 77,
+        "statements": 34,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ClearPreviewAndHighlights",
+        "owner": "GridBoard",
+        "line": 284,
+        "lines": 24,
+        "statements": 11,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TryPlaceShape",
+        "owner": "GridBoard",
+        "line": 312,
+        "lines": 40,
+        "statements": 18,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ProcessCompletedLines",
+        "owner": "GridBoard",
+        "line": 353,
+        "lines": 91,
+        "statements": 41,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "IsValid",
+        "owner": "GridBoard",
+        "line": 445,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SnapCenter",
+        "owner": "GridBoard",
+        "line": 451,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Reflow",
+        "owner": "GridBoard",
+        "line": 462,
+        "lines": 21,
+        "statements": 11,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": [
+          {
+            "name": "old",
+            "initializer": "cellSize",
+            "line": 464
+          }
+        ]
+      },
+      {
+        "name": "CellPosition",
+        "owner": "GridBoard",
+        "line": 484,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SyncModel",
+        "owner": "GridBoard",
+        "line": 486,
+        "lines": 15,
+        "statements": 5,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CanPlaceShapeAnywhere",
+        "owner": "GridBoard",
+        "line": 502,
+        "lines": 23,
+        "statements": 9,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CanPlaceShape",
+        "owner": "GridBoard",
+        "line": 526,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GetGridCoordinatesFromWorld",
+        "owner": "GridBoard",
+        "line": 532,
+        "lines": 21,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "BindModel",
+        "owner": "GridCell",
+        "line": 34,
+        "lines": 8,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "InitializeVisual",
+        "owner": "GridCell",
+        "line": 61,
+        "lines": 37,
+        "statements": 15,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowSprite",
+        "owner": "GridCell",
+        "line": 99,
+        "lines": 26,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CaptureVisual",
+        "owner": "GridCell",
+        "line": 126,
+        "lines": 15,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Awake",
+        "owner": "GridCell",
+        "line": 142,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetColor",
+        "owner": "GridCell",
+        "line": 150,
+        "lines": 15,
+        "statements": 8,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Init",
+        "owner": "GridCell",
+        "line": 166,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetOccupied",
+        "owner": "GridCell",
+        "line": 173,
+        "lines": 22,
+        "statements": 12,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetStateNormal",
+        "owner": "GridCell",
+        "line": 196,
+        "lines": 27,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetStatePreview",
+        "owner": "GridCell",
+        "line": 224,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowGhost",
+        "owner": "GridCell",
+        "line": 230,
+        "lines": 37,
+        "statements": 20,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetStateInvalidPreview",
+        "owner": "GridCell",
+        "line": 268,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetStateHighlightLine",
+        "owner": "GridCell",
+        "line": 274,
+        "lines": 19,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "BlockTileUI",
+        "line": 21,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetSprite",
+        "owner": "BlockTileUI",
+        "line": 29,
+        "lines": 18,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Clear",
+        "owner": "BlockTileUI",
+        "line": 48,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/DraggableShape.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "RefreshPlacementAvailability",
+        "owner": "DraggableShape",
+        "line": 43,
+        "lines": 20,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Awake",
+        "owner": "DraggableShape",
+        "line": 88,
+        "lines": 9,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Setup",
+        "owner": "DraggableShape",
+        "line": 98,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetupRuntime",
+        "owner": "DraggableShape",
+        "line": 104,
+        "lines": 27,
+        "statements": 18,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "BuildVisualShape",
+        "owner": "DraggableShape",
+        "line": 132,
+        "lines": 53,
+        "statements": 28,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnBeginDrag",
+        "owner": "DraggableShape",
+        "line": 186,
+        "lines": 35,
+        "statements": 21,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDrag",
+        "owner": "DraggableShape",
+        "line": 222,
+        "lines": 13,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEndDrag",
+        "owner": "DraggableShape",
+        "line": 236,
+        "lines": 32,
+        "statements": 18,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "DraggableShape",
+        "line": 269,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [
+          "BlockBlast . Core . GameEvents . OnGameOver += CancelDrag"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "LateUpdate",
+        "owner": "DraggableShape",
+        "line": 274,
+        "lines": 8,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "DraggableShape",
+        "line": 283,
+        "lines": 24,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [
+          "BlockBlast . Core . GameEvents . OnGameOver -= CancelDrag"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnApplicationFocus",
+        "owner": "DraggableShape",
+        "line": 308,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnCancel",
+        "owner": "DraggableShape",
+        "line": 316,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CancelDrag",
+        "owner": "DraggableShape",
+        "line": 318,
+        "lines": 15,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Discard",
+        "owner": "DraggableShape",
+        "line": 334,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CanDrag",
+        "owner": "DraggableShape",
+        "line": 347,
+        "lines": 4,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UpdateDrag",
+        "owner": "DraggableShape",
+        "line": 352,
+        "lines": 17,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RememberTrayTransform",
+        "owner": "DraggableShape",
+        "line": 370,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ReturnToTray",
+        "owner": "DraggableShape",
+        "line": 378,
+        "lines": 31,
+        "statements": 21,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "StopMotion",
+        "owner": "DraggableShape",
+        "line": 410,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RestoreTray",
+        "owner": "DraggableShape",
+        "line": 420,
+        "lines": 17,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GetBoardScaleFactor",
+        "owner": "DraggableShape",
+        "line": 438,
+        "lines": 15,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GetUICamera",
+        "owner": "DraggableShape",
+        "line": 454,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GetShapeAnchorWorldPosition",
+        "owner": "DraggableShape",
+        "line": 456,
+        "lines": 21,
+        "statements": 12,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/ShapeController.cs",
+    "categories": [
+      "HIGH_RISK",
+      "UNUSED_CANDIDATE"
+    ],
+    "methods": [
+      {
+        "name": "Start",
+        "owner": "ShapeController",
+        "line": 10,
+        "lines": 10,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnBeginDrag",
+        "owner": "ShapeController",
+        "line": 21,
+        "lines": 3,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDrag",
+        "owner": "ShapeController",
+        "line": 26,
+        "lines": 12,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEndDrag",
+        "owner": "ShapeController",
+        "line": 39,
+        "lines": 8,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "TryPlaceOnBoard",
+        "owner": "ShapeController",
+        "line": 48,
+        "lines": 13,
+        "statements": 5,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Gameplay/Shape/TrayManager.cs",
+    "categories": [
+      "LONG_METHOD",
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "TrayManager",
+        "line": 51,
+        "lines": 11,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "TrayManager",
+        "line": 63,
+        "lines": 22,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SpawnNewHand",
+        "owner": "TrayManager",
+        "line": 86,
+        "lines": 70,
+        "statements": 36,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnShapePlaced",
+        "owner": "TrayManager",
+        "line": 157,
+        "lines": 51,
+        "statements": 24,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ClearHand",
+        "owner": "TrayManager",
+        "line": 209,
+        "lines": 18,
+        "statements": 8,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDestroy",
+        "owner": "TrayManager",
+        "line": 228,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Update",
+        "owner": "TrayManager",
+        "line": 236,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CheckGameOverCondition",
+        "owner": "TrayManager",
+        "line": 246,
+        "lines": 42,
+        "statements": 19,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/Mascot/DragonMascot.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "DragonMascot",
+        "line": 65,
+        "lines": 18,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "DragonMascot",
+        "line": 84,
+        "lines": 25,
+        "statements": 14,
+        "depth": 2,
+        "eventOperations": [
+          "GameEvents . OnLinesCleared += Clear",
+          "GameEvents . OnComboChanged += Combo",
+          "GameEvents . OnGameOver += GameOver",
+          "GameEvents . OnBoardReset += BoardReset",
+          "GameEvents . OnGameStateChanged += StateChanged",
+          "tap . onClick . AddListener ( Tap )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "DragonMascot",
+        "line": 110,
+        "lines": 18,
+        "statements": 10,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnLinesCleared -= Clear",
+          "GameEvents . OnComboChanged -= Combo",
+          "GameEvents . OnGameOver -= GameOver",
+          "GameEvents . OnBoardReset -= BoardReset",
+          "GameEvents . OnGameStateChanged -= StateChanged",
+          "tap . onClick . RemoveListener ( Tap )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Tap",
+        "owner": "DragonMascot",
+        "line": 129,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Clear",
+        "owner": "DragonMascot",
+        "line": 134,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Combo",
+        "owner": "DragonMascot",
+        "line": 144,
+        "lines": 20,
+        "statements": 8,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "GameOver",
+        "owner": "DragonMascot",
+        "line": 165,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "BoardReset",
+        "owner": "DragonMascot",
+        "line": 176,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "StateChanged",
+        "owner": "DragonMascot",
+        "line": 183,
+        "lines": 9,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Begin",
+        "owner": "DragonMascot",
+        "line": 193,
+        "lines": 13,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetPose",
+        "owner": "DragonMascot",
+        "line": 207,
+        "lines": 9,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Update",
+        "owner": "DragonMascot",
+        "line": 217,
+        "lines": 41,
+        "statements": 21,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Layout",
+        "owner": "DragonMascot",
+        "line": 259,
+        "lines": 31,
+        "statements": 18,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BackgroundView.cs",
+    "categories": [
+      "LONG_METHOD",
+      "DEEP_NESTING"
+    ],
+    "methods": [
+      {
+        "name": "OnEnable",
+        "owner": "BackgroundView",
+        "line": 26,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "BackgroundView",
+        "line": 28,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RefreshAuthoredLayout",
+        "owner": "BackgroundView",
+        "line": 30,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Layout",
+        "owner": "BackgroundView",
+        "line": 36,
+        "lines": 97,
+        "statements": 56,
+        "depth": 4,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/BoardView.cs",
+    "categories": [
+      "LONG_METHOD"
+    ],
+    "methods": [
+      {
+        "name": "OnEnable",
+        "owner": "BoardView",
+        "line": 34,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "BoardView",
+        "line": 36,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "BoardView",
+        "line": 38,
+        "lines": 21,
+        "statements": 8,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RefreshAuthoredLayout",
+        "owner": "BoardView",
+        "line": 61,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Layout",
+        "owner": "BoardView",
+        "line": 68,
+        "lines": 84,
+        "statements": 53,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonAudio.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "ButtonAudio",
+        "line": 14,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "ButtonAudio",
+        "line": 16,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [
+          "button . onClick . AddListener ( Play )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "ButtonAudio",
+        "line": 18,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [
+          "button . onClick . RemoveListener ( Play )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Play",
+        "owner": "ButtonAudio",
+        "line": 20,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ButtonFeedback.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "ButtonFeedback",
+        "line": 15,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Initialize",
+        "owner": "ButtonFeedback",
+        "line": 17,
+        "lines": 11,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UseControlledFeedback",
+        "owner": "ButtonFeedback",
+        "line": 29,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnPointerDown",
+        "owner": "ButtonFeedback",
+        "line": 35,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnPointerUp",
+        "owner": "ButtonFeedback",
+        "line": 45,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnPointerExit",
+        "owner": "ButtonFeedback",
+        "line": 53,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetExpanded",
+        "owner": "ButtonFeedback",
+        "line": 61,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Animate",
+        "owner": "ButtonFeedback",
+        "line": 63,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Scale",
+        "owner": "ButtonFeedback",
+        "line": 71,
+        "lines": 13,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "CancelTween",
+        "owner": "ButtonFeedback",
+        "line": 85,
+        "lines": 9,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetScale",
+        "owner": "ButtonFeedback",
+        "line": 95,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "ButtonFeedback",
+        "line": 102,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/CellView.cs",
+    "categories": [
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "Configure",
+        "owner": "CellView",
+        "line": 21,
+        "lines": 13,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "AnimatePlacement",
+        "owner": "CellView",
+        "line": 35,
+        "lines": 46,
+        "statements": 29,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RestoreVisual",
+        "owner": "CellView",
+        "line": 82,
+        "lines": 13,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetAnimation",
+        "owner": "CellView",
+        "line": 96,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "CellView",
+        "line": 107,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [
+          "BlockBlast . Core . GameEvents . OnGameOver += ResetAnimation"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "CellView",
+        "line": 109,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [
+          "BlockBlast . Core . GameEvents . OnGameOver -= ResetAnimation"
+        ],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/ClearPresentation.cs",
+    "categories": [
+      "LONG_METHOD",
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "ClearPresentation",
+        "line": 27,
+        "lines": 19,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "ClearPresentation",
+        "line": 47,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnCellsCleared += Clear",
+          "GameEvents . OnShapePlaced += ResetEffects",
+          "GameEvents . OnGameOver += ResetEffects",
+          "GameEvents . OnBoardReset += BoardReset"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "BoardReset",
+        "owner": "ClearPresentation",
+        "line": 55,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "ClearPresentation",
+        "line": 63,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnCellsCleared -= Clear",
+          "GameEvents . OnShapePlaced -= ResetEffects",
+          "GameEvents . OnGameOver -= ResetEffects",
+          "GameEvents . OnBoardReset -= BoardReset"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetEffects",
+        "owner": "ClearPresentation",
+        "line": 72,
+        "lines": 23,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Clear",
+        "owner": "ClearPresentation",
+        "line": 96,
+        "lines": 87,
+        "statements": 41,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Sweep",
+        "owner": "ClearPresentation",
+        "line": 185,
+        "lines": 30,
+        "statements": 18,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Line",
+        "owner": "ClearPresentation",
+        "line": 216,
+        "lines": 12,
+        "statements": 9,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameHUD.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "GameHUD",
+        "line": 21,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "GameHUD",
+        "line": 26,
+        "lines": 10,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnScoreChanged += Score",
+          "GameEvents . OnHighScoreChanged += High",
+          "GameEvents . OnGameOver += RefreshImmediately"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "GameHUD",
+        "line": 37,
+        "lines": 9,
+        "statements": 6,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnScoreChanged -= Score",
+          "GameEvents . OnHighScoreChanged -= High",
+          "GameEvents . OnGameOver -= RefreshImmediately"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "GameHUD",
+        "line": 47,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RefreshImmediately",
+        "owner": "GameHUD",
+        "line": 49,
+        "lines": 15,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "High",
+        "owner": "GameHUD",
+        "line": 65,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Render",
+        "owner": "GameHUD",
+        "line": 70,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Score",
+        "owner": "GameHUD",
+        "line": 76,
+        "lines": 32,
+        "statements": 19,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/GameOverController.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "SetCrownVisible",
+        "owner": "GameOverController",
+        "line": 69,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Awake",
+        "owner": "GameOverController",
+        "line": 77,
+        "lines": 16,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "GameOverController",
+        "line": 94,
+        "lines": 9,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnGameOver += Show",
+          "replayButton . onClick . AddListener ( Replay )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "GameOverController",
+        "line": 104,
+        "lines": 13,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [
+          "GameEvents . OnGameOver -= Show",
+          "replayButton . onClick . RemoveListener ( Replay )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "HidePopup",
+        "owner": "GameOverController",
+        "line": 118,
+        "lines": 6,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Show",
+        "owner": "GameOverController",
+        "line": 125,
+        "lines": 17,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Open",
+        "owner": "GameOverController",
+        "line": 143,
+        "lines": 20,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "FlashRecord",
+        "owner": "GameOverController",
+        "line": 164,
+        "lines": 10,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ViewBoard",
+        "owner": "GameOverController",
+        "line": 175,
+        "lines": 4,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Replay",
+        "owner": "GameOverController",
+        "line": 180,
+        "lines": 31,
+        "statements": 14,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetReplayInteractable",
+        "owner": "GameOverController",
+        "line": 212,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RestartFromSettings",
+        "owner": "GameOverController",
+        "line": 214,
+        "lines": 11,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Close",
+        "owner": "GameOverController",
+        "line": 226,
+        "lines": 14,
+        "statements": 9,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Revive",
+        "owner": "GameOverController",
+        "line": 241,
+        "lines": 31,
+        "statements": 22,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetRound",
+        "owner": "GameOverController",
+        "line": 273,
+        "lines": 28,
+        "statements": 19,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/Haptics.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Pulse",
+        "owner": "Haptics",
+        "line": 7,
+        "lines": 10,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/MockRewardedProvider.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Show",
+        "owner": "MockRewardedProvider",
+        "line": 24,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Complete",
+        "owner": "MockRewardedProvider",
+        "line": 35,
+        "lines": 8,
+        "statements": 3,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Cancel",
+        "owner": "MockRewardedProvider",
+        "line": 44,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "MockRewardedProvider",
+        "line": 49,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnGUI",
+        "owner": "MockRewardedProvider",
+        "line": 51,
+        "lines": 28,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PieceView.cs",
+    "categories": [
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "Configure",
+        "owner": "PieceView",
+        "line": 23,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Appearance",
+        "owner": "PieceView",
+        "line": 28,
+        "lines": 21,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetDragging",
+        "owner": "PieceView",
+        "line": 50,
+        "lines": 56,
+        "statements": 27,
+        "depth": 3,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "PieceView",
+        "line": 107,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/PlaySceneLoader.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "PlaySceneLoader",
+        "line": 27,
+        "lines": 12,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Play",
+        "owner": "PlaySceneLoader",
+        "line": 40,
+        "lines": 23,
+        "statements": 11,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Load",
+        "owner": "PlaySceneLoader",
+        "line": 64,
+        "lines": 48,
+        "statements": 22,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowProgress",
+        "owner": "PlaySceneLoader",
+        "line": 113,
+        "lines": 12,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDestroy",
+        "owner": "PlaySceneLoader",
+        "line": 126,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RestoreMenu",
+        "owner": "PlaySceneLoader",
+        "line": 134,
+        "lines": 20,
+        "statements": 8,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "PlaySceneLoader",
+        "line": 155,
+        "lines": 18,
+        "statements": 7,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedGameplay.cs",
+    "categories": [
+      "HIGH_RISK"
+    ],
+    "methods": [
+      {
+        "name": "OnEnable",
+        "owner": "RewardedGameplay",
+        "line": 27,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [
+          "continueButton . onClick . AddListener ( WatchRevive )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "RewardedGameplay",
+        "line": 32,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [
+          "continueButton . onClick . RemoveListener ( WatchRevive )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "WatchRevive",
+        "owner": "RewardedGameplay",
+        "line": 38,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "WatchReplay",
+        "owner": "RewardedGameplay",
+        "line": 41,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "WatchSettingsReplay",
+        "owner": "RewardedGameplay",
+        "line": 43,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetBusy",
+        "owner": "RewardedGameplay",
+        "line": 45,
+        "lines": 14,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Watch",
+        "owner": "RewardedGameplay",
+        "line": 60,
+        "lines": 50,
+        "statements": 25,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Complete",
+        "owner": "RewardedGameplay",
+        "line": 111,
+        "lines": 23,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ResetRequests",
+        "owner": "RewardedGameplay",
+        "line": 135,
+        "lines": 20,
+        "statements": 9,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/RewardedProvider.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Prepare",
+        "owner": "RewardedProvider",
+        "line": 26,
+        "lines": 3,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Show",
+        "owner": "RewardedProvider",
+        "line": 31,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Show",
+        "owner": "RewardedProvider",
+        "line": 34,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Cancel",
+        "owner": "RewardedProvider",
+        "line": 36,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SafeArea.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Awake",
+        "owner": "SafeArea",
+        "line": 12,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "SafeArea",
+        "line": 17,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "SafeArea",
+        "line": 23,
+        "lines": 4,
+        "statements": 1,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Refresh",
+        "owner": "SafeArea",
+        "line": 28,
+        "lines": 25,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/SettingsPanel.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "BuildNavigation",
+        "owner": "SettingsPanel",
+        "line": 36,
+        "lines": 37,
+        "statements": 25,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "NavigationButton",
+        "owner": "SettingsPanel",
+        "line": 74,
+        "lines": 16,
+        "statements": 13,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SetNavigationBusy",
+        "owner": "SettingsPanel",
+        "line": 91,
+        "lines": 14,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Home",
+        "owner": "SettingsPanel",
+        "line": 106,
+        "lines": 29,
+        "statements": 14,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Replay",
+        "owner": "SettingsPanel",
+        "line": 136,
+        "lines": 16,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Awake",
+        "owner": "SettingsPanel",
+        "line": 155,
+        "lines": 23,
+        "statements": 13,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnEnable",
+        "owner": "SettingsPanel",
+        "line": 179,
+        "lines": 10,
+        "statements": 7,
+        "depth": 0,
+        "eventOperations": [
+          "home . onClick . AddListener ( Home )",
+          "replay . onClick . AddListener ( Replay )",
+          "open . onClick . AddListener ( Open )",
+          "close . onClick . AddListener ( Close )",
+          "music . onValueChanged . AddListener ( Music )",
+          "sfx . onValueChanged . AddListener ( Sfx )",
+          "haptic . onValueChanged . AddListener ( Haptic )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "SettingsPanel",
+        "line": 190,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "SettingsPanel",
+        "line": 192,
+        "lines": 28,
+        "statements": 15,
+        "depth": 1,
+        "eventOperations": [
+          "home . onClick . RemoveListener ( Home )",
+          "replay . onClick . RemoveListener ( Replay )",
+          "open . onClick . RemoveListener ( Open )",
+          "close . onClick . RemoveListener ( Close )",
+          "music . onValueChanged . RemoveListener ( Music )",
+          "sfx . onValueChanged . RemoveListener ( Sfx )",
+          "haptic . onValueChanged . RemoveListener ( Haptic )"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Open",
+        "owner": "SettingsPanel",
+        "line": 221,
+        "lines": 23,
+        "statements": 10,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Close",
+        "owner": "SettingsPanel",
+        "line": 245,
+        "lines": 11,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "SynchronizeVisibility",
+        "owner": "SettingsPanel",
+        "line": 257,
+        "lines": 11,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "LateUpdate",
+        "owner": "SettingsPanel",
+        "line": 269,
+        "lines": 10,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Music",
+        "owner": "SettingsPanel",
+        "line": 280,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Sfx",
+        "owner": "SettingsPanel",
+        "line": 286,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Haptic",
+        "owner": "SettingsPanel",
+        "line": 292,
+        "lines": 8,
+        "statements": 3,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnApplicationPause",
+        "owner": "SettingsPanel",
+        "line": 301,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/TrayController.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "OnEnable",
+        "owner": "TrayController",
+        "line": 20,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "TrayController",
+        "line": 22,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "TrayController",
+        "line": 28,
+        "lines": 11,
+        "statements": 5,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Refresh",
+        "owner": "TrayController",
+        "line": 40,
+        "lines": 20,
+        "statements": 12,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UIManager.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "OnEnable",
+        "owner": "UIManager",
+        "line": 26,
+        "lines": 8,
+        "statements": 5,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnScoreChanged += UpdateScore",
+          "GameEvents . OnHighScoreChanged += UpdateHighScore",
+          "GameEvents . OnCoinsChanged += UpdateCoins",
+          "GameEvents . OnGameOver += ShowGameOverModal"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnDisable",
+        "owner": "UIManager",
+        "line": 35,
+        "lines": 7,
+        "statements": 4,
+        "depth": 0,
+        "eventOperations": [
+          "GameEvents . OnScoreChanged -= UpdateScore",
+          "GameEvents . OnHighScoreChanged -= UpdateHighScore",
+          "GameEvents . OnCoinsChanged -= UpdateCoins",
+          "GameEvents . OnGameOver -= ShowGameOverModal"
+        ],
+        "unusedLocals": []
+      },
+      {
+        "name": "Start",
+        "owner": "UIManager",
+        "line": 43,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RefreshFromModel",
+        "owner": "UIManager",
+        "line": 45,
+        "lines": 12,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UpdateScore",
+        "owner": "UIManager",
+        "line": 58,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UpdateHighScore",
+        "owner": "UIManager",
+        "line": 66,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "UpdateCoins",
+        "owner": "UIManager",
+        "line": 74,
+        "lines": 7,
+        "statements": 2,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "ShowGameOverModal",
+        "owner": "UIManager",
+        "line": 82,
+        "lines": 16,
+        "statements": 6,
+        "depth": 2,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnClickRestartButton",
+        "owner": "UIManager",
+        "line": 99,
+        "lines": 12,
+        "statements": 4,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Serialized references found in GamePlay, GameplayScreen prefab and a backup scene. Retain; not an unused class."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITheme.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "TintFor",
+        "owner": "UITheme",
+        "line": 62,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "OnValidate",
+        "owner": "UITheme",
+        "line": 77,
+        "lines": 13,
+        "statements": 10,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Scripts/UI/UITween.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "Back",
+        "owner": "UITween",
+        "line": 9,
+        "lines": 5,
+        "statements": 2,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Quad",
+        "owner": "UITween",
+        "line": 15,
+        "lines": 1,
+        "statements": 0,
+        "depth": 0,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "RunRealtime",
+        "owner": "UITween",
+        "line": 18,
+        "lines": 13,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "Run",
+        "owner": "UITween",
+        "line": 32,
+        "lines": 13,
+        "statements": 7,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BlockBlastRegressionTests.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "PlacementPreviewClearAndScoreRemainSynchronized",
+        "owner": "BlockBlastRegressionTests",
+        "line": 7,
+        "lines": 17,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/BubblePopTests.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "RandomSpritesAndBubblePopRemainIndependentOfGameplay",
+        "owner": "BubblePopTests",
+        "line": 7,
+        "lines": 17,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameOverTests.cs",
+    "categories": [
+      "MINOR_REFACTOR_REQUIRED"
+    ],
+    "methods": [
+      {
+        "name": "RecordIsStrictAndResetPreservesHighScore",
+        "owner": "GameOverTests",
+        "line": 7,
+        "lines": 15,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/_Project/Tests/Editor/GameplayUITests.cs",
+    "categories": [
+      "CLEAN"
+    ],
+    "methods": [
+      {
+        "name": "MissingFillSpriteDoesNotBreakGhostOrPlacement",
+        "owner": "GameplayUITests",
+        "line": 7,
+        "lines": 15,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      },
+      {
+        "name": "BoardModelFindsClearPriorityWithoutMutatingState",
+        "owner": "GameplayUITests",
+        "line": 23,
+        "lines": 15,
+        "statements": 6,
+        "depth": 1,
+        "eventOperations": [],
+        "unusedLocals": []
+      }
+    ],
+    "note": "Metrics and candidates support manual review; CLEAN is not a proof that a file has no smells. No dead-code conclusion from static references alone."
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/AndroidBuildPreProcessor.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/BuildPreProcessor.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/EditorLocalization.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/EditorLocalizationData.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/EditorPathUtils.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSettings.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/GoogleMobileAdsSettingsEditor.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/GradleProcessor.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/ManifestProcessor.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/PListProcessor.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/GoogleMobileAds/Editor/Utils.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Readme.cs",
+    "categories": [
+      "EXCLUDED"
+    ],
+    "reason": "SDK/tutorial outside project-owned _Project"
+  }
+]

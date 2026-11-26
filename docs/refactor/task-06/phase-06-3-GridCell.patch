@@ -1,0 +1,11 @@
+--- a/Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs
++++ b/Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs
+@@ -30,6 +30,8 @@
+         private bool localOccupied;
+ 
+         public bool IsOccupied => model != null ? model.Occupied(Row, Col) : localOccupied;
++
++        internal bool IsBoundTo(BoardModel value, int row, int col) => model == value && Row == row && Col == col;
+ 
+         public void BindModel(BoardModel value)
+         {

@@ -1,0 +1,929 @@
+--- before/Assets/Scenes/MainMenu.unity
++++ after/Assets/Scenes/MainMenu.unity
+@@ -357,81 +357,6 @@
+   m_ShadowLayerMask: 1
+   m_RenderingLayers: 1
+   m_ShadowRenderingLayers: 1
+---- !u!1 &77789077
+-GameObject:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  serializedVersion: 6
+-  m_Component:
+-  - component: {fileID: 77789078}
+-  - component: {fileID: 77789079}
+-  - component: {fileID: 77789080}
+-  m_Layer: 0
+-  m_Name: Cloud_3
+-  m_TagString: Untagged
+-  m_Icon: {fileID: 0}
+-  m_NavMeshLayer: 0
+-  m_StaticEditorFlags: 0
+-  m_IsActive: 1
+---- !u!224 &77789078
+-RectTransform:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 77789077}
+-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+-  m_LocalPosition: {x: 0, y: 0, z: 0}
+-  m_LocalScale: {x: 1, y: 1, z: 1}
+-  m_ConstrainProportionsScale: 0
+-  m_Children: []
+-  m_Father: {fileID: 2112456273}
+-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+-  m_AnchorMin: {x: 0.5, y: 0.5}
+-  m_AnchorMax: {x: 0.5, y: 0.5}
+-  m_AnchoredPosition: {x: 0, y: 0}
+-  m_SizeDelta: {x: 390, y: 150}
+-  m_Pivot: {x: 0.5, y: 0.5}
+---- !u!222 &77789079
+-CanvasRenderer:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 77789077}
+-  m_CullTransparentMesh: 1
+---- !u!114 &77789080
+-MonoBehaviour:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 77789077}
+-  m_Enabled: 1
+-  m_EditorHideFlags: 0
+-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+-  m_Name: 
+-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+-  m_Material: {fileID: 0}
+-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+-  m_RaycastTarget: 0
+-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+-  m_Maskable: 1
+-  m_OnCullStateChanged:
+-    m_PersistentCalls:
+-      m_Calls: []
+-  m_Sprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+-  m_Type: 0
+-  m_PreserveAspect: 1
+-  m_FillCenter: 1
+-  m_FillMethod: 4
+-  m_FillAmount: 1
+-  m_FillClockwise: 1
+-  m_FillOrigin: 0
+-  m_UseSpriteMesh: 0
+-  m_PixelsPerUnitMultiplier: 1
+ --- !u!1 &109285358
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -2449,7 +2374,6 @@
+   m_LocalScale: {x: 0.9062326, y: 0.9062326, z: 0.9062326}
+   m_ConstrainProportionsScale: 0
+   m_Children:
+-  - {fileID: 2112456273}
+   - {fileID: 22340596}
+   - {fileID: 148069757}
+   - {fileID: 434959032}
+@@ -2695,81 +2619,6 @@
+   m_OnClick:
+     m_PersistentCalls:
+       m_Calls: []
+---- !u!1 &749162226
+-GameObject:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  serializedVersion: 6
+-  m_Component:
+-  - component: {fileID: 749162227}
+-  - component: {fileID: 749162228}
+-  - component: {fileID: 749162229}
+-  m_Layer: 0
+-  m_Name: Cloud_1
+-  m_TagString: Untagged
+-  m_Icon: {fileID: 0}
+-  m_NavMeshLayer: 0
+-  m_StaticEditorFlags: 0
+-  m_IsActive: 1
+---- !u!224 &749162227
+-RectTransform:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 749162226}
+-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+-  m_LocalPosition: {x: 0, y: 0, z: 0}
+-  m_LocalScale: {x: 1, y: 1, z: 1}
+-  m_ConstrainProportionsScale: 0
+-  m_Children: []
+-  m_Father: {fileID: 2112456273}
+-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+-  m_AnchorMin: {x: 0.5, y: 0.5}
+-  m_AnchorMax: {x: 0.5, y: 0.5}
+-  m_AnchoredPosition: {x: 0, y: 0}
+-  m_SizeDelta: {x: 330, y: 150}
+-  m_Pivot: {x: 0.5, y: 0.5}
+---- !u!222 &749162228
+-CanvasRenderer:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 749162226}
+-  m_CullTransparentMesh: 1
+---- !u!114 &749162229
+-MonoBehaviour:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 749162226}
+-  m_Enabled: 1
+-  m_EditorHideFlags: 0
+-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+-  m_Name: 
+-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+-  m_Material: {fileID: 0}
+-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+-  m_RaycastTarget: 0
+-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+-  m_Maskable: 1
+-  m_OnCullStateChanged:
+-    m_PersistentCalls:
+-      m_Calls: []
+-  m_Sprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+-  m_Type: 0
+-  m_PreserveAspect: 1
+-  m_FillCenter: 1
+-  m_FillMethod: 4
+-  m_FillAmount: 1
+-  m_FillClockwise: 1
+-  m_FillOrigin: 0
+-  m_UseSpriteMesh: 0
+-  m_PixelsPerUnitMultiplier: 1
+ --- !u!1 &761713790
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -3709,81 +3558,6 @@
+   m_CorrespondingSourceObject: {fileID: 1486065908104538373, guid: 1725cee391f85df4b8501857497c73b7, type: 3}
+   m_PrefabInstance: {fileID: 1111944789}
+   m_PrefabAsset: {fileID: 0}
+---- !u!1 &1119015520
+-GameObject:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  serializedVersion: 6
+-  m_Component:
+-  - component: {fileID: 1119015521}
+-  - component: {fileID: 1119015522}
+-  - component: {fileID: 1119015523}
+-  m_Layer: 0
+-  m_Name: Cloud_2
+-  m_TagString: Untagged
+-  m_Icon: {fileID: 0}
+-  m_NavMeshLayer: 0
+-  m_StaticEditorFlags: 0
+-  m_IsActive: 1
+---- !u!224 &1119015521
+-RectTransform:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 1119015520}
+-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+-  m_LocalPosition: {x: 0, y: 0, z: 0}
+-  m_LocalScale: {x: 1, y: 1, z: 1}
+-  m_ConstrainProportionsScale: 0
+-  m_Children: []
+-  m_Father: {fileID: 2112456273}
+-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+-  m_AnchorMin: {x: 0.5, y: 0.5}
+-  m_AnchorMax: {x: 0.5, y: 0.5}
+-  m_AnchoredPosition: {x: 0, y: 0}
+-  m_SizeDelta: {x: 360, y: 150}
+-  m_Pivot: {x: 0.5, y: 0.5}
+---- !u!222 &1119015522
+-CanvasRenderer:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 1119015520}
+-  m_CullTransparentMesh: 1
+---- !u!114 &1119015523
+-MonoBehaviour:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 1119015520}
+-  m_Enabled: 1
+-  m_EditorHideFlags: 0
+-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+-  m_Name: 
+-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+-  m_Material: {fileID: 0}
+-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+-  m_RaycastTarget: 0
+-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+-  m_Maskable: 1
+-  m_OnCullStateChanged:
+-    m_PersistentCalls:
+-      m_Calls: []
+-  m_Sprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+-  m_Type: 0
+-  m_PreserveAspect: 1
+-  m_FillCenter: 1
+-  m_FillMethod: 4
+-  m_FillAmount: 1
+-  m_FillClockwise: 1
+-  m_FillOrigin: 0
+-  m_UseSpriteMesh: 0
+-  m_PixelsPerUnitMultiplier: 1
+ --- !u!1 &1133451645
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -5929,11 +5703,6 @@
+   dragonAnimation: {fileID: 1719664252}
+   settings: {fileID: 1471421603}
+   fade: {fileID: 1237892815}
+-  clouds:
+-  - {fileID: 1860487753}
+-  - {fileID: 749162229}
+-  - {fileID: 1119015523}
+-  - {fileID: 77789080}
+   motes:
+   - {fileID: 265384399}
+   - {fileID: 1147883814}
+@@ -6396,81 +6165,6 @@
+   m_AnchoredPosition: {x: 0, y: 0}
+   m_SizeDelta: {x: 110, y: 55}
+   m_Pivot: {x: 0.5, y: 0.5}
+---- !u!1 &1860487750
+-GameObject:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  serializedVersion: 6
+-  m_Component:
+-  - component: {fileID: 1860487751}
+-  - component: {fileID: 1860487752}
+-  - component: {fileID: 1860487753}
+-  m_Layer: 0
+-  m_Name: Cloud_0
+-  m_TagString: Untagged
+-  m_Icon: {fileID: 0}
+-  m_NavMeshLayer: 0
+-  m_StaticEditorFlags: 0
+-  m_IsActive: 1
+---- !u!224 &1860487751
+-RectTransform:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 1860487750}
+-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+-  m_LocalPosition: {x: 0, y: 0, z: 0}
+-  m_LocalScale: {x: 1, y: 1, z: 1}
+-  m_ConstrainProportionsScale: 0
+-  m_Children: []
+-  m_Father: {fileID: 2112456273}
+-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+-  m_AnchorMin: {x: 0.5, y: 0.5}
+-  m_AnchorMax: {x: 0.5, y: 0.5}
+-  m_AnchoredPosition: {x: 0, y: 0}
+-  m_SizeDelta: {x: 300, y: 150}
+-  m_Pivot: {x: 0.5, y: 0.5}
+---- !u!222 &1860487752
+-CanvasRenderer:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 1860487750}
+-  m_CullTransparentMesh: 1
+---- !u!114 &1860487753
+-MonoBehaviour:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 1860487750}
+-  m_Enabled: 1
+-  m_EditorHideFlags: 0
+-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+-  m_Name: 
+-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+-  m_Material: {fileID: 0}
+-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+-  m_RaycastTarget: 0
+-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+-  m_Maskable: 1
+-  m_OnCullStateChanged:
+-    m_PersistentCalls:
+-      m_Calls: []
+-  m_Sprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+-  m_Type: 0
+-  m_PreserveAspect: 1
+-  m_FillCenter: 1
+-  m_FillMethod: 4
+-  m_FillAmount: 1
+-  m_FillClockwise: 1
+-  m_FillOrigin: 0
+-  m_UseSpriteMesh: 0
+-  m_PixelsPerUnitMultiplier: 1
+ --- !u!1 &1871402186
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -7761,45 +7455,6 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 2092406812}
+   m_CullTransparentMesh: 1
+---- !u!1 &2112456272
+-GameObject:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  serializedVersion: 6
+-  m_Component:
+-  - component: {fileID: 2112456273}
+-  m_Layer: 0
+-  m_Name: AmbientVFX
+-  m_TagString: Untagged
+-  m_Icon: {fileID: 0}
+-  m_NavMeshLayer: 0
+-  m_StaticEditorFlags: 0
+-  m_IsActive: 1
+---- !u!224 &2112456273
+-RectTransform:
+-  m_ObjectHideFlags: 0
+-  m_CorrespondingSourceObject: {fileID: 0}
+-  m_PrefabInstance: {fileID: 0}
+-  m_PrefabAsset: {fileID: 0}
+-  m_GameObject: {fileID: 2112456272}
+-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+-  m_LocalPosition: {x: 0, y: 0, z: 0}
+-  m_LocalScale: {x: 1, y: 1, z: 1}
+-  m_ConstrainProportionsScale: 0
+-  m_Children:
+-  - {fileID: 1860487751}
+-  - {fileID: 749162227}
+-  - {fileID: 1119015521}
+-  - {fileID: 77789078}
+-  m_Father: {fileID: 689732192}
+-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+-  m_AnchorMin: {x: 0, y: 0}
+-  m_AnchorMax: {x: 1, y: 1}
+-  m_AnchoredPosition: {x: 0, y: 0}
+-  m_SizeDelta: {x: 0, y: 0}
+-  m_Pivot: {x: 0.5, y: 0.5}
+ --- !u!1 &2144583716
+ GameObject:
+   m_ObjectHideFlags: 0
+--- before/Assets/_Project/Editor/IslandEnvironmentChecks.cs
++++ after/Assets/_Project/Editor/IslandEnvironmentChecks.cs
+@@ -8,13 +8,15 @@
+ using BlockBlast.Environment;
+ using BlockBlast.Grid;
+ using BlockBlast.Managers;
++using BlockBlast.Menu;
+ 
+ public static class IslandEnvironmentChecks
+ {
+     static int stage;
++    static bool menuUsesUi;
+     static double stamp, deadline;
+     static float oldScale, frozen;
+-    static Vector3 cloudPosition, boardPosition, cameraPosition;
++    static Vector3 leafPosition, boardPosition, cameraPosition;
+     static Quaternion cameraRotation;
+     static Matrix4x4 projection;
+     static IslandEnvironment env;
+@@ -38,14 +40,7 @@
+         Check(env.ActiveLeaves >= 2, "Leaves missing on scene entry");
+         var leaves = Get<SpriteRenderer[]>(env, "leaves");
+         Check(leaves.Count(r => r.enabled && r.color.a > .5f) >= 2, "Entry leaves too faint");
+-        var clouds = Get<SpriteRenderer[]>(env, "clouds");
+-        Check(clouds.Count(r => r.enabled && r.color.a >= .4f) >= 2, "Entry clouds too faint");
+-        var cam = Get<Camera>(env, "viewCamera");
+-        Check(
+-            clouds.Any(r =>
+-            r.enabled && cam.WorldToViewportPoint(r.transform.position).x > .1f &&
+-            cam.WorldToViewportPoint(r.transform.position).x < .9f),
+-            "Clouds outside view on entry");
++        Check(env.GetComponentsInChildren<SpriteRenderer>(true).Length == env.PoolSize, "Environment contains only the leaf pool");
+     }
+ 
+     [MenuItem("Block Blast/Environment/Run Play checks")]
+@@ -60,6 +55,7 @@
+         oldScale = Time.timeScale;
+         Time.timeScale = 1;
+         stage = 0;
++        menuUsesUi = false;
+         deadline = EditorApplication.timeSinceStartup + 65;
+         var previous = UnityEngine.Object.FindFirstObjectByType<IslandEnvironment>();
+         previousEnvironmentId = previous != null ? previous.GetInstanceID() : 0;
+@@ -76,14 +72,30 @@
+             if (stage == 0)
+             {
+                 env = UnityEngine.Object.FindFirstObjectByType<IslandEnvironment>();
+-                if (env == null || env.GetInstanceID() == previousEnvironmentId)
++                if (env == null)
++                {
++                    // The redesigned menu owns UI effects and keeps the old world environment inactive.
++                    if (UnityEngine.Object.FindFirstObjectByType<MenuPresentation>() == null)
++                    {
++                        return;
++                    }
++
++                    Check(MenuChecks.Validate() == "MainMenu reference validation PASS", "Menu UI references");
++                    menuUsesUi = true;
++                    ScreenCapture.CaptureScreenshot("Captures/environment-menu-before.png");
++                    SceneManager.LoadScene("GamePlay");
++                    stage = 3;
++                    return;
++                }
++
++                if (env.GetInstanceID() == previousEnvironmentId)
+                 {
+                     return;
+                 }
+ 
+                 CheckEntry();
+                 Check(Get<SpriteRenderer>(env, "background").sharedMaterial.shader.isSupported, "Water shader unsupported");
+-                cloudPosition = env.transform.GetChild(0).position;
++                leafPosition = env.transform.GetChild(0).position;
+                 children = env.transform.childCount;
+                 stamp = EditorApplication.timeSinceStartup;
+                 ScreenCapture.CaptureScreenshot("Captures/environment-menu-before.png");
+@@ -98,7 +110,7 @@
+                     return;
+                 }
+ 
+-                Check(env.transform.GetChild(0).position != cloudPosition, "Cloud did not move");
++                Check(env.transform.GetChild(0).position != leafPosition, "Leaf did not move");
+                 Check(env.ActiveLeaves > 0 && env.ActiveLeaves <= env.PoolSize, "Leaf spawn/pool");
+                 Check(env.transform.childCount == children, "Object count grew");
+                 ScreenCapture.CaptureScreenshot("Captures/environment-menu-after.png");
+@@ -138,6 +150,8 @@
+                 }
+ 
+                 CheckEntry();
++                leafPosition = env.transform.GetChild(0).position;
++                Check(Get<SpriteRenderer>(env, "background").sharedMaterial.shader.isSupported, "Water shader unsupported");
+                 ScreenCapture.CaptureScreenshot("Captures/environment-gameplay-entry.png");
+                 camera = Camera.main;
+                 cameraPosition = camera.transform.position;
+@@ -178,6 +192,8 @@
+                     "Camera changed");
+                 Check(GridBoard.Instance.transform.position == boardPosition, "Board moved");
+                 Check(env.ActiveLeaves > 0 && env.ActiveLeaves <= env.PoolSize, "Gameplay leaves missing");
++                Check(env.transform.GetChild(0).position != leafPosition, "Gameplay leaf did not move");
++                Check(env.GetComponentsInChildren<SpriteRenderer>(true).Length == env.PoolSize, "Only the fixed leaf pool remains");
+                 var board = GridBoard.Instance;
+                 var a = camera.WorldToViewportPoint(board.CellPosition(0, 0));
+                 var b = camera.WorldToViewportPoint(board.CellPosition(GridBoard.GRID_SIZE - 1, GridBoard.GRID_SIZE - 1));
+@@ -220,6 +236,20 @@
+                 return;
+             }
+ 
++            if (menuUsesUi)
++            {
++                if (UnityEngine.Object.FindFirstObjectByType<MenuPresentation>() == null)
++                {
++                    return;
++                }
++
++                Check(MenuChecks.Validate() == "MainMenu reference validation PASS", "Menu UI restored");
++                Check(UnityEngine.Object.FindObjectsByType<IslandEnvironment>(FindObjectsInactive.Include, FindObjectsSortMode.None).Length == 1,
++                    "Duplicate environment after scene roundtrip");
++                Finish("PASS: MainMenu UI references and no floating clouds; Gameplay leaf-only bounded pool and movement; supported water shader; modal pause; board/camera unchanged; no effect over board/input; MainMenu/GamePlay/MainMenu roundtrip. Device FPS and native GPU still require phone testing.");
++                return;
++            }
++
+             env = UnityEngine.Object.FindFirstObjectByType<IslandEnvironment>();
+             if (env == null || env.gameObject.scene.name != "MainMenu" || env.AnimationTime < .3f)
+             {
+@@ -229,7 +259,7 @@
+             Check(
+                 UnityEngine.Object.FindObjectsByType<IslandEnvironment>(FindObjectsSortMode.None).Length == 1,
+                 "Duplicate environment after scene roundtrip");
+-            Finish("PASS: cloud movement; bounded leaf pool; supported water shader; TimeScale/modal pause; disable restores background; board/camera unchanged; no sprite bounds over board or input components; one environment after MainMenu/GamePlay/MainMenu. Device FPS and native GPU still require phone testing.");
++            Finish("PASS: leaf movement; bounded leaf-only pool; supported water shader; TimeScale/modal pause; disable restores background; board/camera unchanged; no sprite bounds over board or input components; one environment after MainMenu/GamePlay/MainMenu. Device FPS and native GPU still require phone testing.");
+         }
+         catch (Exception e)
+         {
+--- before/Assets/_Project/Editor/IslandEnvironmentInstaller.cs
++++ after/Assets/_Project/Editor/IslandEnvironmentInstaller.cs
+@@ -26,38 +26,7 @@
+             throw new InvalidOperationException("Stop Play Mode before installing");
+         }
+ 
+-        var importer = (TextureImporter)AssetImporter.GetAtPath(Root + "/Art/CloudLeafAtlas.png");
+-        importer.GetSourceTextureWidthAndHeight(out int width, out int height);
+-        importer.textureType = TextureImporterType.Sprite;
+-        importer.spriteImportMode = SpriteImportMode.Multiple;
+-        importer.alphaIsTransparency = true;
+-        importer.mipmapEnabled = false;
+-        importer.maxTextureSize = 1024;
+-        importer.filterMode = FilterMode.Bilinear;
+-        importer.textureCompression = TextureImporterCompression.Compressed;
+-        importer.spritePixelsPerUnit = 100;
+-#pragma warning disable 618
+-        importer.spritesheet = new[]
+-        {
+-            new SpriteMetaData
+-            {
+-                name = "Cloud",
+-                rect = new Rect(0, height * .5f, width, height * .5f),
+-                alignment = 9,
+-                pivot = Vector2.one * .5f
+-            },
+-            new SpriteMetaData
+-            {
+-                name = "Leaf",
+-                rect = new Rect(width * .32f, height * .055f, width * .38f, height * .41f),
+-                alignment = 9,
+-                pivot = Vector2.one * .5f
+-            }
+-        };
+-#pragma warning restore 618
+-        importer.SaveAndReimport();
+-        var sprites = AssetDatabase.LoadAllAssetsAtPath(importer.assetPath).OfType<Sprite>().ToArray();
+-        var cloud = sprites.Single(s => s.name == "Cloud");
++        var sprites = AssetDatabase.LoadAllAssetsAtPath(Root + "/Art/CloudLeafAtlas.png").OfType<Sprite>().ToArray();
+         var leaf = sprites.Single(s => s.name == "Leaf");
+         string materialPath = Root + "/Materials/IslandWater.mat";
+         var material = AssetDatabase.LoadAssetAtPath<Material>(materialPath);
+@@ -107,10 +76,8 @@
+             if (config == null)
+             {
+                 config = ScriptableObject.CreateInstance<IslandEnvironmentSettings>();
+-                config.cloudSprite = cloud;
+                 config.leafSprite = leaf;
+                 config.waterMaterial = material;
+-                config.cloudOpacity = game ? .13f : .23f;
+                 config.waterStrength = game ? .18f : .16f;
+                 config.leafSpawnRate = game ? .2f : .27f;
+                 config.waterAreas = game ? new[]
+@@ -168,6 +135,6 @@
+ 
+         SceneManager.SetActiveScene(active);
+         AssetDatabase.SaveAssets();
+-        Debug.Log("ENVIRONMENT INSTALL PASS: scene backups, 2 configs/prefabs, cloud+leaf atlas, masked URP waterfall; camera/board unchanged.");
++        Debug.Log("ENVIRONMENT INSTALL PASS: scene backups, 2 configs/prefabs, existing leaf atlas, masked URP waterfall; camera/board unchanged.");
+     }
+ }
+--- before/Assets/_Project/Environment/Configs/GamePlayEnvironment.asset
++++ after/Assets/_Project/Environment/Configs/GamePlayEnvironment.asset
+@@ -12,12 +12,8 @@
+   m_Script: {fileID: 11500000, guid: 41eda43666e18f543bee07e258780d16, type: 3}
+   m_Name: GamePlayEnvironment
+   m_EditorClassIdentifier: Assembly-CSharp::BlockBlast.Environment.IslandEnvironmentSettings
+-  cloudSprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+   leafSprite: {fileID: -2516684815595071745, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+   waterMaterial: {fileID: 2100000, guid: 6c68e6cffdf44e24481943e7742a4372, type: 2}
+-  cloudSpeed: 0.022
+-  cloudMovementRange: {x: 0.38, y: 0.012}
+-  cloudOpacity: 0.5
+   waterAnimationSpeed: 1
+   waterStrength: 0.18
+   waterAreas:
+@@ -30,7 +26,6 @@
+   maximumActiveLeaves: 6
+   initialLeaves: 4
+   leafWidth: 0.065
+-  cloudWidth: 0.65
+   particleDensity: 1
+   pauseWithGameplayModal: 1
+   reduceOnLowQuality: 1
+--- before/Assets/_Project/Environment/Configs/MainMenuEnvironment.asset
++++ after/Assets/_Project/Environment/Configs/MainMenuEnvironment.asset
+@@ -12,12 +12,8 @@
+   m_Script: {fileID: 11500000, guid: 41eda43666e18f543bee07e258780d16, type: 3}
+   m_Name: MainMenuEnvironment
+   m_EditorClassIdentifier: Assembly-CSharp::BlockBlast.Environment.IslandEnvironmentSettings
+-  cloudSprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+   leafSprite: {fileID: -2516684815595071745, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+   waterMaterial: {fileID: 2100000, guid: 6c68e6cffdf44e24481943e7742a4372, type: 2}
+-  cloudSpeed: 0.022
+-  cloudMovementRange: {x: 0.38, y: 0.012}
+-  cloudOpacity: 0.45
+   waterAnimationSpeed: 1
+   waterStrength: 0.16
+   waterAreas:
+@@ -30,7 +26,6 @@
+   maximumActiveLeaves: 6
+   initialLeaves: 4
+   leafWidth: 0.065
+-  cloudWidth: 0.65
+   particleDensity: 1
+   pauseWithGameplayModal: 1
+   reduceOnLowQuality: 1
+--- before/Assets/_Project/Scripts/Environment/IslandEnvironment.cs
++++ after/Assets/_Project/Scripts/Environment/IslandEnvironment.cs
+@@ -3,7 +3,7 @@
+ 
+ namespace BlockBlast.Environment
+ {
+-    /// <summary>Clouds behind gameplay; leaves in edge corridors above decorative frames. Fixed pool, no input.</summary>
++    /// <summary>Leaves in edge corridors above decorative frames. Fixed pool, no input.</summary>
+     public sealed class IslandEnvironment : MonoBehaviour
+     {
+         [SerializeField]
+@@ -14,14 +14,13 @@
+         private Camera viewCamera;
+         [SerializeField]
+         private bool gameplay;
+-        private SpriteRenderer[] clouds, leaves;
++        private SpriteRenderer[] leaves;
+         private float[] ages, lifetimes, phases;
+         private bool[] live;
+         private Material originalMaterial;
+         private MaterialPropertyBlock block, originalBlock;
+         private System.Random random;
+         private float elapsed, spawnClock, density;
+-        private Vector3 lower, upper;
+         private bool initialized;
+         private static readonly int TimeId = Shader.PropertyToID("_EnvironmentTime"), StrengthId = Shader.PropertyToID("_WaterStrength");
+         private static readonly int[] AreaIds =
+@@ -71,12 +70,6 @@
+             background.GetPropertyBlock(originalBlock);
+             originalMaterial = background.sharedMaterial;
+             density = settings.particleDensity * (settings.reduceOnLowQuality && QualitySettings.GetQualityLevel() == 0 ? .6f : 1);
+-            clouds = new SpriteRenderer[4];
+-            for (int i = 0; i < clouds.Length; i++)
+-            {
+-                clouds[i] = Make("Cloud_" + i, settings.cloudSprite);
+-            }
+-
+             leaves = new SpriteRenderer[Mathf.Clamp(settings.maximumActiveLeaves, 0, 12)];
+             ages = new float[leaves.Length];
+             lifetimes = new float[leaves.Length];
+@@ -101,7 +94,6 @@
+ 
+             initialized = true;
+             ApplyWater();
+-            Layout();
+             Draw();
+         }
+ 
+@@ -159,14 +151,6 @@
+                 return;
+             }
+ 
+-            foreach (var r in clouds)
+-            {
+-                if (r != null)
+-                {
+-                    r.enabled = false;
+-                }
+-            }
+-
+             foreach (var r in leaves)
+             {
+                 if (r != null)
+@@ -182,19 +166,6 @@
+             }
+         }
+ 
+-        private Vector3 Point(float x, float y)
+-        {
+-            var plane = new Plane(Vector3.forward, new Vector3(0, 0, background.transform.position.z));
+-            var ray = viewCamera.ViewportPointToRay(new Vector3(x, y, 0));
+-            return plane.Raycast(ray, out float distance) ? ray.GetPoint(distance) : background.transform.position;
+-        }
+-
+-        private void Layout()
+-        {
+-            lower = Point(0, 0);
+-            upper = Point(1, 1);
+-        }
+-
+         private void LateUpdate()
+         {
+             if (!initialized)
+@@ -202,7 +173,6 @@
+                 return;
+             }
+ 
+-            Layout();
+             float dt = Time.deltaTime;
+             if (settings.pauseWithGameplayModal && gameplay && GameManager.Instance != null &&
+                 (GameManager.Instance.RewardModalOpen || GameManager.Instance.IsGameOver))
+@@ -248,45 +218,23 @@
+             }
+         }
+ 
+-        private void Place(SpriteRenderer r, float x, float y, float width, bool foreground = false)
+-        {
+-            if (foreground)
+-            {
+-                // Keep leaves ahead of opaque frame geometry as well as sprite sorting.
+-                float depth = viewCamera.nearClipPlane + 1f;
+-                r.transform.position = viewCamera.ViewportToWorldPoint(new Vector3(x, y, depth));
+-                float span = Vector3.Distance(
+-                    viewCamera.ViewportToWorldPoint(new Vector3(0, .5f, depth)),
+-                    viewCamera.ViewportToWorldPoint(new Vector3(1, .5f, depth)));
+-                if (r.sprite != null)
+-                {
+-                    r.transform.localScale = Vector3.one * (span * width / r.sprite.bounds.size.x);
+-                }
+-
+-                return;
+-            }
+-
+-            r.transform.position = lower + new Vector3((upper.x - lower.x) * x, (upper.y - lower.y) * y, -.01f);
++        private void Place(SpriteRenderer r, float x, float y, float width)
++        {
++            // Keep leaves ahead of opaque frame geometry as well as sprite sorting.
++            float depth = viewCamera.nearClipPlane + 1f;
++            r.transform.position = viewCamera.ViewportToWorldPoint(new Vector3(x, y, depth));
++            float span = Vector3.Distance(
++                viewCamera.ViewportToWorldPoint(new Vector3(0, .5f, depth)),
++                viewCamera.ViewportToWorldPoint(new Vector3(1, .5f, depth)));
+             if (r.sprite != null)
+             {
+-                r.transform.localScale = Vector3.one * ((upper.x - lower.x) * width / r.sprite.bounds.size.x);
+-            }
++                r.transform.localScale = Vector3.one * (span * width / r.sprite.bounds.size.x);
++            }
++
+         }
+ 
+         private void Draw()
+         {
+-            for (int i = 0; i < clouds.Length; i++)
+-            {
+-                float range = settings.cloudMovementRange.x;
+-                float start = i == 0 ? .2f : i == 1 ? .75f : i == 2 ? .7f : .25f;
+-                float x = Mathf.Repeat(start + range + elapsed * settings.cloudSpeed * (.7f + i * .17f), 1 + 2 * range) - range;
+-                float y = (gameplay ? (i % 2 == 0 ? .955f : .045f) : (.74f + i * .065f)) +
+-                    Mathf.Sin(elapsed * .11f + i) * settings.cloudMovementRange.y;
+-                Place(clouds[i], x, y, settings.cloudWidth * (1 + i * .06f));
+-                clouds[i].color = new Color(1, 1, 1, settings.cloudOpacity);
+-                clouds[i].enabled = i < Mathf.CeilToInt(clouds.Length * density) && settings.cloudSprite != null;
+-            }
+-
+             for (int i = 0; i < leaves.Length; i++)
+             {
+                 var r = leaves[i];
+@@ -300,7 +248,7 @@
+                 // Narrow edge corridors avoid the board, score and controls even with transparent frames.
+                 float x = (i % 2 == 0 ? .045f : .955f) + Mathf.Sin(t * 6.28f + p) * .012f;
+                 float y = Mathf.Lerp(gameplay ? .76f : .91f, gameplay ? .13f : .08f, t);
+-                Place(r, x, y, settings.leafWidth, true);
++                Place(r, x, y, settings.leafWidth);
+                 r.transform.rotation = viewCamera.transform.rotation * Quaternion.Euler(0, 0, Mathf.Sin(t * 5 + p) * 32 + t * 70);
+                 r.color = new Color(1, 1, 1, Mathf.SmoothStep(0, 1, t * 6) * Mathf.SmoothStep(0, 1, (1 - t) * 6));
+             }
+--- before/Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs
++++ after/Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs
+@@ -5,16 +5,8 @@
+     [CreateAssetMenu(menuName = "Block Blast/Environment Settings")]
+     public sealed class IslandEnvironmentSettings : ScriptableObject
+     {
+-        public Sprite cloudSprite, leafSprite;
++        public Sprite leafSprite;
+         public Material waterMaterial;
+-        [Header("Clouds (viewport units per second)")]
+-        [Range(0, .03f)]
+-        public float cloudSpeed = .006f;
+-        public Vector2 cloudMovementRange = new Vector2(.38f, .012f);
+-        [Range(0, .5f)]
+-        public float cloudOpacity = .22f;
+-        [Range(.2f, .9f)]
+-        public float cloudWidth = .65f;
+         [Header("Water")]
+         [Range(0, 3)]
+         public float waterAnimationSpeed = 1;
+--- before/Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset
++++ after/Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset
+@@ -12,13 +12,8 @@
+   m_Script: {fileID: 11500000, guid: 41eda43666e18f543bee07e258780d16, type: 3}
+   m_Name: ReferenceEnvironment
+   m_EditorClassIdentifier: Assembly-CSharp::BlockBlast.Environment.IslandEnvironmentSettings
+-  cloudSprite: {fileID: 1932321895275581534, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+   leafSprite: {fileID: -2516684815595071745, guid: 031964b2aaf4d29458f1d38c69d411e9, type: 3}
+   waterMaterial: {fileID: 2100000, guid: 6c68e6cffdf44e24481943e7742a4372, type: 2}
+-  cloudSpeed: 0.006
+-  cloudMovementRange: {x: 0.38, y: 0.012}
+-  cloudOpacity: 0.14
+-  cloudWidth: 0.38
+   waterAnimationSpeed: 1
+   waterStrength: 0.18
+   waterAreas:
+--- before/Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs
++++ after/Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs
+@@ -76,8 +76,6 @@
+             environmentSettings = Object.Instantiate((BlockBlast.Environment.IslandEnvironmentSettings)es.FindProperty("settings").objectReferenceValue);
+             AssetDatabase.CreateAsset(environmentSettings, environmentPath);
+         }
+-        environmentSettings.cloudOpacity = .14f; environmentSettings.cloudWidth = .38f;
+-        environmentSettings.cloudSpeed = .006f;
+         environmentSettings.waterAreas = new[] { new Vector4(.02f,.36f,.10f,.18f), new Vector4(.88f,.36f,.10f,.18f), new Vector4(.57f,0,.13f,.13f), new Vector4(.30f,.76f,.22f,.07f) };
+         EditorUtility.SetDirty(environmentSettings); Set(environment, "settings", environmentSettings);
+         var volume = Object.FindFirstObjectByType<UnityEngine.Rendering.Volume>();
+--- before/Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs
++++ after/Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs
+@@ -26,7 +26,8 @@
+         foreach(var root in p.gameObject.scene.GetRootGameObjects())foreach(var t in root.GetComponentsInChildren<Transform>(true))missing+=GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject);
+         Check(missing==0,"No missing scripts");
+         foreach(var i in p.GetComponentsInChildren<Image>(true))if(i.material!=null)Check(!ShaderUtil.ShaderHasError(i.material.shader),"Shader "+i.material.shader.name);
+-        Check(p.clouds.Length==4&&p.motes.Length==18&&p.leaves.Length==3&&p.mist.Length==4,"Fixed VFX pool 32 objects");
++        Check(p.motes.Length==18&&p.smoke.Length==3&&p.leaves.Length==3&&p.mist.Length==4,"Fixed VFX pool 28 objects");
++        Check(p.composition.GetComponentsInChildren<Transform>(true).All(t=>!t.name.StartsWith("Cloud_")),"No floating-cloud objects");
+         Check(p.explorerAnimator.runtimeAnimatorController!=null&&p.dragonIdle!=null,"Character animation references");
+         var settings=UnityEngine.Object.FindFirstObjectByType<MenuSettings>();
+         Check(settings!=null&&settings.popup&&settings.close&&settings.music&&settings.sfx&&settings.haptic,"Settings references assigned");
+--- before/Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs
++++ after/Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs
+@@ -81,11 +81,9 @@
+         dynamic.gameObject.AddComponent<GraphicRaycaster>();
+         var coordinates = Rect("DesignCoordinates", dynamic); Place(coordinates, Vector2.zero, new Vector2(941, 1672));
+         coordinates.gameObject.AddComponent<MenuDesignScale>();
+-        var environment = Rect("AmbientVFX", coordinates); Full(environment);
+-        var cloudSprites = AssetDatabase.LoadAllAssetsAtPath("Assets/_Project/Environment/Art/CloudLeafAtlas.png").OfType<Sprite>().ToArray();
+-        var cloud = cloudSprites.First(s => s.name.ToLowerInvariant().Contains("cloud"));
+-        var leaf = cloudSprites.First(s => s.name.ToLowerInvariant().Contains("leaf"));
+-        var clouds = new Image[4]; for (int i=0;i<4;i++) clouds[i]=Image("Cloud_"+i,environment,cloud,Vector2.zero,new Vector2(300+i*30,150));
++        var ambientSprites = AssetDatabase.LoadAllAssetsAtPath("Assets/_Project/Environment/Art/CloudLeafAtlas.png").OfType<Sprite>().ToArray();
++        var softParticle = ambientSprites.First(s => s.name == "Cloud");
++        var leaf = ambientSprites.First(s => s.name.ToLowerInvariant().Contains("leaf"));
+         var logo = GameObject.Find("Logo_img").GetComponent<Image>(); logo.transform.SetParent(coordinates,false);
+         Place(logo.rectTransform,new Vector2(0,525),new Vector2(660,603)); logo.sprite=Sprite("TitleLogo");logo.preserveAspect=true;logo.raycastTarget=false;
+         logo.material=Material("LogoShine","SkyBlock/MenuShine");
+@@ -100,13 +98,13 @@
+         var presentation=composition.gameObject.AddComponent<MenuPresentation>();
+         presentation.composition=composition;presentation.playArt=(RectTransform)play.transform;
+         presentation.dragon=dragon.rectTransform;presentation.explorer=human.rectTransform;presentation.island=backdrop;
+-        presentation.dragonIdle=dragon.GetComponent<DragonMascot>();presentation.clouds=clouds;
++        presentation.dragonIdle=dragon.GetComponent<DragonMascot>();
+         var animator=human.gameObject.AddComponent<Animator>();animator.runtimeAnimatorController=HumanAnimation();animator.updateMode=AnimatorUpdateMode.UnscaledTime;presentation.explorerAnimator=animator;
+         var effects=Rect("MagicAndMist",coordinates);Full(effects);var dot=Dot();
+         presentation.motes=new Image[18];for(int i=0;i<18;i++)presentation.motes[i]=Image("Mote_"+i,effects,dot,Vector2.zero,Vector2.one*(i%3+5));
+-        presentation.smoke=new Image[3];for(int i=0;i<3;i++)presentation.smoke[i]=Image("ChimneySmoke_"+i,effects,cloud,Vector2.zero,new Vector2(55,40));
++        presentation.smoke=new Image[3];for(int i=0;i<3;i++)presentation.smoke[i]=Image("ChimneySmoke_"+i,effects,softParticle,Vector2.zero,new Vector2(55,40));
+         presentation.leaves=new Image[3];for(int i=0;i<3;i++)presentation.leaves[i]=Image("Leaf_"+i,effects,leaf,Vector2.zero,new Vector2(18,12));
+-        presentation.mist=new Image[4];for(int i=0;i<4;i++)presentation.mist[i]=Image("WaterfallMist_"+i,effects,cloud,Vector2.zero,new Vector2(110,55));
++        presentation.mist=new Image[4];for(int i=0;i<4;i++)presentation.mist[i]=Image("WaterfallMist_"+i,effects,softParticle,Vector2.zero,new Vector2(110,55));
+         var settingImage=Image("SettingsButton",safe,Sprite("SettingsButton"),Vector2.zero,new Vector2(104,104));
+         var sr=settingImage.rectTransform;sr.anchorMin=sr.anchorMax=new Vector2(1,1);sr.anchoredPosition=new Vector2(-68,-68);
+         settingImage.raycastTarget=true;var setting=settingImage.gameObject.AddComponent<Button>();setting.targetGraphic=settingImage;
+@@ -154,7 +152,16 @@
+         var p=UnityEngine.Object.FindFirstObjectByType<MenuPresentation>();
+         var canvas=p.GetComponentInParent<Canvas>();
+         if(canvas.transform.Find("ExtendedSky")==null){var sky=Image("ExtendedSky",canvas.transform,Sprite("MenuIsland"),Vector2.zero,Vector2.zero);Full(sky.rectTransform);sky.preserveAspect=false;sky.material=Material("ExtendedSky","SkyBlock/MenuSky");sky.transform.SetAsFirstSibling();}
+-        if(p.mist==null||p.mist.Length==0){var cloud=p.clouds[0].sprite;p.mist=new Image[4];for(int i=0;i<4;i++)p.mist[i]=Image("WaterfallMist_"+i,p.motes[0].transform.parent,cloud,Vector2.zero,new Vector2(110,55));}
++        if (p.mist == null || p.mist.Length == 0)
++        {
++            var softParticle = AssetDatabase.LoadAllAssetsAtPath("Assets/_Project/Environment/Art/CloudLeafAtlas.png")
++                .OfType<Sprite>().First(s => s.name == "Cloud");
++            p.mist = new Image[4];
++            for (int i = 0; i < p.mist.Length; i++)
++            {
++                p.mist[i] = Image("WaterfallMist_" + i, p.motes[0].transform.parent, softParticle, Vector2.zero, new Vector2(110, 55));
++            }
++        }
+         p.playArt.sizeDelta=new Vector2(700,233);
+         var privacy=canvas.GetComponentInChildren<AdPrivacyButton>(true);if(privacy!=null){var r=(RectTransform)privacy.transform;Place(r,new Vector2(-215,-55),new Vector2(220,36));r.anchorMin=r.anchorMax=new Vector2(1,1);}
+         EditorSceneManager.MarkSceneDirty(p.gameObject.scene);EditorSceneManager.SaveScene(p.gameObject.scene);AssetDatabase.SaveAssets();
+--- before/Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs
++++ after/Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs
+@@ -15,7 +15,7 @@
+         public MenuDragonAnimation dragonAnimation;
+         public Button settings;
+         public CanvasGroup fade;
+-        public Image[] clouds, motes, smoke, leaves, mist;
++        public Image[] motes, smoke, leaves, mist;
+         public Image island;
+         Vector3 playScale, dragonScale;
+         Vector2 dragonPosition;
+@@ -37,13 +37,6 @@
+             clock += Mathf.Min(Time.unscaledDeltaTime, .1f);
+             if (!reacting) playArt.localScale = playScale * (1 + .012f * Mathf.Sin(clock * Mathf.PI * 2 / 3));
+             int level = (int)quality;
+-            for (int i = 0; i < clouds.Length; i++)
+-            {
+-                var c = clouds[i]; c.enabled = i < 2 + level;
+-                float phase = Mathf.Repeat(clock / (90 - i * 16) + i * .29f, 1);
+-                c.rectTransform.anchoredPosition = new Vector2(Mathf.Lerp(-720, 720, phase), i < 2 ? 560 - i * 230 : -650 + (i - 2) * 110);
+-                c.color = new Color(1, 1, 1, .48f * Mathf.Sin(phase * Mathf.PI));
+-            }
+             for (int i = 0; i < motes.Length; i++)
+             {
+                 var m = motes[i]; m.enabled = i < 6 + level * 6;

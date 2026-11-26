@@ -1,0 +1,15 @@
+{
+  "playing": true,
+  "paused": false,
+  "width": 540,
+  "height": 1170,
+  "skyOrder": -19,
+  "backgroundOrder": -20,
+  "artworkRect": "(0.00, 0.09, 1.00, 0.82)",
+  "score": 0,
+  "highScore": 474,
+  "cells": 64,
+  "pieces": 3,
+  "clouds": 0,
+  "shaderError": false
+}

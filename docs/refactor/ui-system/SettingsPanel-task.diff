@@ -1,0 +1,70 @@
+--- 
++++ 
+@@ -18,7 +18,7 @@
+         [SerializeField] private TMP_Text replayStatus;
+         [SerializeField] private RewardedGameplay rewards;
+         private GameOverController roundController;
+-        public bool IsOpen => popup.activeInHierarchy;
++        public bool IsOpen => popup != null && popup.activeInHierarchy;
+         public TMP_Text ReplayStatus => replayStatus;
+         private bool Busy => leaving || (rewards != null && rewards.IsBusy);
+ 
+@@ -121,7 +121,10 @@
+         private void Start() => AudioManager.Instance?.ReloadPreferences();
+         private void OnDisable()
+         {
+-            feedback.ResetScale();
++            // A controller disabled while its sibling popup is open must release its modal.
++            if (wasOpen && GameManager.Instance != null && !Busy) GameManager.Instance.RewardModalOpen = false;
++            if (popup != null) popup.SetActive(false);
++            if (feedback != null) feedback.ResetScale();
+             wasOpen = false;
+             home.onClick.RemoveListener(Home);
+             replay.onClick.RemoveListener(Replay);
+@@ -134,7 +137,8 @@
+         }
+         private void Open()
+         {
+-            if (Busy || GameManager.Instance.IsGameOver || GameManager.Instance.RewardModalOpen) return;
++            if (!isActiveAndEnabled || IsOpen || Busy || GameManager.Instance == null ||
++                GameManager.Instance.IsGameOver || GameManager.Instance.RewardModalOpen) return;
+             GameManager.Instance.RewardModalOpen = true;
+             foreach (var piece in BlockBlast.Shape.TrayManager.Instance.Pieces)
+                 if (piece != null) piece.OnCancel(null);
+@@ -142,25 +146,28 @@
+             // Keep the modal and its backdrop above the authored gameplay artwork.
+             popup.transform.SetAsLastSibling();
+             popup.SetActive(true);
+-            wasOpen = true;
+-            feedback.SetExpanded(true);
++            SynchronizeVisibility(true);
+         }
+         public void Close()
+         {
+             if (Busy) return;
+-            if (IsOpen && GameManager.Instance != null) GameManager.Instance.RewardModalOpen = false;
+             popup.SetActive(false);
+-            wasOpen = false;
+-            feedback.SetExpanded(false);
++            SynchronizeVisibility(false);
+             PlayerPrefs.Save();
++        }
++        private void SynchronizeVisibility(bool visible)
++        {
++            // Only release the lock this popup owned; a reward/navigation transition may own it.
++            if (GameManager.Instance != null && !Busy && (visible || wasOpen))
++                GameManager.Instance.RewardModalOpen = visible;
++            wasOpen = visible;
++            feedback.SetExpanded(visible);
+         }
+         private void LateUpdate()
+         {
+             bool visible = popup.activeInHierarchy;
+             if (visible == wasOpen) return;
+-            if (!visible && GameManager.Instance != null && !Busy) GameManager.Instance.RewardModalOpen = false;
+-            wasOpen = visible;
+-            feedback.SetExpanded(visible);
++            SynchronizeVisibility(visible);
+         }
+         private void Music(float value)
+         {

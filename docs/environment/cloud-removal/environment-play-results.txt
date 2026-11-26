@@ -1,0 +1,1 @@
+PASS: MainMenu UI references and no floating clouds; Gameplay leaf-only bounded pool and movement; supported water shader; modal pause; board/camera unchanged; no effect over board/input; MainMenu/GamePlay/MainMenu roundtrip. Device FPS and native GPU still require phone testing.

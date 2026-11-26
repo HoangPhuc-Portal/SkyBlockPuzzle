@@ -1,0 +1,123 @@
+SKY BLOCK PUZZLE — REFACTOR UI, CANVAS VÀ POPUP
+Ngày: 20/11/2026. Unity 6000.3.24f1, Android target.
+Branch hiện có: codex/full-project-cleanup-audit. Không tạo commit/push.
+
+KẾT QUẢ
+Đã sửa bốn lỗi lifecycle UI có tái hiện thực tế. Giữ nguyên bố cục, Canvas, Prefab,
+Sprite, Animation, UnityEvent Inspector và public API/serialized field hiện có.
+Không tạo PopupManager hoặc hệ thống UI mới. Chuẩn hóa trạng thái ngay trong các
+controller đang được Scene sử dụng; không cần gán lại Inspector.
+
+1. HIỆN TRẠNG VÀ NGUYÊN NHÂN ĐÃ XÁC MINH
+- ButtonFeedback vẫn nhận PointerDown khi Button không interactable: nút bị thu nhỏ
+  dù không thể bấm. Trước sửa đã tái hiện disabled button changed scale=True.
+- SettingsPanel chỉ reset scale khi controller bị disable; popup là object riêng
+  vẫn mở và RewardModalOpen vẫn khóa input. Trước sửa popup=True, input lock=True.
+- GameOverController dừng coroutine nhưng giữ requested khi disable giữa lúc mở.
+  Enable lại không xử lý GameOver đã xảy ra: board đã thua nhưng popup không mở,
+  CanRequestRevive=False. Callback Replay cũ cũng thiếu phiên bản vòng hiển thị.
+- PlaySceneLoader thiếu OnDisable: tắt object trước khi bắt đầu tải native để lại
+  loading=True. Tắt trong khi chờ activation có nguy cơ bỏ lại tải scene ở 90%.
+Chi tiết tái hiện: reproduced-before.txt.
+
+2. FILE ĐÃ SỬA/TẠO TRONG TÁC VỤ
+Sửa Assets/_Project/Scripts/UI/ButtonFeedback.cs:
+  Kiểm tra component và Selectable active/interactable, chỉ nhận chuột trái.
+  Giữ nguyên originalScale và tween .1 giây, không thay phong cách animation.
+Sửa Assets/_Project/Scripts/UI/SettingsPanel.cs:
+  Gom đồng bộ input lock, trạng thái popup và scale vào SynchronizeVisibility.
+  Chặn mở trùng; disable đóng popup và trả scale/khóa thuộc popup; external hide
+  được LateUpdate đồng bộ. Giữ nguyên slider/toggle, preferences, Home và Replay.
+Sửa Assets/_Project/Scripts/UI/GameOverController.cs:
+  Gom ẩn popup/CanvasGroup vào HidePopup. Disable hủy coroutine và request nhận
+  thưởng thuộc controller cũ, reset trạng thái trình bày. Enable lại đọc trạng thái
+  GameOver hiện có để mở lại. Phiên bản hiển thị loại callback Replay đã lỗi thời.
+  Không đổi thuật toán reset/revive, tính điểm, lưu BEST hay API quảng cáo.
+Sửa Assets/_Project/Scripts/UI/PlaySceneLoader.cs:
+  Gom phục hồi menu vào RestoreMenu. Disable trước native load phục hồi Play và
+  reaction; nếu native load đã bắt đầu thì cho activation hoàn tất vì không thể
+  hủy AsyncOperation. Giữ nguyên điểm đến/progress và thời gian animation.
+Tạo Assets/_Project/Editor/UIRefactorChecks.cs và .meta do Unity sinh:
+  Bộ kiểm tra chủ động qua menu Block Blast/UI; không chạy tự động khi mở project,
+  không thêm component runtime. Kiểm tra lifecycle/listener, raycast và responsive.
+Tạo bằng chứng kiểm tra, snapshot, diff so với đầu tác vụ và ảnh trong thư mục này.
+Không xóa file/asset nào. Không chỉnh AdsManager, SDK, Board/Tray, Score hoặc Save.
+
+3. CANVAS, HIERARCHY VÀ REFERENCES
+- MainMenu: Canvas Overlay, scaler 941x1672, Match .5. Canvas/GraphicRaycaster lồng
+  ở AnimatedLayers đang phục vụ các tương tác Play/nhân vật; không phải thành phần
+  dư thừa có thể tùy tiện xóa. Settings được đưa lên sibling cuối theo luồng cũ.
+- GamePlay: Canvas Screen Space Camera, order 100, plane distance 38, scaler
+  1080x2340 Match .5. Giữ nguyên camera binding và thứ tự môi trường.
+- Loading là panel thuộc MainMenu; không có scene Loading riêng để refactor.
+- Một EventSystem trong mỗi scene. Không tạo Canvas/EventSystem/raycaster mới.
+- MainMenu: 6 Button, 1 persistent Button callback; GamePlay: 7 Button, 0 persistent
+  Button callback (các nút này đăng ký bằng code). Các contract và UnityEvent kiểm
+  tra được đều không có issue. scene-contracts-after.json ghi kết quả.
+- Chưa phát hiện Flower che Settings trong ảnh render sau kiểm tra. Giữ nguyên
+  Sorting, vị trí và chiều sâu; không chuyển Flower/Waterfall vào Canvas.
+- SHA256 của 1339 file baseline xác nhận chỉ 4 script UI kể trên thay đổi; không
+  mất file cũ, không thay .meta cũ, Scene/Prefab không đổi. 302 file bên trong sáu
+  thư mục bảo vệ khớp nguyên trạng. Xem preservation-verification.json.
+- Test Runner từng tự lưu giá trị scale tính lại của MenuDesignScale theo GameView
+  tạm thời. Đã khôi phục riêng giá trị đó sau khi chứng minh hash toàn Scene khớp
+  chính xác baseline; không hoàn nguyên bất kỳ thay đổi có sẵn của người dùng.
+
+4. KIỂM THỬ THỰC TẾ
+Đã compile/import trong Unity Editor và chạy Play Mode qua Unity MCP.
+- lifecycle-after.txt: 6 nhóm PASS. Button disabled/right-click không scale; nhấn
+  liên tục không trôi scale; Menu và Settings lặp 5 vòng không trùng listener;
+  disable/external hide trả input/scale; GameOver bị ngắt mở vẫn hồi phục; double
+  Play chỉ tải một lần; ngắt ở native load vẫn vào GamePlay và có 3 piece.
+- responsive-after.txt: 8 nhóm PASS ở 540x960, 540x1080, 540x1170, 540x1200, tương
+  ứng dọc 16:9, 18:9, 19.5:9, 20:9. Kiểm tra bounds Board 64 cell, Tray, Score,
+  BEST, nút chính, Settings/Loading/GameOver; raycast nút popup trúng popup.
+- GameOver giữ scale PopupSafeArea thiết kế cũ. Rect trong suốt ngoài panel vượt
+  khoảng 2.16px mỗi bên tại width 540: test cho phép 3px riêng phần trong suốt,
+  còn bounds nút Continue/Replay kiểm tra nghiêm như nút khác. Không đổi layout.
+- ads-play-flow.txt: PASS SDK LevelPlay mô phỏng trong Editor. MainMenu banner có;
+  vào Gameplay banner ẩn; Continue close-before-reward hồi sinh; Replay chờ đóng
+  interstitial rồi reset; về MainMenu banner xuất hiện lại.
+- reward-callback-after.txt: 7 kiểm tra request/config PASS, gồm callback trùng,
+  reward sau close, failure và recipient đã hủy. Không dùng quảng cáo thật.
+- block-interaction-after.txt: PASS drag lift, trả block khi thả sai, cancel, kéo
+  lặp, placement đúng một lần, bounce/flash, preview, clear/reset, GameOver và
+  Continue. Bộ kiểm tra phục hồi high score đã lưu; giá trị xác minh cuối là 474.
+- editmode-tests.json: 5/5 PASS (placement/preview/clear, random sprite, pool,
+  clear snapshots/score-before-VFX và ghost fallback). Regression harness kiểm tra
+  8 nhóm placement/preview/clear. Không thay công thức Score/BEST.
+- scoring-after.txt: PASS sáu trường hợp gain 4/14/45/124/314/14, combo grace/cap,
+  invalid count, cập nhật và lưu record 600 trong test cô lập rồi reset; test đã
+  phục hồi PlayerPrefs về record thật 474 sau khi chạy.
+- git diff --check cho các script thay đổi: PASS.
+- Console cuối: không thấy lỗi compile hoặc exception UI do refactor. Còn lỗi
+  Unity AI NoSubscription và cảnh báo kết nối MCP WebSocket not initialised;
+  đây là thông báo dịch vụ/công cụ, không sửa trong tác vụ UI này.
+
+5. ẢNH VÀ GIỚI HẠN XÁC MINH
+Đã lưu ảnh MainMenu, MenuSettings, Loading, GamePlay, GameplaySettings và GameOver
+ở bốn tỷ lệ. File có hậu tố 540xHEIGHT.png tương ứng tỷ lệ đã kiểm tra.
+Ảnh Loading là preview panel tại 50% để kiểm tra layout; không phải phép đo thời
+gian tải. Preview gọi bật panel trực tiếp nên có thể còn banner menu bên dưới;
+luồng Play thật ẩn banner bằng API hiện có và đã kiểm tra riêng trong Play Mode.
+GameplaySettings-before.png là ảnh chụp thử bị crop, không dùng làm bằng chứng so
+sánh pixel. Bảo toàn thiết kế được xác nhận bằng hash Scene/Prefab/asset, snapshot
+Canvas và ảnh render sau kiểm tra; không tuyên bố kiểm thử pixel-perfect toàn bộ.
+Chưa build/chạy Android vật lý, chưa kiểm thử cutout/notch thực hoặc quảng cáo
+native. Unity LevelPlay/UMP không thay đổi; kết quả Editor không xác nhận live ads.
+MenuSettings thuộc thư mục được bảo vệ nên chỉ đọc/kiểm tra luồng thường; không
+thay đổi thiết kế lifecycle bên trong script đó hoặc UI do SDK consent tạo ra.
+Chưa cần tách thêm UI manager, đổi Canvas hoặc prefab hóa lại vì chưa chứng minh
+được lợi ích đủ rõ so với rủi ro mất animation binding/reference.
+
+6. CÁCH KIỂM TRA LẠI VÀ HOÀN NGUYÊN RIÊNG
+Mở Assets/Scenes/MainMenu.unity rồi Play để kiểm tra menu/settings/loading; hoặc
+mở Assets/Scenes/GamePlay.unity để kiểm tra Settings, GameOver, Continue/Replay.
+Menu Block Blast/UI/Run lifecycle checks (Play Mode) và Run responsive checks
+(Play Mode) chạy độc lập, mỗi lần một bộ. Các bộ này có chuyển scene trong Play.
+Không cần kéo/gán lại Inspector. Các reference cũ được giữ nguyên.
+Trước khi chạy QA thêm, lưu các chỉnh sửa Scene chủ động của người dùng; Unity
+Test Runner có thể lưu scene hiện hành trước EditMode test như ghi nhận ở trên.
+Muốn bỏ riêng thay đổi tác vụ: xem bốn *-task.diff trong thư mục này; bản script
+đầu tác vụ có tại Temp/UIRefactor. Không dùng git reset vì branch đang có nhiều
+thay đổi chưa commit từ trước. QA helper mới có thể gỡ riêng nếu không cần.

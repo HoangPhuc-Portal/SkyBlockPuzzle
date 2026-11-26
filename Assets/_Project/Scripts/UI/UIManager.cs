@@ -11,13 +11,17 @@ namespace BlockBlast.UI
     public class UIManager : MonoBehaviour
     {
         [Header("Top Bar UI Elements")]
-        [SerializeField] private TextMeshProUGUI coinText;
-        [SerializeField] private TextMeshProUGUI scoreText;
-        [SerializeField] private TextMeshProUGUI highScoreText;
-
+        [SerializeField]
+        private TextMeshProUGUI coinText;
+        [SerializeField]
+        private TextMeshProUGUI scoreText;
+        [SerializeField]
+        private TextMeshProUGUI highScoreText;
         [Header("Game Over Modal")]
-        [SerializeField] private GameObject gameOverPanel;
-        [SerializeField] private TextMeshProUGUI finalScoreText;
+        [SerializeField]
+        private GameObject gameOverPanel;
+        [SerializeField]
+        private TextMeshProUGUI finalScoreText;
 
         private void OnEnable()
         {
@@ -37,10 +41,15 @@ namespace BlockBlast.UI
         }
 
         private void Start() => RefreshFromModel();
+
         private void RefreshFromModel()
         {
             var model = BlockBlast.Managers.GameManager.Instance;
-            if (model == null) return;
+            if (model == null)
+            {
+                return;
+            }
+
             UpdateScore(model.CurrentScore);
             UpdateHighScore(model.HighScore);
             UpdateCoins(model.Coins);
@@ -48,22 +57,35 @@ namespace BlockBlast.UI
 
         private void UpdateScore(int score)
         {
-            if (scoreText != null) scoreText.text = score.ToString();
+            if (scoreText != null)
+            {
+                scoreText.text = score.ToString();
+            }
         }
 
         private void UpdateHighScore(int highScore)
         {
-            if (highScoreText != null) highScoreText.text = highScore.ToString();
+            if (highScoreText != null)
+            {
+                highScoreText.text = highScore.ToString();
+            }
         }
 
         private void UpdateCoins(int coins)
         {
-            if (coinText != null) coinText.text = coins.ToString("N0");
+            if (coinText != null)
+            {
+                coinText.text = coins.ToString("N0");
+            }
         }
 
         private void ShowGameOverModal()
         {
-            if (FindFirstObjectByType<GameOverController>() != null) return;
+            if (FindFirstObjectByType<GameOverController>() != null)
+            {
+                return;
+            }
+
             if (gameOverPanel != null)
             {
                 gameOverPanel.SetActive(true);
@@ -77,8 +99,14 @@ namespace BlockBlast.UI
         public void OnClickRestartButton()
         {
             var flow = FindFirstObjectByType<GameOverController>();
-            if (flow != null) flow.Replay();
-            else SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            if (flow != null)
+            {
+                flow.Replay();
+            }
+            else
+            {
+                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            }
         }
     }
 }

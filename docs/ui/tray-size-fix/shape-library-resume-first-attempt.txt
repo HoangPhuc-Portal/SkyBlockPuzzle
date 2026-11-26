@@ -1,0 +1,4 @@
+FAIL after 26 orientations: System.InvalidOperationException: Dragged cell does not match board size: 3x3:100100111 42.78952x42.78953 expected 46.68394
+  at TraySizingChecks.CheckDraggedCells (BlockBlast.Shape.DraggableShape piece) [0x0017b] in C:\unity\BlockBlast\Assets\_Project\Editor\TraySizingChecks.cs:35 
+  at ShapeLibraryPlayChecks+<Exercise>d__18.MoveNext () [0x00405] in C:\unity\BlockBlast\Assets\_Project\Editor\ShapeLibraryPlayChecks.cs:163 
+  at ShapeLibraryPlayChecks.Tick () [0x0002e] in C:\unity\BlockBlast\Assets\_Project\Editor\ShapeLibraryPlayChecks.cs:95 

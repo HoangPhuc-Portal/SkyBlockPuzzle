@@ -1,0 +1,60 @@
+--- before/Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
++++ after/Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
+@@ -219,46 +219,9 @@
+                 virtualBoard[pos.x, pos.y] = true;
+             }
+ 
+-            List<int> fullRows = new List<int>();
+-            List<int> fullCols = new List<int>();
+-            for (int r = 0; r < GRID_SIZE; r++)
+-            {
+-                bool isFull = true;
+-                for (int c = 0; c < GRID_SIZE; c++)
+-                {
+-                    if (!virtualBoard[r, c])
+-                    {
+-                        isFull = false;
+-                        break;
+-                    }
+-                }
+-
+-                if (isFull && footprint.Exists(pos => pos.x == r))
+-                {
+-                    fullRows.Add(r);
+-                }
+-            }
+-
+-            for (int c = 0; c < GRID_SIZE; c++)
+-            {
+-                bool isFull = true;
+-                for (int r = 0; r < GRID_SIZE; r++)
+-                {
+-                    if (!virtualBoard[r, c])
+-                    {
+-                        isFull = false;
+-                        break;
+-                    }
+-                }
+-
+-                if (isFull && footprint.Exists(pos => pos.y == c))
+-                {
+-                    fullCols.Add(c);
+-                }
+-            }
+-
++            var completion = new CompletedLinePreview(virtualBoard, footprint);
+             HashSet<GridCell> cellsToHighlight = new HashSet<GridCell>();
+-            foreach (int r in fullRows)
++            foreach (int r in completion.Rows)
+             {
+                 for (int c = 0; c < GRID_SIZE; c++)
+                 {
+@@ -266,7 +229,7 @@
+                 }
+             }
+ 
+-            foreach (int c in fullCols)
++            foreach (int c in completion.Columns)
+             {
+                 for (int r = 0; r < GRID_SIZE; r++)
+                 {

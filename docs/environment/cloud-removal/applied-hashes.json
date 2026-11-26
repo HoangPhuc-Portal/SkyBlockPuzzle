@@ -1,0 +1,14 @@
+{
+  "Assets/Scenes/MainMenu.unity": "abbd085803442aa19e77c70ed3f3108a214929a6817caff595d5e9ff4d715f19",
+  "Assets/_Project/Editor/IslandEnvironmentChecks.cs": "6b79e6937b38ef65f221ce90717f8479fe886c4b64ffef2f2ac334a64b5d06c5",
+  "Assets/_Project/Editor/IslandEnvironmentInstaller.cs": "3d493a51ac6b2f6effcf7704766cca72878e24c5ecddea9ca662a65364abbcfd",
+  "Assets/_Project/Environment/Configs/GamePlayEnvironment.asset": "2e1d4facb7dfe4031415277149cbfcb9a25ebe03c2f7e3568ce82dda9be4efeb",
+  "Assets/_Project/Environment/Configs/MainMenuEnvironment.asset": "44fa2d530b5415b5c3de4166335b2ee3fc356b1e0d93d3389501a05b1cc1a744",
+  "Assets/_Project/Scripts/Environment/IslandEnvironment.cs": "d0ad94a012f286ba75752c9d87cdf8f4142b0bf887523373990e9b5e1fc2f6f3",
+  "Assets/_Project/Scripts/Environment/IslandEnvironmentSettings.cs": "a0e0d4edf9440069f1c5d5d4da42a224a43e37ff7237d9baf21f96c2767e6ae5",
+  "Assets/_Project/_Assets/SkyIslandGameplay/Configs/ReferenceEnvironment.asset": "e8b9f0c2c33402269b54c3e89eaeaf1c1c948a1a95cda4ce07872b7bdeaaa1bc",
+  "Assets/_Project/_Assets/SkyIslandGameplay/Editor/GameplayReferenceLayout.cs": "1c0cd2f8cb06308448276ca98e73a2eac0917663c2be4e8662034a69a44624b9",
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuChecks.cs": "bb84a36c978bd1e2c689a13aaeb4666db4eeedd6be2ac6308406e0f9d85d9a4d",
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Editor/MenuInstaller.cs": "1c6285e8cc67b709235c97b7a678266e181e5dad0733488e16c8d8220ebb7bb4",
+  "Assets/_Project/_Assets/SkyIslandMainMenu/Scripts/MenuPresentation.cs": "277ca18e4d924ff3e142a8fdc712b8cab51104fee5c5c8e90cbe8792b3a5a7f5"
+}

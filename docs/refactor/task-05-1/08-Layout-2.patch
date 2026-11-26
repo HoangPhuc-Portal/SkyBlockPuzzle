@@ -1,0 +1,360 @@
+--- Assets/_Project/Scripts/Core/Managers/GameManager.cs (before layout review)
++++ Assets/_Project/Scripts/Core/Managers/GameManager.cs
+@@ -4,80 +4,94 @@
+ namespace BlockBlast.Managers
+ {
+     /// <summary>
+-        /// Quản lý điểm số, xu và kỷ lục chơi game
+-        /// </summary>
+-            public class GameManager : MonoBehaviour
++    /// Quản lý điểm số, xu và kỷ lục chơi game
++    /// </summary>
++    public class GameManager : MonoBehaviour
+     {
+         public static GameManager Instance
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int CurrentScore
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int HighScore
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int CurrentCombo
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int ConsecutiveNoClearTurns
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int LastScoreGain
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public bool LastPerfectClear
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int Coins
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int RoundStartHighScore
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int RunSequence
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int LastClearedLines
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         private bool inputLocked;
+ 
+         public bool RewardModalOpen
+         {
+-            get; set;
++            get;
++            set;
+         }
+ 
+         public bool IsInputLocked
+         {
+-            get => inputLocked || RewardModalOpen; private set => inputLocked = value;
++            get => inputLocked || RewardModalOpen;
++            private set => inputLocked = value;
+         }
+ 
+         public bool IsGameOver
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         private const string HIGH_SCORE_KEY = "BlockBlast_HighScore";
+--- Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs (before layout review)
++++ Assets/_Project/Scripts/Core/StateMachine/GameStateManager.cs
+@@ -4,18 +4,20 @@
+ namespace BlockBlast.Core.StateMachine
+ {
+     /// <summary>
+-        /// Quản lý vòng đời và trạng thái hoạt động của trò chơi
+-        /// </summary>
+-            public class GameStateManager : MonoBehaviour
++    /// Quản lý vòng đời và trạng thái hoạt động của trò chơi
++    /// </summary>
++    public class GameStateManager : MonoBehaviour
+     {
+         public static GameStateManager Instance
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public GameState CurrentState
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         private void Awake()
+--- Assets/_Project/Scripts/Environment/ComboEnvironment.cs (before layout review)
++++ Assets/_Project/Scripts/Environment/ComboEnvironment.cs
+@@ -25,7 +25,8 @@
+ 
+         public int Level
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public float Intensity => emission;
+--- Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs (before layout review)
++++ Assets/_Project/Scripts/Gameplay/Difficulty/DifficultyState.cs
+@@ -15,72 +15,86 @@
+ 
+         public int BestScoreAtRunStart
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int Placements
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int Lines
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int MultiClears
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int NoClearStreak
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int NoMoveEvents
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int DangerHands
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int ReliefRemaining
+         {
+-            get; set;
++            get;
++            set;
+         }
+ 
+         public int TinyHands
+         {
+-            get; set;
++            get;
++            set;
+         }
+ 
+         public int HardHands
+         {
+-            get; set;
++            get;
++            set;
+         }
+ 
+         public float Index
+         {
+-            get; set;
++            get;
++            set;
+         }
+ 
+         public float ActiveSeconds
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public float LastHandSeconds
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public float LastContextPressure
+         {
+-            get; set;
++            get;
++            set;
+         }
+ 
+         float lastPlacement, handStarted;
+--- Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs (before layout review)
++++ Assets/_Project/Scripts/Gameplay/Grid/GridBoard.cs
+@@ -6,13 +6,14 @@
+ namespace BlockBlast.Grid
+ {
+     /// <summary>
+-        /// Quản lý logic bàn chơi 8x8, kiểm tra vị trí đặt khối và nhận diện xóa hàng/cột real-time
+-        /// </summary>
+-            public class GridBoard : MonoBehaviour
++    /// Quản lý logic bàn chơi 8x8, kiểm tra vị trí đặt khối và nhận diện xóa hàng/cột real-time
++    /// </summary>
++    public class GridBoard : MonoBehaviour
+     {
+         public static GridBoard Instance
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public const int GRID_SIZE = 8;
+@@ -39,7 +40,8 @@
+ 
+         public BoardModel Model
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public bool IsInputLocked => BlockBlast.Managers.GameManager.Instance != null && BlockBlast.Managers.GameManager.Instance.IsInputLocked;
+--- Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs (before layout review)
++++ Assets/_Project/Scripts/Gameplay/Grid/GridCell.cs
+@@ -16,12 +16,14 @@
+ 
+         public int Row
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public int Col
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         private BoardModel model;
+@@ -40,12 +42,14 @@
+ 
+         public Color CurrentColor
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         public Sprite CurrentSprite
+         {
+-            get; private set;
++            get;
++            private set;
+         }
+ 
+         private SpriteRenderer ghost;
+--- Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs (before layout review)
++++ Assets/_Project/Scripts/Gameplay/Shape/BlockTileUI.cs
+@@ -4,13 +4,13 @@
+ namespace BlockBlast.Shape
+ {
+     /// <summary>Visual của một ô block trong UI Tray.</summary>
+-            public class BlockTileUI : MonoBehaviour
++    public class BlockTileUI : MonoBehaviour
+     {
+         [Header("References")]
+         [SerializeField]
+         private Image image;
+ 
+-                        public Sprite Sprite
++        public Sprite Sprite
+         {
+             get
+             {
+@@ -26,7 +26,7 @@
+             }
+         }
+ 
+-                        public void SetSprite(Sprite sprite)
++        public void SetSprite(Sprite sprite)
+         {
+             if (image == null)
+             {
+@@ -45,7 +45,7 @@
+             image.color = Color.white;
+         }
+ 
+-                        public void Clear()
++        public void Clear()
+         {
+             if (image == null)
+             {

@@ -81,11 +81,9 @@ public static class MenuInstaller
         dynamic.gameObject.AddComponent<GraphicRaycaster>();
         var coordinates = Rect("DesignCoordinates", dynamic); Place(coordinates, Vector2.zero, new Vector2(941, 1672));
         coordinates.gameObject.AddComponent<MenuDesignScale>();
-        var environment = Rect("AmbientVFX", coordinates); Full(environment);
-        var cloudSprites = AssetDatabase.LoadAllAssetsAtPath("Assets/_Project/Environment/Art/CloudLeafAtlas.png").OfType<Sprite>().ToArray();
-        var cloud = cloudSprites.First(s => s.name.ToLowerInvariant().Contains("cloud"));
-        var leaf = cloudSprites.First(s => s.name.ToLowerInvariant().Contains("leaf"));
-        var clouds = new Image[4]; for (int i=0;i<4;i++) clouds[i]=Image("Cloud_"+i,environment,cloud,Vector2.zero,new Vector2(300+i*30,150));
+        var ambientSprites = AssetDatabase.LoadAllAssetsAtPath("Assets/_Project/Environment/Art/CloudLeafAtlas.png").OfType<Sprite>().ToArray();
+        var softParticle = ambientSprites.First(s => s.name == "Cloud");
+        var leaf = ambientSprites.First(s => s.name.ToLowerInvariant().Contains("leaf"));
         var logo = GameObject.Find("Logo_img").GetComponent<Image>(); logo.transform.SetParent(coordinates,false);
         Place(logo.rectTransform,new Vector2(0,525),new Vector2(660,603)); logo.sprite=Sprite("TitleLogo");logo.preserveAspect=true;logo.raycastTarget=false;
         logo.material=Material("LogoShine","SkyBlock/MenuShine");
@@ -100,13 +98,13 @@ public static class MenuInstaller
         var presentation=composition.gameObject.AddComponent<MenuPresentation>();
         presentation.composition=composition;presentation.playArt=(RectTransform)play.transform;
         presentation.dragon=dragon.rectTransform;presentation.explorer=human.rectTransform;presentation.island=backdrop;
-        presentation.dragonIdle=dragon.GetComponent<DragonMascot>();presentation.clouds=clouds;
+        presentation.dragonIdle=dragon.GetComponent<DragonMascot>();
         var animator=human.gameObject.AddComponent<Animator>();animator.runtimeAnimatorController=HumanAnimation();animator.updateMode=AnimatorUpdateMode.UnscaledTime;presentation.explorerAnimator=animator;
         var effects=Rect("MagicAndMist",coordinates);Full(effects);var dot=Dot();
         presentation.motes=new Image[18];for(int i=0;i<18;i++)presentation.motes[i]=Image("Mote_"+i,effects,dot,Vector2.zero,Vector2.one*(i%3+5));
-        presentation.smoke=new Image[3];for(int i=0;i<3;i++)presentation.smoke[i]=Image("ChimneySmoke_"+i,effects,cloud,Vector2.zero,new Vector2(55,40));
+        presentation.smoke=new Image[3];for(int i=0;i<3;i++)presentation.smoke[i]=Image("ChimneySmoke_"+i,effects,softParticle,Vector2.zero,new Vector2(55,40));
         presentation.leaves=new Image[3];for(int i=0;i<3;i++)presentation.leaves[i]=Image("Leaf_"+i,effects,leaf,Vector2.zero,new Vector2(18,12));
-        presentation.mist=new Image[4];for(int i=0;i<4;i++)presentation.mist[i]=Image("WaterfallMist_"+i,effects,cloud,Vector2.zero,new Vector2(110,55));
+        presentation.mist=new Image[4];for(int i=0;i<4;i++)presentation.mist[i]=Image("WaterfallMist_"+i,effects,softParticle,Vector2.zero,new Vector2(110,55));
         var settingImage=Image("SettingsButton",safe,Sprite("SettingsButton"),Vector2.zero,new Vector2(104,104));
         var sr=settingImage.rectTransform;sr.anchorMin=sr.anchorMax=new Vector2(1,1);sr.anchoredPosition=new Vector2(-68,-68);
         settingImage.raycastTarget=true;var setting=settingImage.gameObject.AddComponent<Button>();setting.targetGraphic=settingImage;
@@ -154,7 +152,16 @@ public static class MenuInstaller
         var p=UnityEngine.Object.FindFirstObjectByType<MenuPresentation>();
         var canvas=p.GetComponentInParent<Canvas>();
         if(canvas.transform.Find("ExtendedSky")==null){var sky=Image("ExtendedSky",canvas.transform,Sprite("MenuIsland"),Vector2.zero,Vector2.zero);Full(sky.rectTransform);sky.preserveAspect=false;sky.material=Material("ExtendedSky","SkyBlock/MenuSky");sky.transform.SetAsFirstSibling();}
-        if(p.mist==null||p.mist.Length==0){var cloud=p.clouds[0].sprite;p.mist=new Image[4];for(int i=0;i<4;i++)p.mist[i]=Image("WaterfallMist_"+i,p.motes[0].transform.parent,cloud,Vector2.zero,new Vector2(110,55));}
+        if (p.mist == null || p.mist.Length == 0)
+        {
+            var softParticle = AssetDatabase.LoadAllAssetsAtPath("Assets/_Project/Environment/Art/CloudLeafAtlas.png")
+                .OfType<Sprite>().First(s => s.name == "Cloud");
+            p.mist = new Image[4];
+            for (int i = 0; i < p.mist.Length; i++)
+            {
+                p.mist[i] = Image("WaterfallMist_" + i, p.motes[0].transform.parent, softParticle, Vector2.zero, new Vector2(110, 55));
+            }
+        }
         p.playArt.sizeDelta=new Vector2(700,233);
         var privacy=canvas.GetComponentInChildren<AdPrivacyButton>(true);if(privacy!=null){var r=(RectTransform)privacy.transform;Place(r,new Vector2(-215,-55),new Vector2(220,36));r.anchorMin=r.anchorMax=new Vector2(1,1);}
         EditorSceneManager.MarkSceneDirty(p.gameObject.scene);EditorSceneManager.SaveScene(p.gameObject.scene);AssetDatabase.SaveAssets();

@@ -1,0 +1,29 @@
+--- 
++++ 
+@@ -1,17 +1,24 @@
+ using System.Collections;
+ using UnityEngine;
+ using UnityEngine.EventSystems;
++using UnityEngine.UI;
+ namespace BlockBlast.UI
+ {
+     public sealed class ButtonFeedback : MonoBehaviour, IPointerDownHandler, IPointerUpHandler, IPointerExitHandler
+     {
+         Vector3 originalScale;
+         bool initialized, controlled;
++        Selectable selectable;
+         Coroutine tween;
+         void Awake() => Initialize();
+-        void Initialize() { if (initialized) return; originalScale = transform.localScale; initialized = true; }
++        void Initialize() { if (initialized) return; originalScale = transform.localScale; selectable = GetComponent<Selectable>(); initialized = true; }
+         public void UseControlledFeedback() { Initialize(); controlled = true; }
+-        public void OnPointerDown(PointerEventData e) { if (!controlled) Scale(.9f); }
++        public void OnPointerDown(PointerEventData e)
++        {
++            Initialize();
++            if (!controlled && isActiveAndEnabled && (e == null || e.button == PointerEventData.InputButton.Left) &&
++                (selectable == null || (selectable.IsActive() && selectable.IsInteractable()))) Scale(.9f);
++        }
+         public void OnPointerUp(PointerEventData e) { if (!controlled) Scale(1); }
+         public void OnPointerExit(PointerEventData e) { if (!controlled) Scale(1); }
+         public void SetExpanded(bool expanded) => Scale(expanded ? 1.1f : 1);

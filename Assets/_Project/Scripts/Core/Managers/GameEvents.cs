@@ -15,32 +15,36 @@ namespace BlockBlast.Core
         public static Action<int> OnHighScoreChanged;
         public static Action<int> OnCoinsChanged;
         public static Action<int> OnComboChanged;
-
         // Sự kiện Trạng thái Game
         public static Action<GameState> OnGameStateChanged;
-
         // Sự kiện Gameplay
         public static Action<GridBoard, IReadOnlyList<ClearedCellInfo>> OnCellsCleared;
         public static Action<GridBoard> OnBoardReset;
         public static Action<int> OnLinesCleared; // Số lượng hàng/cột bị xóa cùng lúc
         public static Action OnShapePlaced;
         public static Action OnGameOver;
-
         // Sự kiện Âm thanh
         public static Action OnPlayBlockPlaceSound;
         public static Action OnPlayLineClearSound;
 
-        // Các hàm Trigger sự kiện
         public static void TriggerScoreChanged(int newScore) => OnScoreChanged?.Invoke(newScore);
+
         public static void TriggerHighScoreChanged(int highScore) => OnHighScoreChanged?.Invoke(highScore);
+
         public static void TriggerCoinsChanged(int newCoins) => OnCoinsChanged?.Invoke(newCoins);
+
         public static void TriggerGameStateChanged(GameState state) => OnGameStateChanged?.Invoke(state);
+
         public static void TriggerLinesCleared(int lineCount) => OnLinesCleared?.Invoke(lineCount);
-        public static void TriggerCellsCleared(GridBoard board, IReadOnlyList<ClearedCellInfo> cells) =>
-            OnCellsCleared?.Invoke(board, cells);
+
+        public static void TriggerCellsCleared(GridBoard board, IReadOnlyList<ClearedCellInfo> cells) => OnCellsCleared?.Invoke(board, cells);
+
         public static void TriggerShapePlaced() => OnShapePlaced?.Invoke();
+
         public static void TriggerGameOver() => OnGameOver?.Invoke();
+
         public static void TriggerPlayBlockPlaceSound() => OnPlayBlockPlaceSound?.Invoke();
+
         public static void TriggerPlayLineClearSound() => OnPlayLineClearSound?.Invoke();
     }
 
