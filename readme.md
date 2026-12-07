@@ -1,80 +1,95 @@
 <div align="center">
 
-# ☁️ SKY BLOCK PUZZLE
+# ☁️ Sky Block Puzzle
 
-### Xếp từng khối nhỏ · Chinh phục điểm số lớn
+### Xếp khối, xóa hàng và chinh phục kỷ lục mới.
 
-Một thế giới đảo nổi đầy màu sắc, nơi mỗi nước đi mở ra một cơ hội mới.
+Trò chơi xếp khối giải trí với thế giới đảo nổi fantasy đầy màu sắc.
 
-**🧩 Block Puzzle &nbsp; · &nbsp; 📱 Android &nbsp; · &nbsp; 🎨 Fantasy Cartoon**
+[![Nền tảng](https://img.shields.io/badge/Nền%20tảng-Android-3DDC84?logo=android&logoColor=white)](#)
+[![Thể loại](https://img.shields.io/badge/Thể%20loại-Block%20Puzzle-4385F5)](#)
+[![Công cụ](https://img.shields.io/badge/Engine-Unity-black?logo=unity&logoColor=white)](#)
 
-### [⬇️ TẢI GAME TRÊN APKPURE](https://apkpure.com/vn/sky-block-puzzle/com.sunnystudio.skyblockpuzzle)
+[**Tải game trên APKPure**](https://apkpure.com/vn/sky-block-puzzle/com.sunnystudio.skyblockpuzzle)
 
 </div>
 
 ---
 
-## 🌤️ Một bàn cờ nhỏ, nhiều cách chinh phục
+## 📖 Giới thiệu trò chơi
 
-**Sky Block Puzzle** là game casual xếp khối lấy bối cảnh trên hòn đảo lơ lửng giữa bầu trời. Với hình ảnh mang phong cách hoạt hình 3D và màu sắc tươi sáng, game đưa bạn vào những lượt chơi nhẹ nhàng nhưng vẫn cần sự tính toán.
+**Sky Block Puzzle** là trò chơi xếp khối giải trí lấy bối cảnh giữa những hòn đảo xinh đẹp lơ lửng trên bầu trời. Với phong cách đồ họa hoạt hình fantasy đầy màu sắc, trò chơi mang đến trải nghiệm thư giãn nhưng vẫn đòi hỏi người chơi suy nghĩ và tính toán trong từng nước đi.
 
-Nhiệm vụ của bạn rất đơn giản: **kéo khối vào bàn cờ, lấp đầy hàng hoặc cột và ghi điểm**. Nhưng để duy trì lượt chơi, bạn sẽ cần quan sát khoảng trống, lựa chọn thứ tự đặt khối và dành chỗ cho những nước đi tiếp theo.
+Người chơi kéo các khối từ khay xuống bàn cờ, hoàn thành hàng ngang hoặc cột dọc để xóa chúng, ghi điểm và tạo thêm khoảng trống cho những khối tiếp theo. Hãy lên kế hoạch trước, bởi vị trí đặt một khối có thể ảnh hưởng đáng kể đến các nước đi sau đó.
 
-> Một nước đi tốt không chỉ giúp bạn ghi điểm — còn tạo khoảng trống cho lượt đặt kế tiếp.
+## 📸 Hình ảnh trò chơi
 
-## ✨ Điều gì đang chờ bạn?
+> Các ảnh bên dưới được đặt **trực tiếp cùng cấp với README.md trong thư mục gốc**. Vì vậy, đường dẫn ảnh không có tiền tố `assets/` hoặc `screenshots/`.
 
-| | Trải nghiệm |
-| :--- | :--- |
-| 🧩 **Bàn cờ 8 × 8** | Sắp xếp các khối có hình dạng khác nhau trong không gian giới hạn. |
-| 👆 **Kéo và thả trực quan** | Chọn khối từ khay và đưa đến vị trí phù hợp trên bàn cờ. |
-| 💥 **Hoàn thành hàng và cột** | Lấp đầy một đường để xóa khối, ghi điểm và mở thêm không gian. |
-| 👀 **Xem trước khi đặt** | Phản hồi trực quan giúp bạn quan sát nước đi trong lúc kéo khối. |
-| 🏆 **Chinh phục kỷ lục** | Theo dõi điểm số và thử vượt qua thành tích tốt nhất của chính mình. |
-| 🏝️ **Không gian đảo nổi** | Thưởng thức khung cảnh fantasy cartoon cùng các hiệu ứng đặt và xóa khối. |
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <strong>Màn hình chính</strong><br><br>
+        <img src="01-main-menu.jpg" alt="Màn hình chính Sky Block Puzzle" width="260">
+      </td>
+      <td align="center" width="50%">
+        <strong>Cài đặt tại màn hình chính</strong><br><br>
+        <img src="02-settings-main-menu.jpg" alt="Bảng cài đặt tại màn hình chính" width="260">
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <strong>Giao diện chơi game</strong><br><br>
+        <img src="03-gameplay.jpg" alt="Bàn chơi Sky Block Puzzle" width="260">
+      </td>
+      <td align="center" width="50%">
+        <strong>Cài đặt trong trò chơi</strong><br><br>
+        <img src="04-settings-gameplay.jpg" alt="Bảng cài đặt trong khi chơi" width="260">
+      </td>
+    </tr>
+  </table>
+</div>
 
-## 🎮 Cách chơi
+## ✨ Tính năng nổi bật
 
-### 01 · Quan sát
+- **Bàn cờ 8 × 8** – Sắp xếp các khối có hình dạng khác nhau trong không gian giới hạn.
+- **Điều khiển kéo và thả** – Chọn khối từ khay và đặt vào vị trí phù hợp trên bàn cờ.
+- **Cơ chế xóa hàng và cột** – Hoàn thành một hàng ngang hoặc cột dọc để xóa các ô tương ứng.
+- **Xem trước vị trí đặt khối** – Phản hồi trực quan giúp người chơi đánh giá vị trí trong lúc kéo khối.
+- **Điểm số và kỷ lục** – Theo dõi điểm hiện tại và thử vượt qua thành tích tốt nhất của bản thân.
+- **Phong cách fantasy cartoon** – Khám phá khung cảnh đảo nổi tươi sáng cùng hiệu ứng khối đầy màu sắc.
+- **Menu cài đặt** – Điều chỉnh âm lượng nhạc, hiệu ứng âm thanh và rung phản hồi.
 
-Nhìn toàn bộ bàn cờ **8 × 8** và **3 khối trong khay**. Cân nhắc hình dạng của từng khối trước khi chọn nước đi.
+## 🎮 Hướng dẫn chơi
 
-### 02 · Đặt khối
+1. **Quan sát bàn cờ và khay khối.** Xem bàn cờ 8 × 8 cùng các khối hiện có trước khi thực hiện nước đi.
+2. **Kéo và đặt khối.** Di chuyển khối từ khay vào vùng trống trên bàn cờ. Khối phải nằm hoàn toàn trong bàn cờ và không được chồng lên các ô đã có khối.
+3. **Hoàn thành hàng hoặc cột.** Lấp đầy toàn bộ một hàng ngang hoặc cột dọc để xóa các ô trên đường đó và tạo thêm không gian.
+4. **Tiếp tục chơi và cải thiện điểm số.** Ván chơi kết thúc khi không còn khối nào có thể đặt hợp lệ. Hãy bắt đầu ván mới và thử chiến thuật khác.
 
-Kéo một khối từ khay vào vùng trống. Khối phải nằm hoàn toàn trong bàn cờ và không được chồng lên các ô đã có khối.
+## 💡 Mẹo chơi
 
-### 03 · Xóa hàng, ghi điểm
+- Quan sát tất cả các khối đang có trước khi đặt khối đầu tiên.
+- Giữ lại những vùng trống liền nhau đủ lớn để có thể đặt các khối có kích thước lớn.
+- Hạn chế tạo ra những ô trống đơn lẻ bị cô lập vì chúng thường khó lấp đầy.
+- Tìm cơ hội hoàn thành nhiều hàng hoặc cột chỉ với một lần đặt khối.
+- Nghĩ đến nước đi tiếp theo, không chỉ tập trung vào số điểm có thể đạt được ngay lập tức.
 
-Khi một **hàng ngang hoặc cột dọc được lấp đầy**, các ô trên đường đó sẽ được xóa, tạo khoảng trống để bạn tiếp tục chơi.
+## 📲 Tải trò chơi
 
-### 04 · Vượt qua chính mình
+**Sky Block Puzzle hiện có phiên bản dành cho Android.**
 
-Tiếp tục sắp xếp và ghi điểm cho đến khi không còn nước đi hợp lệ. Bắt đầu lượt mới để thử chiến thuật khác và cải thiện kỷ lục.
-
----
-
-## 💡 Mẹo nhỏ cho lượt chơi dài hơn
-
-- **Quan sát cả khay:** Cân nhắc vị trí cho các khối còn lại trước khi thả khối đầu tiên.
-- **Giữ khoảng trống lớn:** Những khối lớn cần vùng trống liền nhau để đặt vừa.
-- **Hạn chế ô trống bị cô lập:** Các khoảng hở nhỏ, rời rạc có thể khó tận dụng về sau.
-- **Tìm cơ hội xóa nhiều đường:** Một vị trí phù hợp có thể giúp hoàn thành nhiều hàng hoặc cột cùng lúc.
-- **Ưu tiên đường lui:** Đừng chỉ nhìn số điểm trước mắt; hãy giữ bàn cờ đủ thoáng cho lượt tiếp theo.
-
-## 📲 Bắt đầu chơi
-
-**Sky Block Puzzle dành cho Android.**
-
-1. Mở [trang Sky Block Puzzle trên APKPure](https://apkpure.com/vn/sky-block-puzzle/com.sunnystudio.skyblockpuzzle).
-2. Tải và cài đặt game theo hướng dẫn trên trang.
-3. Mở game, chọn **Play** và bắt đầu xếp khối.
+1. Truy cập [trang Sky Block Puzzle trên APKPure](https://apkpure.com/vn/sky-block-puzzle/com.sunnystudio.skyblockpuzzle).
+2. Làm theo hướng dẫn trên trang để tải và cài đặt trò chơi.
+3. Mở game, nhấn **Play** và bắt đầu xếp khối.
 
 ---
 
 <div align="center">
 
-**Một khối nữa. Một nước đi mới. Một kỷ lục đang chờ.**
+**Thêm một khối. Thêm một nước đi. Chinh phục một kỷ lục mới.**
 
-[🧩 Trải nghiệm Sky Block Puzzle](https://apkpure.com/vn/sky-block-puzzle/com.sunnystudio.skyblockpuzzle)
+[⬇️ Tải Sky Block Puzzle](https://apkpure.com/vn/sky-block-puzzle/com.sunnystudio.skyblockpuzzle)
 
 </div>
